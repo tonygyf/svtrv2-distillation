@@ -3,11 +3,13 @@ import argparse
 import copy
 import itertools
 import hashlib
+import random
 import json
 import os
 from pathlib import Path
 
 import torch
+import numpy as np
 
 from reproduction.common import ROOT, config, ctc_model, seed_everything
 from reproduction.losses import DistilledLoss
@@ -78,7 +80,8 @@ def main():
     original_dataloader = engine.build_dataloader
     def seeded_dataloader(config, mode, logger, seed=None, epoch=1, **kwargs):
         effective_seed = args.seed + epoch
-        seed_everything(effective_seed)
+        random.seed(effective_seed)
+        np.random.seed(effective_seed)
         return original_dataloader(config, mode, logger, seed=effective_seed, epoch=epoch, **kwargs)
     engine.build_dataloader = seeded_dataloader
     # A single visible GPU per process avoids initializing implicit DDP.
