@@ -42,7 +42,7 @@ def fetch(item, revision):
                     if attempt == 29:
                         raise
                     time.sleep(min(attempt + 1, 5))
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
             pieces = list(pool.map(fetch_chunk, range(0, item['size'], chunk_size)))
         with open(str(path) + '.part', 'wb') as output:
             for part in pieces:
