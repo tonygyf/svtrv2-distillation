@@ -55,6 +55,8 @@ docker exec svtrv2-distillation python -m reproduction.scripts.run_suite --smoke
 docker exec -d svtrv2-distillation bash -c \
   'bash reproduction/scripts/run_full.sh > logs/full-pipeline.log 2>&1'
 docker exec svtrv2-distillation tail -f logs/full-suite.log
+# 单组逐批损失、吞吐和 ETA：
+docker exec svtrv2-distillation tail -f reproduction/runs/full/none/stage1/console.log
 ```
 
 每个 GPU 负责一条串行队列；成功阶段通过 completed.json 跳过。中断后重新
