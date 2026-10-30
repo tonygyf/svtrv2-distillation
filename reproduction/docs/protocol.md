@@ -25,6 +25,11 @@ discards only the SGM decoder and strictly loads every encoder/CTC tensor.
 ## Fixed experiment design
 
 Teacher: official pretrained SVTRv2-Base, eval mode, no gradients, unchanged BN buffers.
+Subsequent stages also hash the complete teacher state before and after training
+and reject any parameter/buffer change or teacher gradient. Already-running stage-1
+processes predate this added full-run hash check; their legacy `teacher_unchanged=false`
+completion field denotes an unperformed end-to-end hash check, not an observed
+teacher mutation. Their freeze/eval path is the same one validated in smoke tests.
 Student: SVTRv2-Tiny; all five methods use the same random initialization, seed 42,
 data order, augmentations, optimizer, and budget. Stage 1 trains CTC for 20 epochs;
 stage 2 adds the original SGM and trains 20 epochs. Stage 2 explicitly transfers

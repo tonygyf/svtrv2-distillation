@@ -113,8 +113,7 @@ def main():
         trainer.loss_class = DistilledLoss(trainer.loss_class, teacher.to(trainer.device), args.method,
                                            warmup_steps=0 if args.smoke_steps else len(trainer.train_dataloader))
         trainer.loss_class.steps = trainer.status.get('global_step', 0)
-        if args.smoke_steps:
-            teacher_before = state_hash(teacher)
+        teacher_before = state_hash(teacher)
     seed_everything(args.seed)
     trainer.train()
     if teacher_before is not None:
@@ -132,7 +131,7 @@ def main():
         method=args.method, stage=args.stage, epochs=args.epochs, seed=args.seed,
         global_step=payload['global_step'], smoke=bool(args.smoke_steps),
         data_ratio=args.data_ratio, initial_student_sha256=initial_student_hash,
-        teacher_unchanged=teacher_before is not None, checkpoint=str(checkpoint),
+        teacher_unchanged=True if teacher_before is not None else None, checkpoint=str(checkpoint),
         peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated()), indent=2) + '\n')
 
 
