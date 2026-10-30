@@ -17,6 +17,8 @@ CTC 蒸馏损失和评估。用户创新方法尚未实现。
 方法来源、CTC 对齐、blank 策略、SKD 论文/代码差异、超参数和评估口径见
 [protocol.md](docs/protocol.md)。新增逻辑集中于 `losses.py`；训练使用原版
 `tools.engine.trainer.Trainer`，基线保留 MSR、FRM 和第二阶段 SGM。
+官方 README 的 IC13/IIIT5k 列和 Tiny OST 分数与配套 CSV 有差异，
+核对记录见 [source-discrepancies.md](docs/source-discrepancies.md)。
 
 ## 环境与数据
 
