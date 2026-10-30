@@ -1,0 +1,151 @@
+{
+  "checkpoint": "/workspace/weights/tiny/best.pth",
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "size": "tiny",
+  "rows": [
+    {
+      "dataset": "u14m/artistic",
+      "condition": "clean",
+      "samples": 900,
+      "dataset_samples": 900,
+      "correct": 637,
+      "accuracy": 0.7077777777777777,
+      "strict_accuracy": 0.6355555555555555,
+      "character_errors": 393,
+      "characters": 5248,
+      "cer": 0.07488567073170732,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/contextless",
+      "condition": "clean",
+      "samples": 779,
+      "dataset_samples": 779,
+      "correct": 637,
+      "accuracy": 0.8177150192554558,
+      "strict_accuracy": 0.7740693196405648,
+      "character_errors": 191,
+      "characters": 5813,
+      "cer": 0.032857388611732326,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/curve",
+      "condition": "clean",
+      "samples": 2426,
+      "dataset_samples": 2426,
+      "correct": 2029,
+      "accuracy": 0.8363561417971971,
+      "strict_accuracy": 0.8042044517724649,
+      "character_errors": 689,
+      "characters": 17432,
+      "cer": 0.03952501147315282,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/general",
+      "condition": "clean",
+      "samples": 399354,
+      "dataset_samples": 399354,
+      "correct": 323178,
+      "accuracy": 0.8092519418861461,
+      "strict_accuracy": 0.7721545295652479,
+      "character_errors": 122903,
+      "characters": 1756249,
+      "cer": 0.06998039571837479,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/multi_oriented",
+      "condition": "clean",
+      "samples": 1369,
+      "dataset_samples": 1369,
+      "correct": 1037,
+      "accuracy": 0.7574872169466764,
+      "strict_accuracy": 0.7341124908692477,
+      "character_errors": 571,
+      "characters": 8205,
+      "cer": 0.06959171237050579,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/multi_words",
+      "condition": "clean",
+      "samples": 824,
+      "dataset_samples": 824,
+      "correct": 679,
+      "accuracy": 0.8240291262135923,
+      "strict_accuracy": 0.7815533980582524,
+      "character_errors": 282,
+      "characters": 9795,
+      "cer": 0.02879019908116386,
+      "partial": false
+    },
+    {
+      "dataset": "u14m/salient",
+      "condition": "clean",
+      "samples": 1583,
+      "dataset_samples": 1583,
+      "correct": 1221,
+      "accuracy": 0.7713202779532533,
+      "strict_accuracy": 0.722678458622868,
+      "character_errors": 635,
+      "characters": 12115,
+      "cer": 0.052414362360709864,
+      "partial": false
+    },
+    {
+      "dataset": "OST/heavy",
+      "condition": "clean",
+      "samples": 2416,
+      "dataset_samples": 2416,
+      "correct": 1417,
+      "accuracy": 0.5865066225165563,
+      "strict_accuracy": 0.334023178807947,
+      "character_errors": 1242,
+      "characters": 13058,
+      "cer": 0.09511410629499158,
+      "partial": false
+    },
+    {
+      "dataset": "OST/weak",
+      "condition": "clean",
+      "samples": 2416,
+      "dataset_samples": 2416,
+      "correct": 1852,
+      "accuracy": 0.7665562913907285,
+      "strict_accuracy": 0.4341887417218543,
+      "character_errors": 754,
+      "characters": 13022,
+      "cer": 0.057902011979726616,
+      "partial": false
+    }
+  ],
+  "efficiency": {
+    "gpu": "NVIDIA RTX 6000D",
+    "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+    "precision": "fp32",
+    "scope": "model only, CUDA synchronized, excludes preprocessing/decoding",
+    "parameters": 5128255,
+    "measurements": [
+      {
+        "batch_size": 1,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 3.0735536385327578,
+        "images_per_second": 325.3562870883804,
+        "peak_allocated_bytes": 32892928
+      },
+      {
+        "batch_size": 128,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 8.172151800245047,
+        "images_per_second": 15662.949383314422,
+        "peak_allocated_bytes": 388704256
+      }
+    ]
+  }
+}

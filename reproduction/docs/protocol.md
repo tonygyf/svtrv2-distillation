@@ -73,7 +73,10 @@ For every training image, a batched Viterbi CTC forced alignment uses the frozen
 teacher logits and the ground-truth transcript. Valid transitions include staying,
 advancing once, and advancing twice only when labels differ and the target is
 nonblank. This preserves repeated letters and their separating blanks. Impossible
-alignments fail loudly. Padding in the label tensor is excluded by transcript length.
+alignments are excluded from distillation, matching the upstream zero_infinity CTC
+policy; SGM supervision remains available. Their fraction is logged as
+distill_coverage. A failure on an otherwise feasible alignment raises an error.
+Padding in the label tensor is excluded by transcript length.
 
 KD and RLD operate on aligned frames. Within each image, text-frame loss and
 blank-frame loss are averaged separately and receive equal weight; the batch then

@@ -78,6 +78,10 @@ def main():
         pass
     else:
         raise AssertionError('Impossible repeated-character alignment accepted')
+    s = torch.randn(1, 1, 3, requires_grad=True)
+    skipped = distillation_loss(s, torch.randn_like(s), torch.tensor([[1, 1]]), torch.tensor([2]), 'rld_skd')
+    sum(skipped.values()).backward()
+    assert s.grad is not None and s.grad.abs().sum() == 0
     print('PASS: RLD/KD/SKD values and gradients, CTC exhaustive paths, repeated labels, blank, B=1, extreme logits, teacher stop-gradient')
 
 

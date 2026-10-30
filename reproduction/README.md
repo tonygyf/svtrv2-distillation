@@ -33,7 +33,7 @@ docker exec svtrv2-distillation python reproduction/scripts/download_data.py
 ```
 
 下载官方 Union14M-L-Filtered 五个训练 LMDB、Common 六测试集、Union14M
-七测试子集、OST 两子集。按固定数据 revision 和 SHA256 验证；8 MiB 分块
+七测试子集、OST 两子集。按固定数据 revision 和 SHA256 验证；2 MiB 分块
 缓存可重试。数据约 13 GB；checkpoint 和训练输出另计。下载遵循原数据集许可，
 不向 Git 提交数据和模型二进制。
 
@@ -51,7 +51,7 @@ docker exec svtrv2-distillation python -m reproduction.scripts.run_suite --smoke
 
 ```bash
 docker exec -d svtrv2-distillation bash -c \
-  'python -m reproduction.scripts.run_suite > logs/full-suite.log 2>&1'
+  'bash reproduction/scripts/run_full.sh > logs/full-pipeline.log 2>&1'
 docker exec svtrv2-distillation tail -f logs/full-suite.log
 ```
 

@@ -58,6 +58,12 @@ def balanced_mean(values, path):
     return ((means[0] + means[1]) / (present[0].float() + present[1].float()).clamp_min(1)).mean()
 
 
+def ctc_feasible(labels, lengths, steps):
+    positions = torch.arange(labels.shape[1] - 1, device=labels.device)[None]
+    repeats = ((labels[:, 1:] == labels[:, :-1]) & (positions < lengths[:, None] - 1)).sum(1)
+    return (lengths > 0) & (lengths + repeats <= steps)
+
+
 def kd_frames(student, teacher, temperature=4.):
     return F.kl_div(F.log_softmax(student / temperature, -1),
                     F.softmax(teacher / temperature, -1), reduction='none').sum(-1) * temperature**2
@@ -98,6 +104,12 @@ def distillation_loss(student, teacher, labels, lengths, method, temperature=4.)
         raise ValueError(f'Teacher/student CTC axes differ: {student.shape} vs {teacher.shape}')
     with torch.autocast(device_type=student.device.type, enabled=False):
         student, teacher = student.float(), teacher.detach().float()
+        valid = ctc_feasible(labels, lengths, student.shape[1])
+        # MSR can yield too few frames for unusually long transcripts. Match the
+        # official zero_infinity CTC policy; SGM supervision remains available.
+        if not valid.any():
+            return {'empty_alignment': student.sum() * 0}
+        student, teacher, labels, lengths = student[valid], teacher[valid], labels[valid], lengths[valid]
         path = forced_align(teacher, labels, lengths)
         result = {}
         if method in {'kd', 'skd'}:
@@ -137,6 +149,7 @@ class DistilledLoss(nn.Module):
         with torch.no_grad():
             self.teacher(batch[0])
         losses = distillation_loss(s, self.teacher_logits, labels, lengths, self.method)
+        result['distill_coverage'] = ctc_feasible(labels, lengths, s.shape[1]).float().mean()
         factor = self.weight * min((self.steps + 1) / max(self.warmup_steps, 1), 1.)
         for name, loss in losses.items():
             result['distill_' + name] = loss

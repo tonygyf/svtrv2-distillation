@@ -43,6 +43,11 @@ def main():
     parser.add_argument('--output', required=True)
     args = parser.parse_args()
     cfg = config('tiny', args.stage)
+    cfg['Reproduction'] = vars(args)
+    cfg['Distillation'] = {'method': args.method, 'teacher': 'weights/base/best.pth',
+                           'weight': 1., 'temperature': 4., 'rld_alpha': 1.,
+                           'rld_beta': 8., 'rld_alpha_temperature': 1., 'skd_lambda': .1,
+                           'skd_variant': 'paper', 'warmup_epochs': 1}
     cfg['Global'].update(epoch_num=args.epochs, seed=args.seed, output_dir=args.output,
                          pretrained_model=args.pretrained, checkpoints=args.resume,
                          cal_metric_during_train=False, grad_clip_val=5.)

@@ -10,6 +10,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[2]
 REPO = 'topdu/OpenOCR-Data'
+REVISION = 'd59c13643f1d7f92831625fe161e2c19ec3d7f52'
 
 def fetch(item, revision):
     path = ROOT / 'data' / item['path']
@@ -17,7 +18,7 @@ def fetch(item, revision):
     expected = item.get('lfs', {}).get('oid')
     if not path.exists() or path.stat().st_size != item['size']:
         url = f'https://huggingface.co/datasets/{REPO}/resolve/{revision}/{item["path"]}'
-        chunk_size = 8 * 1024 * 1024
+        chunk_size = 2 * 1024 * 1024
         chunks = path.parent / '.download-chunks'
         chunks.mkdir(exist_ok=True)
         def fetch_chunk(start):
@@ -25,11 +26,11 @@ def fetch(item, revision):
             part = chunks / str(start)
             if part.exists() and part.stat().st_size == end - start + 1:
                 return part
-            for attempt in range(15):
+            for attempt in range(30):
                 try:
                     # The query key prevents intermediary caches reusing a different Range.
-                    response = requests.get(url + f'?download=true&chunk={start}',
-                        headers={'Range': f'bytes={start}-{end}'}, timeout=(30, 90))
+                    response = requests.get(url + f'?download=true&chunk={start}&length={chunk_size}&attempt={attempt}',
+                        headers={'Range': f'bytes={start}-{end}'}, timeout=(15, 25))
                     response.raise_for_status()
                     if len(response.content) != end - start + 1:
                         raise ValueError(f'Range length mismatch: {start}, {len(response.content)}')
@@ -38,10 +39,10 @@ def fetch(item, revision):
                     part.write_bytes(response.content)
                     return part
                 except (requests.RequestException, ValueError):
-                    if attempt == 14:
+                    if attempt == 29:
                         raise
                     time.sleep(min(attempt + 1, 5))
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             pieces = list(pool.map(fetch_chunk, range(0, item['size'], chunk_size)))
         with open(str(path) + '.part', 'wb') as output:
             for part in pieces:
@@ -58,9 +59,7 @@ def fetch(item, revision):
     return result
 
 if __name__ == '__main__':
-    response = requests.get(f'https://huggingface.co/api/datasets/{REPO}', timeout=60)
-    response.raise_for_status()
-    revision = response.json()['sha']
+    revision = REVISION
     response = requests.get(f'https://huggingface.co/api/datasets/{REPO}/tree/{revision}', params={'recursive': 'true', 'limit': 1000}, timeout=60)
     response.raise_for_status()
     files = [x for x in response.json() if x['path'].endswith('/data.mdb') and x['path'].split('/')[0] in {'evaluation', 'u14m', 'OST', 'Union14M-L-LMDB-Filtered'}]
