@@ -8,7 +8,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "initial_student_sha256": "bee08fd4aa772f6175f3e4eedbef056329f4ceb9ef2a2e9f720a8c26cd320a52",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/kd/stage1/latest.pth"
     },
@@ -20,7 +20,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "9c646b0c9abf46ab2177af590139c77b23f7e4d1e5d12021c5c90282062a3eba",
+      "initial_student_sha256": "883284157717315db7429b8cd4e1ea46a8983f05b55bac495a816e2a4e7a47ee",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/kd/stage2/latest.pth"
     },
@@ -32,7 +32,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "initial_student_sha256": "bee08fd4aa772f6175f3e4eedbef056329f4ceb9ef2a2e9f720a8c26cd320a52",
       "teacher_unchanged": false,
       "checkpoint": "/workspace/reproduction/runs/smoke/none/stage1/latest.pth"
     },
@@ -44,7 +44,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "3defef74c99ed94f5ecc72632fdcc8103d42586613373524f3dd87ec2d03779b",
+      "initial_student_sha256": "7cbd920a0d1c252feffbbe1f1033cb333fce3ace735588537a74920bd0ea2fda",
       "teacher_unchanged": false,
       "checkpoint": "/workspace/reproduction/runs/smoke/none/stage2/latest.pth"
     },
@@ -56,7 +56,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "initial_student_sha256": "bee08fd4aa772f6175f3e4eedbef056329f4ceb9ef2a2e9f720a8c26cd320a52",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/rld/stage1/latest.pth"
     },
@@ -68,7 +68,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "69c74c25d80a0fcdf0c571c046d84f1891a65acc02cc07109a6e89c7058555b7",
+      "initial_student_sha256": "2241779ea8bf874838e9acbbce50ff825189a3ecded1291a6e392303d9fd08a0",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/rld/stage2/latest.pth"
     },
@@ -80,7 +80,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "initial_student_sha256": "bee08fd4aa772f6175f3e4eedbef056329f4ceb9ef2a2e9f720a8c26cd320a52",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/rld_skd/stage1/latest.pth"
     },
@@ -92,7 +92,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "4eee1746b7f71926e1252c591b9c4b48ea8845b798e1a1056d412f7167c8d33d",
+      "initial_student_sha256": "c10c2f8a1afc241b093efd36c9161f00f9e14f598117ee949e9b537f71b1e4d5",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/rld_skd/stage2/latest.pth"
     },
@@ -104,7 +104,7 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "initial_student_sha256": "bee08fd4aa772f6175f3e4eedbef056329f4ceb9ef2a2e9f720a8c26cd320a52",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/skd/stage1/latest.pth"
     },
@@ -116,10 +116,11 @@
       "global_step": 5,
       "smoke": true,
       "data_ratio": 0.01,
-      "initial_student_sha256": "a8b2dc68b40bca111990cc7b58331785881d78fe600201e23888ca4abe56ea0f",
+      "initial_student_sha256": "0ac021741011860d9c695cc36c13a6da60f955abad67a9a290ee0aac311afa1a",
       "teacher_unchanged": true,
       "checkpoint": "/workspace/reproduction/runs/smoke/skd/stage2/latest.pth"
     }
   ],
-  "identical_stage1_initialization": true
+  "identical_stage1_initialization": true,
+  "matches_direct_torch_seed_42_initialization": true
 }

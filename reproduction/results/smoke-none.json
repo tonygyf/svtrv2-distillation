@@ -1,6 +1,6 @@
 {
   "checkpoint": "/workspace/reproduction/runs/smoke/none/stage2/latest.pth",
-  "checkpoint_sha256": "965bb390f651a88219eed42a48da30442ecd4b9e611a1a42649aeb0a5ce3a63c",
+  "checkpoint_sha256": "06c5e9b42a5ef0b6525d4e169c4e3c7fd4f0d8af41f3ab384c3debf10acfa1a6",
   "size": "tiny",
   "rows": [
     {
@@ -11,9 +11,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 596,
+      "character_errors": 503,
       "characters": 268,
-      "cer": 2.2238805970149254,
+      "cer": 1.876865671641791,
       "partial": true
     },
     {
@@ -24,9 +24,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 310,
+      "character_errors": 287,
       "characters": 159,
-      "cer": 1.949685534591195,
+      "cer": 1.8050314465408805,
       "partial": true
     },
     {
@@ -37,9 +37,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 976,
+      "character_errors": 683,
       "characters": 570,
-      "cer": 1.712280701754386,
+      "cer": 1.1982456140350877,
       "partial": true
     },
     {
@@ -50,9 +50,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 1081,
+      "character_errors": 870,
       "characters": 333,
-      "cer": 3.2462462462462462,
+      "cer": 2.6126126126126126,
       "partial": true
     },
     {
@@ -63,9 +63,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 330,
+      "character_errors": 238,
       "characters": 203,
-      "cer": 1.625615763546798,
+      "cer": 1.1724137931034482,
       "partial": true
     },
     {
@@ -76,9 +76,9 @@
       "correct": 0,
       "accuracy": 0.0,
       "strict_accuracy": 0.0,
-      "character_errors": 903,
+      "character_errors": 675,
       "characters": 639,
-      "cer": 1.4131455399061033,
+      "cer": 1.056338028169014,
       "partial": true
     }
   ],
@@ -94,8 +94,8 @@
         "height": 32,
         "width": 128,
         "repeats": 50,
-        "batch_ms": 3.088677958585322,
-        "images_per_second": 323.76311593780423,
+        "batch_ms": 3.1516758212819695,
+        "images_per_second": 317.2915162300042,
         "peak_allocated_bytes": 33155072
       },
       {
@@ -103,8 +103,8 @@
         "height": 32,
         "width": 128,
         "repeats": 50,
-        "batch_ms": 8.153917477466166,
-        "images_per_second": 15697.975893640767,
+        "batch_ms": 8.160245879553258,
+        "images_per_second": 15685.801860544856,
         "peak_allocated_bytes": 388704256
       }
     ]
