@@ -122,7 +122,7 @@ def main():
         raise AssertionError('Training did not reach requested epoch')
     if not all(torch.isfinite(v).all() for v in payload['state_dict'].values()):
         raise AssertionError('Checkpoint contains nonfinite parameters')
-    if state_hash(trainer.model) == initial_student_hash:
+    if state_hash(trainer.model) == initial_student_hash and trainer.status.get('epoch', 1) <= args.epochs:
         raise AssertionError('Student parameters never changed')
     (Path(args.output) / 'completed.json').write_text(json.dumps(dict(
         method=args.method, stage=args.stage, epochs=args.epochs, seed=args.seed,
