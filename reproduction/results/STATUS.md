@@ -15,9 +15,9 @@ These are evaluations of downloaded official weights, not models trained here.
 
 | Method | Stage 1 | Stage 2 | Full evaluation |
 | --- | --- | --- | --- |
-| none | pending | pending | pending |
-| kd | pending | pending | pending |
-| rld | pending | pending | pending |
+| none | started; inspect console.log | pending | pending |
+| kd | started; inspect console.log | pending | pending |
+| rld | started; inspect console.log | pending | pending |
 | skd | pending | pending | pending |
 | rld_skd | pending | pending | pending |
 

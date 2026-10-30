@@ -39,11 +39,15 @@ claims require additional runs. The pretrained teacher has already seen the trai
 corpus, as expected for offline distillation.
 
 Each process uses one RTX 6000D and the official MSR/FRM/SGM code. The nominal
-batch size is 256 (long aspect-ratio buckets may be smaller, as in the upstream
-sampler). The stage-1 and stage-2 peak learning rates are scaled from 0.00065 at
-global batch 1024 to 0.0001625. AdamW, weight decay 0.05, OneCycleLR with 1.5 epoch
+batch size is 1024 (long aspect-ratio buckets may be smaller, as in the upstream
+sampler), matching the official four-GPU global batch on one large-memory GPU.
+Both stages use peak learning rate 0.00065, AdamW, weight decay 0.05, OneCycleLR with 1.5 epoch
 warmup, bfloat16 autocast, gradient clipping at 5, no external experiment logging.
-These are single-GPU adaptations, not the paper's exact four-GPU environment.
+These are single-GPU adaptations, not the paper's exact four-GPU environment;
+in particular, BN sees a larger per-device batch. Twelve training data-loader
+workers per process reduce the measured CPU bottleneck. A real-data batch-1024
+CTC+SGM/RLD+SKD preflight passed, with peak allocation about 34.4 GB. Initial
+batch-256 throughput preflight logs are retained separately from full experiments.
 The new launcher supplies deterministic sampler seeds because upstream otherwise
 calls random.seed(None). All student methods reset RNG after teacher construction.
 

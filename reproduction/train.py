@@ -37,7 +37,7 @@ def main():
     parser.add_argument('--stage', type=int, choices=[1, 2], default=1)
     parser.add_argument('--epochs', type=int, default=20)
     parser.add_argument('--seed', type=int, default=42)
-    parser.add_argument('--batch-size', type=int, default=256)
+    parser.add_argument('--batch-size', type=int, default=1024)
     parser.add_argument('--pretrained')
     parser.add_argument('--resume')
     parser.add_argument('--smoke-steps', type=int, default=0)
@@ -56,6 +56,7 @@ def main():
     cfg['Global']['save_epoch_step'] = [0, args.epochs]
     cfg['Train']['sampler'].update(first_bs=args.batch_size, fix_bs=True)
     cfg['Train']['loader']['batch_size_per_card'] = args.batch_size
+    cfg['Train']['loader']['num_workers'] = 12
     cfg['Train']['dataset']['ratio_list'] = args.data_ratio
     # Linear scaling from the official global batch 1024 on four GPUs.
     cfg['Optimizer']['lr'] = 0.00065 * args.batch_size / 1024
@@ -131,7 +132,8 @@ def main():
         method=args.method, stage=args.stage, epochs=args.epochs, seed=args.seed,
         global_step=payload['global_step'], smoke=bool(args.smoke_steps),
         data_ratio=args.data_ratio, initial_student_sha256=initial_student_hash,
-        teacher_unchanged=teacher_before is not None, checkpoint=str(checkpoint)), indent=2) + '\n')
+        teacher_unchanged=teacher_before is not None, checkpoint=str(checkpoint),
+        peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated()), indent=2) + '\n')
 
 
 if __name__ == '__main__':

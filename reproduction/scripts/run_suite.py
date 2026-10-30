@@ -19,7 +19,7 @@ def run(method, gpu, smoke=False):
         if (output / 'completed.json').exists():
             continue
         cmd = ['python', '-m', 'reproduction.train', '--method', method, '--stage', str(stage),
-               '--epochs', '1' if smoke else '20', '--batch-size', '16' if smoke else '256',
+               '--epochs', '1' if smoke else '20', '--batch-size', '16' if smoke else '1024',
                '--output', str(output)]
         if smoke:
             cmd += ['--smoke-steps', '5', '--data-ratio', '0.01']

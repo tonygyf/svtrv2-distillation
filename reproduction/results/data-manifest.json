@@ -1,0 +1,106 @@
+{
+  "repo": "topdu/OpenOCR-Data",
+  "revision": "d59c13643f1d7f92831625fe161e2c19ec3d7f52",
+  "files": [
+    {
+      "path": "evaluation/SVTP/data.mdb",
+      "bytes": 2416640,
+      "sha256": "50108e665d1e22a670faf06e34735d1e1a5efee7a5adb5f34088604ebd3910f8"
+    },
+    {
+      "path": "evaluation/CUTE80/data.mdb",
+      "bytes": 4083712,
+      "sha256": "4bd38d4ecdb25fd1b8584ee0cad07bf57bfb087ede68178a24a9e9b56ce65e0c"
+    },
+    {
+      "path": "evaluation/SVT/data.mdb",
+      "bytes": 6791168,
+      "sha256": "0d05b88a4b84db7b5cfcfea7827ad9e0d7c9de6bc1bc9662fd94992c58236042"
+    },
+    {
+      "path": "u14m/contextless/data.mdb",
+      "bytes": 12111872,
+      "sha256": "28c87f38822745d4a420c77b0121ddf7178200c8ebf535ce0074992503c2bebf"
+    },
+    {
+      "path": "OST/heavy/data.mdb",
+      "bytes": 15949824,
+      "sha256": "e128d56e41f46f9b3c83255258fe77f171345ba102c8fb2d13466499a9b1a48d"
+    },
+    {
+      "path": "OST/weak/data.mdb",
+      "bytes": 17006592,
+      "sha256": "e1f190c47254e6d83e7cc32452dd493f16439749c12173569b1fc8aa39be1c92"
+    },
+    {
+      "path": "u14m/multi_oriented/data.mdb",
+      "bytes": 18300928,
+      "sha256": "f035e8aa746152291c809c0df3d3edb31755d6e5fa14b8eb6e7d5cfd6b5ba83a"
+    },
+    {
+      "path": "u14m/multi_words/data.mdb",
+      "bytes": 20480000,
+      "sha256": "1b80a5abc7ffbe624aea39e391336ff3854322be6e8a36d6435fd260f9f1e30d"
+    },
+    {
+      "path": "evaluation/IC15_1811/data.mdb",
+      "bytes": 21876736,
+      "sha256": "7126b4b9a7c1249d24ef444a431fc0688fe927344c7713d8aa9db93441eb9fa7"
+    },
+    {
+      "path": "u14m/artistic/data.mdb",
+      "bytes": 27856896,
+      "sha256": "d3f4c1b60e5c63e5751cb00d1cf366353399b604459a08319ae17b992db7c7b8"
+    },
+    {
+      "path": "u14m/salient/data.mdb",
+      "bytes": 39919616,
+      "sha256": "bdb24dc8dfb8717c082fcb23e5932ff3ae1b4b5e5e6746f0d6ad27fd50914263"
+    },
+    {
+      "path": "evaluation/IIIT5k/data.mdb",
+      "bytes": 51793920,
+      "sha256": "82055b5c4b8d8ed37d5ed5bf9d3f0cb53da8a6bb67b615ab0f5a3ed33830a69a"
+    },
+    {
+      "path": "evaluation/IC13_857/data.mdb",
+      "bytes": 75132928,
+      "sha256": "3b335be7df7ac0684bb4de95b0119a22bbed21647e47c12f1d060b5dc83107c2"
+    },
+    {
+      "path": "u14m/curve/data.mdb",
+      "bytes": 108425216,
+      "sha256": "4fc00bcc5228fd84f24a929e4af5b1633bd7ee246389226e677f6ff6de1769e8"
+    },
+    {
+      "path": "u14m/general/data.mdb",
+      "bytes": 1190486016,
+      "sha256": "6bafb677f5399fc9a130df2f496ed04c19f3c6da520ecc628bb76ba03b8eac8d"
+    },
+    {
+      "path": "Union14M-L-LMDB-Filtered/filter_train_medium/data.mdb",
+      "bytes": 405614592,
+      "sha256": "faea34463986fa2bc3a14d61f7f0791b0cc09cc0125c198b53b25c6bef2d2152"
+    },
+    {
+      "path": "Union14M-L-LMDB-Filtered/filter_train_normal/data.mdb",
+      "bytes": 662351872,
+      "sha256": "b21cd4e247d14532183dbbf9af6398deefe1ed91d5bef71e9c663d64e38dab6a"
+    },
+    {
+      "path": "Union14M-L-LMDB-Filtered/filter_train_hard/data.mdb",
+      "bytes": 1517391872,
+      "sha256": "777fe8e609abbc3cd3a5f3c234341853b9573b004b1163459fc910abe535d2da"
+    },
+    {
+      "path": "Union14M-L-LMDB-Filtered/filter_train_challenging/data.mdb",
+      "bytes": 1562161152,
+      "sha256": "40a7aaa3259d09d99f5e8d6b63497676bc8de7830d3780f747aa9316ef278337"
+    },
+    {
+      "path": "Union14M-L-LMDB-Filtered/filter_train_easy/data.mdb",
+      "bytes": 6427254784,
+      "sha256": "b378b2574151d05637bc9fc8ec40f840adc8c19305e595a3a4ebbabbe2f955f3"
+    }
+  ]
+}
