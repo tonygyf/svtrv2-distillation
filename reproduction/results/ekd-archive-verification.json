@@ -1,0 +1,11 @@
+{
+  "remote": "git@github.com:tonygyf/ekd-reproduction.git",
+  "commit": "b8444faf7150096da2bd7f5efa357ed27c7ae467",
+  "archive_sha256": "9eb3a993e531313bf0237b4b0fced9f047e7d7f33e407eefea990cf67771c9a3",
+  "parts_verified": 57,
+  "archive_members": 64,
+  "verified_at": "2026-10-30T17:33:23.013902+08:00",
+  "independent_remote_clone": true,
+  "server_repository_deleted": true,
+  "dedicated_container_removed": true
+}
