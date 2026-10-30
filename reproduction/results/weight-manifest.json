@@ -1,0 +1,18 @@
+[
+  {
+    "path": "weights/tiny/best.pth",
+    "sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6"
+  },
+  {
+    "path": "weights/tiny/config.yml",
+    "sha256": "f1ab35a0f5e44d3c24c940cdf1a07404068ad9191bad9fe232ad4fcf38bbbe29"
+  },
+  {
+    "path": "weights/base/best.pth",
+    "sha256": "b65dd4675ef061a116390ba1590f538b69ab18795a55fd30a14bd98af1338f49"
+  },
+  {
+    "path": "weights/base/config.yml",
+    "sha256": "9b3918ec96a1b7f3a6686906826207fbe37d4380d130f608779e2aa29245a873"
+  }
+]

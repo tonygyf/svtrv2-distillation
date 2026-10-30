@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "method": "kd",
+      "stage": 1,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/kd/stage1/latest.pth"
+    },
+    {
+      "method": "kd",
+      "stage": 2,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "9c646b0c9abf46ab2177af590139c77b23f7e4d1e5d12021c5c90282062a3eba",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/kd/stage2/latest.pth"
+    },
+    {
+      "method": "none",
+      "stage": 1,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "teacher_unchanged": false,
+      "checkpoint": "/workspace/reproduction/runs/smoke/none/stage1/latest.pth"
+    },
+    {
+      "method": "none",
+      "stage": 2,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "3defef74c99ed94f5ecc72632fdcc8103d42586613373524f3dd87ec2d03779b",
+      "teacher_unchanged": false,
+      "checkpoint": "/workspace/reproduction/runs/smoke/none/stage2/latest.pth"
+    },
+    {
+      "method": "rld",
+      "stage": 1,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/rld/stage1/latest.pth"
+    },
+    {
+      "method": "rld",
+      "stage": 2,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "69c74c25d80a0fcdf0c571c046d84f1891a65acc02cc07109a6e89c7058555b7",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/rld/stage2/latest.pth"
+    },
+    {
+      "method": "rld_skd",
+      "stage": 1,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/rld_skd/stage1/latest.pth"
+    },
+    {
+      "method": "rld_skd",
+      "stage": 2,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "4eee1746b7f71926e1252c591b9c4b48ea8845b798e1a1056d412f7167c8d33d",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/rld_skd/stage2/latest.pth"
+    },
+    {
+      "method": "skd",
+      "stage": 1,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "fc152f03bce34e34b41e25b13dee45183e2d0d030d289069610ff4f5125944c1",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/skd/stage1/latest.pth"
+    },
+    {
+      "method": "skd",
+      "stage": 2,
+      "epochs": 1,
+      "seed": 42,
+      "global_step": 5,
+      "smoke": true,
+      "data_ratio": 0.01,
+      "initial_student_sha256": "a8b2dc68b40bca111990cc7b58331785881d78fe600201e23888ca4abe56ea0f",
+      "teacher_unchanged": true,
+      "checkpoint": "/workspace/reproduction/runs/smoke/skd/stage2/latest.pth"
+    }
+  ],
+  "identical_stage1_initialization": true
+}

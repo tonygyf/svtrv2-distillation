@@ -43,3 +43,20 @@ gradio_outputs/
 openocr_test_images/
 openocr_output/
 test_output/
+
+# Reproduction: downloaded data, checkpoints and machine output
+/data/
+/weights/
+/logs/
+/output/
+/reproduction/references/
+/reproduction/runs/
+*.mdb
+*.pth
+*.pt
+*.ckpt
+*.part
+.env
+.env.*
+*.pem
+*.key

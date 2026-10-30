@@ -1,0 +1,10 @@
+{
+  "methods": [
+    "none",
+    "kd",
+    "rld",
+    "skd",
+    "rld_skd"
+  ],
+  "smoke": true
+}

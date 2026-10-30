@@ -1,0 +1,112 @@
+{
+  "checkpoint": "/workspace/weights/base/best.pth",
+  "checkpoint_sha256": "b65dd4675ef061a116390ba1590f538b69ab18795a55fd30a14bd98af1338f49",
+  "size": "base",
+  "rows": [
+    {
+      "dataset": "evaluation/CUTE80",
+      "condition": "clean",
+      "samples": 288,
+      "dataset_samples": 288,
+      "correct": 285,
+      "accuracy": 0.9895833333333334,
+      "strict_accuracy": 0.9652777777777778,
+      "character_errors": 3,
+      "characters": 1595,
+      "cer": 0.0018808777429467085,
+      "partial": false
+    },
+    {
+      "dataset": "evaluation/IC13_857",
+      "condition": "clean",
+      "samples": 857,
+      "dataset_samples": 857,
+      "correct": 846,
+      "accuracy": 0.9871645274212368,
+      "strict_accuracy": 0.9719953325554259,
+      "character_errors": 13,
+      "characters": 5139,
+      "cer": 0.002529675034053318,
+      "partial": false
+    },
+    {
+      "dataset": "evaluation/IC15_1811",
+      "condition": "clean",
+      "samples": 1811,
+      "dataset_samples": 1811,
+      "correct": 1649,
+      "accuracy": 0.9105466593042518,
+      "strict_accuracy": 0.8741027056874655,
+      "character_errors": 314,
+      "characters": 9580,
+      "cer": 0.03277661795407098,
+      "partial": false
+    },
+    {
+      "dataset": "evaluation/IIIT5k",
+      "condition": "clean",
+      "samples": 3000,
+      "dataset_samples": 3000,
+      "correct": 2976,
+      "accuracy": 0.992,
+      "strict_accuracy": 0.9656666666666667,
+      "character_errors": 29,
+      "characters": 15263,
+      "cer": 0.0019000196553757452,
+      "partial": false
+    },
+    {
+      "dataset": "evaluation/SVT",
+      "condition": "clean",
+      "samples": 647,
+      "dataset_samples": 647,
+      "correct": 634,
+      "accuracy": 0.9799072642967542,
+      "strict_accuracy": 0.9598145285935085,
+      "character_errors": 14,
+      "characters": 3792,
+      "cer": 0.003691983122362869,
+      "partial": false
+    },
+    {
+      "dataset": "evaluation/SVTP",
+      "condition": "clean",
+      "samples": 645,
+      "dataset_samples": 645,
+      "correct": 604,
+      "accuracy": 0.9364341085271318,
+      "strict_accuracy": 0.9209302325581395,
+      "character_errors": 52,
+      "characters": 3781,
+      "cer": 0.013752975403332451,
+      "partial": false
+    }
+  ],
+  "efficiency": {
+    "gpu": "NVIDIA RTX 6000D",
+    "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+    "precision": "fp32",
+    "scope": "model only, CUDA synchronized, excludes preprocessing/decoding",
+    "parameters": 19755551,
+    "measurements": [
+      {
+        "batch_size": 1,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 4.706346681341529,
+        "images_per_second": 212.47903473930936,
+        "peak_allocated_bytes": 94476288
+      },
+      {
+        "batch_size": 128,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 24.45034320000559,
+        "images_per_second": 5235.100340021842,
+        "peak_allocated_bytes": 799856640
+      }
+    ]
+  }
+}
