@@ -76,6 +76,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--container', default='svtrv2-cdi-recovery')
     parser.add_argument('--old-container', default='svtrv2-distillation')
+    parser.add_argument('--host-gpu', type=int, choices=[1, 2, 3])
+    parser.add_argument('--serial', action='store_true')
     parser.add_argument('--self-check', action='store_true')
     args = parser.parse_args()
     if args.self_check:
@@ -103,6 +105,11 @@ def main():
     allowed = {uuid.strip() for index, uuid in host_gpus if int(index) in {1, 2, 3}}
     if not mapping or len(set(mapping.values())) != len(mapping) or not set(mapping.values()) <= allowed:
         raise RuntimeError(f'Unexpected recovery GPU mapping: {mapping}')
+    if args.host_gpu is not None:
+        chosen = {uuid.strip() for index, uuid in host_gpus if int(index) == args.host_gpu}
+        mapping = {logical: uuid for logical, uuid in mapping.items() if uuid in chosen}
+        if len(mapping) != 1:
+            raise RuntimeError(f'Requested host GPU {args.host_gpu} is not mapped in recovery container')
     print('RECOVERY GPU MAP', json.dumps(mapping), flush=True)
     running = {}
     while True:
@@ -123,7 +130,7 @@ def main():
         busy = occupied_uuids(command(['nvidia-smi', '--query-compute-apps=gpu_uuid,pid', '--format=csv,noheader,nounits']))
         reserved = {logical for _, _, logical in running.values()}
         for logical, uuid in mapping.items():
-            if uuid in busy or logical in reserved:
+            if uuid in busy or logical in reserved or (args.serial and active):
                 continue
             candidates = [m for m in METHODS if m not in completed and m not in active]
             if not candidates:

@@ -6,9 +6,25 @@ import unittest
 from unittest.mock import patch
 
 from reproduction.scripts import recover_suite as recovery
+from reproduction.scripts import drain_to_one_gpu as drain
 
 
 class RecoveryTests(unittest.TestCase):
+    def test_drain_validates_checkpoint_before_stopping_only_that_method(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(drain, 'ROOT', Path(directory)):
+            folder = Path(directory) / 'reproduction/runs/full/kd/stage2'
+            folder.mkdir(parents=True)
+            (folder / 'latest.pth').write_bytes(b'checkpoint')
+            (folder / 'console.log').write_text(
+                'save ckpt to /workspace/reproduction/runs/full/kd/stage2/latest.pth\n')
+            with patch.object(drain, 'run', return_value='{"epoch": 1, "global_step": 3150}') as verify, \
+                    patch.object(drain.subprocess, 'run') as stop:
+                drain.finish_epoch_and_stop('kd')
+            self.assertIn('weights_only=False', verify.call_args.args[0][-1])
+            self.assertEqual(stop.call_args.args[0][-1],
+                             '^python -m reproduction.train --method kd --stage 2 ')
+            self.assertTrue(stop.call_args.kwargs['check'])
+
     def test_existing_training_and_evaluation_are_reserved(self):
         output = '\n'.join([
             'PID STAT COMMAND',

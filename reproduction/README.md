@@ -105,3 +105,9 @@ python3 -u reproduction/scripts/recover_suite.py > logs/recovery-suite.log 2>&1
 沿用原 checkpoint，后续预算仍为每阶段 20 epochs。恢复不会重启旧容器、
 Docker 或驱动。只有五组训练和全部 15 子集 × 4 条件评估都通过检查，才写入
 完整套件完成标记。
+
+本次用户要求改为单卡：`drain_to_one_gpu.py` 等 KD、RLD 当前阶段完成第 1
+轮并验证完整 checkpoint 后停止这两个进程，基线继续占用宿主 GPU 1。基线
+完成后使用 `recover_suite.py --host-gpu 1 --serial` 依次运行剩余方法；迁移
+过程记录在 `logs/drain-to-one-gpu.log`。checkpoint 包含模型、优化器和学习率
+调度器，但不包含完整随机数状态，续跑后的随机轨迹可能不同。
