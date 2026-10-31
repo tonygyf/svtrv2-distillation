@@ -15,7 +15,7 @@ These are evaluations of downloaded official weights, not models trained here.
 
 | Method | Stage 1 | Stage 2 | Full evaluation |
 | --- | --- | --- | --- |
-| none | started; inspect console.log | pending | pending |
+| none | complete (20 epochs) | started; inspect console.log | pending |
 | kd | started; inspect console.log | pending | pending |
 | rld | started; inspect console.log | pending | pending |
 | skd | pending | pending | pending |

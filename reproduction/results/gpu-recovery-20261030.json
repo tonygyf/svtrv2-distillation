@@ -1,0 +1,20 @@
+{
+  "detected_at": "2026-10-30T23:38:30.448928+08:00",
+  "failure": "old container new processes: NVML Unknown Error / CUDA device_count=0",
+  "failed_stage": "none/stage2",
+  "baseline_stage1_completed_epochs": 20,
+  "old_cuda_training_preserved_pids": [
+    1980683,
+    1980684
+  ],
+  "old_queue_only_terminated": true,
+  "recovery_container": "svtrv2-cdi-recovery",
+  "recovery_image": "sha256:b006cfee9103a13bdfba914ecab94c8c8e5a07f505ba75eacf1472b8b460140a",
+  "pip_freeze_sha256": "05b16fc07ee3b0b74e21c43f179ac08688ce1c586d3d1fe7d0d41ba397862258",
+  "pip_environment_matches_original": true,
+  "device_injection": "CDI, explicit host GPUs 1/2/3, runtime=runc, NVIDIA_VISIBLE_DEVICES=void",
+  "gpu1_reserved_by_external_workload": true,
+  "allocation_policy": "only idle GPUs; preserve existing methods; reuse completed stages",
+  "initial_error_log": "logs/incidents/none-stage2-nvml-20261030.log",
+  "reference": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/troubleshooting.html"
+}

@@ -27,7 +27,9 @@ NGC 25.12 支持本机 Blackwell GPU；环境与论文原版并非逐包相同�
 
 ```bash
 docker build -f reproduction/Dockerfile -t svtrv2-distillation:ngc25.12 .
-docker run -d --name svtrv2-distillation --gpus '"device=1,2,3"' \
+docker run -d --name svtrv2-distillation --runtime=runc \
+  --device=nvidia.com/gpu=1 --device=nvidia.com/gpu=2 --device=nvidia.com/gpu=3 \
+  -e NVIDIA_VISIBLE_DEVICES=void \
   --shm-size 16g -v "$PWD:/workspace" -w /workspace \
   svtrv2-distillation:ngc25.12
 docker exec svtrv2-distillation bash reproduction/scripts/download_weights.sh
@@ -80,3 +82,26 @@ docker exec -e CUDA_VISIBLE_DEVICES=0 svtrv2-distillation python -m reproduction
 
 所有汇总使用 `python -m reproduction.scripts.report` 生成；不存在结果的
 完整实验会明确显示 pending，不会复用短跑精度填表。
+
+## 本次运行的 GPU 故障恢复
+
+2026-10-30，旧容器的新进程出现 NVML Unknown Error，基线第二阶段在训练前
+退出；已完成的第一阶段 20 epochs 和仍在训练的 KD/RLD 均保留。恢复容器
+`svtrv2-cdi-recovery` 使用 CDI 显式映射宿主 GPU 1/2/3，pip 环境与原容器
+逐项一致。审计记录见 `results/gpu-recovery-20261030.json`。CDI 配置要求见
+[NVIDIA 文档](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/cdi-support.html)。
+
+当前续跑调度在宿主运行：
+
+```bash
+python3 reproduction/scripts/recover_suite.py --self-check
+python3 -m reproduction.tests.test_recovery
+# 调度已运行时不要再启动；共用 full-pipeline.lock 防止重复队列。
+python3 -u reproduction/scripts/recover_suite.py > logs/recovery-suite.log 2>&1
+```
+
+调度同时检查两个容器的训练/评估进程及宿主 GPU 计算进程；仅在没有计算
+进程的 GPU 上启动下一组，不根据剩余显存争用其他用户的 GPU。已完成阶段
+沿用原 checkpoint，后续预算仍为每阶段 20 epochs。恢复不会重启旧容器、
+Docker 或驱动。只有五组训练和全部 15 子集 × 4 条件评估都通过检查，才写入
+完整套件完成标记。
