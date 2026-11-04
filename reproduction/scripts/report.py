@@ -68,7 +68,7 @@ def main():
     (RESULTS / 'comparison.json').write_text(json.dumps(summary, indent=2) + '\n')
     if summary:
         with (RESULTS / 'comparison.csv').open('w') as stream:
-            writer = csv.DictWriter(stream, fieldnames=list(summary[0]))
+            writer = csv.DictWriter(stream, fieldnames=list(summary[0]), lineterminator='\n')
             writer.writeheader(); writer.writerows(summary)
         lines += ['## Completed model comparisons', '',
                   'Official rows use pretrained weights; student rows appear only after full training and evaluation.', '',

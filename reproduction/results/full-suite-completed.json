@@ -1,0 +1,11 @@
+{
+  "methods": [
+    "none",
+    "kd",
+    "rld",
+    "skd",
+    "rld_skd"
+  ],
+  "smoke": false,
+  "recovery_container": "svtrv2-cdi-recovery"
+}
