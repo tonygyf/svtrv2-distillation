@@ -1,0 +1,13 @@
+{
+  "id": "svtrv2-distillation-20261105-185314",
+  "created_at": "2026-11-05T18:53:14.363419+08:00",
+  "project": "svtrv2-distillation",
+  "rows": 734,
+  "curves": 18,
+  "folder": "/home/gyf/experiment_hub/reports/research-dashboard/proof/svtrv2-distillation-20261105-185314",
+  "url": "http://100.88.81.10:5094/research/?proof=svtrv2-distillation-20261105-185314",
+  "manifest_sha256": "b4943cac09d9a98ad0bc402c3031e112a3a65def90468eea1a86a3fc9e1090e7",
+  "catalog_sha256": "387afdc200de641d72a58afbd7530e7b03c4fcb7deb8560703c5d1a46e3fd545",
+  "files": 172,
+  "policy": "Frozen reports, curves and predictions; original weights retained; no source deletion."
+}

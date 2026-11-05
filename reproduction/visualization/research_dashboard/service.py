@@ -6,6 +6,7 @@ from fastapi import FastAPI,HTTPException,Query
 from fastapi.responses import FileResponse,Response
 from fastapi.staticfiles import StaticFiles
 from .registry import Registry,BASE
+from .archive import PROOFS
 registry=Registry();lock=threading.Lock();HERE=Path(__file__).parent
 image_envs={};image_env_lock=threading.Lock()
 
@@ -24,36 +25,78 @@ app=FastAPI(title='OCR 科研实验看板',lifespan=lifespan)
 app.mount('/static',StaticFiles(directory=HERE/'static'),name='static')
 @app.get('/')
 def home():return FileResponse(HERE/'static/index.html')
+def catalog_for(proof=''):
+    if not proof:return registry.catalog
+    if not re.fullmatch(r'[a-zA-Z0-9_-]+',proof):raise HTTPException(400,'无效归档标识')
+    path=PROOFS/proof/'catalog.json'
+    if not path.is_file():raise HTTPException(404,'归档不存在')
+    return json.loads(path.read_text())
+@app.get('/focused')
+def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/proofs')
+def proofs():
+    items=[]
+    for path in sorted(PROOFS.glob('*/manifest.json'),reverse=True):
+        data=json.loads(path.read_text());items.append({k:data[k] for k in ['id','created_at','project','rows']})
+    return items
+@app.get('/api/proofs/{proof}/manifest')
+def proof_manifest(proof:str):
+    catalog_for(proof)
+    return FileResponse(PROOFS/proof/'manifest.json',media_type='application/json',filename=proof+'-manifest.json')
 @app.get('/api/catalog')
-def catalog():return registry.catalog
+def catalog(proof:str=''):return catalog_for(proof)
+@app.get('/api/study')
+def study(dataset:str='TextZoom/全部（按图加权）'):
+    from .focused import study_data
+    return study_data(registry.catalog,dataset)
+@app.get('/api/transfer')
+def transfer():
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/teacher-transfer-analysis.json')
+    return json.loads(path.read_text()) if path.exists() else {'status':'pending'}
+@app.get('/api/transfer-cases')
+def transfer_cases(effect:str='all',teacher_correct:str='all',limit:int=12):
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/teacher-transfer-cases.jsonl')
+    rows=[]
+    if path.exists():
+        for line in path.open():
+            item=json.loads(line)
+            if item['seed']!=42:continue
+            if effect!='all' and item['effect']!=effect:continue
+            if teacher_correct!='all' and item['teacher_correct']!=(teacher_correct=='true'):continue
+            rows.append(item)
+            if len(rows)>=max(1,min(limit,40)):break
+    return rows
 
-def select(project,dataset,condition,protocol,checkpoint_kind='*'):
+
+def select(project,dataset,condition,protocol,checkpoint_kind='*',proof=''):
     if not all([project,dataset,condition,protocol]):raise HTTPException(400,'必须选择同一项目、数据集、条件和输入协议')
-    return [r for r in registry.catalog['rows'] if r['project']==project and r['dataset']==dataset and r['condition']==condition and r['protocol']==protocol and (checkpoint_kind=='*' or r['checkpoint_kind']==checkpoint_kind)]
+    return [r for r in catalog_for(proof)['rows'] if r['project']==project and r['dataset']==dataset and r['condition']==condition and r['protocol']==protocol and (checkpoint_kind=='*' or r['checkpoint_kind']==checkpoint_kind)]
 @app.get('/api/compare')
-def compare(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*'):
-    rows=select(project,dataset,condition,protocol,checkpoint_kind)
+def compare(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*',proof:str=''):
+    rows=select(project,dataset,condition,protocol,checkpoint_kind,proof)
     return sorted(rows,key=lambda r:r['accuracy'],reverse=True)
 @app.get('/api/charts')
-def charts(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*'):
+def charts(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*',proof:str=''):
     from .charts import specs
-    return specs(select(project,dataset,condition,protocol,checkpoint_kind))
+    return specs(select(project,dataset,condition,protocol,checkpoint_kind,proof))
 @app.get('/api/curve/{id}')
-def curve(id:str):
-    try:return registry.curve(id)
+def curve(id:str,proof:str=''):
+    reader=registry
+    if proof:reader=Registry();reader.catalog=catalog_for(proof)
+    try:return reader.curve(id)
     except StopIteration:raise HTTPException(404,'训练记录不存在')
 @app.get('/api/export.csv')
-def export(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*'):
-    rows=select(project,dataset,condition,protocol,checkpoint_kind);out=io.StringIO(newline='')
+def export(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*',proof:str=''):
+    rows=select(project,dataset,condition,protocol,checkpoint_kind,proof);out=io.StringIO(newline='')
     fields=['project','model','dataset','condition','checkpoint_kind','protocol','accuracy','cer','samples','parameters','latency_ms','source','checkpoint']
     w=csv.DictWriter(out,fields,extrasaction='ignore',lineterminator='\n');w.writeheader();w.writerows(rows)
     return Response('\ufeff'+out.getvalue(),media_type='text/csv',headers={'Content-Disposition':'attachment; filename="ocr-comparison.csv"'})
 @app.get('/api/export.json')
-def export_json(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*'):
-    return Response(json.dumps(select(project,dataset,condition,protocol,checkpoint_kind),ensure_ascii=False,indent=2),media_type='application/json',headers={'Content-Disposition':'attachment; filename="ocr-comparison.json"'})
+def export_json(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*',proof:str=''):
+    return Response(json.dumps(select(project,dataset,condition,protocol,checkpoint_kind,proof),ensure_ascii=False,indent=2),media_type='application/json',headers={'Content-Disposition':'attachment; filename="ocr-comparison.json"'})
 @app.get('/api/export.svg')
-def figure(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*'):
-    rows=select(project,dataset,condition,protocol,checkpoint_kind)
+def figure(project:str,dataset:str,condition:str,protocol:str,checkpoint_kind:str='*',proof:str=''):
+    rows=select(project,dataset,condition,protocol,checkpoint_kind,proof)
     if not rows:raise HTTPException(404,'没有可绘制结果')
     import matplotlib
     matplotlib.use('Agg')
@@ -69,7 +112,7 @@ def prediction_paths(row):
     if ref:
         root=Path('/home/gyf')/row['project'];path=Path(str(ref).replace('/workspace',str(root)))
         if not path.is_absolute():path=source.parent/path
-        if path.exists() and path.resolve().is_relative_to(root.resolve()):return [path]
+        if path.exists() and (path.resolve().is_relative_to(root.resolve()) or path.resolve().is_relative_to(PROOFS.resolve())):return [path]
     return []
 def normalize_prediction(row,text):
     kind=row.get('normalization','raw')
@@ -88,8 +131,8 @@ def prediction_iter(row):
                 if row['dataset'].startswith('TextZoom/') and '全部' not in row['dataset'] and not item.get('sample_id','').startswith(prefix):continue
                 yield item
 @app.get('/api/errors')
-def errors(id:str,offset:int=0,limit:int=40):
-    row=next((r for r in registry.catalog['rows'] if r['id']==id),None)
+def errors(id:str,offset:int=0,limit:int=40,proof:str=''):
+    row=next((r for r in catalog_for(proof)['rows'] if r['id']==id),None)
     if not row:raise HTTPException(404,'结果不存在')
     limit=max(1,min(limit,100));offset=max(0,offset);bad=[];total=0
     for item in prediction_iter(row):
@@ -98,9 +141,9 @@ def errors(id:str,offset:int=0,limit:int=40):
         total+=1
     return {'total':total,'items':bad,'available':bool(prediction_paths(row))}
 @app.get('/api/confusion')
-def confusion(id:str):
+def confusion(id:str,proof:str=''):
     from rapidfuzz.distance import Levenshtein
-    row=next((r for r in registry.catalog['rows'] if r['id']==id),None)
+    row=next((r for r in catalog_for(proof)['rows'] if r['id']==id),None)
     if not row:raise HTTPException(404,'结果不存在')
     counts={};chars=set()
     for item in prediction_iter(row):
@@ -109,8 +152,8 @@ def confusion(id:str):
             a=gt[op.src_pos] if op.tag!='insert' else '∅';b=pred[op.dest_pos] if op.tag!='delete' else '∅';counts[(a,b)]=counts.get((a,b),0)+1;chars.update([a,b])
     chars=sorted(chars);return {'characters':chars,'data':[[chars.index(a),chars.index(b),n] for (a,b),n in counts.items()],'available':bool(prediction_paths(row))}
 @app.get('/api/sample-image')
-def generic_image(id:str,sample_id:str):
-    row=next((r for r in registry.catalog['rows'] if r['id']==id),None)
+def generic_image(id:str,sample_id:str,proof:str=''):
+    row=next((r for r in catalog_for(proof)['rows'] if r['id']==id),None)
     if not row:raise HTTPException(404,'结果不存在')
     item=next((x for x in prediction_iter(row) if x['sample_id']==sample_id),None)
     if not item or not isinstance(item.get('image_path'),str):raise HTTPException(404,'没有图像引用')

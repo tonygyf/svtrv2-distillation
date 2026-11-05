@@ -55,3 +55,14 @@ PYTHONPATH=/home/gyf/experiment_hub /home/gyf/experiment_hub/venv/bin/python -m 
 结果扫描不使用 GPU，服务设置 CPU/内存上限。浏览器验收直接访问 5094，检查柱状图类型、真实图片加载与原始曲线切换，截图在 `reports/research-dashboard/`。原 5094 服务单元备份在 `backups/native-bridge-20261105/`。适配层针对已固定的 SwanLab/SwanBoard 0.10.3 UI 结构；升级 SwanLab 时需重跑浏览器验收。
 
 ECharts 静态资源：https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js ，SHA256 `bf4a223524e40b77c304bec67e1222cf551f14880cf42c69dc046558e11c07b1`。图表浏览时不依赖外部 CDN。
+
+
+## 精简研究视图与 Proof（2026-11-05）
+
+5094/charts 默认打开“精简研究 · E0–E6”。主图只展示 E0、E1、E2，以及未来有明确结果的 E3/E6；E1/E2 用三个种子的均值及样本标准差，不按测试挑选种子或检查点。待验证实验不填 0、不绘制虚构柱子。Base、HR 教师与 HR 适配教师 KD 折叠到参考区；E3 两个可靠性对照、E4/E5 放消融区。其他模型和旧退化实验只在完整记录中展示。
+
+“教师知识迁移分析”读取已有预测的分组、字符热力图和真实 HR/LR 得失样本。“完整记录 · Proof”打开冻结快照，保留全部 Best/Last 与训练曲线；原始 SwanLab 图表仍有单独入口。全屏精简入口：`http://100.88.81.10:5094/research/focused`。
+
+快照在 `/home/gyf/experiment_hub/reports/research-dashboard/proof/`。归档复制指标来源、训练日志和逐图预测，生成逐文件 SHA256 清单；不重复复制模型权重，也不删除源文件。归档的曲线和预测读取保存的副本，指标不随实时目录变更。`/api/proofs` 列出归档，`/api/catalog?proof=标识` 等查询可复核冻结指标；完整视图的 CSV/JSON/SVG 导出随 proof 参数读取同一快照。图像继续来自保留的 TextZoom LMDB。
+
+将来新方法需在结果报告声明 `research_family` 为 `E3-correct`、`E3-confidence`、`E4`、`E5`；纳入主表的已确定 E3/E6 分别声明 `E3`、`E6`，并记录独立 seed 与 Last。相同 family 不能混放不同算法变体。方法确定来自预设方案和开发集，不由看板按测试最高分自动提升到主表。

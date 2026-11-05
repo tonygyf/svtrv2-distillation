@@ -1,0 +1,3302 @@
+{
+  "status": "complete",
+  "analysis_type": "posthoc_existing_predictions",
+  "primary_checkpoint": "last",
+  "unique_test_images": 4373,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "teacher_input": "HR",
+  "student_input": "LR",
+  "raw_teacher_hr_accuracy_percent": 92.31648753715984,
+  "adapted_teacher_hr_accuracy_percent": 93.16258861193688,
+  "runs": [
+    {
+      "seed": 42,
+      "groups": {
+        "all": {
+          "samples": 4373,
+          "baseline_correct": 3208,
+          "kd_correct": 3215,
+          "gains": 94,
+          "harms": 87,
+          "baseline_edits": 3466,
+          "kd_edits": 3418,
+          "characters": 21410,
+          "word_accuracy_change_pp": 0.1600731763091699,
+          "cer_change_pp": -0.2241943017281644
+        },
+        "teacher_correct": {
+          "samples": 4037,
+          "baseline_correct": 3167,
+          "kd_correct": 3173,
+          "gains": 89,
+          "harms": 83,
+          "baseline_edits": 2239,
+          "kd_edits": 2210,
+          "characters": 19426,
+          "word_accuracy_change_pp": 0.14862521674510776,
+          "cer_change_pp": -0.1492844641202512
+        },
+        "teacher_correct/baseline_correct": {
+          "samples": 3167,
+          "baseline_correct": 3167,
+          "kd_correct": 3084,
+          "gains": 0,
+          "harms": 83,
+          "baseline_edits": 0,
+          "kd_edits": 90,
+          "characters": 14256,
+          "word_accuracy_change_pp": -2.6207767603410166,
+          "cer_change_pp": 0.6313131313131313
+        },
+        "teacher_correct/baseline_wrong": {
+          "samples": 870,
+          "baseline_correct": 0,
+          "kd_correct": 89,
+          "gains": 89,
+          "harms": 0,
+          "baseline_edits": 2239,
+          "kd_edits": 2120,
+          "characters": 5170,
+          "word_accuracy_change_pp": 10.229885057471265,
+          "cer_change_pp": -2.3017408123791103
+        },
+        "teacher_wrong": {
+          "samples": 336,
+          "baseline_correct": 41,
+          "kd_correct": 42,
+          "gains": 5,
+          "harms": 4,
+          "baseline_edits": 1227,
+          "kd_edits": 1208,
+          "characters": 1984,
+          "word_accuracy_change_pp": 0.2976190476190476,
+          "cer_change_pp": -0.9576612903225806
+        },
+        "teacher_wrong/baseline_wrong": {
+          "samples": 295,
+          "baseline_correct": 0,
+          "kd_correct": 5,
+          "gains": 5,
+          "harms": 0,
+          "baseline_edits": 1227,
+          "kd_edits": 1203,
+          "characters": 1864,
+          "word_accuracy_change_pp": 1.694915254237288,
+          "cer_change_pp": -1.2875536480686696
+        },
+        "teacher_wrong/baseline_correct": {
+          "samples": 41,
+          "baseline_correct": 41,
+          "kd_correct": 37,
+          "gains": 0,
+          "harms": 4,
+          "baseline_edits": 0,
+          "kd_edits": 5,
+          "characters": 120,
+          "word_accuracy_change_pp": -9.75609756097561,
+          "cer_change_pp": 4.166666666666667
+        }
+      },
+      "characters": [
+        {
+          "character": "0",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 2,
+          "kd_correct": 4,
+          "gains": 3,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "0",
+          "teacher_character_correct": true,
+          "occurrences": 283,
+          "baseline_correct": 237,
+          "kd_correct": 239,
+          "gains": 5,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": false,
+          "occurrences": 26,
+          "baseline_correct": 7,
+          "kd_correct": 5,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": true,
+          "occurrences": 393,
+          "baseline_correct": 311,
+          "kd_correct": 312,
+          "gains": 9,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 0,
+          "kd_correct": 1,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": true,
+          "occurrences": 274,
+          "baseline_correct": 247,
+          "kd_correct": 248,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": true,
+          "occurrences": 210,
+          "baseline_correct": 193,
+          "kd_correct": 196,
+          "gains": 4,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": false,
+          "occurrences": 1,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 198,
+          "kd_correct": 197,
+          "gains": 3,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": true,
+          "occurrences": 272,
+          "baseline_correct": 244,
+          "kd_correct": 240,
+          "gains": 2,
+          "harms": 6,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": false,
+          "occurrences": 7,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": true,
+          "occurrences": 245,
+          "baseline_correct": 225,
+          "kd_correct": 223,
+          "gains": 3,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": false,
+          "occurrences": 6,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": true,
+          "occurrences": 185,
+          "baseline_correct": 171,
+          "kd_correct": 171,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": false,
+          "occurrences": 13,
+          "baseline_correct": 2,
+          "kd_correct": 3,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": true,
+          "occurrences": 152,
+          "baseline_correct": 118,
+          "kd_correct": 120,
+          "gains": 5,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": true,
+          "occurrences": 127,
+          "baseline_correct": 107,
+          "kd_correct": 112,
+          "gains": 5,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": false,
+          "occurrences": 653,
+          "baseline_correct": 105,
+          "kd_correct": 110,
+          "gains": 37,
+          "harms": 32,
+          "same_teacher_wrong_harms": 18
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": true,
+          "occurrences": 20757,
+          "baseline_correct": 18098,
+          "kd_correct": 18106,
+          "gains": 361,
+          "harms": 353,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": false,
+          "occurrences": 36,
+          "baseline_correct": 3,
+          "kd_correct": 6,
+          "gains": 6,
+          "harms": 3,
+          "same_teacher_wrong_harms": 3
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": true,
+          "occurrences": 1597,
+          "baseline_correct": 1423,
+          "kd_correct": 1435,
+          "gains": 36,
+          "harms": 24,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": true,
+          "occurrences": 269,
+          "baseline_correct": 225,
+          "kd_correct": 222,
+          "gains": 5,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": false,
+          "occurrences": 23,
+          "baseline_correct": 4,
+          "kd_correct": 3,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": true,
+          "occurrences": 970,
+          "baseline_correct": 871,
+          "kd_correct": 871,
+          "gains": 8,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": false,
+          "occurrences": 27,
+          "baseline_correct": 2,
+          "kd_correct": 3,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": true,
+          "occurrences": 613,
+          "baseline_correct": 521,
+          "kd_correct": 520,
+          "gains": 8,
+          "harms": 9,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": false,
+          "occurrences": 33,
+          "baseline_correct": 7,
+          "kd_correct": 8,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": true,
+          "occurrences": 1867,
+          "baseline_correct": 1648,
+          "kd_correct": 1656,
+          "gains": 43,
+          "harms": 35,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": false,
+          "occurrences": 21,
+          "baseline_correct": 3,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": true,
+          "occurrences": 421,
+          "baseline_correct": 347,
+          "kd_correct": 345,
+          "gains": 6,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": true,
+          "occurrences": 409,
+          "baseline_correct": 352,
+          "kd_correct": 353,
+          "gains": 5,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 2,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": true,
+          "occurrences": 561,
+          "baseline_correct": 475,
+          "kd_correct": 470,
+          "gains": 3,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": false,
+          "occurrences": 48,
+          "baseline_correct": 10,
+          "kd_correct": 8,
+          "gains": 1,
+          "harms": 3,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": true,
+          "occurrences": 1338,
+          "baseline_correct": 1144,
+          "kd_correct": 1144,
+          "gains": 25,
+          "harms": 25,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": false,
+          "occurrences": 3,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": true,
+          "occurrences": 37,
+          "baseline_correct": 25,
+          "kd_correct": 26,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 187,
+          "kd_correct": 186,
+          "gains": 3,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": false,
+          "occurrences": 32,
+          "baseline_correct": 9,
+          "kd_correct": 11,
+          "gains": 2,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": true,
+          "occurrences": 920,
+          "baseline_correct": 794,
+          "kd_correct": 800,
+          "gains": 26,
+          "harms": 20,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": false,
+          "occurrences": 10,
+          "baseline_correct": 2,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": true,
+          "occurrences": 582,
+          "baseline_correct": 493,
+          "kd_correct": 493,
+          "gains": 10,
+          "harms": 10,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": true,
+          "occurrences": 1232,
+          "baseline_correct": 1101,
+          "kd_correct": 1102,
+          "gains": 19,
+          "harms": 18,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": false,
+          "occurrences": 38,
+          "baseline_correct": 7,
+          "kd_correct": 7,
+          "gains": 2,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": true,
+          "occurrences": 1420,
+          "baseline_correct": 1239,
+          "kd_correct": 1242,
+          "gains": 29,
+          "harms": 26,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": false,
+          "occurrences": 15,
+          "baseline_correct": 3,
+          "kd_correct": 4,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": true,
+          "occurrences": 577,
+          "baseline_correct": 502,
+          "kd_correct": 504,
+          "gains": 9,
+          "harms": 7,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": true,
+          "occurrences": 33,
+          "baseline_correct": 28,
+          "kd_correct": 29,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": false,
+          "occurrences": 42,
+          "baseline_correct": 6,
+          "kd_correct": 6,
+          "gains": 3,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": true,
+          "occurrences": 1329,
+          "baseline_correct": 1156,
+          "kd_correct": 1156,
+          "gains": 29,
+          "harms": 29,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": false,
+          "occurrences": 49,
+          "baseline_correct": 10,
+          "kd_correct": 11,
+          "gains": 4,
+          "harms": 3,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": true,
+          "occurrences": 1256,
+          "baseline_correct": 1091,
+          "kd_correct": 1095,
+          "gains": 24,
+          "harms": 20,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": false,
+          "occurrences": 29,
+          "baseline_correct": 6,
+          "kd_correct": 2,
+          "gains": 1,
+          "harms": 5,
+          "same_teacher_wrong_harms": 3
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": true,
+          "occurrences": 1264,
+          "baseline_correct": 1147,
+          "kd_correct": 1145,
+          "gains": 19,
+          "harms": 21,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": false,
+          "occurrences": 16,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": true,
+          "occurrences": 569,
+          "baseline_correct": 499,
+          "kd_correct": 489,
+          "gains": 3,
+          "harms": 13,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": false,
+          "occurrences": 5,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": true,
+          "occurrences": 208,
+          "baseline_correct": 176,
+          "kd_correct": 174,
+          "gains": 2,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": false,
+          "occurrences": 9,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": true,
+          "occurrences": 247,
+          "baseline_correct": 218,
+          "kd_correct": 213,
+          "gains": 4,
+          "harms": 9,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "x",
+          "teacher_character_correct": true,
+          "occurrences": 67,
+          "baseline_correct": 56,
+          "kd_correct": 56,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": true,
+          "occurrences": 360,
+          "baseline_correct": 298,
+          "kd_correct": 292,
+          "gains": 4,
+          "harms": 10,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": true,
+          "occurrences": 38,
+          "baseline_correct": 31,
+          "kd_correct": 30,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        }
+      ],
+      "same_teacher_wrong_word_harms": 3
+    },
+    {
+      "seed": 43,
+      "groups": {
+        "all": {
+          "samples": 4373,
+          "baseline_correct": 3195,
+          "kd_correct": 3206,
+          "gains": 86,
+          "harms": 75,
+          "baseline_edits": 3463,
+          "kd_edits": 3469,
+          "characters": 21410,
+          "word_accuracy_change_pp": 0.2515435627715527,
+          "cer_change_pp": 0.02802428771602055
+        },
+        "teacher_correct": {
+          "samples": 4037,
+          "baseline_correct": 3156,
+          "kd_correct": 3165,
+          "gains": 81,
+          "harms": 72,
+          "baseline_edits": 2263,
+          "kd_edits": 2252,
+          "characters": 19426,
+          "word_accuracy_change_pp": 0.22293782511766164,
+          "cer_change_pp": -0.056625141562853906
+        },
+        "teacher_correct/baseline_correct": {
+          "samples": 3156,
+          "baseline_correct": 3156,
+          "kd_correct": 3084,
+          "gains": 0,
+          "harms": 72,
+          "baseline_edits": 0,
+          "kd_edits": 80,
+          "characters": 14188,
+          "word_accuracy_change_pp": -2.2813688212927756,
+          "cer_change_pp": 0.5638567803777841
+        },
+        "teacher_correct/baseline_wrong": {
+          "samples": 881,
+          "baseline_correct": 0,
+          "kd_correct": 81,
+          "gains": 81,
+          "harms": 0,
+          "baseline_edits": 2263,
+          "kd_edits": 2172,
+          "characters": 5238,
+          "word_accuracy_change_pp": 9.194097616345063,
+          "cer_change_pp": -1.7373043146239022
+        },
+        "teacher_wrong": {
+          "samples": 336,
+          "baseline_correct": 39,
+          "kd_correct": 41,
+          "gains": 5,
+          "harms": 3,
+          "baseline_edits": 1200,
+          "kd_edits": 1217,
+          "characters": 1984,
+          "word_accuracy_change_pp": 0.5952380952380952,
+          "cer_change_pp": 0.8568548387096774
+        },
+        "teacher_wrong/baseline_wrong": {
+          "samples": 297,
+          "baseline_correct": 0,
+          "kd_correct": 5,
+          "gains": 5,
+          "harms": 0,
+          "baseline_edits": 1200,
+          "kd_edits": 1214,
+          "characters": 1867,
+          "word_accuracy_change_pp": 1.6835016835016836,
+          "cer_change_pp": 0.7498660953401178
+        },
+        "teacher_wrong/baseline_correct": {
+          "samples": 39,
+          "baseline_correct": 39,
+          "kd_correct": 36,
+          "gains": 0,
+          "harms": 3,
+          "baseline_edits": 0,
+          "kd_edits": 3,
+          "characters": 117,
+          "word_accuracy_change_pp": -7.6923076923076925,
+          "cer_change_pp": 2.5641025641025643
+        }
+      },
+      "characters": [
+        {
+          "character": "0",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 2,
+          "kd_correct": 5,
+          "gains": 3,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "0",
+          "teacher_character_correct": true,
+          "occurrences": 283,
+          "baseline_correct": 239,
+          "kd_correct": 239,
+          "gains": 4,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": false,
+          "occurrences": 26,
+          "baseline_correct": 5,
+          "kd_correct": 6,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": true,
+          "occurrences": 393,
+          "baseline_correct": 307,
+          "kd_correct": 315,
+          "gains": 13,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 0,
+          "kd_correct": 1,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": true,
+          "occurrences": 274,
+          "baseline_correct": 247,
+          "kd_correct": 246,
+          "gains": 2,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": true,
+          "occurrences": 210,
+          "baseline_correct": 192,
+          "kd_correct": 193,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": false,
+          "occurrences": 1,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 196,
+          "kd_correct": 196,
+          "gains": 3,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 4,
+          "kd_correct": 6,
+          "gains": 2,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": true,
+          "occurrences": 272,
+          "baseline_correct": 242,
+          "kd_correct": 242,
+          "gains": 4,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": false,
+          "occurrences": 7,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": true,
+          "occurrences": 245,
+          "baseline_correct": 220,
+          "kd_correct": 221,
+          "gains": 6,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": false,
+          "occurrences": 6,
+          "baseline_correct": 3,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": true,
+          "occurrences": 185,
+          "baseline_correct": 171,
+          "kd_correct": 170,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": false,
+          "occurrences": 13,
+          "baseline_correct": 2,
+          "kd_correct": 3,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": true,
+          "occurrences": 152,
+          "baseline_correct": 119,
+          "kd_correct": 113,
+          "gains": 2,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": true,
+          "occurrences": 127,
+          "baseline_correct": 109,
+          "kd_correct": 112,
+          "gains": 3,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": false,
+          "occurrences": 653,
+          "baseline_correct": 107,
+          "kd_correct": 97,
+          "gains": 22,
+          "harms": 32,
+          "same_teacher_wrong_harms": 9
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": true,
+          "occurrences": 20757,
+          "baseline_correct": 18099,
+          "kd_correct": 18057,
+          "gains": 327,
+          "harms": 369,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": false,
+          "occurrences": 36,
+          "baseline_correct": 2,
+          "kd_correct": 3,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": true,
+          "occurrences": 1597,
+          "baseline_correct": 1428,
+          "kd_correct": 1425,
+          "gains": 22,
+          "harms": 25,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": true,
+          "occurrences": 269,
+          "baseline_correct": 224,
+          "kd_correct": 222,
+          "gains": 4,
+          "harms": 6,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": false,
+          "occurrences": 23,
+          "baseline_correct": 3,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": true,
+          "occurrences": 970,
+          "baseline_correct": 874,
+          "kd_correct": 875,
+          "gains": 10,
+          "harms": 9,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": false,
+          "occurrences": 27,
+          "baseline_correct": 4,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": true,
+          "occurrences": 613,
+          "baseline_correct": 519,
+          "kd_correct": 519,
+          "gains": 10,
+          "harms": 10,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": false,
+          "occurrences": 33,
+          "baseline_correct": 7,
+          "kd_correct": 9,
+          "gains": 4,
+          "harms": 2,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": true,
+          "occurrences": 1867,
+          "baseline_correct": 1652,
+          "kd_correct": 1651,
+          "gains": 33,
+          "harms": 34,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": false,
+          "occurrences": 21,
+          "baseline_correct": 3,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": true,
+          "occurrences": 421,
+          "baseline_correct": 340,
+          "kd_correct": 342,
+          "gains": 12,
+          "harms": 10,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": true,
+          "occurrences": 409,
+          "baseline_correct": 352,
+          "kd_correct": 355,
+          "gains": 7,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": true,
+          "occurrences": 561,
+          "baseline_correct": 477,
+          "kd_correct": 470,
+          "gains": 5,
+          "harms": 12,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": false,
+          "occurrences": 48,
+          "baseline_correct": 9,
+          "kd_correct": 6,
+          "gains": 0,
+          "harms": 3,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": true,
+          "occurrences": 1338,
+          "baseline_correct": 1151,
+          "kd_correct": 1145,
+          "gains": 23,
+          "harms": 29,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": false,
+          "occurrences": 3,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": true,
+          "occurrences": 37,
+          "baseline_correct": 25,
+          "kd_correct": 27,
+          "gains": 2,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 190,
+          "kd_correct": 190,
+          "gains": 4,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": false,
+          "occurrences": 32,
+          "baseline_correct": 7,
+          "kd_correct": 9,
+          "gains": 2,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": true,
+          "occurrences": 920,
+          "baseline_correct": 795,
+          "kd_correct": 799,
+          "gains": 21,
+          "harms": 17,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": false,
+          "occurrences": 10,
+          "baseline_correct": 1,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": true,
+          "occurrences": 582,
+          "baseline_correct": 495,
+          "kd_correct": 490,
+          "gains": 7,
+          "harms": 12,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 5,
+          "kd_correct": 3,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": true,
+          "occurrences": 1232,
+          "baseline_correct": 1101,
+          "kd_correct": 1100,
+          "gains": 12,
+          "harms": 13,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": false,
+          "occurrences": 38,
+          "baseline_correct": 7,
+          "kd_correct": 7,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": true,
+          "occurrences": 1420,
+          "baseline_correct": 1240,
+          "kd_correct": 1234,
+          "gains": 22,
+          "harms": 28,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": false,
+          "occurrences": 15,
+          "baseline_correct": 4,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": true,
+          "occurrences": 577,
+          "baseline_correct": 508,
+          "kd_correct": 502,
+          "gains": 11,
+          "harms": 17,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": true,
+          "occurrences": 33,
+          "baseline_correct": 28,
+          "kd_correct": 28,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": false,
+          "occurrences": 42,
+          "baseline_correct": 7,
+          "kd_correct": 3,
+          "gains": 0,
+          "harms": 4,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": true,
+          "occurrences": 1329,
+          "baseline_correct": 1162,
+          "kd_correct": 1145,
+          "gains": 16,
+          "harms": 33,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": false,
+          "occurrences": 49,
+          "baseline_correct": 13,
+          "kd_correct": 8,
+          "gains": 1,
+          "harms": 6,
+          "same_teacher_wrong_harms": 3
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": true,
+          "occurrences": 1256,
+          "baseline_correct": 1079,
+          "kd_correct": 1087,
+          "gains": 33,
+          "harms": 25,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": false,
+          "occurrences": 29,
+          "baseline_correct": 8,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": true,
+          "occurrences": 1264,
+          "baseline_correct": 1141,
+          "kd_correct": 1136,
+          "gains": 14,
+          "harms": 19,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": false,
+          "occurrences": 16,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": true,
+          "occurrences": 569,
+          "baseline_correct": 495,
+          "kd_correct": 491,
+          "gains": 5,
+          "harms": 9,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": false,
+          "occurrences": 5,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": true,
+          "occurrences": 208,
+          "baseline_correct": 173,
+          "kd_correct": 174,
+          "gains": 4,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": false,
+          "occurrences": 9,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": true,
+          "occurrences": 247,
+          "baseline_correct": 217,
+          "kd_correct": 216,
+          "gains": 3,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "x",
+          "teacher_character_correct": true,
+          "occurrences": 67,
+          "baseline_correct": 58,
+          "kd_correct": 56,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 1,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": true,
+          "occurrences": 360,
+          "baseline_correct": 302,
+          "kd_correct": 301,
+          "gains": 6,
+          "harms": 7,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": true,
+          "occurrences": 38,
+          "baseline_correct": 31,
+          "kd_correct": 30,
+          "gains": 1,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        }
+      ],
+      "same_teacher_wrong_word_harms": 2
+    },
+    {
+      "seed": 44,
+      "groups": {
+        "all": {
+          "samples": 4373,
+          "baseline_correct": 3219,
+          "kd_correct": 3233,
+          "gains": 93,
+          "harms": 79,
+          "baseline_edits": 3431,
+          "kd_edits": 3426,
+          "characters": 21410,
+          "word_accuracy_change_pp": 0.3201463526183398,
+          "cer_change_pp": -0.023353573096683792
+        },
+        "teacher_correct": {
+          "samples": 4037,
+          "baseline_correct": 3177,
+          "kd_correct": 3187,
+          "gains": 86,
+          "harms": 76,
+          "baseline_edits": 2223,
+          "kd_edits": 2226,
+          "characters": 19426,
+          "word_accuracy_change_pp": 0.24770869457517958,
+          "cer_change_pp": 0.015443220426232885
+        },
+        "teacher_correct/baseline_correct": {
+          "samples": 3177,
+          "baseline_correct": 3177,
+          "kd_correct": 3101,
+          "gains": 0,
+          "harms": 76,
+          "baseline_edits": 0,
+          "kd_edits": 81,
+          "characters": 14264,
+          "word_accuracy_change_pp": -2.392193893610324,
+          "cer_change_pp": 0.5678631519910263
+        },
+        "teacher_correct/baseline_wrong": {
+          "samples": 860,
+          "baseline_correct": 0,
+          "kd_correct": 86,
+          "gains": 86,
+          "harms": 0,
+          "baseline_edits": 2223,
+          "kd_edits": 2145,
+          "characters": 5162,
+          "word_accuracy_change_pp": 10.0,
+          "cer_change_pp": -1.5110422316931422
+        },
+        "teacher_wrong": {
+          "samples": 336,
+          "baseline_correct": 42,
+          "kd_correct": 46,
+          "gains": 7,
+          "harms": 3,
+          "baseline_edits": 1208,
+          "kd_edits": 1200,
+          "characters": 1984,
+          "word_accuracy_change_pp": 1.1904761904761905,
+          "cer_change_pp": -0.4032258064516129
+        },
+        "teacher_wrong/baseline_wrong": {
+          "samples": 294,
+          "baseline_correct": 0,
+          "kd_correct": 7,
+          "gains": 7,
+          "harms": 0,
+          "baseline_edits": 1208,
+          "kd_edits": 1197,
+          "characters": 1861,
+          "word_accuracy_change_pp": 2.380952380952381,
+          "cer_change_pp": -0.5910800644814616
+        },
+        "teacher_wrong/baseline_correct": {
+          "samples": 42,
+          "baseline_correct": 42,
+          "kd_correct": 39,
+          "gains": 0,
+          "harms": 3,
+          "baseline_edits": 0,
+          "kd_edits": 3,
+          "characters": 123,
+          "word_accuracy_change_pp": -7.142857142857143,
+          "cer_change_pp": 2.4390243902439024
+        }
+      },
+      "characters": [
+        {
+          "character": "0",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 3,
+          "harms": 2,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "0",
+          "teacher_character_correct": true,
+          "occurrences": 283,
+          "baseline_correct": 238,
+          "kd_correct": 237,
+          "gains": 3,
+          "harms": 4,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": false,
+          "occurrences": 26,
+          "baseline_correct": 6,
+          "kd_correct": 4,
+          "gains": 0,
+          "harms": 2,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "1",
+          "teacher_character_correct": true,
+          "occurrences": 393,
+          "baseline_correct": 315,
+          "kd_correct": 318,
+          "gains": 12,
+          "harms": 9,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 0,
+          "kd_correct": 1,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "2",
+          "teacher_character_correct": true,
+          "occurrences": 274,
+          "baseline_correct": 249,
+          "kd_correct": 246,
+          "gains": 2,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "3",
+          "teacher_character_correct": true,
+          "occurrences": 210,
+          "baseline_correct": 194,
+          "kd_correct": 194,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": false,
+          "occurrences": 1,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "4",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 195,
+          "kd_correct": 197,
+          "gains": 3,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "5",
+          "teacher_character_correct": true,
+          "occurrences": 272,
+          "baseline_correct": 247,
+          "kd_correct": 241,
+          "gains": 2,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": false,
+          "occurrences": 7,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "6",
+          "teacher_character_correct": true,
+          "occurrences": 245,
+          "baseline_correct": 221,
+          "kd_correct": 224,
+          "gains": 5,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": false,
+          "occurrences": 6,
+          "baseline_correct": 3,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "7",
+          "teacher_character_correct": true,
+          "occurrences": 185,
+          "baseline_correct": 171,
+          "kd_correct": 171,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": false,
+          "occurrences": 13,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "8",
+          "teacher_character_correct": true,
+          "occurrences": 152,
+          "baseline_correct": 117,
+          "kd_correct": 120,
+          "gains": 6,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "9",
+          "teacher_character_correct": true,
+          "occurrences": 127,
+          "baseline_correct": 112,
+          "kd_correct": 111,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": false,
+          "occurrences": 653,
+          "baseline_correct": 99,
+          "kd_correct": 119,
+          "gains": 40,
+          "harms": 20,
+          "same_teacher_wrong_harms": 9
+        },
+        {
+          "character": "ALL",
+          "teacher_character_correct": true,
+          "occurrences": 20757,
+          "baseline_correct": 18117,
+          "kd_correct": 18064,
+          "gains": 326,
+          "harms": 379,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": false,
+          "occurrences": 36,
+          "baseline_correct": 4,
+          "kd_correct": 5,
+          "gains": 2,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "a",
+          "teacher_character_correct": true,
+          "occurrences": 1597,
+          "baseline_correct": 1427,
+          "kd_correct": 1425,
+          "gains": 26,
+          "harms": 28,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "b",
+          "teacher_character_correct": true,
+          "occurrences": 269,
+          "baseline_correct": 226,
+          "kd_correct": 223,
+          "gains": 3,
+          "harms": 6,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": false,
+          "occurrences": 23,
+          "baseline_correct": 4,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "c",
+          "teacher_character_correct": true,
+          "occurrences": 970,
+          "baseline_correct": 869,
+          "kd_correct": 871,
+          "gains": 14,
+          "harms": 12,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": false,
+          "occurrences": 27,
+          "baseline_correct": 1,
+          "kd_correct": 2,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "d",
+          "teacher_character_correct": true,
+          "occurrences": 613,
+          "baseline_correct": 519,
+          "kd_correct": 520,
+          "gains": 12,
+          "harms": 11,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": false,
+          "occurrences": 33,
+          "baseline_correct": 6,
+          "kd_correct": 8,
+          "gains": 3,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "e",
+          "teacher_character_correct": true,
+          "occurrences": 1867,
+          "baseline_correct": 1645,
+          "kd_correct": 1652,
+          "gains": 45,
+          "harms": 38,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": false,
+          "occurrences": 21,
+          "baseline_correct": 2,
+          "kd_correct": 4,
+          "gains": 2,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "f",
+          "teacher_character_correct": true,
+          "occurrences": 421,
+          "baseline_correct": 346,
+          "kd_correct": 349,
+          "gains": 6,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": false,
+          "occurrences": 12,
+          "baseline_correct": 1,
+          "kd_correct": 2,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "g",
+          "teacher_character_correct": true,
+          "occurrences": 409,
+          "baseline_correct": 354,
+          "kd_correct": 348,
+          "gains": 2,
+          "harms": 8,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": false,
+          "occurrences": 14,
+          "baseline_correct": 1,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "h",
+          "teacher_character_correct": true,
+          "occurrences": 561,
+          "baseline_correct": 476,
+          "kd_correct": 470,
+          "gains": 4,
+          "harms": 10,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": false,
+          "occurrences": 48,
+          "baseline_correct": 10,
+          "kd_correct": 11,
+          "gains": 3,
+          "harms": 2,
+          "same_teacher_wrong_harms": 2
+        },
+        {
+          "character": "i",
+          "teacher_character_correct": true,
+          "occurrences": 1338,
+          "baseline_correct": 1154,
+          "kd_correct": 1140,
+          "gains": 16,
+          "harms": 30,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": false,
+          "occurrences": 3,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "j",
+          "teacher_character_correct": true,
+          "occurrences": 37,
+          "baseline_correct": 26,
+          "kd_correct": 27,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "k",
+          "teacher_character_correct": true,
+          "occurrences": 216,
+          "baseline_correct": 185,
+          "kd_correct": 189,
+          "gains": 5,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": false,
+          "occurrences": 32,
+          "baseline_correct": 10,
+          "kd_correct": 10,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "l",
+          "teacher_character_correct": true,
+          "occurrences": 920,
+          "baseline_correct": 800,
+          "kd_correct": 801,
+          "gains": 18,
+          "harms": 17,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": false,
+          "occurrences": 10,
+          "baseline_correct": 2,
+          "kd_correct": 2,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "m",
+          "teacher_character_correct": true,
+          "occurrences": 582,
+          "baseline_correct": 498,
+          "kd_correct": 491,
+          "gains": 7,
+          "harms": 14,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": false,
+          "occurrences": 25,
+          "baseline_correct": 6,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 3,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "n",
+          "teacher_character_correct": true,
+          "occurrences": 1232,
+          "baseline_correct": 1109,
+          "kd_correct": 1106,
+          "gains": 18,
+          "harms": 21,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": false,
+          "occurrences": 38,
+          "baseline_correct": 6,
+          "kd_correct": 10,
+          "gains": 4,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "o",
+          "teacher_character_correct": true,
+          "occurrences": 1420,
+          "baseline_correct": 1239,
+          "kd_correct": 1231,
+          "gains": 23,
+          "harms": 31,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": false,
+          "occurrences": 15,
+          "baseline_correct": 3,
+          "kd_correct": 4,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "p",
+          "teacher_character_correct": true,
+          "occurrences": 577,
+          "baseline_correct": 507,
+          "kd_correct": 495,
+          "gains": 4,
+          "harms": 16,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": false,
+          "occurrences": 2,
+          "baseline_correct": 1,
+          "kd_correct": 1,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "q",
+          "teacher_character_correct": true,
+          "occurrences": 33,
+          "baseline_correct": 29,
+          "kd_correct": 28,
+          "gains": 0,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": false,
+          "occurrences": 42,
+          "baseline_correct": 2,
+          "kd_correct": 8,
+          "gains": 6,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "r",
+          "teacher_character_correct": true,
+          "occurrences": 1329,
+          "baseline_correct": 1163,
+          "kd_correct": 1142,
+          "gains": 20,
+          "harms": 41,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": false,
+          "occurrences": 49,
+          "baseline_correct": 11,
+          "kd_correct": 11,
+          "gains": 3,
+          "harms": 3,
+          "same_teacher_wrong_harms": 1
+        },
+        {
+          "character": "s",
+          "teacher_character_correct": true,
+          "occurrences": 1256,
+          "baseline_correct": 1077,
+          "kd_correct": 1081,
+          "gains": 23,
+          "harms": 19,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": false,
+          "occurrences": 29,
+          "baseline_correct": 3,
+          "kd_correct": 6,
+          "gains": 4,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "t",
+          "teacher_character_correct": true,
+          "occurrences": 1264,
+          "baseline_correct": 1140,
+          "kd_correct": 1142,
+          "gains": 22,
+          "harms": 20,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": false,
+          "occurrences": 16,
+          "baseline_correct": 4,
+          "kd_correct": 4,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "u",
+          "teacher_character_correct": true,
+          "occurrences": 569,
+          "baseline_correct": 493,
+          "kd_correct": 493,
+          "gains": 7,
+          "harms": 7,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": false,
+          "occurrences": 5,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "v",
+          "teacher_character_correct": true,
+          "occurrences": 208,
+          "baseline_correct": 171,
+          "kd_correct": 176,
+          "gains": 6,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": false,
+          "occurrences": 9,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "w",
+          "teacher_character_correct": true,
+          "occurrences": 247,
+          "baseline_correct": 216,
+          "kd_correct": 217,
+          "gains": 3,
+          "harms": 2,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "x",
+          "teacher_character_correct": true,
+          "occurrences": 67,
+          "baseline_correct": 57,
+          "kd_correct": 57,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": false,
+          "occurrences": 17,
+          "baseline_correct": 0,
+          "kd_correct": 1,
+          "gains": 1,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "y",
+          "teacher_character_correct": true,
+          "occurrences": 360,
+          "baseline_correct": 301,
+          "kd_correct": 300,
+          "gains": 4,
+          "harms": 5,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": false,
+          "occurrences": 8,
+          "baseline_correct": 0,
+          "kd_correct": 0,
+          "gains": 0,
+          "harms": 0,
+          "same_teacher_wrong_harms": 0
+        },
+        {
+          "character": "z",
+          "teacher_character_correct": true,
+          "occurrences": 38,
+          "baseline_correct": 31,
+          "kd_correct": 31,
+          "gains": 1,
+          "harms": 1,
+          "same_teacher_wrong_harms": 0
+        }
+      ],
+      "same_teacher_wrong_word_harms": 2
+    }
+  ],
+  "adapted_teacher_seed42": {
+    "seed": 42,
+    "groups": {
+      "all": {
+        "samples": 4373,
+        "baseline_correct": 3208,
+        "kd_correct": 3195,
+        "gains": 72,
+        "harms": 85,
+        "baseline_edits": 3466,
+        "kd_edits": 3487,
+        "characters": 21410,
+        "word_accuracy_change_pp": -0.2972787560027441,
+        "cer_change_pp": 0.09808500700607192
+      },
+      "teacher_correct": {
+        "samples": 4074,
+        "baseline_correct": 3182,
+        "kd_correct": 3172,
+        "gains": 70,
+        "harms": 80,
+        "baseline_edits": 2294,
+        "kd_edits": 2331,
+        "characters": 19506,
+        "word_accuracy_change_pp": -0.24545900834560627,
+        "cer_change_pp": 0.18968522505895621
+      },
+      "teacher_correct/baseline_correct": {
+        "samples": 3182,
+        "baseline_correct": 3182,
+        "kd_correct": 3102,
+        "gains": 0,
+        "harms": 80,
+        "baseline_edits": 0,
+        "kd_edits": 91,
+        "characters": 14265,
+        "word_accuracy_change_pp": -2.5141420490257698,
+        "cer_change_pp": 0.6379249912372941
+      },
+      "teacher_correct/baseline_wrong": {
+        "samples": 892,
+        "baseline_correct": 0,
+        "kd_correct": 70,
+        "gains": 70,
+        "harms": 0,
+        "baseline_edits": 2294,
+        "kd_edits": 2240,
+        "characters": 5241,
+        "word_accuracy_change_pp": 7.8475336322869955,
+        "cer_change_pp": -1.0303377218088152
+      },
+      "teacher_wrong": {
+        "samples": 299,
+        "baseline_correct": 26,
+        "kd_correct": 23,
+        "gains": 2,
+        "harms": 5,
+        "baseline_edits": 1172,
+        "kd_edits": 1156,
+        "characters": 1904,
+        "word_accuracy_change_pp": -1.0033444816053512,
+        "cer_change_pp": -0.8403361344537815
+      },
+      "teacher_wrong/baseline_wrong": {
+        "samples": 273,
+        "baseline_correct": 0,
+        "kd_correct": 2,
+        "gains": 2,
+        "harms": 0,
+        "baseline_edits": 1172,
+        "kd_edits": 1150,
+        "characters": 1793,
+        "word_accuracy_change_pp": 0.7326007326007326,
+        "cer_change_pp": -1.2269938650306749
+      },
+      "teacher_wrong/baseline_correct": {
+        "samples": 26,
+        "baseline_correct": 26,
+        "kd_correct": 21,
+        "gains": 0,
+        "harms": 5,
+        "baseline_edits": 0,
+        "kd_edits": 6,
+        "characters": 111,
+        "word_accuracy_change_pp": -19.23076923076923,
+        "cer_change_pp": 5.405405405405405
+      }
+    },
+    "characters": [
+      {
+        "character": "0",
+        "teacher_character_correct": false,
+        "occurrences": 15,
+        "baseline_correct": 0,
+        "kd_correct": 1,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "0",
+        "teacher_character_correct": true,
+        "occurrences": 293,
+        "baseline_correct": 239,
+        "kd_correct": 242,
+        "gains": 6,
+        "harms": 3,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "1",
+        "teacher_character_correct": false,
+        "occurrences": 22,
+        "baseline_correct": 3,
+        "kd_correct": 2,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "1",
+        "teacher_character_correct": true,
+        "occurrences": 397,
+        "baseline_correct": 315,
+        "kd_correct": 314,
+        "gains": 9,
+        "harms": 10,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "2",
+        "teacher_character_correct": false,
+        "occurrences": 19,
+        "baseline_correct": 0,
+        "kd_correct": 1,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "2",
+        "teacher_character_correct": true,
+        "occurrences": 272,
+        "baseline_correct": 247,
+        "kd_correct": 246,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "3",
+        "teacher_character_correct": false,
+        "occurrences": 5,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "3",
+        "teacher_character_correct": true,
+        "occurrences": 213,
+        "baseline_correct": 193,
+        "kd_correct": 195,
+        "gains": 3,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "4",
+        "teacher_character_correct": false,
+        "occurrences": 2,
+        "baseline_correct": 1,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "4",
+        "teacher_character_correct": true,
+        "occurrences": 215,
+        "baseline_correct": 197,
+        "kd_correct": 196,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "5",
+        "teacher_character_correct": false,
+        "occurrences": 11,
+        "baseline_correct": 1,
+        "kd_correct": 3,
+        "gains": 2,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "5",
+        "teacher_character_correct": true,
+        "occurrences": 275,
+        "baseline_correct": 247,
+        "kd_correct": 244,
+        "gains": 2,
+        "harms": 5,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "6",
+        "teacher_character_correct": false,
+        "occurrences": 7,
+        "baseline_correct": 2,
+        "kd_correct": 2,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "6",
+        "teacher_character_correct": true,
+        "occurrences": 245,
+        "baseline_correct": 225,
+        "kd_correct": 225,
+        "gains": 4,
+        "harms": 4,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "7",
+        "teacher_character_correct": false,
+        "occurrences": 5,
+        "baseline_correct": 1,
+        "kd_correct": 1,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "7",
+        "teacher_character_correct": true,
+        "occurrences": 186,
+        "baseline_correct": 172,
+        "kd_correct": 170,
+        "gains": 0,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "8",
+        "teacher_character_correct": false,
+        "occurrences": 13,
+        "baseline_correct": 3,
+        "kd_correct": 3,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "8",
+        "teacher_character_correct": true,
+        "occurrences": 152,
+        "baseline_correct": 117,
+        "kd_correct": 116,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "9",
+        "teacher_character_correct": false,
+        "occurrences": 1,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "9",
+        "teacher_character_correct": true,
+        "occurrences": 128,
+        "baseline_correct": 107,
+        "kd_correct": 108,
+        "gains": 3,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "ALL",
+        "teacher_character_correct": false,
+        "occurrences": 585,
+        "baseline_correct": 103,
+        "kd_correct": 96,
+        "gains": 25,
+        "harms": 32,
+        "same_teacher_wrong_harms": 13
+      },
+      {
+        "character": "ALL",
+        "teacher_character_correct": true,
+        "occurrences": 20825,
+        "baseline_correct": 18100,
+        "kd_correct": 18064,
+        "gains": 320,
+        "harms": 356,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "a",
+        "teacher_character_correct": false,
+        "occurrences": 35,
+        "baseline_correct": 2,
+        "kd_correct": 4,
+        "gains": 3,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "a",
+        "teacher_character_correct": true,
+        "occurrences": 1598,
+        "baseline_correct": 1424,
+        "kd_correct": 1429,
+        "gains": 33,
+        "harms": 28,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "b",
+        "teacher_character_correct": false,
+        "occurrences": 8,
+        "baseline_correct": 1,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "b",
+        "teacher_character_correct": true,
+        "occurrences": 273,
+        "baseline_correct": 225,
+        "kd_correct": 228,
+        "gains": 7,
+        "harms": 4,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "c",
+        "teacher_character_correct": false,
+        "occurrences": 16,
+        "baseline_correct": 3,
+        "kd_correct": 3,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "c",
+        "teacher_character_correct": true,
+        "occurrences": 977,
+        "baseline_correct": 872,
+        "kd_correct": 874,
+        "gains": 11,
+        "harms": 9,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "d",
+        "teacher_character_correct": false,
+        "occurrences": 24,
+        "baseline_correct": 0,
+        "kd_correct": 2,
+        "gains": 2,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "d",
+        "teacher_character_correct": true,
+        "occurrences": 616,
+        "baseline_correct": 523,
+        "kd_correct": 519,
+        "gains": 9,
+        "harms": 13,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "e",
+        "teacher_character_correct": false,
+        "occurrences": 36,
+        "baseline_correct": 8,
+        "kd_correct": 8,
+        "gains": 3,
+        "harms": 3,
+        "same_teacher_wrong_harms": 2
+      },
+      {
+        "character": "e",
+        "teacher_character_correct": true,
+        "occurrences": 1864,
+        "baseline_correct": 1647,
+        "kd_correct": 1648,
+        "gains": 36,
+        "harms": 35,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "f",
+        "teacher_character_correct": false,
+        "occurrences": 12,
+        "baseline_correct": 1,
+        "kd_correct": 2,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "f",
+        "teacher_character_correct": true,
+        "occurrences": 430,
+        "baseline_correct": 349,
+        "kd_correct": 347,
+        "gains": 6,
+        "harms": 8,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "g",
+        "teacher_character_correct": false,
+        "occurrences": 13,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "g",
+        "teacher_character_correct": true,
+        "occurrences": 408,
+        "baseline_correct": 353,
+        "kd_correct": 352,
+        "gains": 3,
+        "harms": 4,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "h",
+        "teacher_character_correct": false,
+        "occurrences": 13,
+        "baseline_correct": 2,
+        "kd_correct": 1,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "h",
+        "teacher_character_correct": true,
+        "occurrences": 562,
+        "baseline_correct": 475,
+        "kd_correct": 469,
+        "gains": 4,
+        "harms": 10,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "i",
+        "teacher_character_correct": false,
+        "occurrences": 48,
+        "baseline_correct": 17,
+        "kd_correct": 15,
+        "gains": 1,
+        "harms": 3,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "i",
+        "teacher_character_correct": true,
+        "occurrences": 1338,
+        "baseline_correct": 1137,
+        "kd_correct": 1136,
+        "gains": 22,
+        "harms": 23,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "j",
+        "teacher_character_correct": false,
+        "occurrences": 3,
+        "baseline_correct": 0,
+        "kd_correct": 1,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "j",
+        "teacher_character_correct": true,
+        "occurrences": 37,
+        "baseline_correct": 25,
+        "kd_correct": 26,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "k",
+        "teacher_character_correct": false,
+        "occurrences": 8,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "k",
+        "teacher_character_correct": true,
+        "occurrences": 216,
+        "baseline_correct": 187,
+        "kd_correct": 190,
+        "gains": 6,
+        "harms": 3,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "l",
+        "teacher_character_correct": false,
+        "occurrences": 30,
+        "baseline_correct": 10,
+        "kd_correct": 11,
+        "gains": 3,
+        "harms": 2,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "l",
+        "teacher_character_correct": true,
+        "occurrences": 922,
+        "baseline_correct": 793,
+        "kd_correct": 801,
+        "gains": 26,
+        "harms": 18,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "m",
+        "teacher_character_correct": false,
+        "occurrences": 10,
+        "baseline_correct": 2,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 2,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "m",
+        "teacher_character_correct": true,
+        "occurrences": 582,
+        "baseline_correct": 493,
+        "kd_correct": 493,
+        "gains": 8,
+        "harms": 8,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "n",
+        "teacher_character_correct": false,
+        "occurrences": 25,
+        "baseline_correct": 4,
+        "kd_correct": 4,
+        "gains": 1,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "n",
+        "teacher_character_correct": true,
+        "occurrences": 1232,
+        "baseline_correct": 1101,
+        "kd_correct": 1096,
+        "gains": 15,
+        "harms": 20,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "o",
+        "teacher_character_correct": false,
+        "occurrences": 33,
+        "baseline_correct": 7,
+        "kd_correct": 8,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "o",
+        "teacher_character_correct": true,
+        "occurrences": 1425,
+        "baseline_correct": 1239,
+        "kd_correct": 1239,
+        "gains": 27,
+        "harms": 27,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "p",
+        "teacher_character_correct": false,
+        "occurrences": 11,
+        "baseline_correct": 4,
+        "kd_correct": 3,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "p",
+        "teacher_character_correct": true,
+        "occurrences": 581,
+        "baseline_correct": 501,
+        "kd_correct": 498,
+        "gains": 11,
+        "harms": 14,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "q",
+        "teacher_character_correct": true,
+        "occurrences": 35,
+        "baseline_correct": 29,
+        "kd_correct": 30,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "r",
+        "teacher_character_correct": false,
+        "occurrences": 34,
+        "baseline_correct": 6,
+        "kd_correct": 3,
+        "gains": 1,
+        "harms": 4,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "r",
+        "teacher_character_correct": true,
+        "occurrences": 1337,
+        "baseline_correct": 1156,
+        "kd_correct": 1155,
+        "gains": 28,
+        "harms": 29,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "s",
+        "teacher_character_correct": false,
+        "occurrences": 44,
+        "baseline_correct": 14,
+        "kd_correct": 10,
+        "gains": 2,
+        "harms": 6,
+        "same_teacher_wrong_harms": 3
+      },
+      {
+        "character": "s",
+        "teacher_character_correct": true,
+        "occurrences": 1261,
+        "baseline_correct": 1087,
+        "kd_correct": 1075,
+        "gains": 12,
+        "harms": 24,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "t",
+        "teacher_character_correct": false,
+        "occurrences": 32,
+        "baseline_correct": 7,
+        "kd_correct": 6,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "t",
+        "teacher_character_correct": true,
+        "occurrences": 1261,
+        "baseline_correct": 1146,
+        "kd_correct": 1136,
+        "gains": 10,
+        "harms": 20,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "u",
+        "teacher_character_correct": false,
+        "occurrences": 11,
+        "baseline_correct": 3,
+        "kd_correct": 2,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "u",
+        "teacher_character_correct": true,
+        "occurrences": 574,
+        "baseline_correct": 500,
+        "kd_correct": 491,
+        "gains": 2,
+        "harms": 11,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "v",
+        "teacher_character_correct": false,
+        "occurrences": 5,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "v",
+        "teacher_character_correct": true,
+        "occurrences": 208,
+        "baseline_correct": 176,
+        "kd_correct": 175,
+        "gains": 3,
+        "harms": 4,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "w",
+        "teacher_character_correct": false,
+        "occurrences": 10,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "w",
+        "teacher_character_correct": true,
+        "occurrences": 246,
+        "baseline_correct": 218,
+        "kd_correct": 218,
+        "gains": 2,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "x",
+        "teacher_character_correct": true,
+        "occurrences": 67,
+        "baseline_correct": 56,
+        "kd_correct": 57,
+        "gains": 1,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "y",
+        "teacher_character_correct": false,
+        "occurrences": 15,
+        "baseline_correct": 1,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 1,
+        "same_teacher_wrong_harms": 1
+      },
+      {
+        "character": "y",
+        "teacher_character_correct": true,
+        "occurrences": 362,
+        "baseline_correct": 298,
+        "kd_correct": 296,
+        "gains": 5,
+        "harms": 7,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "z",
+        "teacher_character_correct": false,
+        "occurrences": 9,
+        "baseline_correct": 0,
+        "kd_correct": 0,
+        "gains": 0,
+        "harms": 0,
+        "same_teacher_wrong_harms": 0
+      },
+      {
+        "character": "z",
+        "teacher_character_correct": true,
+        "occurrences": 37,
+        "baseline_correct": 31,
+        "kd_correct": 30,
+        "gains": 1,
+        "harms": 2,
+        "same_teacher_wrong_harms": 0
+      }
+    ],
+    "same_teacher_wrong_word_harms": 2
+  },
+  "limitations": [
+    "Post-hoc test-set diagnostics; do not choose weighting thresholds or hyperparameters on these test groups.",
+    "Edit-path character attribution can be ambiguous; insertions are included in CER but not GT-position character accuracy.",
+    "Similar teacher/student errors are associations, not causal proof of knowledge copying.",
+    "Three seeds reuse the same 4373 images, not three independent test datasets.",
+    "Confidence and image-quality weights are not inferred from greedy prediction files."
+  ]
+}

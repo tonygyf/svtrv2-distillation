@@ -40,4 +40,27 @@ class ProcessFormatChecks(unittest.TestCase):
             curve=r.curve('mmcv');self.assertEqual(curve['series']['训练/总损失'],[[1,3.],[2,2.]])
             self.assertEqual(curve['x_label'],'源 iter')
 
+
+class FocusAndProofChecks(unittest.TestCase):
+    def test_focus_uses_matched_seeds_and_never_picks_test_best(self):
+        from research_dashboard.focused import study_data
+        rows=[]
+        for seed,value in [(42,70.),(43,72.),(44,74.)]:
+            rows.append({'source':f'/p/E1-seed{seed}-last.json','project':'svtrv2-distillation','dataset':'TextZoom/easy','condition':'lr','protocol':'RGB bicubic 32x128 [-1,1]; norm=lower_alnum','checkpoint_kind':'last','seed':seed,'accuracy':value,'cer':10.,'samples':1619,'checkpoint':'model.pth'})
+        rows.append(dict(rows[0],checkpoint_kind='best',accuracy=99.))
+        rows.append(dict(rows[0],protocol='different',accuracy=100.))
+        data=study_data({'rows':rows,'generated_at':'now'},'TextZoom/easy')
+        e1=next(r for r in data['main'] if r['family']=='E1')
+        self.assertEqual(e1['accuracy'],72.);self.assertEqual(e1['accuracy_std'],2.);self.assertEqual(e1['n_seeds'],3)
+        self.assertIsNone(next(r for r in data['main'] if r['family']=='E3')['accuracy'])
+    def test_proof_selection_is_frozen_and_rejects_path_traversal(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);snapshot=root/'saved';snapshot.mkdir()
+            row={'project':'p','dataset':'d','condition':'lr','protocol':'fixed','checkpoint_kind':'last','accuracy':70.}
+            (snapshot/'catalog.json').write_text(json.dumps({'rows':[row]}))
+            with patch.object(service,'PROOFS',root):
+                self.assertEqual(service.select('p','d','lr','fixed',proof='saved')[0]['accuracy'],70.)
+                with self.assertRaises(Exception):service.catalog_for('../outside')
+
 if __name__=='__main__':unittest.main()

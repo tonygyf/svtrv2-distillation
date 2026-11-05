@@ -5,7 +5,7 @@ import sys
 BASE=Path('/home/gyf/experiment_hub');sys.path.insert(0,str(BASE))
 from hub_common import records,projects
 LABELS={'none':'A 无蒸馏基线','kd':'B 标准 KD','rld':'C RLD','skd':'D SKD','rld_skd':'E RLD+SKD'}
-SKIP={'data','datasets','weights','references','venv','.git','__pycache__','smoke','bs256-preflight','batch1024-check','full-batch-check','smoke-filter-check','runtime','upstream','ports','source_snapshots','backups','diagnostics'}
+SKIP={'data','datasets','weights','references','venv','.git','__pycache__','smoke','bs256-preflight','batch1024-check','full-batch-check','smoke-filter-check','runtime','upstream','ports','source_snapshots','backups','diagnostics','proof'}
 REPORT_ROOTS=['reproduction/results','results','outputs','reports']
 def files(root):
     for folder in REPORT_ROOTS+['reproduction/runs','runs','work']:
@@ -53,7 +53,7 @@ def parse_report(path,root):
         if r.get('partial') or (r.get('dataset_samples') and r.get('samples')!=r.get('dataset_samples')):continue
         accuracy=float(r['accuracy']);cer=r.get('cer')
         if not 0<=accuracy<=1:raise ValueError('accuracy must be a fraction in [0,1]')
-        rows.append({'id':f'{signature}-{index}','project':root.name,'model':label,'dataset':r['dataset'],'condition':r.get('condition','clean'),'checkpoint_kind':kind,'protocol':protocol,'accuracy':accuracy*100,'cer':cer*100 if finite(cer) else None,'samples':r.get('samples'),'correct':r.get('correct'),'character_errors':r.get('character_errors'),'characters':r.get('characters'),'parameters':efficiency.get('parameters'),'latency_ms':measure.get('batch_ms'),'source':str(path),'checkpoint':checkpoint,'predictions_glob':data.get('predictions_glob'),'predictions_file':data.get('predictions_file'),'normalization':normalization,'mtime':path.stat().st_mtime,'training':training})
+        rows.append({'id':f'{signature}-{index}','project':root.name,'model':label,'dataset':r['dataset'],'condition':r.get('condition','clean'),'checkpoint_kind':kind,'protocol':protocol,'accuracy':accuracy*100,'cer':cer*100 if finite(cer) else None,'samples':r.get('samples'),'correct':r.get('correct'),'character_errors':r.get('character_errors'),'characters':r.get('characters'),'parameters':efficiency.get('parameters'),'latency_ms':measure.get('batch_ms'),'source':str(path),'checkpoint':checkpoint,'predictions_glob':data.get('predictions_glob'),'predictions_file':data.get('predictions_file'),'normalization':normalization,'mtime':path.stat().st_mtime,'training':training,'seed':data.get('seed',training.get('seed')),'research_family':data.get('research_family',data.get('experiment_family'))})
     for condition in {r['condition'] for r in rows}:
         for name,prefix,count in [('Common（6集均值）','evaluation/',6),('Union14M（7集均值）','u14m/',7),('OST（2集均值）','OST/',2),('TextZoom/全部（按图加权）','TextZoom/',3)]:
             group=[r for r in rows if r['condition']==condition and r['dataset'].startswith(prefix)]

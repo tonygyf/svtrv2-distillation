@@ -64,3 +64,4 @@ test_output/
 /reproduction/results/textzoom/*-predictions.jsonl
 /reproduction/visualization/research_dashboard/static/echarts.min.js
 /reproduction/results/textzoom/followup/*-predictions.jsonl
+/reproduction/results/textzoom/teacher-transfer-cases.jsonl

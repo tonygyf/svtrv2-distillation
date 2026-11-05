@@ -7,6 +7,25 @@ with sync_playwright() as p:
  page.wait_for_selector('#ocr-native-research iframe')
  frame=page.locator('#ocr-native-research iframe').content_frame
  frame.locator('#n').wait_for();page.wait_for_timeout(1500)
+ focused=page.frames[1].evaluate("({count:document.querySelector('#n').textContent,bars:charts.accuracyChart.getOption().series[0].type,labels:charts.accuracyChart.getOption().xAxis[0].data})")
+ assert focused['count']=='3' and focused['bars']=='bar',focused
+ assert len(focused['labels'])==3
+ page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
+ frame.locator('#dataset').select_option('Common（6集均值）');page.wait_for_timeout(500)
+ assert frame.locator('#n').inner_text()=='3'
+ frame.locator('#dataset').select_option('TextZoom/全部（按图加权）');page.wait_for_timeout(500)
+ frame.locator('[data-tab="analysisView"]').click();page.wait_for_timeout(800)
+ assert frame.locator('#transferTable tbody tr').count()==6
+ assert frame.locator('#adaptedTable tbody tr').count()==2
+ frame.locator('#cases img').first.wait_for()
+ page.frames[1].wait_for_function("[...document.querySelectorAll('#cases img')].every(i=>i.complete&&i.naturalWidth>0)")
+ page.screenshot(path=str(OUT/'swanlab-focused-transfer.png'),full_page=True)
+ page.locator('#ocr-proof-tab').click();page.wait_for_timeout(1200)
+ frame=page.locator('#ocr-native-research iframe').content_frame
+ frame.locator('#results tbody button').first.wait_for();page.wait_for_timeout(800)
+ assert 'proof=' in page.frames[1].url
+ assert 'Proof' in page.frames[1].locator('h1').inner_text()
+ page.screenshot(path=str(OUT/'swanlab-proof-archive.png'),full_page=True)
  actual=page.frames[1].evaluate("({bars:charts.accuracyChart.getOption().series[0].type,cer:charts.cerChart.getOption().series[0].type,count:document.querySelector('#n').textContent})")
  assert actual['bars']=='bar' and actual['cer']=='bar',actual
  assert int(actual['count'])>=3
@@ -21,6 +40,8 @@ with sync_playwright() as p:
  page.screenshot(path=str(OUT/'swanlab-original-curves.png'),full_page=True)
  page.locator('#ocr-enhanced-tab').click();page.wait_for_timeout(400)
  assert page.locator('#ocr-native-research').is_visible()
+ page.wait_for_timeout(500)
+ assert page.frames[1].url.split('?')[0].endswith('/focused')
  assert not errors,errors
- print('PASS: bars and error images embedded at 5094/charts; original SwanLab charts remain accessible',actual)
+ print('PASS: focused 3-control bars, transfer samples, frozen Proof and original SwanLab charts',focused,actual)
  browser.close()
