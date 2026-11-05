@@ -1,0 +1,114 @@
+{
+  "scope": "legacy E2 vs E1 test observations, not E3 development",
+  "source_sha256": "3c25805e296326ba8bca7cac4d8d42d002d3b424b0137fd8eefbf0bf119c17dc",
+  "test_images": 4373,
+  "teacher_correct_images": 4037,
+  "teacher_wrong_images": 336,
+  "net_words_by_seed": [
+    {
+      "seed": 42,
+      "teacher_correct_net": 6,
+      "teacher_wrong_net": 1,
+      "teacher_wrong_cer_change_pp": -0.9576612903225806
+    },
+    {
+      "seed": 43,
+      "teacher_correct_net": 9,
+      "teacher_wrong_net": 2,
+      "teacher_wrong_cer_change_pp": 0.8568548387096774
+    },
+    {
+      "seed": 44,
+      "teacher_correct_net": 10,
+      "teacher_wrong_net": 4,
+      "teacher_wrong_cer_change_pp": -0.4032258064516129
+    }
+  ],
+  "adapted_teacher_seed42": {
+    "all": {
+      "samples": 4373,
+      "baseline_correct": 3208,
+      "kd_correct": 3195,
+      "gains": 72,
+      "harms": 85,
+      "baseline_edits": 3466,
+      "kd_edits": 3487,
+      "characters": 21410,
+      "word_accuracy_change_pp": -0.2972787560027441,
+      "cer_change_pp": 0.09808500700607192
+    },
+    "teacher_correct": {
+      "samples": 4074,
+      "baseline_correct": 3182,
+      "kd_correct": 3172,
+      "gains": 70,
+      "harms": 80,
+      "baseline_edits": 2294,
+      "kd_edits": 2331,
+      "characters": 19506,
+      "word_accuracy_change_pp": -0.24545900834560627,
+      "cer_change_pp": 0.18968522505895621
+    },
+    "teacher_correct/baseline_correct": {
+      "samples": 3182,
+      "baseline_correct": 3182,
+      "kd_correct": 3102,
+      "gains": 0,
+      "harms": 80,
+      "baseline_edits": 0,
+      "kd_edits": 91,
+      "characters": 14265,
+      "word_accuracy_change_pp": -2.5141420490257698,
+      "cer_change_pp": 0.6379249912372941
+    },
+    "teacher_correct/baseline_wrong": {
+      "samples": 892,
+      "baseline_correct": 0,
+      "kd_correct": 70,
+      "gains": 70,
+      "harms": 0,
+      "baseline_edits": 2294,
+      "kd_edits": 2240,
+      "characters": 5241,
+      "word_accuracy_change_pp": 7.8475336322869955,
+      "cer_change_pp": -1.0303377218088152
+    },
+    "teacher_wrong": {
+      "samples": 299,
+      "baseline_correct": 26,
+      "kd_correct": 23,
+      "gains": 2,
+      "harms": 5,
+      "baseline_edits": 1172,
+      "kd_edits": 1156,
+      "characters": 1904,
+      "word_accuracy_change_pp": -1.0033444816053512,
+      "cer_change_pp": -0.8403361344537815
+    },
+    "teacher_wrong/baseline_wrong": {
+      "samples": 273,
+      "baseline_correct": 0,
+      "kd_correct": 2,
+      "gains": 2,
+      "harms": 0,
+      "baseline_edits": 1172,
+      "kd_edits": 1150,
+      "characters": 1793,
+      "word_accuracy_change_pp": 0.7326007326007326,
+      "cer_change_pp": -1.2269938650306749
+    },
+    "teacher_wrong/baseline_correct": {
+      "samples": 26,
+      "baseline_correct": 26,
+      "kd_correct": 21,
+      "gains": 0,
+      "harms": 5,
+      "baseline_edits": 0,
+      "kd_edits": 6,
+      "characters": 111,
+      "word_accuracy_change_pp": -19.23076923076923,
+      "cer_change_pp": 5.405405405405405
+    }
+  },
+  "interpretation": "Positive net word corrections do not rule out individual harm or CER deterioration; they do not prove a causal transfer mechanism."
+}

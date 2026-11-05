@@ -1,0 +1,13 @@
+scope,contrast,candidate,baseline,seed,substitution_change,deletion_change,insertion_change,total_edit_change
+development,ordinary_kd,E2,E1,42,-27,52,-7,18
+development,ordinary_kd,E2,E1,43,-35,57,-15,7
+development,ordinary_kd,E2,E1,44,-40,63,-10,13
+development,confidence_increment,E3-B,E2,42,-19,-29,3,-45
+development,confidence_increment,E3-B,E2,43,7,-38,-1,-32
+development,confidence_increment,E3-B,E2,44,31,-54,12,-11
+development,correctness_reference,E3-A,E2,42,8,-41,0,-33
+development,correctness_reference,E3-A,E2,43,50,-62,6,-6
+development,correctness_reference,E3-A,E2,44,10,-49,14,-25
+legacy_test_posthoc,ordinary_kd,E2,E1,42,-174,161,-35,-48
+legacy_test_posthoc,ordinary_kd,E2,E1,43,-76,128,-46,6
+legacy_test_posthoc,ordinary_kd,E2,E1,44,-63,96,-38,-5

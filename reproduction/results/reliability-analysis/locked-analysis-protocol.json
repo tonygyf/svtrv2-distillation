@@ -1,0 +1,389 @@
+{
+  "stage": "frozen two-level observational analysis",
+  "analysis_source_sha256": "a90b80c982deb249334563c74b6ca732a27cf5273f060d3c42eef802094575e3",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "rapidfuzz": "3.14.6"
+  },
+  "grill_me_decisions": [
+    "Separate teacher correctness from transfer value",
+    "E2 vs E1 and E3-B vs E2 are distinct primary comparisons; E3-A vs E2 is reference",
+    "Control baseline error severity and word length",
+    "Require all three seed directions plus paired-image uncertainty interval; otherwise insufficient or reverse"
+  ],
+  "data": "development 837 primary; training cache descriptive; legacy test 4373 edit decomposition posthoc only",
+  "no_training": true,
+  "no_new_inference": true,
+  "selection": "Last fixed30 epochs only; no checkpoint, score or threshold tuning",
+  "score": "existing length-normalized CTC transcript probability; not calibrated P(correct)",
+  "teacher_primary": "ROC AUC with 95% BCa paired-image bootstrap interval; null 0.5",
+  "benefit": "baseline edit count minus candidate edit count; positive means fewer character errors",
+  "strata": "baseline edit count 0/1/>=2 x normalized GT length <=4/5-7/>=8",
+  "stratum_eligibility": "original group n>=10, fixed before resampling; no outcome-based exclusion or merging",
+  "main_statistic": "Within each eligible stratum, average tied ranks centered and divided by stratum n; pooled Pearson correlation of these centered scaled ranks. Arithmetic mean of three seed correlations. Positive is higher score associated with more edit improvement. This is a defined conditional rank statistic, not a causal effect.",
+  "resampling": "5000 BCa draws of 837 image IDs, same ID sample for every seed; recompute conditional ranks per draw; seed=20261105",
+  "primary_intervals": "97.5% per two primary contrasts (Bonferroni familywise .05); reference 95%; require >=95% finite draws",
+  "decision": "support if all three point estimates >0 and mean CI low>0; reverse if all <0 and CI high<0; otherwise insufficient",
+  "bins": "[0,.5,.8,.9,.95,1], high>=.9 from prior fixed diagnostics; descriptive only",
+  "error_types": "RapidFuzz editops(GT,pred), fixed deterministic minimum path; alternative equal-cost alignments can change S/D/I attribution",
+  "existing_results_known": true,
+  "limits": [
+    "Exploratory analysis of a reused development set, not an independently preregistered confirmation.",
+    "Image-ID bootstrap cannot account for unknown scene-level dependencies.",
+    "Intervals condition on these three trained models; they do not estimate uncertainty over all training seeds.",
+    "Coarse strata do not remove all image-quality or difficulty confounding."
+  ],
+  "inputs": [
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-easy-hr-predictions.jsonl",
+      "bytes": 185953,
+      "sha256": "d84b51023c61695d96084599c40362c4ba3ebd88068bd9598d3cd19806856680"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-easy-lr-predictions.jsonl",
+      "bytes": 186093,
+      "sha256": "4066261e296dfa314189826ea643fb64437af03679bf89beb9a57540daa375d3"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-hard-hr-predictions.jsonl",
+      "bytes": 157379,
+      "sha256": "dc0e63c484bd43f6c585dcc6348f0413b15012e93227f17da71e4f853998d023"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-hard-lr-predictions.jsonl",
+      "bytes": 157327,
+      "sha256": "099cc7d09ed29cf32532237108ffe66e50d704ed49a64cda3562f0a2b92c8d8f"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-medium-hr-predictions.jsonl",
+      "bytes": 167380,
+      "sha256": "77479fd00d500cb87e2347cb5e4a5f7cbd877b7f93d0a889e56224e1e65018cc"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last-medium-lr-predictions.jsonl",
+      "bytes": 167395,
+      "sha256": "207489748cbddf1620cdb1d6b1320802cc1f82b4b9f0793c280461f7102a6d36"
+    },
+    {
+      "path": "reproduction/results/textzoom/E1-lrft-last.json",
+      "bytes": 3264,
+      "sha256": "17349ac30de75d8f2ed13a8fc085e5cfebf3d68e09007bd9f10e4cd5bd3fa988"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-easy-hr-predictions.jsonl",
+      "bytes": 185959,
+      "sha256": "b55bad473132c9a3476112a2dc3cd82f1bf11de65a0a7e7126efc9afb8437609"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-easy-lr-predictions.jsonl",
+      "bytes": 186075,
+      "sha256": "ad1c2ea2a9b75525f3b458b3c3633cc7a1ef3436a9c4a602bcc7f8f778710b61"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-hard-hr-predictions.jsonl",
+      "bytes": 157390,
+      "sha256": "dd1c5ad7d279ffae4bfb940ae53adcb94c9a819c92a13f49ee3deed30d06906f"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-hard-lr-predictions.jsonl",
+      "bytes": 157188,
+      "sha256": "b21dbccf89cb4b490d1a30ded1494472cc8bba753b7052e67d409e36cf5af756"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-medium-hr-predictions.jsonl",
+      "bytes": 167366,
+      "sha256": "921deabed21c10bb29ea71c375ccc8bae3dcfd202199503c05336ead017ef0c0"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last-medium-lr-predictions.jsonl",
+      "bytes": 167302,
+      "sha256": "a3cac1b233c312275967d67edb6eeec509cd352b19c1ee9820b2819c082fde84"
+    },
+    {
+      "path": "reproduction/results/textzoom/E2-rawKD-last.json",
+      "bytes": 3271,
+      "sha256": "d669c73bd72c97da2404999d61856151c877c3efb6e010dd1af3ada7a0787f71"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E1-last-dev-predictions.jsonl",
+      "bytes": 95263,
+      "sha256": "28fef112da16764743f9c21e888d23939cd266f5cb6736903a8817b9d6e65a5f"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E1-last.json",
+      "bytes": 824,
+      "sha256": "61a3d99d1881c6f970ec83a5394cf5986a5ba6f98848195299be08a34ced115f"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E2-last-dev-predictions.jsonl",
+      "bytes": 95186,
+      "sha256": "ab84cc112121efd06bef44ff6677486e9e50e66bf4ccbfb36c1fbdcf4446ee27"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E2-last.json",
+      "bytes": 824,
+      "sha256": "55fc11fd9e6ae8411db6d18c0fa3c6274cd228066600fad662059ba9b035b679"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E3-A-last-dev-predictions.jsonl",
+      "bytes": 95226,
+      "sha256": "3f0bbd1c692225297f1b5cd58ff18bfd562c5a03d47aa469e6ea9bee36a14ebf"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E3-A-last.json",
+      "bytes": 836,
+      "sha256": "eba9d6df8f0024677c9ac5b8a7d8cf8fd45f8e8c361980b2e98b2f0a94181a81"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E3-B-last-dev-predictions.jsonl",
+      "bytes": 95215,
+      "sha256": "fdd4cd88d95470767fb38bde23fd1f567d7ed35f6ff22e052a6180737265f1ad"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3/E3-B-last.json",
+      "bytes": 839,
+      "sha256": "2c1918eb25949b87510e6bc55cf2dd6a09b20feb982c4f4307bd824179af125d"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E1-seed43-last-dev-predictions.jsonl",
+      "bytes": 95263,
+      "sha256": "73c48449aa16e98d93e239fa8932de69b82272fe435bdc45e9a74872d0e0012c"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E1-seed43-last.json",
+      "bytes": 848,
+      "sha256": "d9ab9c2661aa70c53c7f4c39d994d5ed76993c0900a23520c136bfc204bedccd"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E1-seed44-last-dev-predictions.jsonl",
+      "bytes": 95266,
+      "sha256": "092673d9bc13b6ffc2f05b6874760c4a9e3fb30bd3c3a047663015ef130c5a10"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E1-seed44-last.json",
+      "bytes": 848,
+      "sha256": "66958ca9e3e8da84b163b2dae7328ff506bc8fd4a806aafdf54dc2a43345907a"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E2-seed43-last-dev-predictions.jsonl",
+      "bytes": 95173,
+      "sha256": "801de0179cdb7343ac900de9a8ed4252c459d19fcf21bc60b66dae965005d412"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E2-seed43-last.json",
+      "bytes": 848,
+      "sha256": "e6149423198277072a350165ea54daf6fbeb1d4df269677c1d7c89c4e3487d34"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E2-seed44-last-dev-predictions.jsonl",
+      "bytes": 95170,
+      "sha256": "1870eff0fe1907d257f83139d8da8201ecd5fa4022a552a76fac3917cee0f254"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E2-seed44-last.json",
+      "bytes": 847,
+      "sha256": "bf1bfa949f669e8822dd06bbca72a235b47b0cbdee5ce89fbe2820b9101a52dc"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-A-seed43-last-dev-predictions.jsonl",
+      "bytes": 95254,
+      "sha256": "3104a7843d02ada2829d2faabb41e2f4048d2f5f5252a4e0038409d81b3b95dc"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-A-seed43-last.json",
+      "bytes": 863,
+      "sha256": "5afff2390fad7a2e95756507485612e1965da60231a13ca0b676bb8106feefe5"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-A-seed44-last-dev-predictions.jsonl",
+      "bytes": 95240,
+      "sha256": "5337c4aa72c1f6818effd89595bfbaf89feaca8fde5d7cbceca49b2293269675"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-A-seed44-last.json",
+      "bytes": 862,
+      "sha256": "b4b3b32b15e0701c70c234e8dfc416e73cbf5d98caf24f22f8aa651edc9ae885"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-B-seed43-last-dev-predictions.jsonl",
+      "bytes": 95209,
+      "sha256": "e2eea0638a0c3e525cae61f552e99d44ec895397296a6d6273db1ef8c6086935"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-B-seed43-last.json",
+      "bytes": 866,
+      "sha256": "8ad32c74db34c198e8bdb481b2a6cedf7beb44e630c67cc918443dd215f8aa4d"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-B-seed44-last-dev-predictions.jsonl",
+      "bytes": 95245,
+      "sha256": "1af802e67ce0da143a6063717f47643b71b87301e8f3937a537638c1131b27ac"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/E3-B-seed44-last.json",
+      "bytes": 866,
+      "sha256": "607716637da8d2b37e690dae958a22cbea6981d41dbc5cb8cf7e981aca34332c"
+    },
+    {
+      "path": "reproduction/results/textzoom/e3-repeat/repeat-summary.json",
+      "bytes": 212610,
+      "sha256": "0097991fdcc445d0e1d91fbcb529e439d27b0fb112bea48d4aa4c27c4c0f25c5"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-easy-hr-predictions.jsonl",
+      "bytes": 185945,
+      "sha256": "6d10032ca23c38559277b440b6792ae79c2c69a12b40d4736ccf201e13dc6bf9"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-easy-lr-predictions.jsonl",
+      "bytes": 186082,
+      "sha256": "73a9b722b66ba62b7c1ad0c3f47001a922964a9e548c82802fc885da60dc76b7"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-hard-hr-predictions.jsonl",
+      "bytes": 157368,
+      "sha256": "fcc83fd046e24bdb392a855865b9175b536e7f77478d4fae92cbd01a663bf594"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-hard-lr-predictions.jsonl",
+      "bytes": 157347,
+      "sha256": "f7b53514a11751a8c780c7e7587c0830ed0e76bd4eaf1e20213129e85ae60e2d"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-medium-hr-predictions.jsonl",
+      "bytes": 167365,
+      "sha256": "6c4478f56a7471dc7be7d6070a81a7e91df0a34abe560cbaedafd20c81a38103"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last-medium-lr-predictions.jsonl",
+      "bytes": 167392,
+      "sha256": "dfe3440231d337c8ee14bf6d7e517e24e0b10c039ccbcd8e1b58715dcd0c60f6"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed43-last.json",
+      "bytes": 2661,
+      "sha256": "dfbc36d13617cac377ccb7642ea7a1f975fc9222b32d228a2635ae6716fdff8e"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-easy-hr-predictions.jsonl",
+      "bytes": 185948,
+      "sha256": "dcfbd31bd10967c596c24744884385237eb76f2c77ccaccdbc099a1819ed709b"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-easy-lr-predictions.jsonl",
+      "bytes": 186113,
+      "sha256": "d2de72bf621426d1804267a0a732f772742b86c3e322701c9680f0f6edce5a40"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-hard-hr-predictions.jsonl",
+      "bytes": 157384,
+      "sha256": "737a93f0e5fd46b61bef2ee4098f6b36dd5fdc094076b8b2c68f46e509597d78"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-hard-lr-predictions.jsonl",
+      "bytes": 157290,
+      "sha256": "2e37bb019ad6c01b8414cc805fa18a48a0e9f9bd0eb26f9ca7d62c6593095cb3"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-medium-hr-predictions.jsonl",
+      "bytes": 167372,
+      "sha256": "b774e8747860ff3909d06f9e6c4f18629f5c20550532400cbc5557d26ed54c1c"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last-medium-lr-predictions.jsonl",
+      "bytes": 167343,
+      "sha256": "83f27e29c820ff13bdfdbd5f182290ec0382dbca9cc2a93f5eeb08e813137ff2"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E1-seed44-last.json",
+      "bytes": 2659,
+      "sha256": "44a249d61ad25e96e91960f84f55b960851650b5013d9be3f66677c3be01889d"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-easy-hr-predictions.jsonl",
+      "bytes": 185957,
+      "sha256": "30d859b70b62ac1f358690000fac22a00f8a53a0c6a3e93e092e07d39b957042"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-easy-lr-predictions.jsonl",
+      "bytes": 186074,
+      "sha256": "6d7325c6451edde446729a8534ab1330454bd61df2c0f9e292e027d513c13604"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-hard-hr-predictions.jsonl",
+      "bytes": 157362,
+      "sha256": "43f5dd7332b2c1c84bbeb92e898f33191329b70071588e1b941cbbdaf8f769a2"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-hard-lr-predictions.jsonl",
+      "bytes": 157198,
+      "sha256": "bcd00a0a2fc2a42fa5e52cc7ad7d4f209d51e9904ab9a0277a5e4d2923b31c8c"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-medium-hr-predictions.jsonl",
+      "bytes": 167373,
+      "sha256": "006fb62ffc1655b73cae5b08281bca720a47bf3268e3636a5eaea0c411f902da"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last-medium-lr-predictions.jsonl",
+      "bytes": 167324,
+      "sha256": "7372742c7dc0e3134b62016c3da0d3a0400808601ac5685f5fe5a473376abaaa"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed43-last.json",
+      "bytes": 2663,
+      "sha256": "f272dc93c92991d4024d0ef3260ffcf5097ce134f04f44e7f20357b46844945e"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-easy-hr-predictions.jsonl",
+      "bytes": 185957,
+      "sha256": "6717e68a4b5b49922d81144d97660d5fe44be919fc70230ddae131b75f5542a0"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-easy-lr-predictions.jsonl",
+      "bytes": 186062,
+      "sha256": "71c626c8977dde59492a51ff47504ed16000899a4d67c76b7bdcd861faaf8e42"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-hard-hr-predictions.jsonl",
+      "bytes": 157394,
+      "sha256": "7c134b014eba3fee9843ff19a7836570a6298c1a46d587f0247d230558db1090"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-hard-lr-predictions.jsonl",
+      "bytes": 157216,
+      "sha256": "e60e61eda76ca49c7e0067fc9f8c0862d723dc5dcf7451bdfe793c9af113bbf1"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-medium-hr-predictions.jsonl",
+      "bytes": 167372,
+      "sha256": "e1cb69a07992735083cda37ba99a46eca2b71fe61a8b54ec6604afebad58c769"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last-medium-lr-predictions.jsonl",
+      "bytes": 167279,
+      "sha256": "9b5a7cef095a14516c9ab0881c092784ef51773558f18fbbb8533f3bb33177c3"
+    },
+    {
+      "path": "reproduction/results/textzoom/followup/E2-seed44-last.json",
+      "bytes": 2663,
+      "sha256": "2c7cc6c19d0953c27f4d445c79cfbff6801de3ce3eb456acef27add78206b01a"
+    },
+    {
+      "path": "reproduction/results/textzoom/teacher-transfer-analysis.json",
+      "bytes": 89105,
+      "sha256": "3c25805e296326ba8bca7cac4d8d42d002d3b424b0137fd8eefbf0bf119c17dc"
+    },
+    {
+      "path": "reproduction/runs/textzoom-e3/diagnostics/dev-reliability.jsonl",
+      "bytes": 192135,
+      "sha256": "a254f982bcb0d39ef79f48290156bdaf7f73f970cd5d05e341cc0b833f34da68"
+    },
+    {
+      "path": "reproduction/runs/textzoom-e3/diagnostics/train-reliability.jsonl",
+      "bytes": 3783586,
+      "sha256": "8485db985ab60591d90ee1388c235d4d2c79ab8f0d61c09e9200da4a2c106cc8"
+    }
+  ]
+}

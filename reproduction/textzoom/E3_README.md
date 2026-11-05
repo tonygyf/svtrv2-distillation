@@ -30,3 +30,17 @@ docker exec -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=4 svtrv2-cdi-recovery py
 ```
 
 重复结果在 `reproduction/results/textzoom/e3-repeat/`，新增权重与完整事件在 `reproduction/runs/textzoom-e3-repeat/`。报告包括 Best/Last/末五轮、样本标准差、逐种子配对差值、逐图跨种子纠错与字符编辑数变化。历史 E1/E2 没有逐轮 CER，其末五轮 CER 保持缺失，不重新训练或虚构数据。三次仍是同一批开发图，不作三个独立数据集或显著性证明。
+
+
+## 不训练的两级可靠性与字符纠错分析
+
+按 grill-me 确定的方案：先验证教师对错区分，再分别分析 E2−E1 与 E3-B−E2 的迁移关联，E3-A−E2 作参考。按对照错误程度和词长分层，以字符错误减少为主，词级纠错/新增错误为辅，要求三个种子同向与按图配对区间支持；不改阈值或权重。
+
+结果见 [教师置信度与字符纠错分析](../results/reliability-analysis/教师置信度与字符纠错分析.md)。以下命令仅访问已有缓存/预测，不加载模型或执行新推理：
+
+```bash
+docker exec -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=4 svtrv2-cdi-recovery python -m reproduction.textzoom.analyze_reliability
+docker exec -e CUDA_VISIBLE_DEVICES= svtrv2-cdi-recovery python -m reproduction.textzoom.report_reliability
+```
+
+本轮统计已经完成，不需要重复运行。前者会核对冻结协议与源码/输入哈希，重新执行固定的 5000 次 BCa 重采样；后者只生成报告和派生导出，不重算统计。独立测试、场景级近重复和因果机制仍未验证。

@@ -1,0 +1,5 @@
+scope,confidence,samples,teacher_correct,teacher_wrong,teacher_accuracy_percent,fraction_of_all_percent
+development,≥0.9,700,679,21,97.0,83.63201911589009
+development,<0.9,137,59,78,43.065693430656935,16.367980884109915
+training_descriptive,≥0.9,13896,13557,339,97.56044905008636,84.10604043094057
+training_descriptive,<0.9,2626,1009,1617,38.42345773038842,15.893959569059437

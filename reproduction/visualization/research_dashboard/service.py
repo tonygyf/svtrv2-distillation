@@ -99,6 +99,18 @@ def e3_repeat_export(kind:str):
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3-repeat')/names[kind]
     if not path.exists():raise HTTPException(404,'三种子汇总尚未完成')
     return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
+@app.get('/api/reliability')
+def reliability_analysis():
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/reliability-analysis/reliability-analysis.json')
+    return json.loads(path.read_text()) if path.exists() else {'status':'not_ready'}
+@app.get('/api/reliability/export.{kind}')
+def reliability_export(kind:str):
+    names={'json':'reliability-analysis.json','protocol':'locked-analysis-protocol.json','associations':'conditional-associations.csv','strata':'strata.csv','bins':'benefit-bins.csv','errors':'edit-types.csv','confusion':'confusion-changes.csv','quadrants':'teacher-quadrants.csv','report':'教师置信度与字符纠错分析.md'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/reliability-analysis')/names[kind]
+    if not path.is_file():raise HTTPException(404,'分析结果尚未生成')
+    media='application/json' if path.suffix=='.json' else 'text/csv' if path.suffix=='.csv' else 'text/markdown'
+    return FileResponse(path,filename=names[kind],media_type=media)
 @app.get('/api/transfer')
 def transfer():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/teacher-transfer-analysis.json')

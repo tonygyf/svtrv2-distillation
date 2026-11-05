@@ -33,6 +33,19 @@ with sync_playwright() as p:
  assert frame.locator('#n').inner_text()=='3'
  frame.locator('#dataset').select_option('TextZoom/全部（按图加权）');page.wait_for_timeout(500)
  frame.locator('[data-tab="analysisView"]').click();page.wait_for_timeout(800)
+ assert frame.locator('#teacherAuc').inner_text()=='0.936'
+ assert frame.locator('#ordinaryVerdict').inner_text()=='支持'
+ assert frame.locator('#incrementVerdict').inner_text()=='证据不足'
+ assert frame.locator('#reliabilityAssociations tbody tr').count()==3
+ assert frame.locator('#reliabilityQuadrants tbody tr').count()==2
+ assert '29.000' in frame.locator('#reliabilityDeletionFinding').inner_text()
+ analytical=page.frames[1].evaluate("({bins:charts.reliabilityBinsChart.getOption().series[0].type,interval:charts.reliabilityIntervalChart.getOption().series[0].type,edits:charts.reliabilityEditChart.getOption().series[0].type,confusion:charts.reliabilityConfusion.getOption().series[0].type})")
+ assert analytical=={'bins':'bar','interval':'scatter','edits':'bar','confusion':'heatmap'},analytical
+ labels=page.frames[1].evaluate("({accuracy:charts.reliabilityBinsChart.getOption().series[0].label.formatter({value:14.8936}),edits:charts.reliabilityEditChart.getOption().series[0].label.formatter({value:-40.3333})})")
+ assert labels=={'accuracy':'14.9%','edits':'-40.3'},labels
+ page.frames[1].evaluate("charts.reliabilityBinsChart.dispatchAction({type:'showTip',seriesIndex:0,dataIndex:0})")
+ page.screenshot(path=str(OUT/'swanlab-teacher-confidence-analysis.png'),full_page=True)
+ frame.locator('#legacyObservations summary').first.click();page.wait_for_timeout(600)
  assert frame.locator('#transferTable tbody tr').count()==6
  assert frame.locator('#adaptedTable tbody tr').count()==2
  frame.locator('#cases img').first.wait_for()
