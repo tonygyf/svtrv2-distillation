@@ -1,7 +1,14 @@
 # SVTRv2 OCR 蒸馏实验
 
-固定 SVTRv2-Base 教师与 SVTRv2-Tiny 学生，比较无蒸馏、标准 KD、RLD、SKD、RLD+SKD。
-保留官方两阶段 CTC → CTC+SGM 训练，用户创新部分尚未实现。
+当前研究跨图像质量知识迁移：教师接收 TextZoom HR，学生接收配对 LR，
+比较原始 SVTRv2、LR 微调、普通序列蒸馏及 HR 微调教师指导 LR。
+首轮采用相同官方 Tiny 初始化与学生训练预算，用户创新部分尚未实现。
+
+- [TextZoom 数据、实验协议与运行命令](reproduction/textzoom/README.md)
+- [TextZoom 首轮完整结果](reproduction/results/textzoom/首轮结果总结.md)
+- [SwanLab 内的自动柱状图、训练曲线与错误分析](http://100.88.81.10:5094/charts)
+
+此前固定 Base 教师与 Tiny 学生的普通 KD、RLD、SKD、RLD+SKD 对照保留为历史实验：
 
 - [实验说明、环境和运行命令](reproduction/README.md)
 - [已验证结果与完整训练状态](reproduction/results/STATUS.md)
@@ -9,5 +16,5 @@
 - [原版 OpenOCR README](README.OpenOCR.md)
 
 官方权重六测试集验证：Tiny **94.7559%**，Base **96.5939%**（词准确率的六集算术平均）。
-五组方法均已通过两阶段真实数据短跑、冻结教师及保存重载检查；短跑不是完整精度复现。
-完整训练是否完成以 results/STATUS.md 和 full-suite-completed.json 为准。
+历史五组正式两阶段训练和完整评估已经完成，汇总见 reproduction/results/STATUS.md。
+TextZoom 首轮同时保留 Best/Last、HR/LR、通用 STR 保留测试和逐图预测。

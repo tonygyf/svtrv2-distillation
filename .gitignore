@@ -60,3 +60,6 @@ test_output/
 .env.*
 *.pem
 *.key
+/reproduction/results/textzoom/data-audit.json
+/reproduction/results/textzoom/*-predictions.jsonl
+/reproduction/visualization/research_dashboard/static/echarts.min.js

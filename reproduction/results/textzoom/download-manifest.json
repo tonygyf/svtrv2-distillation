@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/WenjiaWang0312/TextZoom",
+  "drive_folder": "1WRVy-fC_KrembPkaI68uqQ9wyaptibMh",
+  "files": [
+    {
+      "split": "test/easy",
+      "google_drive_id": "1PHaoh-VdLBk1NgjsNag21rSpQeJKpurr",
+      "bytes": 13258752,
+      "sha256": "8e91683611c1e94bf9e20ef3de24273ea0582c6c9b4bd59087da0e71cc993e8e"
+    },
+    {
+      "split": "test/hard",
+      "google_drive_id": "1751l97_mFPf0G-C9PeNiVlzNttUrsCUD",
+      "bytes": 11595776,
+      "sha256": "32c9e51cb1ce63a90fb817bf1b62cfbeb459c705bf600383d089b3035da98b1d"
+    },
+    {
+      "split": "test/medium",
+      "google_drive_id": "1KOAisCLPcw4cuar7d2GHNJQpfYijjcFB",
+      "bytes": 5758976,
+      "sha256": "09c1c5566d9c5a14b1fc4fcc262f205b890d6cbc0f4c375b9ad25ce1e5bbe736"
+    },
+    {
+      "split": "train1",
+      "google_drive_id": "1DZe401xdynf72a0d5qisXCl9MXGuUxBw",
+      "bytes": 88088576,
+      "sha256": "3eeac271f8e124a9ef58fdc84dff48ed2dcf199d101288fbb31196c7f3b4d151"
+    },
+    {
+      "split": "train2",
+      "google_drive_id": "1fXox7wBuWT28mQrVmq0FW1k8aMT4s6tn",
+      "bytes": 20377600,
+      "sha256": "d92eb5ee2022af0111258905ebd2e3cbcfc76e8e55a85e8c4cfee201d1d8002a"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "E1-lrft/last": {
+    "epoch": 30,
+    "global_step": 3900,
+    "all_parameters_finite": true
+  },
+  "E1-lrft/best": {
+    "epoch": 19,
+    "global_step": 2470,
+    "all_parameters_finite": true
+  },
+  "T-hrft/last": {
+    "epoch": 30,
+    "global_step": 3900,
+    "all_parameters_finite": true
+  },
+  "T-hrft/best": {
+    "epoch": 21,
+    "global_step": 2730,
+    "all_parameters_finite": true
+  },
+  "E2-rawKD/last": {
+    "epoch": 30,
+    "global_step": 3900,
+    "all_parameters_finite": true
+  },
+  "E2-rawKD/best": {
+    "epoch": 10,
+    "global_step": 1300,
+    "all_parameters_finite": true
+  },
+  "E2-adaptedKD/last": {
+    "epoch": 30,
+    "global_step": 3900,
+    "all_parameters_finite": true
+  },
+  "E2-adaptedKD/best": {
+    "epoch": 16,
+    "global_step": 2080,
+    "all_parameters_finite": true
+  }
+}

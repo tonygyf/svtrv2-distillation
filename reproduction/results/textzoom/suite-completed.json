@@ -1,0 +1,10 @@
+{
+  "experiments": [
+    "E1-lrft",
+    "T-hrft",
+    "E2-rawKD",
+    "E2-adaptedKD"
+  ],
+  "epochs": 30,
+  "smoke": false
+}

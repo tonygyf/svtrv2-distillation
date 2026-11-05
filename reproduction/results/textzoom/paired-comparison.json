@@ -1,0 +1,14 @@
+{
+  "E2-rawKD": {
+    "candidate_only_correct": 94,
+    "baseline_only_correct": 87,
+    "net_correct_change": 7,
+    "accuracy_change_percentage_points": 0.1600731763091699
+  },
+  "E2-adaptedKD": {
+    "candidate_only_correct": 72,
+    "baseline_only_correct": 85,
+    "net_correct_change": -13,
+    "accuracy_change_percentage_points": -0.2972787560027441
+  }
+}

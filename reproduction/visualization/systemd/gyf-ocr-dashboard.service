@@ -1,0 +1,19 @@
+[Unit]
+Description=Automatic OCR experiment comparisons beside SwanLab
+After=network.target
+[Service]
+Type=simple
+WorkingDirectory=/home/gyf/experiment_hub
+ExecStart=/home/gyf/experiment_hub/venv/bin/python -m uvicorn research_dashboard.service:app --host 100.88.81.10 --port 5097 --workers 1 --no-access-log --log-level warning
+Restart=on-failure
+RestartSec=5
+Environment=CUDA_VISIBLE_DEVICES=
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=MPLBACKEND=Agg
+CPUQuota=50%
+MemoryMax=768M
+Nice=10
+StandardOutput=append:/home/gyf/experiment_hub/logs/ocr-dashboard.log
+StandardError=append:/home/gyf/experiment_hub/logs/ocr-dashboard.log
+[Install]
+WantedBy=default.target

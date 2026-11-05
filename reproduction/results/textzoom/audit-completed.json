@@ -1,0 +1,8 @@
+{
+  "student_initializations_match": true,
+  "training_epochs": 30,
+  "student_updates": 3900,
+  "test_pairs_per_view": 4373,
+  "reports": 11,
+  "status": "complete"
+}

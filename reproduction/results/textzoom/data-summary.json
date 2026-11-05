@@ -1,0 +1,18 @@
+{
+  "sizes": {
+    "test/easy": 1619,
+    "test/medium": 1411,
+    "test/hard": 1343,
+    "train1": 14573,
+    "train2": 2794
+  },
+  "training_partition_counts": {
+    "train": 16522,
+    "dev": 837
+  },
+  "excluded": {
+    "test_overlap": 0,
+    "invalid_training_label": 8
+  },
+  "train_test_exact_hash_overlap": 0
+}

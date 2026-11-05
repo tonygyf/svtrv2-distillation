@@ -1,0 +1,118 @@
+{
+  "experiment": "E2 原始HR教师→LR蒸馏",
+  "project": "svtrv2-distillation",
+  "checkpoint": "/workspace/reproduction/runs/textzoom/E2-rawKD/last.pth",
+  "checkpoint_sha256": "559425c9a01dc046ebdf27eefd6496f405f360c002722aaaa6b6841bf7bce26a",
+  "checkpoint_kind": "last",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "rows": [
+    {
+      "dataset": "TextZoom/easy",
+      "condition": "hr",
+      "samples": 1619,
+      "dataset_samples": 1619,
+      "partial": false,
+      "accuracy": 0.9660284126003706,
+      "strict_accuracy": 0.9542927733168622,
+      "correct": 1564,
+      "character_errors": 76,
+      "characters": 6925,
+      "cer": 0.010974729241877257
+    },
+    {
+      "dataset": "TextZoom/easy",
+      "condition": "lr",
+      "samples": 1619,
+      "dataset_samples": 1619,
+      "partial": false,
+      "accuracy": 0.8659666460778258,
+      "strict_accuracy": 0.8505250154416306,
+      "correct": 1402,
+      "character_errors": 440,
+      "characters": 6925,
+      "cer": 0.06353790613718412
+    },
+    {
+      "dataset": "TextZoom/medium",
+      "condition": "hr",
+      "samples": 1411,
+      "dataset_samples": 1411,
+      "partial": false,
+      "accuracy": 0.9355067328136074,
+      "strict_accuracy": 0.9227498228206945,
+      "correct": 1320,
+      "character_errors": 150,
+      "characters": 7219,
+      "cer": 0.0207785011774484
+    },
+    {
+      "dataset": "TextZoom/medium",
+      "condition": "lr",
+      "samples": 1411,
+      "dataset_samples": 1411,
+      "partial": false,
+      "accuracy": 0.7420269312544295,
+      "strict_accuracy": 0.7228915662650602,
+      "correct": 1047,
+      "character_errors": 1037,
+      "characters": 7219,
+      "cer": 0.14364870480675995
+    },
+    {
+      "dataset": "TextZoom/hard",
+      "condition": "hr",
+      "samples": 1343,
+      "dataset_samples": 1343,
+      "partial": false,
+      "accuracy": 0.8689501116902457,
+      "strict_accuracy": 0.8540580789277736,
+      "correct": 1167,
+      "character_errors": 406,
+      "characters": 7266,
+      "cer": 0.055876685934489405
+    },
+    {
+      "dataset": "TextZoom/hard",
+      "condition": "lr",
+      "samples": 1343,
+      "dataset_samples": 1343,
+      "partial": false,
+      "accuracy": 0.5703648548026806,
+      "strict_accuracy": 0.5547282204020849,
+      "correct": 766,
+      "character_errors": 1941,
+      "characters": 7266,
+      "cer": 0.2671345995045417
+    }
+  ],
+  "size": "tiny",
+  "predictions_glob": "E2-rawKD-last-*-predictions.jsonl",
+  "efficiency": {
+    "gpu": "NVIDIA RTX 6000D",
+    "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+    "precision": "fp32",
+    "scope": "model only, CUDA synchronized, excludes preprocessing/decoding",
+    "parameters": 5128255,
+    "measurements": [
+      {
+        "batch_size": 1,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 3.1710449187085032,
+        "images_per_second": 315.353464121624,
+        "peak_allocated_bytes": 32892928
+      },
+      {
+        "batch_size": 128,
+        "height": 32,
+        "width": 128,
+        "repeats": 50,
+        "batch_ms": 8.159693800844252,
+        "images_per_second": 15686.86315003099,
+        "peak_allocated_bytes": 388704256
+      }
+    ]
+  },
+  "normalization": "lower_alnum"
+}

@@ -1,0 +1,20 @@
+[Unit]
+Description=Unmodified SwanLab backend for SVTRv2
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/gyf/experiment_hub
+ExecStart=/home/gyf/experiment_hub/venv/bin/swanlab watch /home/gyf/experiment_hub/swanlog/svtrv2-distillation --host 127.0.0.1 --port 5098
+Restart=on-failure
+RestartSec=5
+Environment=CUDA_VISIBLE_DEVICES=
+Environment=OPENBLAS_NUM_THREADS=1
+MemoryMax=1G
+CPUQuota=100%
+Nice=10
+StandardOutput=append:/home/gyf/experiment_hub/logs/gyf-swanlab-svtr.log
+StandardError=append:/home/gyf/experiment_hub/logs/gyf-swanlab-svtr.log
+
+[Install]
+WantedBy=default.target

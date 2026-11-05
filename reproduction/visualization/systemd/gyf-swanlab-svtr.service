@@ -1,0 +1,21 @@
+[Unit]
+Description=gyf SwanLab local dashboard: svtrv2-distillation
+After=network.target gyf-swanlab-svtr-core.service gyf-ocr-dashboard.service
+Requires=gyf-swanlab-svtr-core.service gyf-ocr-dashboard.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/gyf/experiment_hub
+ExecStart=/home/gyf/experiment_hub/venv/bin/python -m uvicorn research_dashboard.native_bridge:app --host 100.88.81.10 --port 5094 --workers 1 --no-access-log --log-level warning
+Restart=on-failure
+RestartSec=5
+Environment=CUDA_VISIBLE_DEVICES=
+Environment=OPENBLAS_NUM_THREADS=1
+MemoryMax=1G
+CPUQuota=100%
+Nice=10
+StandardOutput=append:/home/gyf/experiment_hub/logs/gyf-swanlab-svtr.log
+StandardError=append:/home/gyf/experiment_hub/logs/gyf-swanlab-svtr.log
+
+[Install]
+WantedBy=default.target
