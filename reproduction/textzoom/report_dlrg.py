@@ -46,7 +46,7 @@ def main():
     save(OUT/'summary.json',data)
     columns=['code','seed','last_accuracy_percent','last_cer_percent','best_accuracy_percent','best_cer_percent','best_epoch','last5_accuracy_percent','last5_cer_percent']
     with (OUT/'comparison.csv').open('w') as stream:
-        writer=csv.DictWriter(stream,fieldnames=columns);writer.writeheader();writer.writerows({k:r.get(k) for k in columns} for r in rows)
+        writer=csv.DictWriter(stream,fieldnames=columns,lineterminator="\n");writer.writeheader();writer.writerows({k:r.get(k) for k in columns} for r in rows)
     lines=['# DLRG-KD v1 开发验证','',finding,'','这是单个新候选、seed42、837 张复用开发图的探索验证；没有测试集推理或独立确认。历史 E1/E2/E3-B 未重训。','','|方法|Last 词准 % ↑|Last CER % ↓|Best 词准 %|Best CER %|Best轮|末5轮 CER %|','|---|---:|---:|---:|---:|---:|---:|']
     for r in rows:
         tail=f"{r['last5_cer_percent']:.3f}" if r['last5_cer_percent'] is not None else '—（历史未记录）'
