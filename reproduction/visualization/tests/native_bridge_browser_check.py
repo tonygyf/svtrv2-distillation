@@ -11,6 +11,15 @@ with sync_playwright() as p:
  assert focused['count']=='3' and focused['bars']=='bar',focused
  assert len(focused['labels'])==3
  page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
+ frame.locator('#tagTab').click();page.wait_for_timeout(600)
+ assert frame.locator('#tagAudit').inner_text()=='完全一致'
+ assert frame.locator('#tagTable tbody tr').count() in [3,4]
+ if '已完成' in frame.locator('#tagStatus').inner_text():
+  assert frame.locator('#tagTable tbody tr').count()==4
+  assert frame.locator('#tagGateTable tbody tr').count()==30
+ tagged=page.frames[1].evaluate("({accuracy:charts.tagAccuracy.getOption().series[0].type,cer:charts.tagCer.getOption().series[0].type,loss:charts.tagLoss.getOption().series.map(r=>r.type),gate:charts.tagGate.getOption().series.map(r=>r.type)})")
+ assert tagged=={'accuracy':'bar','cer':'bar','loss':['line']*3,'gate':['line']*4},tagged
+ page.screenshot(path=str(OUT/'swanlab-tag-development.png'),full_page=True)
  frame.locator('#dlrgTab').click();page.wait_for_timeout(600)
  assert frame.locator('#dlrgAudit').inner_text()=='已通过'
  assert frame.locator('#dlrgTable tbody tr').count() in [3,4]

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "identity_gate_max_parameter_difference": 0.0,
+  "identity_gate_optimizer_exact_match": true,
+  "baseline_reused": "/workspace/reproduction/runs/textzoom-dlrg/diagnostics/E3B-baseline",
+  "baseline_sha256": "86698695917722d6702811bfd79d7f56e599bc962e3ed510c68fbc6a05aec43c",
+  "steps": 3,
+  "teacher_unchanged": true,
+  "advantage_gate_mean": 0.38457019190093433,
+  "advantage_effective_kd_multiplier": 0.37021371137718173
+}

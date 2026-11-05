@@ -69,3 +69,5 @@ test_output/
 /reproduction/results/textzoom/e3-repeat/*-predictions.jsonl
 
 /reproduction/results/textzoom/dlrg/*-predictions.jsonl
+
+/reproduction/results/textzoom/tag/*-predictions.jsonl

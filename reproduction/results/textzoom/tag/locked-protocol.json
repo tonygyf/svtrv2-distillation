@@ -1,0 +1,48 @@
+{
+  "algorithm": "TAG-KD v1",
+  "seed": 42,
+  "epochs": 30,
+  "updates": 3900,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "ctc_samples": 4,
+  "temperature": 1.0,
+  "kd_weight": 1.0,
+  "teacher": "frozen original official SVTRv2 Tiny, HR",
+  "student": "same official Tiny initialization, LR, all parameters",
+  "ctc_supervision": "all 16522 training images retain true-label CTC",
+  "gate": "max(0,1-exp(nllT_truth-nllS_truth)), length-normalized NLL; stable -expm1(min(0,nllT-nllS)); detached",
+  "confidence": "unchanged E3-B teacher greedy-transcript CTC sequence confidence",
+  "loss": "sum(c*g*original_MC_CTC_sequence_loss)/sum(c); denominator is NOT sum(c*g)",
+  "warmup": "unchanged E3-B, lambda linear over first130 updates",
+  "gate_scope": "training labels only; pS from detached existing per-image supervised CTC; teacher extra CTC with zero_infinity=False; no character alignment",
+  "selection": "earliest maximum dev word accuracy for Best; primary fixed-budget Last; 837 train-only dev images; no test inference",
+  "decision_priority": [
+    "stop if CER>19.9 or accuracy<66.4",
+    "repeat candidate if CER<=19.5 and accuracy>=66.8",
+    "borderline if 19.5<CER<=19.9 and not stopped; at most one future variant, none automatically launched",
+    "remaining boundary cases inconclusive; no automatic extra training"
+  ],
+  "seed_warning": "existing E3-B seeds42/43/44; proposed123/2024 lack matched controls. No unmatched paired claims; resolve only if first round succeeds.",
+  "not_started": [
+    "DLRG v2",
+    "character variants",
+    "E3-C",
+    "Base teacher",
+    "additional epochs",
+    "ablation matrix",
+    "test evaluation"
+  ],
+  "source_sha256": {
+    "reproduction/textzoom/tag.py": "59623cb0f55fc8641945f98fa08c80721d869754f1710ef3296291302de5fa11",
+    "reproduction/textzoom/train_tag.py": "b10c1a22102c1522f1769d282ed7333ee9b030bc5ca618cd481211f68353666e",
+    "reproduction/textzoom/run_tag.py": "a727b4fa034d8383002e9990ffa794ffd1b53e4231bf217ad5f060aac99ae8c9",
+    "reproduction/textzoom/report_tag.py": "64497f509e858c5769123db88617e2d97442133992bba4097c6d5a9a69f2b046",
+    "reproduction/tests/test_tag.py": "34b6308aabcb6f6eb8fa953b9ff50b54096d192192caa3b847f201ce5791b580",
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52"
+  },
+  "teacher_checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952"
+}

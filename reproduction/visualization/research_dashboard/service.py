@@ -99,6 +99,32 @@ def e3_repeat_export(kind:str):
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3-repeat')/names[kind]
     if not path.exists():raise HTTPException(404,'三种子汇总尚未完成')
     return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
+@app.get('/api/tag')
+def tag():
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/tag'
+    def read(name,default):
+        path=folder/name
+        return json.loads(path.read_text()) if path.is_file() else default
+    data=read('status.json',{'status':'not_started'})
+    data.update(protocol=read('locked-protocol.json',{}),dry_run=read('dry-run.json',{}),summary=read('summary.json',{}))
+    data.update(training=[],validation=[],gate_epochs=[])
+    events=root/'reproduction/runs/textzoom-tag/TAG-v1-seed42/events.jsonl'
+    mapping={'train':'training','validation':'validation','tag_gate':'gate_epochs'}
+    if events.is_file():
+        for line in events.read_text().splitlines():
+            try:item=json.loads(line)
+            except json.JSONDecodeError:continue
+            if item.get('event') in mapping:data[mapping[item['event']]].append(item)
+    source=root/'reproduction/results/textzoom/e3-repeat/repeat-summary.json'
+    data['controls']=[{k:r[k] for k in ['code','seed','last_accuracy_percent','last_cer_percent','best_accuracy_percent','best_cer_percent','last5_accuracy_percent','last5_cer_percent','best_epoch']} for r in json.loads(source.read_text()).get('runs',[]) if r['seed']==42 and r['code'] in ['E1','E2','E3-B']] if source.is_file() else []
+    return data
+@app.get('/api/tag/export.{kind}')
+def tag_export(kind:str):
+    names={'json':'summary.json','protocol':'locked-protocol.json','dryrun':'dry-run.json','csv':'comparison.csv','report':'TAG首轮开发验证结果.md'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/tag')/names[kind]
+    if not path.is_file():raise HTTPException(404,'结果尚未生成')
+    return FileResponse(path,filename=names[kind])
 @app.get('/api/dlrg')
 def dlrg():
     root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/dlrg'
