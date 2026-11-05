@@ -69,6 +69,36 @@ def e3_export(kind:str):
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3')/names[kind]
     if not path.exists():raise HTTPException(404,'本轮结果尚未完成')
     return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
+@app.get('/api/e3-repeat')
+def e3_repeat():
+    import statistics
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/e3-repeat';path=folder/'repeat-summary.json'
+    data=json.loads(path.read_text()) if path.exists() else {'status':'not_started','runs':[]}
+    data['progress']=[]
+    for seed in [43,44]:
+        for code in ['E3-A','E3-B']:
+            run=root/'reproduction/runs/textzoom-e3-repeat'/f'{code}-seed{seed}';events=run/'events.jsonl'
+            latest=json.loads(events.read_text().splitlines()[-1]) if events.exists() and events.stat().st_size else {}
+            data['progress'].append({'code':code,'seed':seed,'complete':(run/'completed.json').exists(),'epoch':latest.get('epoch',0),'step':latest.get('step',0)})
+    data['aggregate']=[]
+    for kind in ['last','best','last5']:
+        for code in ['E1','E2','E3-A','E3-B']:
+            rows=[r for r in data['runs'] if r['code']==code];item={'code':code,'checkpoint_kind':kind,'n_seeds':len(rows),'seeds':[r['seed'] for r in rows]}
+            for metric in ['accuracy_percent','cer_percent']:
+                values=[r[kind+'_'+metric] for r in rows if r[kind+'_'+metric] is not None]
+                item[metric+'_mean']=statistics.mean(values) if values and len(values)==len(rows) else None
+                item[metric+'_std']=statistics.stdev(values) if len(values)>1 and len(values)==len(rows) else None
+            data['aggregate'].append(item)
+    analysis=folder/'three-seed-analysis.json'
+    if analysis.exists():data['analysis']=json.loads(analysis.read_text())
+    return data
+@app.get('/api/e3-repeat/export.{kind}')
+def e3_repeat_export(kind:str):
+    names={'json':'three-seed-analysis.json','csv':'three-seed-comparison.csv','samples':'sample-consistency.csv','paired':'paired-seed-differences.csv'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3-repeat')/names[kind]
+    if not path.exists():raise HTTPException(404,'三种子汇总尚未完成')
+    return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
 @app.get('/api/transfer')
 def transfer():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/teacher-transfer-analysis.json')

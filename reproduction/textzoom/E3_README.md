@@ -18,3 +18,15 @@ docker exec -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=4 svtrv2-cdi-recovery py
 全量预训练/ TextZoom 精确图像核查已经完成，见 [来源核查报告](../results/textzoom/e3/来源重叠核查.md)。仅在数据或审计需求发生变化时，再用无 GPU 的 `python -m reproduction.textzoom.audit_pretraining_overlap` 重新扫描。此检查不等于场景级近重复排除或独立外部泛化已完成。
 
 两个方法均出现开发信号，但没有验证种子稳定性、统计显著性、强度匹配因果解释或独立泛化。本脚本不自动开展正式多种子、E4/E5/E6。
+
+
+## E3-A / B 三种子复核
+
+当前复核固定为 seed42/43/44，只补 A/B 的 seed43/44 四个训练，复用已有 E1/E2 和 seed42。规则、超参数、训练实现 SHA256 与单种子探索相同；不使用新 E3 的测试成绩，不启动 C 或 E4/E5。原 seed42 探索页面保留，主入口切到“三种子复核”。
+
+```bash
+docker exec -e CUDA_VISIBLE_DEVICES=0 -e OMP_NUM_THREADS=8 svtrv2-cdi-recovery python -m reproduction.textzoom.e3_repeat
+docker exec -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=4 svtrv2-cdi-recovery python -m reproduction.textzoom.summarize_e3_repeat
+```
+
+重复结果在 `reproduction/results/textzoom/e3-repeat/`，新增权重与完整事件在 `reproduction/runs/textzoom-e3-repeat/`。报告包括 Best/Last/末五轮、样本标准差、逐种子配对差值、逐图跨种子纠错与字符编辑数变化。历史 E1/E2 没有逐轮 CER，其末五轮 CER 保持缺失，不重新训练或虚构数据。三次仍是同一批开发图，不作三个独立数据集或显著性证明。

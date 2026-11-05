@@ -1,0 +1,27 @@
+{
+  "experiment": "E2 · seed43 · 开发重复验证",
+  "research_family": "E2",
+  "seed": 43,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-followup/E2-seed43/best.pth",
+  "checkpoint_sha256": "1d67aa839e34a7106a3b27015b108527526362995998d0264094d110058638e6",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "E2-seed43-best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6666666666666666,
+      "strict_accuracy": 0.6487455197132617,
+      "correct": 558,
+      "character_errors": 893,
+      "characters": 4303,
+      "cer": 0.20752963049035555
+    }
+  ]
+}

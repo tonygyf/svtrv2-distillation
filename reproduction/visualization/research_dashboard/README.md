@@ -69,3 +69,6 @@ ECharts 静态资源：https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.m
 
 
 “E3 开发验证”页单独显示 seed42 的 E1/E2/E3-A/E3-B、开发集准确率/CER 柱状图、逐轮验证曲线、完整门控和纠错统计，以及来源核查进度。`/api/e3-pilot` 只读采集该阶段结果；新 E3 不跑测试，开发结果不混入 TextZoom 测试主图，也不自动选入主方法。
+
+
+E3 页已切换为“三种子复核”，从 `/api/e3-repeat` 读取 42/43/44 的开发结果，按 Last、Best、末五轮分别显示均值 ± SD 和每个种子。训练中标明实际完成数；完成后提供同种子 E1/E2 配对及逐图一致性，CSV/JSON 经 `/api/e3-repeat/export.*` 下载。seed42 的探索页通过“查看 seed42 探索记录”保留。测试主表不填开发集分数，旧 Proof 快照不修改。

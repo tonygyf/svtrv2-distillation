@@ -31,11 +31,29 @@ class TextZoomChecks(unittest.TestCase):
         gate,_=reliability(logits,['b'],['blank','a'],'correct');self.assertEqual(gate.item(),0.)
         empty=sequence_confidence(torch.tensor([[[1.,0.],[1.,0.]]]))
         torch.testing.assert_close(empty[0],torch.tensor([1.,0.]).softmax(0)[0]**2)
+    def test_confidence_weights_do_not_depend_on_ground_truth(self):
+        from reproduction.textzoom.reliability import reliability
+        logits=torch.tensor([[[0.,1.],[0.,1.]]])
+        a,correct_a=reliability(logits,['a'],['blank','a'],'confidence')
+        b,correct_b=reliability(logits,['different'],['blank','a'],'confidence')
+        torch.testing.assert_close(a,b,rtol=0,atol=0)
+        self.assertEqual(correct_a.item(),1.);self.assertEqual(correct_b.item(),0.)
     def test_per_image_sequence_kd_preserves_original_reduction(self):
         student=torch.randn(2,3,3,requires_grad=True);teacher=torch.randn(2,3,3,requires_grad=True)
         a=sequence_kd(student,teacher,4,torch.Generator().manual_seed(3))
         b=sequence_kd(student,teacher,4,torch.Generator().manual_seed(3),reduction='none').mean()
         torch.testing.assert_close(a,b,rtol=0,atol=0)
+    def test_three_seed_summary_keeps_checkpoint_selection_separate(self):
+        from reproduction.textzoom.summarize_e3_repeat import aggregate
+        rows=[]
+        for code in ['E1','E2','E3-A','E3-B']:
+            for index,seed in enumerate([42,43,44]):
+                rows.append({'code':code,'seed':seed,'last_accuracy_percent':70.+index,'last_cer_percent':20.-index,'best_accuracy_percent':90.+index,'best_cer_percent':10.-index,'last5_accuracy_percent':60.+index,'last5_cer_percent':None})
+        result=aggregate(rows)
+        selected=next(r for r in result if r['code']=='E3-A' and r['checkpoint_kind']=='last')
+        self.assertEqual(selected['accuracy_percent_mean'],71.);self.assertEqual(selected['accuracy_percent_std'],1.)
+        self.assertEqual(selected['n_seeds'],3)
+        self.assertIsNone(next(r for r in result if r['code']=='E1' and r['checkpoint_kind']=='last5')['cer_percent_mean'])
     def test_transfer_alignment_and_wrong_teacher_can_have_both_effects(self):
         from reproduction.textzoom.analyze_transfer import aligned,compare
         self.assertEqual(aligned('aab','axab'),(['a','a','b'],1))

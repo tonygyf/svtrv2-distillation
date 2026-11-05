@@ -1,0 +1,38 @@
+{
+  "stage": "E3 repeated development validation",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_training_jobs": 4,
+  "reuse_seed42": true,
+  "reuse_all_E1_E2": true,
+  "epochs": 30,
+  "updates": 3900,
+  "batch_size": 128,
+  "teacher_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "split_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "pilot_protocol_sha256": "45a09c983da5569201fe973b4b25b3aba65675b391aac3268dc8105335ed4f17",
+  "source_sha256": {
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52"
+  },
+  "E3-A": "1[normalize(greedy teacher HR)==normalize(training GT)]",
+  "E3-B": "exp(log P_CTC(greedy teacher HR transcript)/max(length,1)); no fitted threshold",
+  "reduction": "sum(w_i * KD_i)/sum(w_i); all-zero batch KD=0; supervised CTC all samples",
+  "kd_lambda": 1.0,
+  "temperature": 1.0,
+  "ctc_samples": 4,
+  "warmup": "first epoch",
+  "selection": "earliest maximal dev word accuracy; primary fixed-budget Last; secondary Best and final5 validation accuracy",
+  "primary": "fixed-budget Last pooled dev CER; word accuracy also reported; all three seeds mean and sample SD",
+  "comparison": "paired seed differences versus E1 and E2; Best/Last/final5 kept separately; no best-seed selection",
+  "no_test_inference": true,
+  "not_started": [
+    "E3-C",
+    "E4",
+    "E5",
+    "independent external evaluation"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "code": "E1",
+      "seed": 42,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "3949251132b0e3d0a7a4a77ff08ad2b129b73bbea34395ad37fc7e611977b977",
+          "changed_parameter_elements": 5128254
+        },
+        "best": {
+          "epoch": 19,
+          "steps": 2470,
+          "sha256": "208ce192a4303f4101c0ba7f18bcbca474943847a1e030e9f290f291ca2c344a",
+          "changed_parameter_elements": 5128251
+        }
+      }
+    },
+    {
+      "code": "E2",
+      "seed": 42,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "559425c9a01dc046ebdf27eefd6496f405f360c002722aaaa6b6841bf7bce26a",
+          "changed_parameter_elements": 5128253
+        },
+        "best": {
+          "epoch": 10,
+          "steps": 1300,
+          "sha256": "d5a14ab78b2f52d906bc9c06f113a10033f9b22113ffd0fdcdb34bf6db1e27de",
+          "changed_parameter_elements": 5128251
+        }
+      }
+    },
+    {
+      "code": "E3-A",
+      "seed": 42,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "bae6c0ed3008eab2fa6e8e64eddb1130129a1f26dc73c1059a4f462750ea322a",
+          "changed_parameter_elements": 5128255
+        },
+        "best": {
+          "epoch": 23,
+          "steps": 2990,
+          "sha256": "71454e63ae03804c1dab4db05c31e31e514cc5ff27194e78f12abb077ba1ae20",
+          "changed_parameter_elements": 5128254
+        }
+      }
+    },
+    {
+      "code": "E3-B",
+      "seed": 42,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "97a9a15b3f7656a5c76f484c2ed13278759622c86a6c21b6a6629751cfc38c38",
+          "changed_parameter_elements": 5128251
+        },
+        "best": {
+          "epoch": 18,
+          "steps": 2340,
+          "sha256": "6731e7b62627397605738315225e5416848c7cabf5e02e69927101c89d70672f",
+          "changed_parameter_elements": 5128254
+        }
+      }
+    },
+    {
+      "code": "E1",
+      "seed": 43,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "704962329821e1b1923b63aaf84f9b9ebc0cd5c52a0c01fc32505f1ff865667f",
+          "changed_parameter_elements": 5128253
+        },
+        "best": {
+          "epoch": 15,
+          "steps": 1950,
+          "sha256": "e532e4e61bf7c4a7243d0fe2aacbfc75c3dd9b1d869094a50235587f1d5f6084",
+          "changed_parameter_elements": 5128253
+        }
+      }
+    },
+    {
+      "code": "E2",
+      "seed": 43,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "145631d6fefa3c68404b2c92c73230c52cb81fdf6b9aa682fb64012f95b06e1e",
+          "changed_parameter_elements": 5128254
+        },
+        "best": {
+          "epoch": 28,
+          "steps": 3640,
+          "sha256": "1d67aa839e34a7106a3b27015b108527526362995998d0264094d110058638e6",
+          "changed_parameter_elements": 5128253
+        }
+      }
+    },
+    {
+      "code": "E3-A",
+      "seed": 43,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "891c5eb42ecac9827522c7294e86084224ce5d67ea8acb4ff0e26b7ccc07b7db",
+          "changed_parameter_elements": 5128255
+        },
+        "best": {
+          "epoch": 7,
+          "steps": 910,
+          "sha256": "e0a981c5396e1e0c7f52e42a51c14b8ceb40893da7752d36a32f2fb9b3c2b482",
+          "changed_parameter_elements": 5128248
+        }
+      }
+    },
+    {
+      "code": "E3-B",
+      "seed": 43,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "2be346173cbd05eae228ad1ed367ff5063f3205d55c0dfd6b2d24a6e216001c3",
+          "changed_parameter_elements": 5128254
+        },
+        "best": {
+          "epoch": 23,
+          "steps": 2990,
+          "sha256": "7511e9d527d4f3d7a2041472d3b63a0561299714dd3c40e921c70f93df775842",
+          "changed_parameter_elements": 5128255
+        }
+      }
+    },
+    {
+      "code": "E1",
+      "seed": 44,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "d854aadc7595f8ccfac5956427700617e1061b3e759485eda6837b925289d186",
+          "changed_parameter_elements": 5128255
+        },
+        "best": {
+          "epoch": 17,
+          "steps": 2210,
+          "sha256": "8b4423fc1aaca4d2e5e308ec5f33a128e43ac13bfb61be7a2f5f50e1bac25c2f",
+          "changed_parameter_elements": 5128252
+        }
+      }
+    },
+    {
+      "code": "E2",
+      "seed": 44,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "a2e2c2d1582c0a8dd8f1d8ff267bbe04d52733259e434635808b16b8e4707d08",
+          "changed_parameter_elements": 5128255
+        },
+        "best": {
+          "epoch": 28,
+          "steps": 3640,
+          "sha256": "7cf6d65342384c4eab3d4af8ba5ab3ff0417ff23d19717c7dad67f8a645f1707",
+          "changed_parameter_elements": 5128252
+        }
+      }
+    },
+    {
+      "code": "E3-A",
+      "seed": 44,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "100f4d17600b2ca92f09bde68867a7f7d743ce5cbc35dc0383906cd1a6b71093",
+          "changed_parameter_elements": 5128254
+        },
+        "best": {
+          "epoch": 8,
+          "steps": 1040,
+          "sha256": "eb86bb06040dc3ed2e000ecb2b7ca04b40e89af35a065f063d27d43f05677c26",
+          "changed_parameter_elements": 5128253
+        }
+      }
+    },
+    {
+      "code": "E3-B",
+      "seed": 44,
+      "checks_passed": true,
+      "checkpoints": {
+        "last": {
+          "epoch": 30,
+          "steps": 3900,
+          "sha256": "d78971ee34ef015a9aa3ac93638c25934422d31a7a0a7be3f84e20b76c14c57c",
+          "changed_parameter_elements": 5128255
+        },
+        "best": {
+          "epoch": 17,
+          "steps": 2210,
+          "sha256": "8effd46e41a2a2eb82d68ff94b3284cb0604f85447e2b19a2719bd7f4b7c3136",
+          "changed_parameter_elements": 5128254
+        }
+      }
+    }
+  ],
+  "source_hashes_match_pilot": true,
+  "test_evaluated": false
+}

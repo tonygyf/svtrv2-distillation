@@ -2,7 +2,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 OUT=Path('/home/gyf/experiment_hub/reports/research-dashboard')
 with sync_playwright() as p:
- browser=p.chromium.launch(headless=True,args=['--no-sandbox']);page=browser.new_page(viewport={'width':1600,'height':1100});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ browser=p.chromium.launch(headless=True,args=['--no-sandbox','--disable-gpu']);page=browser.new_page(viewport={'width':1600,'height':1100});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
  page.wait_for_selector('#ocr-native-research iframe')
  frame=page.locator('#ocr-native-research iframe').content_frame
@@ -12,6 +12,16 @@ with sync_playwright() as p:
  assert len(focused['labels'])==3
  page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
  frame.locator('#pilotTab').click();page.wait_for_timeout(700)
+ assert frame.locator('#repeatTable tbody tr').count()==4
+ repeated=page.frames[1].evaluate("({accuracy:charts.repeatAccuracy.getOption().series[0].type,cer:charts.repeatCer.getOption().series[0].type})")
+ assert repeated=={'accuracy':'bar','cer':'bar'},repeated
+ assert frame.locator('#repeatSeeds tbody tr').count()==12
+ assert frame.locator('#repeatSamples tbody tr').count()==4
+ for kind in ['best','last5','last']:
+  frame.locator('#repeatKind').select_option(kind);page.wait_for_timeout(250)
+  assert frame.locator('#repeatTable tbody tr').count()==4
+ page.screenshot(path=str(OUT/'swanlab-e3-three-seed.png'),full_page=True)
+ frame.locator('#pilotArchive').click();page.wait_for_timeout(500)
  assert frame.locator('#pilotTable tbody tr').count()==4
  pilot=page.frames[1].evaluate("({accuracy:charts.pilotAccuracy.getOption().series[0].type,cer:charts.pilotCer.getOption().series[0].type,trend:charts.pilotTrend.getOption().series.length})")
  assert pilot=={'accuracy':'bar','cer':'bar','trend':4},pilot

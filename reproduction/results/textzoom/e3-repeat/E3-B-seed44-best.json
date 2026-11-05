@@ -1,0 +1,27 @@
+{
+  "experiment": "E3-B · seed44 · 开发重复验证",
+  "research_family": "E3-confidence",
+  "seed": 44,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-e3-repeat/E3-B-seed44/best.pth",
+  "checkpoint_sha256": "8effd46e41a2a2eb82d68ff94b3284cb0604f85447e2b19a2719bd7f4b7c3136",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "E3-B-seed44-best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6642771804062126,
+      "strict_accuracy": 0.6427718040621266,
+      "correct": 556,
+      "character_errors": 894,
+      "characters": 4303,
+      "cer": 0.20776202649314432
+    }
+  ]
+}
