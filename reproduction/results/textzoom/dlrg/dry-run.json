@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "baseline_character_off_max_parameter_difference": 0.0,
+  "baseline_equivalence_steps": 3,
+  "enabled_dry_steps": 3,
+  "teacher_unchanged": true,
+  "character_only_student_updated": true,
+  "character_only_loss": 0.33525586128234863,
+  "character_only_gradient_norms": {
+    "encoder": 10.136620973253743,
+    "decoder": 2.3887722980891364
+  },
+  "character_valid_fraction": 1.0,
+  "teacher_empty_fraction": 0.0,
+  "student_infeasible_fraction": 0.0,
+  "character_reliability_mean": 0.9840369820594788
+}

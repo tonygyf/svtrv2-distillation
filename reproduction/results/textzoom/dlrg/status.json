@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "host_gpu": 1,
+  "docker_gpu": 0,
+  "test_evaluated": false
+}

@@ -67,3 +67,5 @@ test_output/
 /reproduction/results/textzoom/teacher-transfer-cases.jsonl
 /reproduction/results/textzoom/e3/*-predictions.jsonl
 /reproduction/results/textzoom/e3-repeat/*-predictions.jsonl
+
+/reproduction/results/textzoom/dlrg/*-predictions.jsonl

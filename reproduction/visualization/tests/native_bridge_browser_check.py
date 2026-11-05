@@ -11,6 +11,12 @@ with sync_playwright() as p:
  assert focused['count']=='3' and focused['bars']=='bar',focused
  assert len(focused['labels'])==3
  page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
+ frame.locator('#dlrgTab').click();page.wait_for_timeout(600)
+ assert frame.locator('#dlrgAudit').inner_text()=='已通过'
+ assert frame.locator('#dlrgTable tbody tr').count() in [3,4]
+ dlrg=page.frames[1].evaluate("({accuracy:charts.dlrgAccuracy.getOption().series[0].type,cer:charts.dlrgCer.getOption().series[0].type,loss:charts.dlrgLoss.getOption().series.map(r=>r.type),validation:charts.dlrgValidation.getOption().series.map(r=>r.type)})")
+ assert dlrg=={'accuracy':'bar','cer':'bar','loss':['line']*3,'validation':['line']*2},dlrg
+ page.screenshot(path=str(OUT/'swanlab-dlrg-development.png'),full_page=True)
  frame.locator('#pilotTab').click();page.wait_for_timeout(700)
  assert frame.locator('#repeatTable tbody tr').count()==4
  repeated=page.frames[1].evaluate("({accuracy:charts.repeatAccuracy.getOption().series[0].type,cer:charts.repeatCer.getOption().series[0].type})")
