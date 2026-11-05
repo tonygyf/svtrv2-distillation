@@ -1,0 +1,130 @@
+{
+  "partitions": {
+    "train": 16522,
+    "dev": 837,
+    "test": 4373
+  },
+  "hash_intersections": {
+    "train-dev": 0,
+    "train-test": 0,
+    "dev-test": 0
+  },
+  "models": {
+    "E1-lrft": {
+      "best": {
+        "epoch": 19,
+        "global_step": 2470,
+        "stored_best_dev_accuracy": 0.6702508960573477,
+        "sha256": "208ce192a4303f4101c0ba7f18bcbca474943847a1e030e9f290f291ca2c344a"
+      },
+      "last": {
+        "epoch": 30,
+        "global_step": 3900,
+        "stored_best_dev_accuracy": 0.6702508960573477,
+        "sha256": "3949251132b0e3d0a7a4a77ff08ad2b129b73bbea34395ad37fc7e611977b977"
+      },
+      "selection": "earliest epoch with maximal training-dev word accuracy",
+      "best_event": {
+        "event": "validation",
+        "step": 2470,
+        "epoch": 19,
+        "metrics": {
+          "accuracy": 0.6702508960573477,
+          "samples": 837
+        },
+        "epoch_seconds": 4.984302659984678
+      },
+      "independent_dev_recheck": {
+        "accuracy": 0.6702508960573477,
+        "samples": 837
+      }
+    },
+    "T-hrft": {
+      "best": {
+        "epoch": 21,
+        "global_step": 2730,
+        "stored_best_dev_accuracy": 0.9163679808841099,
+        "sha256": "3e1cd8abe5cb2c981f52a2b156cc01303ffc05296fb8406032fa3fa0f0586774"
+      },
+      "last": {
+        "epoch": 30,
+        "global_step": 3900,
+        "stored_best_dev_accuracy": 0.9163679808841099,
+        "sha256": "861e1e1aca8ecad4cdf8edac3293e43dc94f9c91dfe64c9aa4eef81420dffc0a"
+      },
+      "selection": "earliest epoch with maximal training-dev word accuracy",
+      "best_event": {
+        "event": "validation",
+        "step": 2730,
+        "epoch": 21,
+        "metrics": {
+          "accuracy": 0.9163679808841099,
+          "samples": 837
+        },
+        "epoch_seconds": 5.0592381379101425
+      },
+      "independent_dev_recheck": {
+        "accuracy": 0.9163679808841099,
+        "samples": 837
+      }
+    },
+    "E2-rawKD": {
+      "best": {
+        "epoch": 10,
+        "global_step": 1300,
+        "stored_best_dev_accuracy": 0.6630824372759857,
+        "sha256": "d5a14ab78b2f52d906bc9c06f113a10033f9b22113ffd0fdcdb34bf6db1e27de"
+      },
+      "last": {
+        "epoch": 30,
+        "global_step": 3900,
+        "stored_best_dev_accuracy": 0.6630824372759857,
+        "sha256": "559425c9a01dc046ebdf27eefd6496f405f360c002722aaaa6b6841bf7bce26a"
+      },
+      "selection": "earliest epoch with maximal training-dev word accuracy",
+      "best_event": {
+        "event": "validation",
+        "step": 1300,
+        "epoch": 10,
+        "metrics": {
+          "accuracy": 0.6630824372759857,
+          "samples": 837
+        },
+        "epoch_seconds": 6.203514060005546
+      },
+      "independent_dev_recheck": {
+        "accuracy": 0.6630824372759857,
+        "samples": 837
+      }
+    },
+    "E2-adaptedKD": {
+      "best": {
+        "epoch": 16,
+        "global_step": 2080,
+        "stored_best_dev_accuracy": 0.6678614097968937,
+        "sha256": "d4f4555cd485699e955ecbd2f52ffb8630127a69b30ddb87c37556d7bb958250"
+      },
+      "last": {
+        "epoch": 30,
+        "global_step": 3900,
+        "stored_best_dev_accuracy": 0.6678614097968937,
+        "sha256": "36d033a39690e7d7712df7f57f7d720481550b481508ae551eb18ad5d1dcbd33"
+      },
+      "selection": "earliest epoch with maximal training-dev word accuracy",
+      "best_event": {
+        "event": "validation",
+        "step": 2080,
+        "epoch": 16,
+        "metrics": {
+          "accuracy": 0.6678614097968937,
+          "samples": 837
+        },
+        "epoch_seconds": 6.2012439460959285
+      },
+      "independent_dev_recheck": {
+        "accuracy": 0.6678614097968937,
+        "samples": 837
+      }
+    }
+  }
+}

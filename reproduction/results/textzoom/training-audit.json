@@ -1,0 +1,1441 @@
+{
+  "status": "passed",
+  "scope": "six fixed-budget E1/E2 runs; current-path gradient replay; source, logs and optimizer/checkpoint consistency",
+  "source_sha256": {
+    "reproduction/textzoom/train.py": "b2ea167599e801f2be89bfa16931078561669360d45ace730c687ea46ee91913",
+    "reproduction/textzoom/data.py": "8bbfce943dbddbb965f2224f09e39abeac6a1bfc304bc061da853954b09306aa"
+  },
+  "data": {
+    "train_pairs": 16522,
+    "dev_pairs": 837,
+    "test_pairs": 4373,
+    "excluded_pairs": {
+      "test_overlap": 0,
+      "invalid_training_label": 8
+    },
+    "exact_encoded_image_hash_intersections": {
+      "train-dev": 0,
+      "train-test": 0,
+      "dev-test": 0
+    },
+    "max_ctc_required_steps_train_dev": 28,
+    "network_ctc_steps": 32,
+    "infeasible_gt_targets": [],
+    "labels_changed_by_dictionary_filter": 0,
+    "decoded_and_network_input_pixel_audit": {
+      "images": 43464,
+      "seconds": 13.270824034931138,
+      "normalization": "RGB decoded pixels and RGB bicubic 128x32 before float normalization",
+      "overlap": {
+        "decoded_rgb": {
+          "train-dev": {
+            "unique_image_hashes": 0,
+            "examples": []
+          },
+          "train-test": {
+            "unique_image_hashes": 0,
+            "examples": []
+          },
+          "dev-test": {
+            "unique_image_hashes": 0,
+            "examples": []
+          }
+        },
+        "network_input_rgb": {
+          "train-dev": {
+            "unique_image_hashes": 0,
+            "examples": []
+          },
+          "train-test": {
+            "unique_image_hashes": 0,
+            "examples": []
+          },
+          "dev-test": {
+            "unique_image_hashes": 0,
+            "examples": []
+          }
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "family": "E1",
+      "seed": 42,
+      "folder": "reproduction/runs/textzoom/E1-lrft",
+      "config": {
+        "name": "E1 LR有监督微调",
+        "view": "lr",
+        "teacher": null,
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "output": "/workspace/reproduction/runs/textzoom/E1-lrft",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": null,
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "seed": 42,
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 151.7608575890772,
+      "loss_identity_max_abs_error": 0.0,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 0,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 302,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 19,
+          "step": 2470,
+          "sha256": "208ce192a4303f4101c0ba7f18bcbca474943847a1e030e9f290f291ca2c344a",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            2470
+          ],
+          "changed_parameter_elements": 5128251,
+          "changed_by_component": {
+            "encoder": 4183004,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06308469589680413
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "3949251132b0e3d0a7a4a77ff08ad2b129b73bbea34395ad37fc7e611977b977",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128254,
+          "changed_by_component": {
+            "encoder": 4183007,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06562780377385079
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.8897682905197144,
+          "kd_loss": 0.0,
+          "grad_norm": 15.716151728996863
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.2662167420180944,
+          "kd_loss": 0.0,
+          "grad_norm": 8.082472524276147
+        }
+      },
+      "best_dev_epoch": 19,
+      "best_dev_accuracy": 0.6702508960573477,
+      "last_dev_accuracy": 0.6642771804062126,
+      "dev_last10_range": [
+        0.6594982078853047,
+        0.6678614097968937
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6188769414575866
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6272401433691757
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6427718040621266
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6320191158900836
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6654719235364397
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6463560334528077
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6654719235364397
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6642771804062126
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6702508960573477
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6654719235364397
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6642771804062126
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6678614097968937
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6642771804062126
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6702508960573477,
+        "samples": 837
+      }
+    },
+    {
+      "family": "E2",
+      "seed": 42,
+      "folder": "reproduction/runs/textzoom/E2-rawKD",
+      "config": {
+        "name": "E2 原始HR教师→LR蒸馏",
+        "view": "lr",
+        "teacher": "weights/tiny/best.pth",
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "output": "/workspace/reproduction/runs/textzoom/E2-rawKD",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "seed": 42,
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 629.4846379715018,
+      "loss_identity_max_abs_error": 1.1920928955078125e-07,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 390,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 375,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 10,
+          "step": 1300,
+          "sha256": "d5a14ab78b2f52d906bc9c06f113a10033f9b22113ffd0fdcdb34bf6db1e27de",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            1300
+          ],
+          "changed_parameter_elements": 5128251,
+          "changed_by_component": {
+            "encoder": 4183004,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.04973173043948557
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "559425c9a01dc046ebdf27eefd6496f405f360c002722aaaa6b6841bf7bce26a",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128253,
+          "changed_by_component": {
+            "encoder": 4183007,
+            "decoder": 945246
+          },
+          "relative_parameter_l2_change": 0.06503616879936838
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.9186382302871117,
+          "kd_loss": 1.0766468809201166,
+          "grad_norm": 23.89125678722675
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.34203560994221616,
+          "kd_loss": 0.5853550768815554,
+          "grad_norm": 19.813121399512656
+        }
+      },
+      "best_dev_epoch": 10,
+      "best_dev_accuracy": 0.6630824372759857,
+      "last_dev_accuracy": 0.6618876941457587,
+      "dev_last10_range": [
+        0.6571087216248507,
+        0.6630824372759857
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6236559139784946
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6332138590203107
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6391875746714456
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6451612903225806
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6415770609318996
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6475507765830346
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6499402628434886
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6523297491039427
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6463560334528077
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6618876941457587
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6630824372759857,
+        "samples": 837
+      }
+    },
+    {
+      "family": "E1",
+      "seed": 43,
+      "folder": "reproduction/runs/textzoom-followup/E1-seed43",
+      "config": {
+        "name": "E1 LR有监督微调 · seed 43",
+        "view": "lr",
+        "teacher": null,
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "seed": 43,
+        "output": "/workspace/reproduction/runs/textzoom-followup/E1-seed43",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": null,
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 151.26868644193746,
+      "loss_identity_max_abs_error": 0.0,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 0,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 307,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 15,
+          "step": 1950,
+          "sha256": "e532e4e61bf7c4a7243d0fe2aacbfc75c3dd9b1d869094a50235587f1d5f6084",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            1950
+          ],
+          "changed_parameter_elements": 5128253,
+          "changed_by_component": {
+            "encoder": 4183006,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.05913985882624686
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "704962329821e1b1923b63aaf84f9b9ebc0cd5c52a0c01fc32505f1ff865667f",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128253,
+          "changed_by_component": {
+            "encoder": 4183006,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06541632774284063
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.8887600238506611,
+          "kd_loss": 0.0,
+          "grad_norm": 13.600689755953276
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.2620707543423543,
+          "kd_loss": 0.0,
+          "grad_norm": 7.626691785225502
+        }
+      },
+      "best_dev_epoch": 15,
+      "best_dev_accuracy": 0.6654719235364397,
+      "last_dev_accuracy": 0.6547192353643967,
+      "dev_last10_range": [
+        0.6511350059737157,
+        0.6594982078853047
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6272401433691757
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6332138590203107
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6356033452807647
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6475507765830346
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6415770609318996
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6463560334528077
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6654719235364397
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6642771804062126
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6523297491039427
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6523297491039427
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6547192353643967
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6654719235364397,
+        "samples": 837
+      }
+    },
+    {
+      "family": "E2",
+      "seed": 43,
+      "folder": "reproduction/runs/textzoom-followup/E2-seed43",
+      "config": {
+        "name": "E2 普通HR→LR序列KD · seed 43",
+        "view": "lr",
+        "teacher": "weights/tiny/best.pth",
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "seed": 43,
+        "output": "/workspace/reproduction/runs/textzoom-followup/E2-seed43",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 186.5397336233873,
+      "loss_identity_max_abs_error": 1.7422896148033828e-07,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 390,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 375,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 28,
+          "step": 3640,
+          "sha256": "1d67aa839e34a7106a3b27015b108527526362995998d0264094d110058638e6",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3640
+          ],
+          "changed_parameter_elements": 5128253,
+          "changed_by_component": {
+            "encoder": 4183006,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06526951249139294
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "145631d6fefa3c68404b2c92c73230c52cb81fdf6b9aa682fb64012f95b06e1e",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128254,
+          "changed_by_component": {
+            "encoder": 4183007,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06528353155491788
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.904849629677259,
+          "kd_loss": 1.0441421398749717,
+          "grad_norm": 23.358125752669114
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.3387848388690215,
+          "kd_loss": 0.584750762123328,
+          "grad_norm": 15.73210932658269
+        }
+      },
+      "best_dev_epoch": 28,
+      "best_dev_accuracy": 0.6666666666666666,
+      "last_dev_accuracy": 0.6630824372759857,
+      "dev_last10_range": [
+        0.6559139784946236,
+        0.6666666666666666
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6332138590203107
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6296296296296297
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6391875746714456
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6427718040621266
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6475507765830346
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6451612903225806
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6654719235364397
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6630824372759857
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6666666666666666,
+        "samples": 837
+      }
+    },
+    {
+      "family": "E1",
+      "seed": 44,
+      "folder": "reproduction/runs/textzoom-followup/E1-seed44",
+      "config": {
+        "name": "E1 LR有监督微调 · seed 44",
+        "view": "lr",
+        "teacher": null,
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "seed": 44,
+        "output": "/workspace/reproduction/runs/textzoom-followup/E1-seed44",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": null,
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 151.93078439403325,
+      "loss_identity_max_abs_error": 0.0,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 0,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 292,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 17,
+          "step": 2210,
+          "sha256": "8b4423fc1aaca4d2e5e308ec5f33a128e43ac13bfb61be7a2f5f50e1bac25c2f",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            2210
+          ],
+          "changed_parameter_elements": 5128252,
+          "changed_by_component": {
+            "encoder": 4183006,
+            "decoder": 945246
+          },
+          "relative_parameter_l2_change": 0.06095166141786986
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "d854aadc7595f8ccfac5956427700617e1061b3e759485eda6837b925289d186",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128255,
+          "changed_by_component": {
+            "encoder": 4183008,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06502774466584037
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.860589525791315,
+          "kd_loss": 0.0,
+          "grad_norm": 12.00115698667673
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.27516421583266215,
+          "kd_loss": 0.0,
+          "grad_norm": 10.586429139283988
+        }
+      },
+      "best_dev_epoch": 17,
+      "best_dev_accuracy": 0.6726403823178017,
+      "last_dev_accuracy": 0.6630824372759857,
+      "dev_last10_range": [
+        0.6606929510155317,
+        0.6666666666666666
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6200716845878136
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6272401433691757
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6296296296296297
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6415770609318996
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6499402628434886
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6427718040621266
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6499402628434886
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6487455197132617
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6678614097968937
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6726403823178017
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6606929510155317
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6642771804062126
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6642771804062126
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6630824372759857
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6726403823178017,
+        "samples": 837
+      }
+    },
+    {
+      "family": "E2",
+      "seed": 44,
+      "folder": "reproduction/runs/textzoom-followup/E2-seed44",
+      "config": {
+        "name": "E2 普通HR→LR序列KD · seed 44",
+        "view": "lr",
+        "teacher": "weights/tiny/best.pth",
+        "epochs": 30,
+        "batch_size": 128,
+        "lr": 0.0001,
+        "kd_weight": 1.0,
+        "samples": 4,
+        "seed": 44,
+        "output": "/workspace/reproduction/runs/textzoom-followup/E2-seed44",
+        "smoke_steps": 0,
+        "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+        "input_protocol": "RGB bicubic 32x128 [-1,1]",
+        "train_samples": 16522,
+        "dev_samples": 837,
+        "KD": "MC CTC transcript cross entropy, temperature=1; no frame KL",
+        "selection": "best on training-only dev; last at fixed budget"
+      },
+      "epochs": 30,
+      "steps": 3900,
+      "batches_per_epoch": 130,
+      "last_batch_samples": 10,
+      "total_training_sample_visits": 495660,
+      "training_snapshots": 390,
+      "validation_checks": 30,
+      "training_seconds_including_dev": 187.26681304420345,
+      "loss_identity_max_abs_error": 1.1920928955078125e-07,
+      "cosine_lr_max_abs_error": 2.168404344971009e-19,
+      "kd_positive_snapshots": 390,
+      "gradient_norm_positive_snapshots": 390,
+      "gradient_clip_preclip_exceedances": 375,
+      "checkpoint_evidence": {
+        "best": {
+          "epoch": 28,
+          "step": 3640,
+          "sha256": "7cf6d65342384c4eab3d4af8ba5ab3ff0417ff23d19717c7dad67f8a645f1707",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3640
+          ],
+          "changed_parameter_elements": 5128252,
+          "changed_by_component": {
+            "encoder": 4183006,
+            "decoder": 945246
+          },
+          "relative_parameter_l2_change": 0.06428177488758743
+        },
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "a2e2c2d1582c0a8dd8f1d8ff267bbe04d52733259e434635808b16b8e4707d08",
+          "optimizer_parameter_tensors": 174,
+          "optimizer_steps": [
+            3900
+          ],
+          "changed_parameter_elements": 5128255,
+          "changed_by_component": {
+            "encoder": 4183008,
+            "decoder": 945247
+          },
+          "relative_parameter_l2_change": 0.06429628442491772
+        }
+      },
+      "sampled_loss_blocks": {
+        "first_5_epochs": {
+          "ctc_loss": 0.8588802608159872,
+          "kd_loss": 0.9966935836351835,
+          "grad_norm": 21.40121492972741
+        },
+        "last_5_epochs": {
+          "ctc_loss": 0.35748677780995003,
+          "kd_loss": 0.5949942405407246,
+          "grad_norm": 23.324290862450233
+        }
+      },
+      "best_dev_epoch": 28,
+      "best_dev_accuracy": 0.6630824372759857,
+      "last_dev_accuracy": 0.6618876941457587,
+      "dev_last10_range": [
+        0.6547192353643967,
+        0.6630824372759857
+      ],
+      "validation_history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.6212664277180406
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.6212664277180406
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6296296296296297
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6308243727598566
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.6439665471923537
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.6463560334528077
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.6535244922341696
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.6523297491039427
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.6594982078853047
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.6618876941457587
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.6511350059737157
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.6475507765830346
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.6559139784946236
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.6547192353643967
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.6571087216248507
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.6583034647550776
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.6630824372759857
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.6618876941457587
+        }
+      ],
+      "independent_best_dev_recheck": {
+        "accuracy": 0.6630824372759857,
+        "samples": 837
+      }
+    }
+  ],
+  "gradient_replay": {
+    "teacher_state_unchanged": true,
+    "teacher_requires_grad_false": true,
+    "teacher_gradients_none": true,
+    "sample_ids": [
+      "train1/000000002",
+      "train1/000000003",
+      "train1/000000004",
+      "train1/000000005",
+      "train1/000000006",
+      "train1/000000007",
+      "train1/000000008",
+      "train1/000000009",
+      "train1/000000011",
+      "train1/000000012",
+      "train1/000000013",
+      "train1/000000014",
+      "train1/000000015",
+      "train1/000000016",
+      "train1/000000017",
+      "train1/000000018"
+    ],
+    "replays": [
+      {
+        "starting_checkpoint": "weights/tiny/best.pth",
+        "batch_samples": 16,
+        "teacher_input": "HR",
+        "student_input": "LR",
+        "student_output_shape": [
+          16,
+          32,
+          95
+        ],
+        "teacher_output_shape": [
+          16,
+          32,
+          95
+        ],
+        "ctc_loss": 0.36398667097091675,
+        "kd_loss": 0.37024399638175964,
+        "ctc_parameter_gradient_l2": 6.804234312969966,
+        "kd_parameter_gradient_l2": 6.807874055290896,
+        "kd_gradient_by_component_l2": {
+          "encoder": 6.668150622731944,
+          "decoder": 1.3721940188116637
+        },
+        "ctc_kd_gradient_cosine": 0.9998260258936407,
+        "probe_lr": 0.0001,
+        "classifier_max_abs_update_in_memory": 0.00010126829147338867,
+        "scope": "independent 16-image replay, not a recording of historical per-step gradients"
+      },
+      {
+        "starting_checkpoint": "reproduction/runs/textzoom/E2-rawKD/last.pth",
+        "batch_samples": 16,
+        "teacher_input": "HR",
+        "student_input": "LR",
+        "student_output_shape": [
+          16,
+          32,
+          95
+        ],
+        "teacher_output_shape": [
+          16,
+          32,
+          95
+        ],
+        "ctc_loss": 0.0690605640411377,
+        "kd_loss": 0.07462476193904877,
+        "ctc_parameter_gradient_l2": 3.8934425720766273,
+        "kd_parameter_gradient_l2": 3.9100960380288843,
+        "kd_gradient_by_component_l2": {
+          "encoder": 3.723137142623434,
+          "decoder": 1.1946132611966884
+        },
+        "ctc_kd_gradient_cosine": 0.9983142340857328,
+        "probe_lr": 0.0001,
+        "classifier_max_abs_update_in_memory": 0.00010135769844055176,
+        "scope": "independent 16-image replay, not a recording of historical per-step gradients"
+      }
+    ],
+    "saved_checkpoints_modified": false
+  },
+  "limitations": [
+    "Training logs store every tenth step, not every batch or per-loss historical gradients.",
+    "Current replay verifies autograd connectivity but cannot retrospectively measure every historical KD gradient.",
+    "A validation plateau supports the stated fine-tuning budget; it does not prove globally optimal training.",
+    "Hash checks cover exact images, not scene-level or semantic near duplicates; official pretrained-data overlap is not independently audited."
+  ]
+}

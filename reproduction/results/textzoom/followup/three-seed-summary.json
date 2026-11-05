@@ -1,0 +1,169 @@
+{
+  "primary_checkpoint": "last, fixed 30-epoch budget",
+  "secondary_checkpoint": "best, earliest validation word-accuracy maximum",
+  "summary_type": "multi_seed",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "individual": [
+    {
+      "family": "E1",
+      "seed": 42,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.35924994283101,
+      "cer_percent": 16.188696870621204
+    },
+    {
+      "family": "E1",
+      "seed": 42,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 73.56505831237136,
+      "cer_percent": 16.198038299859878
+    },
+    {
+      "family": "E2",
+      "seed": 42,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.51932311914018,
+      "cer_percent": 15.96450256889304
+    },
+    {
+      "family": "E2",
+      "seed": 42,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 73.26777955636862,
+      "cer_percent": 15.987856141989724
+    },
+    {
+      "family": "E1",
+      "seed": 43,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.06197118682826,
+      "cer_percent": 16.174684726763196
+    },
+    {
+      "family": "E1",
+      "seed": 43,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 73.10770638005945,
+      "cer_percent": 16.188696870621204
+    },
+    {
+      "family": "E2",
+      "seed": 43,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.31351474959982,
+      "cer_percent": 16.202709014479215
+    },
+    {
+      "family": "E2",
+      "seed": 43,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 73.26777955636862,
+      "cer_percent": 16.2260625875759
+    },
+    {
+      "family": "E1",
+      "seed": 44,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.61079350560256,
+      "cer_percent": 16.02522185894442
+    },
+    {
+      "family": "E1",
+      "seed": 44,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 72.8790304139035,
+      "cer_percent": 16.244745446053248
+    },
+    {
+      "family": "E2",
+      "seed": 44,
+      "checkpoint_kind": "last",
+      "word_accuracy_percent": 73.9309398582209,
+      "cer_percent": 16.001868285847735
+    },
+    {
+      "family": "E2",
+      "seed": 44,
+      "checkpoint_kind": "best",
+      "word_accuracy_percent": 73.97667505145209,
+      "cer_percent": 15.941148995796357
+    }
+  ],
+  "summary": [
+    {
+      "family": "E1",
+      "checkpoint_kind": "last",
+      "word_accuracy_percent_mean": 73.3440048784206,
+      "word_accuracy_percent_sample_std": 0.27472858130863914,
+      "cer_percent_mean": 16.12953448544294,
+      "cer_percent_sample_std": 0.09060865344512746
+    },
+    {
+      "family": "E2",
+      "checkpoint_kind": "last",
+      "word_accuracy_percent_mean": 73.58792590898696,
+      "word_accuracy_percent_sample_std": 0.314377477358046,
+      "cer_percent_mean": 16.056359956406663,
+      "cer_percent_sample_std": 0.12811160876332336
+    },
+    {
+      "family": "E1",
+      "checkpoint_kind": "best",
+      "word_accuracy_percent_mean": 73.18393170211144,
+      "word_accuracy_percent_sample_std": 0.3493083081756099,
+      "cer_percent_mean": 16.210493538844776,
+      "cer_percent_sample_std": 0.030028493728766727
+    },
+    {
+      "family": "E2",
+      "checkpoint_kind": "best",
+      "word_accuracy_percent_mean": 73.50407805472977,
+      "word_accuracy_percent_sample_std": 0.4092810049137531,
+      "cer_percent_mean": 16.051689241787326,
+      "cer_percent_sample_std": 0.15280686230502863
+    }
+  ],
+  "paired_E2_minus_E1": [
+    {
+      "checkpoint_kind": "last",
+      "seed": 42,
+      "word_accuracy_change_pp": 0.16007317630916873,
+      "cer_change_pp": -0.22419430172816313
+    },
+    {
+      "checkpoint_kind": "last",
+      "seed": 43,
+      "word_accuracy_change_pp": 0.251543562771559,
+      "cer_change_pp": 0.028024287716018392
+    },
+    {
+      "checkpoint_kind": "last",
+      "seed": 44,
+      "word_accuracy_change_pp": 0.32014635261833746,
+      "cer_change_pp": -0.023353573096684954
+    },
+    {
+      "checkpoint_kind": "best",
+      "seed": 42,
+      "word_accuracy_change_pp": -0.2972787560027399,
+      "cer_change_pp": -0.21018215787015393
+    },
+    {
+      "checkpoint_kind": "best",
+      "seed": 43,
+      "word_accuracy_change_pp": 0.16007317630916873,
+      "cer_change_pp": 0.03736571695469593
+    },
+    {
+      "checkpoint_kind": "best",
+      "seed": 44,
+      "word_accuracy_change_pp": 1.0976446375485978,
+      "cer_change_pp": -0.3035964502568902
+    }
+  ],
+  "interpretation": "n=3; describe seed consistency, not proof of significance or hyperparameter optimality"
+}

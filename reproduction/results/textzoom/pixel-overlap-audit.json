@@ -1,0 +1,35 @@
+{
+  "images": 43464,
+  "seconds": 13.270824034931138,
+  "normalization": "RGB decoded pixels and RGB bicubic 128x32 before float normalization",
+  "overlap": {
+    "decoded_rgb": {
+      "train-dev": {
+        "unique_image_hashes": 0,
+        "examples": []
+      },
+      "train-test": {
+        "unique_image_hashes": 0,
+        "examples": []
+      },
+      "dev-test": {
+        "unique_image_hashes": 0,
+        "examples": []
+      }
+    },
+    "network_input_rgb": {
+      "train-dev": {
+        "unique_image_hashes": 0,
+        "examples": []
+      },
+      "train-test": {
+        "unique_image_hashes": 0,
+        "examples": []
+      },
+      "dev-test": {
+        "unique_image_hashes": 0,
+        "examples": []
+      }
+    }
+  }
+}

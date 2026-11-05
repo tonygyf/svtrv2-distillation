@@ -1,0 +1,71 @@
+{
+  "phase": "repeat",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "experiments": [
+    {
+      "family": "E1",
+      "seed": 42,
+      "folder": "/workspace/reproduction/runs/textzoom/E1-lrft",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/E1-lrft-last.json",
+        "best": "/workspace/reproduction/results/textzoom/E1-lrft-best.json"
+      },
+      "reuse": "audited unchanged seed42 control"
+    },
+    {
+      "family": "E2",
+      "seed": 42,
+      "folder": "/workspace/reproduction/runs/textzoom/E2-rawKD",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/E2-rawKD-last.json",
+        "best": "/workspace/reproduction/results/textzoom/E2-rawKD-best.json"
+      },
+      "reuse": "audited unchanged seed42 control"
+    },
+    {
+      "family": "E1",
+      "seed": 43,
+      "folder": "/workspace/reproduction/runs/textzoom-followup/E1-seed43",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/followup/E1-seed43-last.json",
+        "best": "/workspace/reproduction/results/textzoom/followup/E1-seed43-best.json"
+      },
+      "standard_report": "/workspace/reproduction/results/textzoom/followup/E1-seed43-standard-last.json"
+    },
+    {
+      "family": "E2",
+      "seed": 43,
+      "folder": "/workspace/reproduction/runs/textzoom-followup/E2-seed43",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/followup/E2-seed43-last.json",
+        "best": "/workspace/reproduction/results/textzoom/followup/E2-seed43-best.json"
+      },
+      "standard_report": "/workspace/reproduction/results/textzoom/followup/E2-seed43-standard-last.json"
+    },
+    {
+      "family": "E1",
+      "seed": 44,
+      "folder": "/workspace/reproduction/runs/textzoom-followup/E1-seed44",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/followup/E1-seed44-last.json",
+        "best": "/workspace/reproduction/results/textzoom/followup/E1-seed44-best.json"
+      },
+      "standard_report": "/workspace/reproduction/results/textzoom/followup/E1-seed44-standard-last.json"
+    },
+    {
+      "family": "E2",
+      "seed": 44,
+      "folder": "/workspace/reproduction/runs/textzoom-followup/E2-seed44",
+      "reports": {
+        "last": "/workspace/reproduction/results/textzoom/followup/E2-seed44-last.json",
+        "best": "/workspace/reproduction/results/textzoom/followup/E2-seed44-best.json"
+      },
+      "standard_report": "/workspace/reproduction/results/textzoom/followup/E2-seed44-standard-last.json"
+    }
+  ],
+  "status": "complete"
+}

@@ -63,3 +63,4 @@ test_output/
 /reproduction/results/textzoom/data-audit.json
 /reproduction/results/textzoom/*-predictions.jsonl
 /reproduction/visualization/research_dashboard/static/echarts.min.js
+/reproduction/results/textzoom/followup/*-predictions.jsonl

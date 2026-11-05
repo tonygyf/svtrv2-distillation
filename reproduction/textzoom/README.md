@@ -53,3 +53,12 @@ CUDA_VISIBLE_DEVICES=0 python -u -m reproduction.textzoom.run_suite
 容器 GPU 0 对应宿主 GPU 1。队列只用这一张卡。完成的阶段不会重复训练；报告、预测、事件与权重分别在 `reproduction/results/textzoom/` 和 `reproduction/runs/textzoom/`。结果服务按文件变化自动更新 [SwanLab 图表页](http://100.88.81.10:5094/charts)。
 
 首轮实际结果见 [结果总结](../results/textzoom/首轮结果总结.md)。后续质量加权、对齐改进与多层特征不是本轮已完成的算法；普通蒸馏的当前收益很小，应结合配对得失样本和通用识别退化判断下一步。
+
+
+## 2026-11-05：训练审查及三种子复核
+
+E1/E2 的 seed 42、43、44 已完成同配置 30 轮重复，最新审查见 [训练审查与三种子结果](../results/textzoom/训练审查与三种子结果.md)。固定 Last 的词准确率均值为 E1 73.344%、E2 73.588%；CER 均值为 16.130%、16.056%，但 CER 有一个种子略变差，不能宣称稳定改善。Best 只按训练内部开发集选择，六个 Best 均已独立复算开发集。
+
+新增算法已暂停。本轮 E2 是自实现的 CTC 序列分布蒸馏对照，不等同于 RLD/SKD 论文算法。此前约 69% 的教师结果是 LR 输入诊断；它实际用于授课的 HR 测试词准确率超过 92%，两种输入不能混为同一能力比较。
+
+容器内只读审查命令：`CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=8 python -m reproduction.textzoom.audit_training`。会核对六次运行的日志、配置、优化器计数、权重变化、独立开发集成绩，并用小批真实训练图回放梯度，不改写已有训练检查点。

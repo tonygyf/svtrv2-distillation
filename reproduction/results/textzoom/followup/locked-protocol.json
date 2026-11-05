@@ -1,0 +1,34 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 30,
+  "updates": 3900,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "kd_weight": 1,
+  "ctc_samples": 4,
+  "temperature": 1,
+  "student_init": "weights/tiny/best.pth",
+  "teacher": "same frozen original Tiny receiving HR for all variants",
+  "split_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "teacher_file_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "selection": "earliest maximum dev word accuracy; primary Last at epoch30; no test or best-seed selection",
+  "primary": "pooled LR CER; word accuracy also reported; all seeds mean and sample SD",
+  "quality": {
+    "QG": "HR normalized greedy prediction equals training GT",
+    "QC": "exp(log P_CTC(greedy HR transcript)/max(length,1))",
+    "reducer": "sum(w*KD)/max(sum(w),eps); all-zero KD=0; supervised CTC unchanged"
+  },
+  "alignment": {
+    "A0": "uniform character intervals + confidence weights",
+    "A1": "separate GT-conditioned CTC posteriors for teacher/student, occurrence-specific char pooling + confidence weights",
+    "blank": "one balanced blank KL term, not per blank frame",
+    "interpretation": "A1-A0 is matched alignment ablation; A1-QC also changes the distillation objective",
+    "lengths": "fixed32x128 gives equal T in these experiments; unequal T supported by unit tests"
+  },
+  "statistics": "all3 seeds mean and sample SD; paired seed differences; no significance claim from selecting test results"
+}
