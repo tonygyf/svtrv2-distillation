@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-05",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/Mountchicken/Union14M/main/docs/source_dataset.md",
+      "file": "reproduction/references/provenance/union14m-sources.md",
+      "bytes": 8739,
+      "sha256": "22db5e559b230b2a77cac4062638c119e455c080bc1f4cf7c34f44f02d7bb36a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Topdu/OpenOCR/main/docs/svtrv2.md",
+      "file": "reproduction/references/provenance/svtrv2-official.md",
+      "bytes": 64200,
+      "sha256": "05f16616399515b722900386e4e7e240330a4504d060d45c0494fd076d903a7b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WenjiaWang0312/TextZoom/master/readme.md",
+      "file": "reproduction/references/provenance/textzoom-official.md",
+      "bytes": 5293,
+      "sha256": "8732989944f844c6460fd0ad6c4bead2c6a320e59bf29dd4e4219883fe30a3a3"
+    }
+  ],
+  "textzoom_paper": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123550647.pdf",
+  "official_weights_training": "Union14M-L-Filter as documented by OpenOCR; local config and checkpoint hashes retained",
+  "declared_union14m_l_sources": [
+    "KAIST",
+    "NEOCR",
+    "Uber-Text",
+    "RCTW",
+    "IIIT-ILST",
+    "MTWI",
+    "COCOTextV2",
+    "LSVT",
+    "MLT19",
+    "ReCTS",
+    "ArT",
+    "IntelOCR",
+    "TextOCR",
+    "HierText"
+  ],
+  "textzoom_sources": [
+    "RealSR",
+    "SR-RAW"
+  ],
+  "conclusion": "No explicitly shared source dataset in these published lists. This is documentary evidence, not proof of scene-level independence or a complete audit of all upstream model stages.",
+  "pixel_audit": "CPU scan over five local pretraining LMDBs; final counts in pretraining-overlap-audit.json.",
+  "independent_external_test": "not selected or evaluated in this minimal pilot"
+}

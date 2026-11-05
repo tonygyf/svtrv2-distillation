@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "target_textzoom_images": 43480,
+  "pretraining_images": 3224143,
+  "methods": [
+    "SHA256 encoded bytes",
+    "SHA256 decoded RGB + dimensions",
+    "SHA256 bicubic RGB 128x32 network input"
+  ],
+  "subsets": [
+    {
+      "subset": "filter_train_challenging",
+      "images": 481803,
+      "expected": 481803,
+      "seconds": 97.89929626486264,
+      "invalid_image_examples": [],
+      "matches": {
+        "encoded": 0,
+        "decoded_rgb": 0,
+        "network_input_rgb": 1
+      },
+      "examples": [
+        {
+          "kind": "network_input_rgb",
+          "pretraining_key": "image-000399597",
+          "textzoom": [
+            "train1/000007105/lr",
+            "train1/000007107/lr",
+            "train1/000012659/lr"
+          ]
+        }
+      ]
+    },
+    {
+      "subset": "filter_train_easy",
+      "images": 2073822,
+      "expected": 2073822,
+      "seconds": 373.1920239639003,
+      "invalid_image_examples": [],
+      "matches": {
+        "encoded": 0,
+        "decoded_rgb": 0,
+        "network_input_rgb": 0
+      },
+      "examples": []
+    },
+    {
+      "subset": "filter_train_hard",
+      "images": 306771,
+      "expected": 306771,
+      "seconds": 69.15912747406401,
+      "invalid_image_examples": [],
+      "matches": {
+        "encoded": 0,
+        "decoded_rgb": 0,
+        "network_input_rgb": 0
+      },
+      "examples": []
+    },
+    {
+      "subset": "filter_train_medium",
+      "images": 144677,
+      "expected": 144677,
+      "seconds": 25.216849772026762,
+      "invalid_image_examples": [],
+      "matches": {
+        "encoded": 0,
+        "decoded_rgb": 0,
+        "network_input_rgb": 0
+      },
+      "examples": []
+    },
+    {
+      "subset": "filter_train_normal",
+      "images": 217070,
+      "expected": 217070,
+      "seconds": 39.2741469880566,
+      "invalid_image_examples": [],
+      "matches": {
+        "encoded": 0,
+        "decoded_rgb": 0,
+        "network_input_rgb": 0
+      },
+      "examples": []
+    }
+  ],
+  "matches": {
+    "encoded": 0,
+    "decoded_rgb": 0,
+    "network_input_rgb": 1
+  },
+  "limits": [
+    "Local filtered training snapshot is checked, not every possible upstream training stage.",
+    "No scene-ID, semantic or lossy-reencoding near-duplicate independence claim.",
+    "Does not replace scene-disjoint independent external testing."
+  ],
+  "data_manifest_sha256": "397a0f5367dd207051b3a339d865cb4c51a7e386d7032e9886e4f93e1b177022"
+}

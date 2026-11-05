@@ -1,0 +1,23 @@
+{
+  "subset": "filter_train_challenging",
+  "images": 481803,
+  "expected": 481803,
+  "seconds": 97.89929626486264,
+  "invalid_image_examples": [],
+  "matches": {
+    "encoded": 0,
+    "decoded_rgb": 0,
+    "network_input_rgb": 1
+  },
+  "examples": [
+    {
+      "kind": "network_input_rgb",
+      "pretraining_key": "image-000399597",
+      "textzoom": [
+        "train1/000007105/lr",
+        "train1/000007107/lr",
+        "train1/000012659/lr"
+      ]
+    }
+  ]
+}

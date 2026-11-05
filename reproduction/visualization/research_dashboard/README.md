@@ -66,3 +66,6 @@ ECharts 静态资源：https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.m
 快照在 `/home/gyf/experiment_hub/reports/research-dashboard/proof/`。归档复制指标来源、训练日志和逐图预测，生成逐文件 SHA256 清单；不重复复制模型权重，也不删除源文件。归档的曲线和预测读取保存的副本，指标不随实时目录变更。`/api/proofs` 列出归档，`/api/catalog?proof=标识` 等查询可复核冻结指标；完整视图的 CSV/JSON/SVG 导出随 proof 参数读取同一快照。图像继续来自保留的 TextZoom LMDB。
 
 将来新方法需在结果报告声明 `research_family` 为 `E3-correct`、`E3-confidence`、`E4`、`E5`；纳入主表的已确定 E3/E6 分别声明 `E3`、`E6`，并记录独立 seed 与 Last。相同 family 不能混放不同算法变体。方法确定来自预设方案和开发集，不由看板按测试最高分自动提升到主表。
+
+
+“E3 开发验证”页单独显示 seed42 的 E1/E2/E3-A/E3-B、开发集准确率/CER 柱状图、逐轮验证曲线、完整门控和纠错统计，以及来源核查进度。`/api/e3-pilot` 只读采集该阶段结果；新 E3 不跑测试，开发结果不混入 TextZoom 测试主图，也不自动选入主方法。

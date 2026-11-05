@@ -49,6 +49,26 @@ def catalog(proof:str=''):return catalog_for(proof)
 def study(dataset:str='TextZoom/全部（按图加权）'):
     from .focused import study_data
     return study_data(registry.catalog,dataset)
+@app.get('/api/e3-pilot')
+def e3_pilot():
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/e3';path=folder/'pilot-summary.json'
+    data=json.loads(path.read_text()) if path.exists() else {'status':'not_started','runs':[]}
+    data['progress']=[]
+    for code in ['E3-A','E3-B']:
+        run=root/'reproduction/runs/textzoom-e3'/code;events=run/'events.jsonl'
+        latest=json.loads(events.read_text().splitlines()[-1]) if events.exists() and events.stat().st_size else {}
+        data['progress'].append({'code':code,'complete':(run/'completed.json').exists(),'epoch':latest.get('epoch',0),'step':latest.get('step',0)})
+    for key,name in [('protocol','locked-pilot.json'),('source_review','source-review.json'),('pretraining_overlap','pretraining-overlap-audit.json')]:
+        p=folder/name
+        if p.exists():data[key]=json.loads(p.read_text())
+    return data
+@app.get('/api/e3-pilot/export.{kind}')
+def e3_export(kind:str):
+    names={'json':'pilot-summary.json','csv':'pilot-comparison.csv'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3')/names[kind]
+    if not path.exists():raise HTTPException(404,'本轮结果尚未完成')
+    return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
 @app.get('/api/transfer')
 def transfer():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/teacher-transfer-analysis.json')

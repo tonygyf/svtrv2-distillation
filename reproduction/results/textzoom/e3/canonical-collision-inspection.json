@@ -1,0 +1,158 @@
+[
+  {
+    "sample": "Union14M/image-000399597",
+    "label": "B",
+    "original_size": [
+      39,
+      36
+    ],
+    "resized_unique_rgb": 1,
+    "resized_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "resized_sha256": "3ef8a4566feefc5b21154e092d910607578dbcd07da2311dd930b273250a1406",
+    "original_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "artifact": "reproduction/results/textzoom/e3/collision-Union14M-0.png"
+  },
+  {
+    "sample": "TextZoom/train1/000007105/lr",
+    "label": "BUSINESS",
+    "original_size": [
+      115,
+      33
+    ],
+    "resized_unique_rgb": 1,
+    "resized_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "resized_sha256": "3ef8a4566feefc5b21154e092d910607578dbcd07da2311dd930b273250a1406",
+    "original_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "artifact": "reproduction/results/textzoom/e3/collision-000007105-1.png"
+  },
+  {
+    "sample": "TextZoom/train1/000007107/lr",
+    "label": "HOURS:",
+    "original_size": [
+      89,
+      33
+    ],
+    "resized_unique_rgb": 1,
+    "resized_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "resized_sha256": "3ef8a4566feefc5b21154e092d910607578dbcd07da2311dd930b273250a1406",
+    "original_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "artifact": "reproduction/results/textzoom/e3/collision-000007107-2.png"
+  },
+  {
+    "sample": "TextZoom/train1/000012659/lr",
+    "label": "13.52.020",
+    "original_size": [
+      127,
+      82
+    ],
+    "resized_unique_rgb": 1,
+    "resized_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "resized_sha256": "3ef8a4566feefc5b21154e092d910607578dbcd07da2311dd930b273250a1406",
+    "original_extrema": [
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "artifact": "reproduction/results/textzoom/e3/collision-000012659-3.png"
+  }
+]

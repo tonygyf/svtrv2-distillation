@@ -11,6 +11,14 @@ with sync_playwright() as p:
  assert focused['count']=='3' and focused['bars']=='bar',focused
  assert len(focused['labels'])==3
  page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
+ frame.locator('#pilotTab').click();page.wait_for_timeout(700)
+ assert frame.locator('#pilotTable tbody tr').count()==4
+ pilot=page.frames[1].evaluate("({accuracy:charts.pilotAccuracy.getOption().series[0].type,cer:charts.pilotCer.getOption().series[0].type,trend:charts.pilotTrend.getOption().series.length})")
+ assert pilot=={'accuracy':'bar','cer':'bar','trend':4},pilot
+ assert frame.locator('#pilotDiagnostics tbody tr').count()==2
+ assert '3224143' in frame.locator('#pilotSource').inner_text()
+ page.screenshot(path=str(OUT/'swanlab-e3-development-pilot.png'),full_page=True)
+ frame.locator('#mainTab').click();page.wait_for_timeout(200)
  frame.locator('#dataset').select_option('Common（6集均值）');page.wait_for_timeout(500)
  assert frame.locator('#n').inner_text()=='3'
  frame.locator('#dataset').select_option('TextZoom/全部（按图加权）');page.wait_for_timeout(500)

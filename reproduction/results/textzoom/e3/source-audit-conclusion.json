@@ -1,0 +1,13 @@
+{
+  "status": "completed_with_limits",
+  "pretraining_images": 3224143,
+  "textzoom_images_including_excluded_training_pairs": 43480,
+  "encoded_matches": 0,
+  "decoded_rgb_matches": 0,
+  "normalized_input_matching_pretraining_images": 1,
+  "collision_classification": "one uniform-white pretraining crop and three uniform-white TextZoom LR training crops; no informative content or scene identity evidence",
+  "textzoom_collision_partition": "train only; indices 7105,7107,12659 in train1",
+  "all_images_decoded": true,
+  "independent_scene_level_test_established": false,
+  "source_report_sha256": "bf9bbf99eb01df5c708f5e50af4de92712c5838d891892bfb8a2758598eeb0fd"
+}

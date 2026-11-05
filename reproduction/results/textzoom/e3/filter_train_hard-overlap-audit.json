@@ -1,0 +1,13 @@
+{
+  "subset": "filter_train_hard",
+  "images": 306771,
+  "expected": 306771,
+  "seconds": 69.15912747406401,
+  "invalid_image_examples": [],
+  "matches": {
+    "encoded": 0,
+    "decoded_rgb": 0,
+    "network_input_rgb": 0
+  },
+  "examples": []
+}

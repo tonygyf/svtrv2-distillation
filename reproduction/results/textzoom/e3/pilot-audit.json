@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "source_hashes_match_locked_protocol": true,
+  "test_evaluated": false,
+  "runs": [
+    {
+      "code": "E3-A",
+      "config_matched": true,
+      "teacher_frozen": true,
+      "loss_identity_max_abs_error": 1.1920928955078125e-07,
+      "train_sample_visits": 495660.0,
+      "initial_prediction_file_sha256": "8485db985ab60591d90ee1388c235d4d2c79ab8f0d61c09e9200da4a2c106cc8",
+      "checkpoints": {
+        "best": {
+          "epoch": 23,
+          "global_step": 2990,
+          "sha256": "71454e63ae03804c1dab4db05c31e31e514cc5ff27194e78f12abb077ba1ae20",
+          "changed_parameter_elements": 5128254,
+          "independent_dev_matches_training_log": true
+        },
+        "last": {
+          "epoch": 30,
+          "global_step": 3900,
+          "sha256": "bae6c0ed3008eab2fa6e8e64eddb1130129a1f26dc73c1059a4f462750ea322a",
+          "changed_parameter_elements": 5128255,
+          "independent_dev_matches_training_log": true
+        }
+      }
+    },
+    {
+      "code": "E3-B",
+      "config_matched": true,
+      "teacher_frozen": true,
+      "loss_identity_max_abs_error": 1.1920928955078125e-07,
+      "train_sample_visits": 495660.0,
+      "initial_prediction_file_sha256": "8485db985ab60591d90ee1388c235d4d2c79ab8f0d61c09e9200da4a2c106cc8",
+      "checkpoints": {
+        "best": {
+          "epoch": 18,
+          "global_step": 2340,
+          "sha256": "6731e7b62627397605738315225e5416848c7cabf5e02e69927101c89d70672f",
+          "changed_parameter_elements": 5128254,
+          "independent_dev_matches_training_log": true
+        },
+        "last": {
+          "epoch": 30,
+          "global_step": 3900,
+          "sha256": "97a9a15b3f7656a5c76f484c2ed13278759622c86a6c21b6a6629751cfc38c38",
+          "changed_parameter_elements": 5128251,
+          "independent_dev_matches_training_log": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "stage": "E3 minimal development pilot",
+  "seed": 42,
+  "epochs": 30,
+  "updates": 3900,
+  "batch_size": 128,
+  "student_initialization": "/workspace/weights/tiny/best.pth",
+  "teacher": "same frozen original Tiny, HR only",
+  "teacher_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "split_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "optimizer": "AdamW lr1e-4 wd0.05 cosine3900 gradclip5 bf16",
+  "ctc_samples": 4,
+  "kd_lambda": 1.0,
+  "warmup": "first epoch",
+  "E3-A": "1[normalize(greedy teacher HR)==normalize(training GT)]",
+  "E3-B": "exp(log P_CTC(greedy teacher HR transcript)/max(length,1)); no fitted threshold",
+  "reduction": "sum(w_i * KD_i)/sum(w_i); all-zero batch KD=0; supervised CTC all samples",
+  "selection": "earliest maximal dev word accuracy; primary fixed-budget Last; secondary Best and final5 validation accuracy",
+  "promotion_checks": [
+    "Last dev CER < E2 Last",
+    "Last dev word accuracy >= E2 Last",
+    "mean final5 dev word accuracy >= E2",
+    "Best dev word accuracy >= E2 Best"
+  ],
+  "promotion_limit": "one seed is exploratory; no automatic multi-seed expansion; seed stability unproven",
+  "test_usage": "no test inference, metrics or thresholds for new E3 variants",
+  "variants": [
+    "E3-A",
+    "E3-B"
+  ],
+  "source_sha256": {
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52"
+  }
+}

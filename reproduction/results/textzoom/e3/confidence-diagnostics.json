@@ -1,0 +1,55 @@
+{
+  "score_definition": "length-normalized CTC probability of greedy transcript; not calibrated P(word correct)",
+  "bins_are_diagnostic_only": true,
+  "groups": {
+    "teacher_correct": {
+      "samples": 14566,
+      "mean": 0.9712138219339972,
+      "median": 0.994738906621933,
+      "score_at_least_0_9": 13557
+    },
+    "teacher_wrong": {
+      "samples": 1956,
+      "mean": 0.5533085925685024,
+      "median": 0.6070856750011444,
+      "score_at_least_0_9": 339
+    }
+  },
+  "bins": [
+    {
+      "low": 0,
+      "high": 0.5,
+      "samples": 905,
+      "teacher_correct": 93,
+      "wrong_teacher_initial_student_correct": 48
+    },
+    {
+      "low": 0.5,
+      "high": 0.8,
+      "samples": 913,
+      "teacher_correct": 380,
+      "wrong_teacher_initial_student_correct": 50
+    },
+    {
+      "low": 0.8,
+      "high": 0.9,
+      "samples": 808,
+      "teacher_correct": 536,
+      "wrong_teacher_initial_student_correct": 27
+    },
+    {
+      "low": 0.9,
+      "high": 0.95,
+      "samples": 914,
+      "teacher_correct": 761,
+      "wrong_teacher_initial_student_correct": 21
+    },
+    {
+      "low": 0.95,
+      "high": 1.0,
+      "samples": 12982,
+      "teacher_correct": 12796,
+      "wrong_teacher_initial_student_correct": 10
+    }
+  ]
+}
