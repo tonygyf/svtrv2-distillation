@@ -1,0 +1,19 @@
+{
+  "format": "gzip JSONL; source banks retained on active server",
+  "files": [
+    {
+      "original": "reproduction/runs/textzoom-ccsd/diagnostics/candidates.jsonl",
+      "sha256": "9bbfb68fa38ea69a4bab2c8a9cad61b6b8f2e53faa6bb94995b564849b2e3c30",
+      "archive": "candidates-train.jsonl.gz",
+      "bytes": 13971363,
+      "compressed_bytes": 3381273
+    },
+    {
+      "original": "reproduction/runs/textzoom-ccsd/diagnostics/dev-candidates.jsonl",
+      "sha256": "f4220847b7104ed0a85ba3644c71547d145a6ab2e0fb25efe4c1fc724f005b51",
+      "archive": "candidates-dev.jsonl.gz",
+      "bytes": 704487,
+      "compressed_bytes": 176039
+    }
+  ]
+}

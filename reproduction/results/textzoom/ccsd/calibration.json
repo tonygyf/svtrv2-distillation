@@ -1,0 +1,10 @@
+{
+  "lambda_e": 0.8825194066707341,
+  "samples": 1024,
+  "partition": "train_only",
+  "mean_initial_CTC": 1.4941867738962173,
+  "mean_initial_Huber_margin": 1.693092256784439,
+  "gradient_norm_CTC": 44.795422510632264,
+  "gradient_norm_scaled_margin": 25.902953911373242,
+  "rule": "fixed once from initial training loss ratio, no search or dev tuning"
+}

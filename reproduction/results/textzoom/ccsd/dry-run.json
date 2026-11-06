@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "margin_off_parameters_exact_E1": true,
+  "margin_off_optimizer_exact_E1": true,
+  "enabled_three_step_finite": true,
+  "no_added_parameters": true,
+  "unit_tests": 5
+}

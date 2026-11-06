@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "frozen_sources_match": true,
+  "same_E1_initialization": true,
+  "optimizer_parameter_tensors": 174,
+  "optimizer_steps": 3900,
+  "parameter_count": 5128255,
+  "teacher_target_cache_unchanged": true,
+  "finite_parameters": true,
+  "new_test_inference": false
+}

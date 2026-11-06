@@ -1,0 +1,27 @@
+{
+  "experiment": "CCSD-v1 seed42 · 序列间隔蒸馏开发验证",
+  "research_family": "CCSD-v1",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-ccsd/CCSD-v1-seed42/last.pth",
+  "checkpoint_sha256": "e3d431a916c7438c379676e3fe95684c2522236184c42336131a39cd1ea4be3f",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "CCSD-v1-seed42-last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6535244922341696,
+      "strict_accuracy": 0.6379928315412187,
+      "correct": 547,
+      "character_errors": 926,
+      "characters": 4303,
+      "cer": 0.21519869858238438
+    }
+  ]
+}

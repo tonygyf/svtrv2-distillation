@@ -1,0 +1,30 @@
+{
+  "method": "CCSD-v1",
+  "seed": 42,
+  "epochs": 30,
+  "steps": 3900,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "initial": "same official Tiny as E1",
+  "teacher": "official Tiny frozen offline, HR targets; LR used only to mine hard candidates",
+  "candidates": "union HR/LR approximate prefix beam width8; frame top5 plus prefix last; no LM; exact95class CTC rescoring; edit1or2 after lower-alnum normalization; exclude equivalent and infeasible candidates; top4 normalized-distinct negatives by exact LR probability",
+  "margin": "[logP(GT)-logP(negative)] / GT_length; same denominator preserves ranking across different-length candidates",
+  "teacher_error_policy": "retain negative teacher margins, log their fraction; no confidence/correctness gate",
+  "loss": "CTC on all16522 + lambda_e Huber(student margin-teacher margin); per-image mean then whole-batch mean including no-candidate images as0",
+  "lambda": "once,1024 training-only images initial CTC/Huber mean ratio; fixed without search/warmup",
+  "selection": "fixedLast primary; Best earliest dev word maximum; LR greedy decoding unchanged",
+  "dev_samples": 837,
+  "test_inference": false,
+  "screening": "same-seed E1 Last CER improvement>=0.3pp permits consideration of matched5seeds; compare E2/E3-B descriptively; one trial only",
+  "novelty": "unproven; N-best sequence KD exists; hypothesis manipulation is not causal counterfactual identification",
+  "source_sha256": {
+    "reproduction/textzoom/ccsd.py": "aa8ca7c3cda4712d7cdfb0737a75f4210e96f1ee4cf6cfcbf052285b9c4a87d9",
+    "reproduction/textzoom/cache_ccsd.py": "c987d581a638284dc151e826bdf291e5eb5efd414c272c2dce46c42b307a42a2",
+    "reproduction/textzoom/train_ccsd.py": "3d20dc43983f0ee02d069d4889cf42da5d2fb0e0631af198150308bede1996ff",
+    "reproduction/textzoom/run_ccsd.py": "135e4c63050eb3c7739d36e63cb41c9652f0e92d6bd6b35bdfb1d97a847d526d",
+    "reproduction/tests/test_ccsd.py": "5f62c4ce3ea953e9707f1803c27da23472ddc9c277678bdade8540c608eb74d3"
+  },
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "teacher_checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6"
+}

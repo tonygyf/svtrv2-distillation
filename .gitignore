@@ -86,3 +86,6 @@ test_output/
 /reproduction/results/textzoom/agrd-diagnostics/train-diagnostic.json
 /reproduction/results/textzoom/agrd-diagnostics/dev-diagnostic.json
 /reproduction/results/textzoom/agrd-diagnostics/probe-summary.json
+
+/reproduction/runs/textzoom-ccsd/
+/reproduction/results/textzoom/ccsd/*-predictions.jsonl

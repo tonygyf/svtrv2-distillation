@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "comparison": [
+    {
+      "code": "E1",
+      "seed": 42,
+      "last_accuracy_percent": 66.42771804062126,
+      "last_cer_percent": 20.474087845689056,
+      "best_accuracy_percent": 67.02508960573476,
+      "best_cer_percent": 20.334650244015805
+    },
+    {
+      "code": "E2",
+      "seed": 42,
+      "last_accuracy_percent": 66.18876941457586,
+      "last_cer_percent": 20.892400650708808,
+      "best_accuracy_percent": 66.30824372759857,
+      "best_cer_percent": 21.287473855449687
+    },
+    {
+      "code": "E3-B",
+      "seed": 42,
+      "last_accuracy_percent": 66.78614097968936,
+      "last_cer_percent": 19.846618638159423,
+      "best_accuracy_percent": 67.14456391875747,
+      "best_cer_percent": 20.009295840111548
+    },
+    {
+      "code": "CCSD-v1",
+      "seed": 42,
+      "last_accuracy_percent": 65.35244922341697,
+      "last_cer_percent": 21.519869858238437,
+      "best_accuracy_percent": 65.94982078853047,
+      "best_cer_percent": 21.426911457122937,
+      "best_epoch": 25,
+      "last5_cer_percent": 21.524517778294214
+    }
+  ],
+  "CER_gain_vs_E1_pp": -1.045782012549381,
+  "decision": "stop_CCSD_v1_before_repeats",
+  "lambda_e": 0.8825194066707341,
+  "test_inference": false,
+  "parameters": 5128255,
+  "scope": "single seed development screening only"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "scope": "posthoc dev-only candidate margins; not used for tuning or checkpoint selection",
+  "teacher_negative_margin_fraction": 0.046296296296296294,
+  "rows": [
+    {
+      "code": "E0",
+      "pairs": 3024,
+      "mean_absolute_teacher_margin_error": 1.9654105716457437,
+      "margin_sign_agreement": 0.718915343915344,
+      "GT_above_negative_fraction": 0.6944444444444444,
+      "teacher_margin_correlation": 0.24940452516305098
+    },
+    {
+      "code": "E1",
+      "pairs": 3024,
+      "mean_absolute_teacher_margin_error": 2.441854919341389,
+      "margin_sign_agreement": 0.8753306878306878,
+      "GT_above_negative_fraction": 0.8892195767195767,
+      "teacher_margin_correlation": 0.6446495069513994
+    },
+    {
+      "code": "CCSD-v1",
+      "pairs": 3024,
+      "mean_absolute_teacher_margin_error": 1.055197291878271,
+      "margin_sign_agreement": 0.8743386243386243,
+      "GT_above_negative_fraction": 0.8822751322751323,
+      "teacher_margin_correlation": 0.684514110913074
+    }
+  ]
+}

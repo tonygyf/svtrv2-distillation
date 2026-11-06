@@ -33,6 +33,26 @@ def catalog_for(proof=''):
     return json.loads(path.read_text())
 @app.get('/focused')
 def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/ccsd')
+def ccsd():
+    root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom';folder=base/'ccsd'
+    def read(path,default):return json.loads(path.read_text()) if path.is_file() else default
+    progress=read(folder/'status.json',{'status':'not_started'});events=[]
+    path=root/'reproduction/runs/textzoom-ccsd/CCSD-v1-seed42/events.jsonl'
+    if path.exists():
+        for line in path.read_text().splitlines():
+            try:events.append(json.loads(line))
+            except json.JSONDecodeError:continue
+    progress['latest']=events[-1] if events else {}
+    controls=[{k:r[k] for k in ['code','seed','last_accuracy_percent','last_cer_percent']} for r in read(base/'e3-repeat/repeat-summary.json',{'runs':[]})['runs'] if r['seed']==42 and r['code'] in ['E1','E2','E3-B']]
+    return {'progress':progress,'candidate_audit':read(folder/'candidate-audit.json',{}),'calibration':read(folder/'calibration.json',{}),'dry_run':read(folder/'dry-run.json',{}),'trial':read(folder/'summary.json',{}),'controls':controls,'heldout':read(folder/'heldout-margin-analysis.json',{}),'paired':read(folder/'paired-analysis.json',{}),'training':[{k:r[k] for k in ['step','epoch','ctc_loss','margin_term','margin_MAE','teacher_negative_margin_fraction','student_negative_margin_fraction'] if k in r} for r in events if r.get('event')=='train']}
+@app.get('/api/ccsd/export.{kind}')
+def ccsd_export(kind:str):
+    names={'json':'summary.json','csv':'comparison.csv','report':'E单种子开发结果.md','protocol':'locked-protocol.json','candidates':'candidate-audit.json','margins':'heldout-margin-analysis.json'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/ccsd')/names[kind]
+    if not path.exists():raise HTTPException(404,'该阶段尚未完成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/agrd')
 def agrd():
     root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom'

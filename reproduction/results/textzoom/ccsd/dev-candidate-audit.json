@@ -1,0 +1,440 @@
+{
+  "status": "complete",
+  "partition": "dev",
+  "samples": 837,
+  "covered_samples": 809,
+  "coverage_percent": 96.6547192353644,
+  "pairs": 3024,
+  "mean_negatives_per_image": 3.6129032258064515,
+  "teacher_correct_percent": 87.93309438470729,
+  "teacher_negative_margin_fraction": 0.046296296296296294,
+  "initial_LR_negative_margin_fraction": 0.3055555555555556,
+  "mean_HR_minus_LR_margin": 1.8609525929950617,
+  "candidate_sources": {
+    "hr+lr": 671,
+    "lr": 1706,
+    "hr": 647
+  },
+  "edit_distances": {
+    "1": 2516,
+    "2": 508
+  },
+  "negative_length_minus_GT": {
+    "0": 1690,
+    "-1": 815,
+    "1": 442,
+    "-2": 64,
+    "2": 8,
+    "-3": 4,
+    "-4": 1
+  },
+  "cache_sha256": "f4220847b7104ed0a85ba3644c71547d145a6ab2e0fb25efe4c1fc724f005b51",
+  "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "teacher_unchanged": true,
+  "examples": [
+    {
+      "sample_id": "train1/000000001",
+      "train_label": "inter",
+      "teacher_HR_prediction": "intel",
+      "teacher_GT_logp": -7.191629409790039,
+      "initial_LR_GT_logp": -8.72036361694336,
+      "negatives": [
+        {
+          "text": "intel",
+          "teacher_margin": -1.401987075805664,
+          "initial_LR_margin": -1.6683391332626343,
+          "HR_logp": -0.1816939115524292,
+          "LR_logp": -0.3786680996417999,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "intei",
+          "teacher_margin": 0.2263050079345703,
+          "initial_LR_margin": -0.9040496945381165,
+          "HR_logp": -8.32315444946289,
+          "LR_logp": -4.200115203857422,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "intol",
+          "teacher_margin": 0.16157826781272888,
+          "initial_LR_margin": -0.9000795483589172,
+          "HR_logp": -7.999520778656006,
+          "LR_logp": -4.219965934753418,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "intal",
+          "teacher_margin": 0.18067646026611328,
+          "initial_LR_margin": -0.8884722590446472,
+          "HR_logp": -8.095011711120605,
+          "LR_logp": -4.2780022621154785,
+          "source": [
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000010",
+      "train_label": "FEB",
+      "teacher_HR_prediction": "FEB",
+      "teacher_GT_logp": -0.018964828923344612,
+      "initial_LR_GT_logp": -3.3738954067230225,
+      "negatives": [
+        {
+          "text": "FED",
+          "teacher_margin": 2.830164909362793,
+          "initial_LR_margin": -1.0524948835372925,
+          "HR_logp": -8.509459495544434,
+          "LR_logp": -0.21641086041927338,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "FE",
+          "teacher_margin": 2.4492709636688232,
+          "initial_LR_margin": 0.07559362798929214,
+          "HR_logp": -7.3667778968811035,
+          "LR_logp": -3.6006762981414795,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "FEU",
+          "teacher_margin": 3.5520389080047607,
+          "initial_LR_margin": 0.09822630882263184,
+          "HR_logp": -10.675081253051758,
+          "LR_logp": -3.668574333190918,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "FEE",
+          "teacher_margin": 2.1899020671844482,
+          "initial_LR_margin": 0.25083231925964355,
+          "HR_logp": -6.5886712074279785,
+          "LR_logp": -4.126392364501953,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000030",
+      "train_label": "using",
+      "teacher_HR_prediction": "using",
+      "teacher_GT_logp": -0.008211005479097366,
+      "initial_LR_GT_logp": -0.4871993660926819,
+      "negatives": [
+        {
+          "text": "gusing",
+          "teacher_margin": 2.7008862495422363,
+          "initial_LR_margin": 0.3259645998477936,
+          "HR_logp": -13.512641906738281,
+          "LR_logp": -2.1170222759246826,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "Susing",
+          "teacher_margin": 2.6660871505737305,
+          "initial_LR_margin": 0.5993898510932922,
+          "HR_logp": -13.33864688873291,
+          "LR_logp": -3.4841485023498535,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "usng",
+          "teacher_margin": 1.5849334001541138,
+          "initial_LR_margin": 0.8099924325942993,
+          "HR_logp": -7.932878017425537,
+          "LR_logp": -4.537161350250244,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "usine",
+          "teacher_margin": 1.802209496498108,
+          "initial_LR_margin": 0.8936854600906372,
+          "HR_logp": -9.019258499145508,
+          "LR_logp": -4.955626487731934,
+          "source": [
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000042",
+      "train_label": "will",
+      "teacher_HR_prediction": "will",
+      "teacher_GT_logp": -0.009377319365739822,
+      "initial_LR_GT_logp": -3.2866032123565674,
+      "negatives": [
+        {
+          "text": "ll",
+          "teacher_margin": 5.380699634552002,
+          "initial_LR_margin": -0.06477653980255127,
+          "HR_logp": -21.532175064086914,
+          "LR_logp": -3.0274970531463623,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "wll",
+          "teacher_margin": 2.7335686683654785,
+          "initial_LR_margin": -0.05960512161254883,
+          "HR_logp": -10.943652153015137,
+          "LR_logp": -3.048182725906372,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "ill",
+          "teacher_margin": 2.6471283435821533,
+          "initial_LR_margin": -0.007719755172729492,
+          "HR_logp": -10.597890853881836,
+          "LR_logp": -3.2557241916656494,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "wl",
+          "teacher_margin": 4.8096699714660645,
+          "initial_LR_margin": 0.1999165415763855,
+          "HR_logp": -19.248056411743164,
+          "LR_logp": -4.086269378662109,
+          "source": [
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000064",
+      "train_label": "to",
+      "teacher_HR_prediction": "to",
+      "teacher_GT_logp": -0.0038272461388260126,
+      "initial_LR_GT_logp": -0.005937964655458927,
+      "negatives": [
+        {
+          "text": "ton",
+          "teacher_margin": 3.8407657146453857,
+          "initial_LR_margin": 3.7911136150360107,
+          "HR_logp": -7.68535852432251,
+          "LR_logp": -7.588165283203125,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "No",
+          "teacher_margin": 3.957803726196289,
+          "initial_LR_margin": 3.9636855125427246,
+          "HR_logp": -7.919434547424316,
+          "LR_logp": -7.933309078216553,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "lo",
+          "teacher_margin": 5.147184371948242,
+          "initial_LR_margin": 4.255063056945801,
+          "HR_logp": -10.298195838928223,
+          "LR_logp": -8.516063690185547,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "t0",
+          "teacher_margin": 5.004827976226807,
+          "initial_LR_margin": 4.516475200653076,
+          "HR_logp": -10.013483047485352,
+          "LR_logp": -9.038887977600098,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000069",
+      "train_label": "you'll",
+      "teacher_HR_prediction": "you'll",
+      "teacher_GT_logp": -0.0732329860329628,
+      "initial_LR_GT_logp": -0.20068949460983276,
+      "negatives": [
+        {
+          "text": "you'l",
+          "teacher_margin": 1.1860042810440063,
+          "initial_LR_margin": 0.6363318562507629,
+          "HR_logp": -7.189258575439453,
+          "LR_logp": -4.018680572509766,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "you'l1",
+          "teacher_margin": 1.6097887754440308,
+          "initial_LR_margin": 0.9460804462432861,
+          "HR_logp": -9.731965065002441,
+          "LR_logp": -5.877171993255615,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "you'lu",
+          "teacher_margin": 1.8564491271972656,
+          "initial_LR_margin": 0.9922071099281311,
+          "HR_logp": -11.21192741394043,
+          "LR_logp": -6.153932094573975,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "you'lll",
+          "teacher_margin": 1.1207636594772339,
+          "initial_LR_margin": 1.0711466073989868,
+          "HR_logp": -6.797814846038818,
+          "LR_logp": -6.627569198608398,
+          "source": [
+            "hr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000093",
+      "train_label": "HOT",
+      "teacher_HR_prediction": "HOT",
+      "teacher_GT_logp": -0.011132634244859219,
+      "initial_LR_GT_logp": -3.502523183822632,
+      "negatives": [
+        {
+          "text": "BOT",
+          "teacher_margin": 2.9507429599761963,
+          "initial_LR_margin": -1.1457229852676392,
+          "HR_logp": -8.863361358642578,
+          "LR_logp": -0.06535422056913376,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "EOT",
+          "teacher_margin": 3.868985414505005,
+          "initial_LR_margin": 0.6654734015464783,
+          "HR_logp": -11.618088722229004,
+          "LR_logp": -5.498943328857422,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "BBOT",
+          "teacher_margin": 7.1486029624938965,
+          "initial_LR_margin": 0.7995772957801819,
+          "HR_logp": -21.456941604614258,
+          "LR_logp": -5.901255130767822,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "NOT",
+          "teacher_margin": 2.5218253135681152,
+          "initial_LR_margin": 0.937272310256958,
+          "HR_logp": -7.576608657836914,
+          "LR_logp": -6.314340114593506,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "train1/000000098",
+      "train_label": "AND",
+      "teacher_HR_prediction": "AND",
+      "teacher_GT_logp": -0.007372516673058271,
+      "initial_LR_GT_logp": -0.014622415415942669,
+      "negatives": [
+        {
+          "text": "ANO",
+          "teacher_margin": 2.6198465824127197,
+          "initial_LR_margin": 2.0848488807678223,
+          "HR_logp": -7.866911888122559,
+          "LR_logp": -6.269168853759766,
+          "source": [
+            "hr",
+            "lr"
+          ]
+        },
+        {
+          "text": "ASD",
+          "teacher_margin": 4.17384672164917,
+          "initial_LR_margin": 2.183154821395874,
+          "HR_logp": -12.528913497924805,
+          "LR_logp": -6.564086437225342,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "AXD",
+          "teacher_margin": 4.275598049163818,
+          "initial_LR_margin": 2.402416944503784,
+          "HR_logp": -12.834166526794434,
+          "LR_logp": -7.2218732833862305,
+          "source": [
+            "lr"
+          ]
+        },
+        {
+          "text": "AMD",
+          "teacher_margin": 3.267268180847168,
+          "initial_LR_margin": 2.4028825759887695,
+          "HR_logp": -9.80917739868164,
+          "LR_logp": -7.223269939422607,
+          "source": [
+            "lr"
+          ]
+        }
+      ]
+    }
+  ],
+  "policy": "raw GT and candidate CTC log probability difference divided by common GT length; negative teacher margins retained; no reliability gate",
+  "beam": "width8, frame top5 nonblank plus prefix last token; no LM; full95class exact CTC rescoring"
+}

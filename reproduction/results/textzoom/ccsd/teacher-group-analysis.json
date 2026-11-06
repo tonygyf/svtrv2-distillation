@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "group": "teacher_wrong",
+      "samples": 101,
+      "character_edit_improvement": -18,
+      "word_gains": 1,
+      "word_harms": 2,
+      "CER_improvement_within_group_pp": -2.857142857142857,
+      "contribution_to_total_CER_improvement_pp": -0.41831280501975365
+    },
+    {
+      "group": "has_teacher_negative_margin",
+      "samples": 62,
+      "character_edit_improvement": -4,
+      "word_gains": 1,
+      "word_harms": 1,
+      "CER_improvement_within_group_pp": -1.084010840108401,
+      "contribution_to_total_CER_improvement_pp": -0.09295840111550081
+    },
+    {
+      "group": "teacher_correct",
+      "samples": 736,
+      "character_edit_improvement": -27,
+      "word_gains": 15,
+      "word_harms": 23,
+      "CER_improvement_within_group_pp": -0.7350939286686632,
+      "contribution_to_total_CER_improvement_pp": -0.6274692075296305
+    },
+    {
+      "group": "all_teacher_margins_nonnegative",
+      "samples": 747,
+      "character_edit_improvement": -34,
+      "word_gains": 15,
+      "word_harms": 24,
+      "CER_improvement_within_group_pp": -0.918918918918919,
+      "contribution_to_total_CER_improvement_pp": -0.790146409481757
+    },
+    {
+      "group": "no_candidates",
+      "samples": 28,
+      "character_edit_improvement": -7,
+      "word_gains": 0,
+      "word_harms": 0,
+      "CER_improvement_within_group_pp": -2.9914529914529915,
+      "contribution_to_total_CER_improvement_pp": -0.16267720195212643
+    }
+  ],
+  "scope": "posthoc descriptive dev comparison; groups overlap across teacher-correctness vs margin-conflict partitions; not causal attribution or tuning"
+}
