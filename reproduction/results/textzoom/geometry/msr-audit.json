@@ -1,0 +1,72 @@
+{
+  "scope": "CPU input audit only; no test inference",
+  "official_operator": "RecTVResizeRatio(padding=False,max_ratio=12)",
+  "official_resize_sha256": "efb5787178b4f889bbca51e4b4a0b58c51062f58568d53ec7fd5c75b8a9055fb",
+  "textzoom_entry_sha256": "8bbfce943dbddbb965f2224f09e39abeac6a1bfc304bc061da853954b09306aa",
+  "results": {
+    "train": {
+      "samples": 16522,
+      "official_shape_counts": {
+        "(48, 96)": 6045,
+        "(64, 64)": 5272,
+        "(32, 128)": 1285,
+        "(32, 160)": 463,
+        "(40, 112)": 3183,
+        "(32, 192)": 172,
+        "(32, 352)": 6,
+        "(32, 224)": 65,
+        "(32, 256)": 23,
+        "(32, 288)": 7,
+        "(32, 320)": 1
+      },
+      "adapted_shape_changes": {
+        "(64, 64)->(64, 96)": 5272
+      },
+      "official_ctc_infeasible": [
+        {
+          "sample_id": "train1/000008472",
+          "label_length": 17,
+          "minimum_ctc_steps": 17,
+          "official_shape": [
+            64,
+            64
+          ]
+        },
+        {
+          "sample_id": "train1/000013384",
+          "label_length": 19,
+          "minimum_ctc_steps": 19,
+          "official_shape": [
+            64,
+            64
+          ]
+        }
+      ],
+      "parity_images": 75,
+      "max_tensor_error": 0.0,
+      "tensor_differences_above_1e_6": []
+    },
+    "dev": {
+      "samples": 837,
+      "official_shape_counts": {
+        "(32, 224)": 6,
+        "(48, 96)": 306,
+        "(64, 64)": 255,
+        "(32, 128)": 69,
+        "(40, 112)": 156,
+        "(32, 160)": 32,
+        "(32, 192)": 8,
+        "(32, 320)": 1,
+        "(32, 288)": 2,
+        "(32, 256)": 2
+      },
+      "adapted_shape_changes": {
+        "(64, 64)->(64, 96)": 255
+      },
+      "official_ctc_infeasible": [],
+      "parity_images": 73,
+      "max_tensor_error": 0.0,
+      "tensor_differences_above_1e_6": []
+    }
+  }
+}
