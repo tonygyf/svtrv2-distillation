@@ -1,0 +1,38 @@
+{
+  "methods": [
+    "E1-SW",
+    "E1-C"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    123,
+    2024
+  ],
+  "host_gpu": 1,
+  "epochs": 30,
+  "steps": 3900,
+  "train_samples": 16522,
+  "dev_samples": 837,
+  "init": "official Tiny",
+  "teacher": null,
+  "kd": false,
+  "lr": 0.0001,
+  "batch_size": 128,
+  "SW": "all1950; aggregation+head975; head975; frozen eval incl buffers; optimizer/scheduler unchanged",
+  "C": "alpha=(30-epoch)/29; mix normalized paired pixels; one mixed view per original pair; validate LR only",
+  "primary": "fixed Last CER mean paired improvement >=0.3pp AND >=4/5 seeds improve; word accuracy secondary",
+  "source_sha256": {
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/data.py": "8bbfce943dbddbb965f2224f09e39abeac6a1bfc304bc061da853954b09306aa",
+    "reproduction/textzoom/supervised_schedules.py": "87caf57c83a4d5882d8e6465259ff847212f0d79eb928d7dc57e3fc984fe5dd8",
+    "reproduction/textzoom/train_supervised_schedule.py": "296abf442701f3ceaa7844fc97bf6a675c53700fd6c3074cb66e86d5a1ec8e7e",
+    "reproduction/textzoom/run_supervised_schedules.py": "b69c3e9fba43aa56b49f65a7ecd0620f8e467d53e242856fae08c8a99f0c497c",
+    "reproduction/textzoom/paired_comparison.py": "2cddd6bcb9ce123f815bf553bc27d553491a3215974c7003740f7812a078e384",
+    "reproduction/tests/test_supervised_schedules.py": "7dfd44b71a9f974ea1fff3d45da0bd019cf7780f724eb083ff0fca35f8f4f60e"
+  },
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "test_evaluated": false
+}

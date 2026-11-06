@@ -1,0 +1,27 @@
+{
+  "experiment": "E1-C · seed123 · 无蒸馏调度验证",
+  "research_family": "E1-C",
+  "seed": 123,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed123/last.pth",
+  "checkpoint_sha256": "2daf5e694e009a6f1cf4b662ff2c8adf9e2fc7bce72ee3523c955c9fb75a07a0",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "E1-C-seed123-last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.5985663082437276,
+      "strict_accuracy": 0.5782556750298686,
+      "correct": 501,
+      "character_errors": 1124,
+      "characters": 4303,
+      "cer": 0.2612131071345573
+    }
+  ]
+}

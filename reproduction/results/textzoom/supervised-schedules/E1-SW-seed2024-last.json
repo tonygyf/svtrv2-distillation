@@ -1,0 +1,27 @@
+{
+  "experiment": "E1-SW · seed2024 · 无蒸馏调度验证",
+  "research_family": "E1-SW",
+  "seed": 2024,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed2024/last.pth",
+  "checkpoint_sha256": "d5209a5718b7415063717872176a7fc82496f2d7d3a6e00b3a6bb68f5b3a8d6d",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "E1-SW-seed2024-last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6583034647550776,
+      "strict_accuracy": 0.6415770609318996,
+      "correct": 551,
+      "character_errors": 905,
+      "characters": 4303,
+      "cer": 0.2103183825238206
+    }
+  ]
+}

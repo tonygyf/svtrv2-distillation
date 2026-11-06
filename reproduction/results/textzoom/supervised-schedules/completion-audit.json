@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "new_runs_checked": 10,
+  "frozen_sources_match": true,
+  "new_test_inference": false,
+  "runs": [
+    {
+      "code": "E1-SW",
+      "seed": 42,
+      "optimizer_steps": {
+        "encoder": [
+          1950
+        ],
+        "aggregation": [
+          2925
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": true
+    },
+    {
+      "code": "E1-C",
+      "seed": 42,
+      "optimizer_steps": {
+        "encoder": [
+          3900
+        ],
+        "aggregation": [
+          3900
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": null
+    },
+    {
+      "code": "E1-SW",
+      "seed": 43,
+      "optimizer_steps": {
+        "encoder": [
+          1950
+        ],
+        "aggregation": [
+          2925
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": true
+    },
+    {
+      "code": "E1-C",
+      "seed": 43,
+      "optimizer_steps": {
+        "encoder": [
+          3900
+        ],
+        "aggregation": [
+          3900
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": null
+    },
+    {
+      "code": "E1-SW",
+      "seed": 44,
+      "optimizer_steps": {
+        "encoder": [
+          1950
+        ],
+        "aggregation": [
+          2925
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": true
+    },
+    {
+      "code": "E1-C",
+      "seed": 44,
+      "optimizer_steps": {
+        "encoder": [
+          3900
+        ],
+        "aggregation": [
+          3900
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": null
+    },
+    {
+      "code": "E1-SW",
+      "seed": 123,
+      "optimizer_steps": {
+        "encoder": [
+          1950
+        ],
+        "aggregation": [
+          2925
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": true
+    },
+    {
+      "code": "E1-C",
+      "seed": 123,
+      "optimizer_steps": {
+        "encoder": [
+          3900
+        ],
+        "aggregation": [
+          3900
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": null
+    },
+    {
+      "code": "E1-SW",
+      "seed": 2024,
+      "optimizer_steps": {
+        "encoder": [
+          1950
+        ],
+        "aggregation": [
+          2925
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": true
+    },
+    {
+      "code": "E1-C",
+      "seed": 2024,
+      "optimizer_steps": {
+        "encoder": [
+          3900
+        ],
+        "aggregation": [
+          3900
+        ],
+        "head": [
+          3900
+        ]
+      },
+      "finite_parameters": true,
+      "exposures": 495660,
+      "first1950_match_E1": null
+    }
+  ]
+}

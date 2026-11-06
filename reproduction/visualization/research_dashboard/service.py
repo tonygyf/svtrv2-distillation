@@ -37,6 +37,39 @@ def focused():return FileResponse(HERE/'static/focused.html')
 def method_review():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/method-review/diagnosis.json')
     return json.loads(path.read_text()) if path.exists() else {'status':'not_started','aggregate':[]}
+@app.get('/api/supervised-schedules')
+def supervised_schedules():
+    import statistics
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/supervised-schedules'
+    def read(name,default):
+        p=folder/name
+        return json.loads(p.read_text()) if p.exists() else default
+    data=read('summary.json',{'status':'not_started','runs':[],'jobs':[]})
+    data.update(protocol=read('locked-protocol.json',{}),audit=read('dry-run.json',{}),analysis=read('analysis.json',{}))
+    data['aggregate']=[]
+    for code in ['E1','E1-SW','E1-C']:
+        rows=[r for r in data['runs'] if r['code']==code];item={'code':code,'n':len(rows)}
+        for metric in ['accuracy_percent','cer_percent']:
+            values=[r['last_'+metric] for r in rows]
+            item[metric+'_mean']=statistics.mean(values) if values else None
+            item[metric+'_std']=statistics.stdev(values) if len(values)>1 else None
+        data['aggregate'].append(item)
+    for job in data['jobs']:
+        path=Path(job['folder'].replace('/workspace',str(root)))/'events.jsonl'
+        records=[]
+        if path.is_file():
+            for line in path.read_text().splitlines():
+                try:records.append(json.loads(line))
+                except json.JSONDecodeError:continue
+        last=records[-1] if records else {};job['step']=last.get('step',0);job['epoch']=last.get('epoch',0)
+    return data
+@app.get('/api/supervised-schedules/export.{kind}')
+def supervised_schedules_export(kind:str):
+    names={'json':'analysis.json','progress':'summary.json','csv':'comparison.csv','protocol':'locked-protocol.json','report':'无蒸馏调度五种子结果.md'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/supervised-schedules')/names[kind]
+    if not path.is_file():raise HTTPException(404,'结果尚未完成')
+    return FileResponse(path,filename=names[kind])
 @app.get('/api/method-review/export.{kind}')
 def method_review_export(kind:str):
     names={'json':'diagnosis.json','csv':'difficulty-by-seed.csv','report':'方法切换检查.md'}

@@ -1,0 +1,221 @@
+{
+  "status": "complete",
+  "aggregate": [
+    {
+      "code": "E1",
+      "kind": "last",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 66.3321385902031,
+      "accuracy_percent_std": 0.6400523410264646,
+      "cer_percent_mean": 20.54380664652568,
+      "cer_percent_std": 0.2091564025098774
+    },
+    {
+      "code": "E1-SW",
+      "kind": "last",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 65.75866188769415,
+      "accuracy_percent_std": 0.2617551051398629,
+      "cer_percent_mean": 20.943527771322334,
+      "cer_percent_std": 0.26313139399894403
+    },
+    {
+      "code": "E1-C",
+      "kind": "last",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 59.56989247311828,
+      "accuracy_percent_std": 0.39263265770979483,
+      "cer_percent_mean": 26.074831512897976,
+      "cer_percent_std": 0.24095330412883575
+    },
+    {
+      "code": "E1",
+      "kind": "best",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 66.95340501792114,
+      "accuracy_percent_std": 0.5316271316914454,
+      "cer_percent_mean": 20.450848245410178,
+      "cer_percent_std": 0.24039229451054012
+    },
+    {
+      "code": "E1-SW",
+      "kind": "best",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 66.54719235364396,
+      "accuracy_percent_std": 0.22351597292556497,
+      "cer_percent_mean": 21.064373692772485,
+      "cer_percent_std": 0.3873421640715902
+    },
+    {
+      "code": "E1-C",
+      "kind": "best",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 60.14336917562724,
+      "accuracy_percent_std": 0.3544180877942957,
+      "cer_percent_mean": 25.656518707878224,
+      "cer_percent_std": 0.32285484521147395
+    },
+    {
+      "code": "E1",
+      "kind": "last5",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 66.17921146953405,
+      "accuracy_percent_std": 0.6437437411441332,
+      "cer_percent_mean": null,
+      "cer_percent_std": null
+    },
+    {
+      "code": "E1-SW",
+      "kind": "last5",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 65.75866188769415,
+      "accuracy_percent_std": 0.2617551051398629,
+      "cer_percent_mean": 20.94259818731118,
+      "cer_percent_std": 0.2660584092645917
+    },
+    {
+      "code": "E1-C",
+      "kind": "last5",
+      "n_seeds": 5,
+      "accuracy_percent_mean": 58.73357228195938,
+      "accuracy_percent_std": 0.37515695264295407,
+      "cer_percent_mean": 26.438298861259586,
+      "cer_percent_std": 0.10757701085547954
+    }
+  ],
+  "contrasts": [
+    {
+      "candidate": "E1-SW",
+      "baseline": "E1",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.39972112479665356,
+      "word_improvement_pp": -0.5734767025089605,
+      "cer_per_seed_pp": [
+        -0.18591680223100163,
+        -0.5112712061352545,
+        -0.348594004183128,
+        -0.16267720195212643,
+        -0.790146409481757
+      ],
+      "word_per_seed_pp": [
+        -0.5973715651135006,
+        0.23894862604540024,
+        -0.23894862604540024,
+        -0.8363201911589008,
+        -1.4336917562724014
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.6671147833708488,
+          -0.13055462987089345
+        ],
+        "word": [
+          -1.146953405017921,
+          0.0
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.8116925691184528,
+          0.009339904190159424
+        ],
+        "word": [
+          -1.4575866188769413,
+          0.3345280764635604
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.7219511235915215,
+          -0.0774911260017857
+        ],
+        "word": [
+          -1.3542384286638396,
+          0.2072850236459185
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals",
+      "passed": false
+    },
+    {
+      "candidate": "E1-C",
+      "baseline": "E1",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -5.531024866372298,
+      "word_improvement_pp": -6.7622461170848265,
+      "cer_per_seed_pp": [
+        -5.2289100627469205,
+        -5.623983267487799,
+        -5.3451080641412965,
+        -5.600743667208924,
+        -5.856379270276551
+      ],
+      "word_per_seed_pp": [
+        -6.332138590203106,
+        -6.093189964157706,
+        -6.929510155316606,
+        -6.332138590203106,
+        -8.124253285543608
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -6.636214157561694,
+          -4.4844648786139105
+        ],
+        "word": [
+          -8.578255675029869,
+          -4.970131421744326
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -6.671196536091129,
+          -4.427103829265603
+        ],
+        "word": [
+          -8.793309438470729,
+          -4.778972520908005
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -5.838443843851744,
+          -5.223605888892852
+        ],
+        "word": [
+          -7.782502220245975,
+          -5.741990013923678
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals",
+      "passed": false
+    }
+  ],
+  "passed_methods": [],
+  "decision": "stop_loss_and_schedule_variants",
+  "test_evaluated": false
+}

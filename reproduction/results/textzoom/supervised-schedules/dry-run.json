@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "three_step_E1_parameters_exact": true,
+  "three_step_E1_optimizer_exact": true,
+  "freeze_checks": [
+    {
+      "stage": 1,
+      "frozen_verified": []
+    },
+    {
+      "stage": 2,
+      "frozen_verified": [
+        "encoder"
+      ]
+    },
+    {
+      "stage": 3,
+      "frozen_verified": [
+        "encoder",
+        "aggregation"
+      ]
+    }
+  ],
+  "unit_tests": 3
+}
