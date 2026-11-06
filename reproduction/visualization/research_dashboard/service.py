@@ -33,6 +33,17 @@ def catalog_for(proof=''):
     return json.loads(path.read_text())
 @app.get('/focused')
 def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/method-review')
+def method_review():
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/method-review/diagnosis.json')
+    return json.loads(path.read_text()) if path.exists() else {'status':'not_started','aggregate':[]}
+@app.get('/api/method-review/export.{kind}')
+def method_review_export(kind:str):
+    names={'json':'diagnosis.json','csv':'difficulty-by-seed.csv','report':'方法切换检查.md'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/method-review')/names[kind]
+    if not path.is_file():raise HTTPException(404,'检查尚未完成')
+    return FileResponse(path,filename=names[kind])
 @app.get('/api/proofs')
 def proofs():
     items=[]

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "prediction_files": 24,
+  "paired_subsets": 9,
+  "matches_existing_metrics": true,
+  "proof_id": "svtrv2-distillation-20261106-113744",
+  "proof_files_verified": 351,
+  "new_training": false,
+  "new_inference": false
+}
