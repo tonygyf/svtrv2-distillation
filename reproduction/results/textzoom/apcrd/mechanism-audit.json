@@ -1,0 +1,55 @@
+{
+  "warmup_dev_word_accuracy_matches_E1_all_5_epochs": false,
+  "phases": [
+    {
+      "epochs": [
+        1,
+        5
+      ],
+      "gradient_conflict": 0.026153846153846156,
+      "effective_kd_scale": 0.0,
+      "gradient_balance": 0.9411535249879727,
+      "kd_update_norm": 0.0,
+      "ctc_grad_norm": 14.22270350419558,
+      "teacher_weight_mean": 0.92173912525177
+    },
+    {
+      "epochs": [
+        6,
+        15
+      ],
+      "gradient_conflict": 0.04461538461538462,
+      "effective_kd_scale": 0.4649196498109585,
+      "gradient_balance": 0.9363319431961729,
+      "kd_update_norm": 4.796720709637301,
+      "ctc_grad_norm": 13.240822629745189,
+      "teacher_weight_mean": 0.9217389583587646
+    },
+    {
+      "epochs": [
+        16,
+        25
+      ],
+      "gradient_conflict": 0.07461538461538463,
+      "effective_kd_scale": 0.9091721343521315,
+      "gradient_balance": 0.9091721343521315,
+      "kd_update_norm": 7.929391460693799,
+      "ctc_grad_norm": 11.32995158947431,
+      "teacher_weight_mean": 0.9217388689517975
+    },
+    {
+      "epochs": [
+        26,
+        30
+      ],
+      "gradient_conflict": 0.11692307692307694,
+      "effective_kd_scale": 0.4499384194536137,
+      "gradient_balance": 0.897097039772914,
+      "kd_update_norm": 3.420247936861583,
+      "ctc_grad_norm": 8.970805502488062,
+      "teacher_weight_mean": 0.9217388749122619
+    }
+  ],
+  "first_logged_warmup_ctc_difference_step": 540,
+  "warmup_note": "3-step exact equivalence passed; formal first four dev epochs match historical E1, fifth differs while KD update remains exactly zero. Full warmup is not bitwise equivalent to the historical run; cause is not localized. No performance attribution to individual modules."
+}

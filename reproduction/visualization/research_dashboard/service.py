@@ -75,6 +75,42 @@ def stagewise_e3b():
             except json.JSONDecodeError:continue
     data['latest']=events[-1] if events else {}
     return data
+@app.get('/api/progressive-transfer')
+def progressive_transfer(seed:int=42):
+    import statistics
+    if seed not in [42,43,44]:raise HTTPException(400,'无效种子')
+    root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom/apcrd'
+    def read(name,default):
+        path=base/name
+        return json.loads(path.read_text()) if path.is_file() else default
+    data=read('summary.json',{'status':'checking','runs':[],'controls':[],'current':None})
+    data.update(protocol=read('locked-protocol.json',{}),analysis=read('analysis.json',{}),dry_run=read('dry-run.json',{}),selected_seed=seed)
+    events=[];path=root/f'reproduction/runs/textzoom-transfer/APCRD-v1-seed{seed}/events.jsonl'
+    if path.is_file():
+        for line in path.read_text().splitlines():
+            try:events.append(json.loads(line))
+            except json.JSONDecodeError:continue
+    data['latest']=events[-1] if events else {}
+    data['training']=[x for x in events if x['event']=='train']
+    data['epochs']=[x for x in events if x['event']=='transfer_epoch']
+    data['validation']=[x for x in events if x['event']=='validation']
+    seeds=[x['seed'] for x in data['runs']] or [42];data['aggregate']=[]
+    for code in ['E1','E3-B','APCRD-v1']:
+        selected=[x for x in data['runs']+data['controls'] if x['code']==code and x['seed'] in seeds]
+        row={'code':code,'n':len(selected)}
+        for metric in ['accuracy','cer']:
+            values=[x['last_'+metric+'_percent'] for x in selected]
+            row[metric+'_mean']=statistics.mean(values) if values else None
+            row[metric+'_std']=statistics.stdev(values) if len(values)>1 else None
+        data['aggregate'].append(row)
+    return data
+@app.get('/api/progressive-transfer/export.{kind}')
+def transfer_export(kind:str):
+    names={'json':'analysis.json','csv':'comparison.csv','report':'APCRD结果报告.md','protocol':'locked-protocol.json','checks':'dry-run.json'}
+    if kind not in names:raise HTTPException(404,'不支持的格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/apcrd')/names[kind]
+    if not path.is_file():raise HTTPException(404,'结果尚未完成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/stagewise-e3b/export.{kind}')
 def stagewise_e3b_export(kind:str):
     names={'json':'summary.json','report':'E6单种子检查.md','protocol':'locked-protocol.json','dryrun':'dry-run.json'}

@@ -6,7 +6,7 @@ ROOT=Path('/home/gyf/svtrv2-distillation')
 HUB=Path('/home/gyf/experiment_hub')
 DEST=HUB/'swanlog/svtrv2-distillation'
 STATE=HUB/'reports/native-textzoom-sync.json'
-LABELS={'E6-Stagewise':'固定HR教师·E3-B阶段课程','C-Sup':'质量课程·无KD','C-FixedKD':'质量课程·固定HR教师','C-RelayKD':'阶段教师接力KD','CCSD-v1':'混淆序列间隔KD','AGRD-v1':'识别敏感残差KD','E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
+LABELS={'APCRD-v1':'渐进自适应·CTC梯度优先','APCRD-Progressive':'全程LR·渐进KD','Transfer-Supervised':'统一入口·LR监督','Transfer-E3B':'统一入口·原E3-B','E6-Stagewise':'固定HR教师·E3-B阶段课程','C-Sup':'质量课程·无KD','C-FixedKD':'质量课程·固定HR教师','C-RelayKD':'阶段教师接力KD','CCSD-v1':'混淆序列间隔KD','AGRD-v1':'识别敏感残差KD','E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
@@ -49,6 +49,10 @@ def import_one(item):
         elif r['event']=='validation':
             m=r['metrics'];values={'TextZoom/开发/词准确率_percent':100*m['accuracy']}
             if 'cer' in m:values['TextZoom/开发/CER_percent']=100*m['cer']
+        elif r['event']=='transfer_epoch':
+            values={'TextZoom/每轮迁移/'+k:float(v) for k,v in r.items() if k not in ['event','epoch','step'] and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)}
+            for label,value in zip(['min','p10','median','p90','max'],r.get('teacher_weight_quantiles',[])):
+                values['TextZoom/教师权重/'+label]=value
         else:continue
         rows.setdefault(r['step'],{}).update(values)
     run=swanlab.init(project='svtrv2-distillation',name=item['name'],group='TextZoom/'+item['code'],tags=['TextZoom','正式训练',item['code']],id=item['run_id'],mode='local',log_dir=str(DEST),settings=SETTINGS,

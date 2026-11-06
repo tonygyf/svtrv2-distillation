@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "unit_tests": 5,
+  "four_policy_real_short_runs": true,
+  "supervised_exact_E1": true,
+  "e3b_exact_original_E3B": true,
+  "progressive_and_adaptive_warmup_exact_E1": true,
+  "active_KD_changes_student": true,
+  "active_projection_and_norm_bound_passed": true,
+  "no_CTC_second_derivative": true
+}

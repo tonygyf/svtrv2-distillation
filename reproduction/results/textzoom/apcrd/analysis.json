@@ -1,0 +1,133 @@
+{
+  "status": "complete",
+  "aggregate": [
+    {
+      "code": "E1",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "last_accuracy_percent_mean": 66.42771804062126,
+      "last_accuracy_percent_std": null,
+      "last_cer_percent_mean": 20.474087845689056,
+      "last_cer_percent_std": null
+    },
+    {
+      "code": "E3-B",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "last_accuracy_percent_mean": 66.78614097968936,
+      "last_accuracy_percent_std": null,
+      "last_cer_percent_mean": 19.846618638159423,
+      "last_cer_percent_std": null
+    },
+    {
+      "code": "APCRD-v1",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "last_accuracy_percent_mean": 67.26403823178016,
+      "last_accuracy_percent_std": null,
+      "last_cer_percent_mean": 20.404369044852427,
+      "last_cer_percent_std": null
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "APCRD-v1",
+      "baseline": "E1",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": 0.06971880083662561,
+      "word_improvement_pp": 0.8363201911589008,
+      "cer_per_seed_pp": [
+        0.06971880083662561
+      ],
+      "word_per_seed_pp": [
+        0.8363201911589008
+      ],
+      "cer_improved_seeds": 1,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.597988731911015,
+          0.7104805914746523
+        ],
+        "word": [
+          -0.4778972520908005,
+          2.031063321385902
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.597988731911015,
+          0.7104805914746523
+        ],
+        "word": [
+          -0.4778972520908005,
+          2.031063321385902
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-v1",
+      "baseline": "E3-B",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.5577504066930049,
+      "word_improvement_pp": 0.4778972520908005,
+      "cer_per_seed_pp": [
+        -0.5577504066930049
+      ],
+      "word_per_seed_pp": [
+        0.4778972520908005
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -1.1819276054786496,
+          0.06885669422261673
+        ],
+        "word": [
+          -0.7168458781362007,
+          1.6726403823178015
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -1.1819276054786496,
+          0.06885669422261673
+        ],
+        "word": [
+          -0.7168458781362007,
+          1.6726403823178015
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    }
+  ],
+  "seeds": [
+    42
+  ],
+  "formal_new_runs": 1,
+  "seed42_expansion_gate_passed": false,
+  "test_evaluated": false,
+  "scope": "fixed Last, matched seeds, reused development set; selected repetitions after seed42 success are not independent confirmation"
+}

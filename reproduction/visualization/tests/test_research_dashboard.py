@@ -6,6 +6,11 @@ from research_dashboard.registry import parse_report
 from research_dashboard.charts import specs
 from research_dashboard import service
 class DashboardChecks(unittest.TestCase):
+    def test_routes_do_not_shadow_archived_teacher_transfer(self):
+        paths=[r.path for r in service.app.routes]
+        self.assertEqual(len(paths),len(set(paths)))
+        self.assertIn('/api/transfer',paths)
+        self.assertIn('/api/progressive-transfer',paths)
     def test_report_keeps_best_last_and_excludes_partial_coverage(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d)/'project';root.mkdir();path=root/'E1-last.json'

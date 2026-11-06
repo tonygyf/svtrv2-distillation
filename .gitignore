@@ -96,3 +96,7 @@ test_output/
 /reproduction/runs/textzoom-stagewise-e3b/
 
 /reproduction/results/textzoom/stagewise-e3b/*-predictions.jsonl
+
+/reproduction/runs/textzoom-transfer/
+
+/reproduction/results/textzoom/apcrd/*-predictions.jsonl

@@ -1,0 +1,34 @@
+{
+  "method": "APCRD-v1",
+  "policy": "adaptive",
+  "initial_seed": 42,
+  "conditional_extra_seeds": [
+    43,
+    44
+  ],
+  "expansion_rule": "seed42 fixedLast word accuracy > both E1/E3B AND CER < both E1/E3B",
+  "epochs": 30,
+  "steps": 3900,
+  "phase_epochs": [
+    5,
+    10,
+    10,
+    5
+  ],
+  "student_input": "actual LR every step",
+  "teacher": "official Tiny frozen, HR every step",
+  "loss": "original E3-B confidence-weighted K4 MC CTC transcript CE + GT CTC",
+  "control": "project KD against negative CTC dot product; cap projected KD norm at CTC norm; schedule maximum1",
+  "optimizer": "AdamW1e-4 wd.05 cosine3900 bf16 clip5; no stage resets",
+  "primary": "fixedLast dev CER and word accuracy; no new test inference",
+  "source_sha256": {
+    "train_transfer.py": "0484c10855bcdf4a3d456f92841fae51ca60b02137496159c9374e12db225631",
+    "transfer_control.py": "4518b0ea59ff98948313f08a33b7a3fbdd61ef2856381d19101ba7cd7bf8f142",
+    "run_transfer.py": "b9a18619b0ae6870ee3427b74c4e8dd6ead8ae596789c061baa7b9ed83714e03",
+    "train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52"
+  },
+  "tests_sha256": "3698ce7c644d76a749b60b4722e9929721896c82ae5e8c582570418129e95265",
+  "data_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "initial_checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6"
+}

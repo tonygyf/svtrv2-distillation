@@ -9,21 +9,18 @@ with sync_playwright() as p:
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
     page.wait_for_selector('#ocr-native-research iframe')
     frame=page.locator('#ocr-native-research iframe').content_frame
-    frame.locator('#e6Table tbody tr').first.wait_for()
-    assert frame.locator('#e6Table tbody tr').count()==3
-    assert page.frames[1].evaluate("charts.e6Cer.getOption().series[0].type==='bar'")
-    page.screenshot(path=str(OUT/'swanlab-E6-stagewise.png'),full_page=True)
-    frame.locator('#stageResults > summary').click()
-    frame.locator('#stageTable tbody tr').first.wait_for()
+    frame.locator('#apTable tbody tr').first.wait_for()
+    assert frame.locator('#apTable tbody tr').count()==3
+    assert page.frames[1].evaluate("charts.apCer.getOption().series[0].type==='bar'")
+    assert 'APCRD' in frame.locator('#status').inner_text()
     assert page.locator('#ocr-bridge-toolbar > button').count()==2
     assert frame.locator('nav').count()==0
-    assert frame.locator('#stageTable tbody tr').count()==5
-    assert frame.locator('#stageJobs tbody tr').count()==15
-    assert frame.locator('#stageQuality tbody tr').count()==4
-    assert '阶段式' in frame.locator('#status').inner_text()
-    assert page.frames[1].evaluate("charts.stageCer.getOption().series[0].type==='bar'")
-    frame.locator('#stageCer').scroll_into_view_if_needed()
-    page.screenshot(path=str(OUT/'swanlab-staged-transfer.png'),full_page=True)
+    page.screenshot(path=str(OUT/'swanlab-APCRD.png'),full_page=True)
+    frame.locator('#apMonitor > summary').click()
+    assert frame.locator('#apEpochs tbody tr').count()==30
+    assert page.frames[1].evaluate("charts.apCoef.getOption().series[0].data.length===30")
+    frame.locator('#apGrad').scroll_into_view_if_needed()
+    page.screenshot(path=str(OUT/'swanlab-APCRD-gradients.png'),full_page=True)
     page.locator('#ocr-proof-tab').click()
     frame.locator('#archiveTable tbody tr').first.wait_for()
     assert frame.locator('#archiveTable tbody tr').count()==3
@@ -31,6 +28,13 @@ with sync_playwright() as p:
     assert '未达到预设门槛' in frame.locator('#archiveFinding').inner_text()
     assert page.frames[1].evaluate("charts.archiveCer.getOption().series[0].type==='bar'")
     page.screenshot(path=str(OUT/'swanlab-compact-archive.png'),full_page=True)
+    frame.locator('#previousC > summary').click()
+    assert frame.locator('#e6Table tbody tr').count()==3
+    frame.locator('#stageResults > summary').click()
+    assert frame.locator('#stageTable tbody tr').count()==5
+    assert frame.locator('#stageJobs tbody tr').count()==15
+    assert page.frames[1].evaluate("charts.stageCer.getOption().series[0].type==='bar'")
+    frame.locator('#previousC > summary').click()
     frame.locator('details').last.locator('summary').click()
     link=frame.locator('#proofLinks a').first
     with page.expect_popup() as opened:link.click()
@@ -42,7 +46,7 @@ with sync_playwright() as p:
     page.locator('#ocr-original-tab').click();page.wait_for_timeout(500)
     assert page.locator('.chart-container').first.is_visible()
     page.locator('#ocr-enhanced-tab').click()
-    frame.locator('#e6Table tbody tr').first.wait_for()
+    frame.locator('#apTable tbody tr').first.wait_for()
     assert not errors,errors
     browser.close()
-print('PASS: two stage entries, C staged transfer and training, one-page archive, frozen Proof and native SwanLab')
+print('PASS: two stage entries, APCRD gradients, archived C/E6, one-page archive, frozen Proof and native SwanLab')

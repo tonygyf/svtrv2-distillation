@@ -1,0 +1,11 @@
+{
+  "format": "gzip UTF-8 JSON mapping repository-relative filename to exact original UTF-8 text",
+  "files": {
+    "reproduction/runs/textzoom-transfer/APCRD-v1-seed42/config.json": "5a626fa44797d4867cca61d23d8a01c772f393c4aee564bb42e579acd824eaf5",
+    "reproduction/runs/textzoom-transfer/APCRD-v1-seed42/events.jsonl": "b966c244d545fb04a746419df11711651210a2e302c59df6b45df213211e204c",
+    "reproduction/runs/textzoom-transfer/APCRD-v1-seed42/completed.json": "22b3e406b1ed624ac8e754f975cceaf88338d5cd77420a7b367ca0388a18243d",
+    "reproduction/results/textzoom/apcrd/APCRD-v1-seed42-best-dev-predictions.jsonl": "aa62be824b2c63a73ab5c412a66a7a5862164b3cd1f73bf59487a0c00ea15286",
+    "reproduction/results/textzoom/apcrd/APCRD-v1-seed42-last-dev-predictions.jsonl": "76c4bed101ddd05163a35ddeabe87b16aa5a09828a73ba4fca0ce100382b1b48"
+  },
+  "archive_sha256": "976956a5899ad9933d86f45a7cc19a0c8ad3bbdfa70ac3fee7ec29402d5afa0b"
+}

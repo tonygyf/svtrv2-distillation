@@ -1,0 +1,18 @@
+{
+  "code": "APCRD-v1",
+  "seed": 42,
+  "folder": "/workspace/reproduction/runs/textzoom-transfer/APCRD-v1-seed42",
+  "reports": {
+    "last": "/workspace/reproduction/results/textzoom/apcrd/APCRD-v1-seed42-last.json",
+    "best": "/workspace/reproduction/results/textzoom/apcrd/APCRD-v1-seed42-best.json"
+  },
+  "last_accuracy_percent": 67.26403823178016,
+  "last_cer_percent": 20.404369044852427,
+  "best_epoch": 18,
+  "last5_cer_percent": 20.432256565187078,
+  "source_hashes_match": true,
+  "teacher_frozen": true,
+  "optimizer_tensors": 174,
+  "steps": 3900,
+  "phase_checkpoints_retained": true
+}

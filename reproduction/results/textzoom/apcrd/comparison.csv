@@ -1,0 +1,4 @@
+code,n,seeds,last_accuracy_percent_mean,last_accuracy_percent_std,last_cer_percent_mean,last_cer_percent_std
+E1,1,[42],66.42771804062126,,20.474087845689056,
+E3-B,1,[42],66.78614097968936,,19.846618638159423,
+APCRD-v1,1,[42],67.26403823178016,,20.404369044852427,
