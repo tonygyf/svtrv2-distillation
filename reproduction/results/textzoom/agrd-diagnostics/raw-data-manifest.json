@@ -1,0 +1,26 @@
+{
+  "format": "gzip; original JSON retained on active server; decompress for archived per-image data",
+  "files": [
+    {
+      "file": "train-diagnostic.json",
+      "sha256": "bf4dc00ac81e008448e834bdc46037ffc8f331300e10a24a2b67002da8bd6804",
+      "bytes": 3450963,
+      "archive": "train-diagnostic.json.gz",
+      "archive_bytes": 321282
+    },
+    {
+      "file": "dev-diagnostic.json",
+      "sha256": "aeeb7a52b2083b7dfb41a441b92d95752dc2da8ac67ade13da6ca2d9a6facd34",
+      "bytes": 1413195,
+      "archive": "dev-diagnostic.json.gz",
+      "archive_bytes": 134486
+    },
+    {
+      "file": "probe-summary.json",
+      "sha256": "7a2fe0c262344d2ca335fbf94ceab04dc5c8137ab83e9defba2ff6db4cf1d7a7",
+      "bytes": 1660908,
+      "archive": "probe-summary.json.gz",
+      "archive_bytes": 137300
+    }
+  ]
+}

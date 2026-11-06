@@ -9,17 +9,14 @@ with sync_playwright() as p:
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
     page.wait_for_selector('#ocr-native-research iframe')
     frame=page.locator('#ocr-native-research iframe').content_frame
-    frame.locator('#scheduleTable tbody tr').first.wait_for()
+    frame.locator('#agrdTrialTable tbody tr').first.wait_for()
     assert page.locator('#ocr-bridge-toolbar > button').count()==2
     assert frame.locator('nav').count()==0
-    assert frame.locator('#scheduleTable tbody tr').count()==3
-    assert frame.locator('#scheduleJobs tbody tr').count()==10
-    assert '无蒸馏调度' in frame.locator('#status').inner_text()
-    assert page.frames[1].evaluate("charts.scheduleCer.getOption().series[0].type==='bar'")
-    if '全部完成' in frame.locator('#scheduleProgress').inner_text():
-        assert frame.locator('#schedulePaired tbody tr').count()==2
-        assert '停止继续修改' in frame.locator('#scheduleFinding').inner_text() or '通过开发筛选' in frame.locator('#scheduleFinding').inner_text()
-    page.screenshot(path=str(OUT/'swanlab-supervised-schedules.png'),full_page=True)
+    assert frame.locator('#agrdTrialTable tbody tr').count()==3
+    assert frame.locator('#agrdProbe tbody tr').count()==7
+    assert 'AGRD' in frame.locator('#status').inner_text()
+    assert page.frames[1].evaluate("charts.agrdTrialChart.getOption().series[0].type==='bar'")
+    page.screenshot(path=str(OUT/'swanlab-agrd.png'),full_page=True)
     page.locator('#ocr-proof-tab').click()
     frame.locator('#archiveTable tbody tr').first.wait_for()
     assert frame.locator('#archiveTable tbody tr').count()==3
@@ -38,7 +35,7 @@ with sync_playwright() as p:
     page.locator('#ocr-original-tab').click();page.wait_for_timeout(500)
     assert page.locator('.chart-container').first.is_visible()
     page.locator('#ocr-enhanced-tab').click()
-    frame.locator('#scheduleTable tbody tr').first.wait_for()
+    frame.locator('#agrdTrialTable tbody tr').first.wait_for()
     assert not errors,errors
     browser.close()
-print('PASS: two stage entries, supervised schedule progress, one-page archive, frozen Proof and native SwanLab')
+print('PASS: two stage entries, AGRD diagnostic and training stages, one-page archive, frozen Proof and native SwanLab')

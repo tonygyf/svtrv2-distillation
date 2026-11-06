@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "samples": 16522,
+  "partition": "train_only",
+  "teacher_unchanged": true,
+  "target_file": "/workspace/reproduction/runs/textzoom-agrd/diagnostics/full-targets.pth",
+  "target_sha256": "2bc616dd3d26fa7d561cb35e229fa5d1e103aaf96947bf8cd8b7fc5a5a38f280",
+  "definition": "local HR→LR sensitive residual, same as diagnostics; fp16 cached target",
+  "no_dev_or_test_targets_used_in_training": true
+}

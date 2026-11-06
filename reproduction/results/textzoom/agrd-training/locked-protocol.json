@@ -1,0 +1,30 @@
+{
+  "method": "AGRD-v1",
+  "stage": "one seed complete-model development trial",
+  "seed": 42,
+  "epochs": 30,
+  "steps": 3900,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "init": "same official Tiny as E1",
+  "teacher": "official Tiny frozen offline target cache; no teacher forward during training",
+  "target": "same aligned sensitive residual as D diagnostics, LR coordinates",
+  "student": "LR encoder + zero-output-init conv3x3(256,32) GELU conv1x1(32,256) residual addition + original decoder; all parameters trainable",
+  "normalization": "training teacher-LR channel mean/std, fixed buffers",
+  "alpha": 1.0,
+  "loss": "supervised label CTC + lambda_R SmoothL1(predicted_residual,cached_teacher_residual)",
+  "lambda": "once from1024 training images initial CTC/SmoothL1; fixed all3900 steps, no warmup/search",
+  "no_other_KD": true,
+  "selection": "Last fixed3900 primary; Best earliest dev word maximum; no test",
+  "screening": "Last CER improvement versus same-seed E1 >=0.3pp permits matched5seed follow-up; compare E3-B descriptively, not fortunate seed42-only rejection",
+  "decision_note": "Original diagnostic tool applied an extra0.3pp frozen-probe gate that was not required by user stage2. Preserve that failed internal screen; this trial follows user sequence after positive heldout R2 and small positive actual prediction effect. No target/loss/probe selection changed.",
+  "source_sha256": {
+    "reproduction/textzoom/agrd.py": "7fbcfe1ff1712425fe33cced82badb85f4b9cb4c25f7c34578b1c713be0953ae",
+    "reproduction/textzoom/cache_agrd_targets.py": "00486803a532e7f78bb309784b19b8471c1a6c310ecd733174e51bc3b02c8f7f",
+    "reproduction/textzoom/train_agrd.py": "d397e1ac92ede502da79a62c702071868e4dd94c9f08496631fb88388a26aa9c",
+    "reproduction/textzoom/run_agrd_trial.py": "05a42fafc36e0be0f0e6fb7962a30ef499d834a08d1b54e12bd9f39084fee126"
+  },
+  "diagnostic_summary_sha256": "fb182297193e3cf0b176a4cd04a0598ef8c1603de4d9732fe86b4f1e2e05ee58",
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952"
+}

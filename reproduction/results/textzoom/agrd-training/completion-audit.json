@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "optimizer_parameter_tensors": 178,
+  "optimizer_steps": 3900,
+  "same_E1_initialization": true,
+  "frozen_teacher_cache_verified": true,
+  "finite_parameters": true,
+  "dev_validation_matches_evaluation": true,
+  "test_inference": false,
+  "new_parameters": 82208,
+  "total_parameters": 5210463
+}

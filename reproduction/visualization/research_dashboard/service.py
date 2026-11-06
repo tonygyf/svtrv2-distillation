@@ -33,6 +33,29 @@ def catalog_for(proof=''):
     return json.loads(path.read_text())
 @app.get('/focused')
 def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/agrd')
+def agrd():
+    root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom'
+    def read(path,default):return json.loads(path.read_text()) if path.is_file() else default
+    diagnostic=read(base/'agrd-diagnostics/dev-diagnostic.json',{})
+    probes=read(base/'agrd-diagnostics/probe-summary.json',{})
+    progress=read(base/'agrd-training/status.json',{'status':'not_started'})
+    training=[]
+    events=root/'reproduction/runs/textzoom-agrd/AGRD-v1-seed42/events.jsonl'
+    if events.exists():
+        for line in events.read_text().splitlines():
+            try:training.append(json.loads(line))
+            except json.JSONDecodeError:continue
+    progress['latest']=training[-1] if training else {}
+    controls=[{k:r[k] for k in ['code','seed','last_accuracy_percent','last_cer_percent']} for r in read(base/'e3-repeat/repeat-summary.json',{'runs':[]})['runs'] if r['seed']==42 and r['code'] in ['E1','E3-B']]
+    return {'diagnostic':read(base/'agrd-diagnostics/summary.json',{}),'metrics':diagnostic.get('metrics',{}),'probes':[{k:v for k,v in r.items() if k not in ['per_image_mse_advantage','teacher_cases','student_cases']} for r in probes.get('rows',[])],'quantization':read(base/'agrd-diagnostics/quantization-audit.json',{}),'progress':progress,'trial':read(base/'agrd-training/summary.json',{}),'controls':controls,'calibration':read(base/'agrd-training/calibration.json',{}),'dry_run':read(base/'agrd-training/dry-run.json',{}),'training':[{k:r[k] for k in ['step','epoch','ctc_loss','residual_term','loss'] if k in r} for r in training if r.get('event')=='train']}
+@app.get('/api/agrd/export.{kind}')
+def agrd_export(kind:str):
+    names={'diagnostic':'agrd-diagnostics/D阶段诊断报告.md','probe':'agrd-diagnostics/probe-summary.json','protocol':'agrd-training/locked-protocol.json','trial':'agrd-training/AGRD单种子结果.md','json':'agrd-training/summary.json','examples':'agrd-diagnostics/examples.png','csv':'agrd-training/comparison.csv','probe_csv':'agrd-diagnostics/probe-comparison.csv'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom')/names[kind]
+    if not path.exists():raise HTTPException(404,'该阶段结果尚未完成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/research-audit')
 def research_audit():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/research-audit/ABC覆盖核查.json')

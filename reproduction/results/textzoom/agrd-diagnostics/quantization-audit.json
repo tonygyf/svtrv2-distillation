@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "fp32_E1_CER": 20.474087845689056,
+  "fp16_cache_E1_CER": 20.474087845689056,
+  "sensitive_predictions": [
+    {
+      "probe": "ridge1x1",
+      "CER_gain_vs_same_cached_baseline_pp": 0.23239600278875372,
+      "paired_image_CI95": [
+        -0.18327710949631631,
+        0.6583665491247187
+      ]
+    },
+    {
+      "probe": "conv3x3",
+      "CER_gain_vs_same_cached_baseline_pp": 0.18591680223100226,
+      "paired_image_CI95": [
+        -0.23776549609835096,
+        0.6295437632713042
+      ]
+    }
+  ],
+  "interpretation": "Prediction effect compared to same cached-feature baseline; reused dev, conditional on fitted probes, not cross-seed evidence."
+}

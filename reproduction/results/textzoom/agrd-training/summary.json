@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "seed": 42,
+  "comparison": [
+    {
+      "code": "E1",
+      "seed": 42,
+      "last_accuracy_percent": 66.42771804062126,
+      "last_cer_percent": 20.474087845689056,
+      "best_accuracy_percent": 67.02508960573476,
+      "best_cer_percent": 20.334650244015805
+    },
+    {
+      "code": "E3-B",
+      "seed": 42,
+      "last_accuracy_percent": 66.78614097968936,
+      "last_cer_percent": 19.846618638159423,
+      "best_accuracy_percent": 67.14456391875747,
+      "best_cer_percent": 20.009295840111548
+    },
+    {
+      "code": "AGRD-v1",
+      "seed": 42,
+      "last_accuracy_percent": 66.42771804062126,
+      "last_cer_percent": 20.49732744596793,
+      "best_accuracy_percent": 66.78614097968936,
+      "best_cer_percent": 20.77620264931443,
+      "best_epoch": 23,
+      "last5_cer_percent": 20.58099000697188,
+      "parameters": 5210463,
+      "residual_parameters": 82208
+    }
+  ],
+  "CER_gain_vs_E1_pp": -0.02323960027887395,
+  "decision": "stop_AGRD_v1_before_repeats",
+  "lambda_r": 86.34879089917574,
+  "test_evaluated": false,
+  "stage": "single seed development screening, not a method-level conclusion"
+}

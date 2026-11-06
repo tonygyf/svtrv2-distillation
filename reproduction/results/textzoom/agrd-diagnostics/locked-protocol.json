@@ -1,0 +1,21 @@
+{
+  "stage": "D diagnostics1+probe2 only",
+  "teacher": "/workspace/weights/tiny/best.pth",
+  "teacher_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "student": "/workspace/reproduction/runs/textzoom/E1-lrft/last.pth",
+  "student_sha256": "3949251132b0e3d0a7a4a77ff08ad2b129b73bbea34395ad37fc7e611977b977",
+  "fit_images": 2048,
+  "fit_selection_seed": 20261106,
+  "dev_images": 837,
+  "matching": "hard local cosine HR→LR, dy±1 dx±2; distance tie preference1e-6; no learned alignment",
+  "sensitivity": "abs(logP_CTC(GT) feature gradient)/(abs gradient+per-image mean abs gradient+eps); detached",
+  "probe": "ridge1x1 lambda1e-3; nonlinear3x3 256→32 GELU 1x1→256;20 epochs AdamW1e-3 wd1e-4 bs64; fixed last; no validation tuning",
+  "full_training_gate": "sensitive conv: oracle student CER gain>=0.3pp AND heldout R2>0 AND paired image MSE advantage95%CI lower>0 AND predicted student CER gain>=0.3pp",
+  "test_evaluated": false,
+  "source_sha256": {
+    "reproduction/textzoom/agrd.py": "7fbcfe1ff1712425fe33cced82badb85f4b9cb4c25f7c34578b1c713be0953ae",
+    "reproduction/textzoom/run_agrd_diagnostics.py": "3ccd685c3f1ab24ace70f5841ec01b9aa2e05a439e82ed51be8c3087003c6fb6",
+    "reproduction/tests/test_agrd.py": "77ab789fd337822014537a8cd79e7b47743475dd7cd9c29478321c5222365f9a"
+  },
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952"
+}

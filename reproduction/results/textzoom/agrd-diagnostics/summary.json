@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "stage": "D diagnostic and residual predictability only",
+  "criteria": {
+    "oracle_student_CER_improvement_at_least_point3": true,
+    "heldout_R2_positive": true,
+    "MSE_beats_train_mean_with_positive_image_CI": true,
+    "predicted_student_CER_improvement_at_least_point3": false
+  },
+  "decision": "stop_current_target_before_full_training",
+  "student_baseline_CER": 20.474087845689056,
+  "oracle_sensitive_CER": 12.897978154775737,
+  "predicted_sensitive_CER": 20.288171043458053,
+  "train_samples": 2048,
+  "dev_samples": 837,
+  "test_evaluated": false,
+  "probe_models_trained": 6,
+  "full_OCR_training_started": false,
+  "teacher_student_frozen": true
+}

@@ -75,3 +75,14 @@ test_output/
 /reproduction/results/textzoom/fd-five/*-predictions.jsonl
 
 /reproduction/results/textzoom/supervised-schedules/*-predictions.jsonl
+
+/reproduction/runs/textzoom-agrd/
+
+/reproduction/results/textzoom/agrd-training/*-predictions.jsonl
+/reproduction/results/textzoom/agrd-diagnostics/probe-raw.json
+/reproduction/results/textzoom/agrd-diagnostics/probe-aligned.json
+/reproduction/results/textzoom/agrd-diagnostics/probe-sensitive.json
+
+/reproduction/results/textzoom/agrd-diagnostics/train-diagnostic.json
+/reproduction/results/textzoom/agrd-diagnostics/dev-diagnostic.json
+/reproduction/results/textzoom/agrd-diagnostics/probe-summary.json

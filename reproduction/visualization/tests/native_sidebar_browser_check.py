@@ -3,8 +3,8 @@ import json,urllib.request
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 HUB=Path('/home/gyf/experiment_hub');state=json.loads((HUB/'reports/native-textzoom-sync.json').read_text())
-assert len(state['sources'])==state['discovered_formal_runs']==35 and not state['errors']
-api=json.load(urllib.request.urlopen('http://127.0.0.1:5098/api/v1/project'))['data'];experiments=api['experiments'];assert len(experiments)==52
+assert len(state['sources'])==state['discovered_formal_runs'] and len(state['sources'])>=35 and not state['errors']
+api=json.load(urllib.request.urlopen('http://127.0.0.1:5098/api/v1/project'))['data'];experiments=api['experiments'];assert len(experiments)==17+len(state['sources'])
 lookup={r['run_id'].rsplit('-',1)[-1]:r for r in experiments}
 for r in state['sources'].values():
     actual=lookup[r['run_id']]
@@ -26,4 +26,4 @@ with sync_playwright() as p:
     page.screenshot(path=str(HUB/'reports/research-dashboard/swanlab-native-dlrg-curves.png'),full_page=True)
     assert not errors,errors
     browser.close()
-print('PASS: 17 original +35 formal histories, native sidebar search and DLRG source curves')
+print(f'PASS: 17 original +{len(state["sources"])} formal histories, native sidebar search and DLRG source curves')

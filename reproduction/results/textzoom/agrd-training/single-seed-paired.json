@@ -1,0 +1,91 @@
+{
+  "comparisons": [
+    {
+      "candidate": "AGRD-v1",
+      "baseline": "E1",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.023239600278875203,
+      "word_improvement_pp": 0.0,
+      "cer_per_seed_pp": [
+        -0.023239600278875203
+      ],
+      "word_per_seed_pp": [
+        0.0
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.7182576459684893,
+          0.6689203245267314
+        ],
+        "word": [
+          -1.4336917562724014,
+          1.4336917562724014
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.7182576459684893,
+          0.6689203245267314
+        ],
+        "word": [
+          -1.4336917562724014,
+          1.4336917562724014
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "AGRD-v1",
+      "baseline": "E3-B",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.6507088078085057,
+      "word_improvement_pp": -0.35842293906810035,
+      "cer_per_seed_pp": [
+        -0.6507088078085057
+      ],
+      "word_per_seed_pp": [
+        -0.35842293906810035
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -1.3434862509917114,
+          0.023619865838054647
+        ],
+        "word": [
+          -1.7921146953405016,
+          1.0752688172043012
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -1.3434862509917114,
+          0.023619865838054647
+        ],
+        "word": [
+          -1.7921146953405016,
+          1.0752688172043012
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    }
+  ],
+  "scope": "conditional on fitted seed42 models only; not cross-seed evidence"
+}

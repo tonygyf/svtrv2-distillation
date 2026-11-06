@@ -1,0 +1,10 @@
+{
+  "lambda_r": 86.34879089917574,
+  "samples": 1024,
+  "partition": "training_only",
+  "initial_mean_CTC": 1.4941867738962173,
+  "initial_mean_SmoothL1": 0.017304084496572614,
+  "combined_parameter_gradient_norm_CTC": 44.79877151798587,
+  "combined_parameter_gradient_norm_scaled_residual": 0.24411535895262154,
+  "rule": "one train-only initial loss magnitude ratio; no search or subsequent retuning"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "disabled_backbone_parameters_exact_E1": true,
+  "disabled_backbone_optimizer_exact_E1": true,
+  "enabled_three_steps_finite": true,
+  "inference": "LR input only",
+  "second_derivatives": false
+}

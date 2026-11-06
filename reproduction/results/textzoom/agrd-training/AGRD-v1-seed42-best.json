@@ -1,0 +1,27 @@
+{
+  "experiment": "AGRD-v1 seed42 · 单次开发验证",
+  "research_family": "AGRD-v1",
+  "seed": 42,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-agrd/AGRD-v1-seed42/best.pth",
+  "checkpoint_sha256": "87e16f8457c8f093013d41da9458ec94d5036972aecedd9a723353d2cbc2ed75",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "AGRD-v1-seed42-best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6678614097968937,
+      "strict_accuracy": 0.6475507765830346,
+      "correct": 559,
+      "character_errors": 894,
+      "characters": 4303,
+      "cer": 0.20776202649314432
+    }
+  ]
+}

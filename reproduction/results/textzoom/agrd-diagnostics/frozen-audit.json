@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "teacher_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "student_sha256": "20ae85893f30f5a18bd5046389ead3e8680267085fac157a322dc14df9bd3c76",
+  "OCR_parameters_updated": false,
+  "second_derivatives_used": false,
+  "dev_regression_matches_E1": true,
+  "test_inference": false
+}
