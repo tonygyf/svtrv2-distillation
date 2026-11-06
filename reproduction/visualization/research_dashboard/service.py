@@ -33,6 +33,16 @@ def catalog_for(proof=''):
     return json.loads(path.read_text())
 @app.get('/focused')
 def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/research-audit')
+def research_audit():
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/research-audit/ABC覆盖核查.json')
+    sync=Path('/home/gyf/experiment_hub/reports/native-textzoom-sync.json')
+    state=json.loads(sync.read_text()) if sync.exists() else {}
+    return {'coverage':json.loads(path.read_text()) if path.exists() else {},'native_registered':len(state.get('sources',{})),'native_sync_errors':state.get('errors',{}),'native_sync_updated':state.get('updated'),'original_records':17}
+@app.get('/api/research-audit/report')
+def research_audit_report():
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/research-audit/三个方向覆盖核查.md')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/method-review')
 def method_review():
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/method-review/diagnosis.json')

@@ -1,0 +1,262 @@
+{
+  "status": "passed",
+  "native_records": 52,
+  "original_records_retained": 17,
+  "new_formal_TextZoom_histories": 35,
+  "new_records_on_second_sync": 0,
+  "errors": {},
+  "timer": "gyf-swanlab-textzoom-sync.timer",
+  "GPU_used": false,
+  "model_training_repeated": false,
+  "runs": [
+    {
+      "run_id": "edda1d1d",
+      "name": "E1 s42 | LR监督微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E1-lrft",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "8361ad71",
+      "name": "T s42 | HR教师微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/T-hrft",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "f34b0a67",
+      "name": "E2 s42 | HR→LR普通KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E2-rawKD",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "20600921",
+      "name": "E2T s42 | 微调HR教师KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E2-adaptedKD",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "98ecf25c",
+      "name": "E1 s43 | LR监督微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E1-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "d5a90a99",
+      "name": "E2 s43 | HR→LR普通KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E2-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "329d46e5",
+      "name": "E1 s44 | LR监督微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E1-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "6bf4b967",
+      "name": "E2 s44 | HR→LR普通KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E2-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "845db1a8",
+      "name": "E3-A s42 | 教师正确性门控 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3/E3-A",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "4be8edc8",
+      "name": "E3-B s42 | 教师置信度KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3/E3-B",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "9e726ef0",
+      "name": "E3-A s43 | 教师正确性门控 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-A-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "fc4e66d4",
+      "name": "E3-B s43 | 教师置信度KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-B-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "ea4b5955",
+      "name": "E3-A s44 | 教师正确性门控 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-A-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "5b16d849",
+      "name": "E3-B s44 | 教师置信度KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-B-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "59d16822",
+      "name": "DLRG-v1 s42 | 字符对齐KD原型 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-dlrg/DLRG-v1-seed42",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "977f40db",
+      "name": "TAG-v1 s42 | 教师优势门控 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-tag/TAG-v1-seed42",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "81e8a006",
+      "name": "E5-FD s42 | 末层特征KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed42",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "1545865c",
+      "name": "E5-FD s43 | 末层特征KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "83f42945",
+      "name": "E5-FD s44 | 末层特征KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "439ae9f8",
+      "name": "E1 s123 | LR监督微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E1-seed123",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "48419645",
+      "name": "E3-B s123 | 教师置信度KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E3-B-seed123",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "57a89a3a",
+      "name": "E5-FD s123 | 末层特征KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed123",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "fc45d3f4",
+      "name": "E1 s2024 | LR监督微调 · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E1-seed2024",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "c8243b5b",
+      "name": "E3-B s2024 | 教师置信度KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E3-B-seed2024",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "f6f5ab8b",
+      "name": "E5-FD s2024 | 末层特征KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed2024",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "427bb877",
+      "name": "E1-SW s42 | 逐步冻结·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed42",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "92ef0aa7",
+      "name": "E1-C s42 | 像素课程·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed42",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "e4debe69",
+      "name": "E1-SW s43 | 逐步冻结·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "ab356323",
+      "name": "E1-C s43 | 像素课程·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed43",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "29100361",
+      "name": "E1-SW s44 | 逐步冻结·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "1688574b",
+      "name": "E1-C s44 | 像素课程·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed44",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "f4e9673b",
+      "name": "E1-SW s123 | 逐步冻结·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed123",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "dced2d04",
+      "name": "E1-C s123 | 像素课程·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed123",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "12433636",
+      "name": "E1-SW s2024 | 逐步冻结·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed2024",
+      "history_points": 390,
+      "last_step": 3900
+    },
+    {
+      "run_id": "7826d516",
+      "name": "E1-C s2024 | 像素课程·无KD · TextZoom",
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed2024",
+      "history_points": 390,
+      "last_step": 3900
+    }
+  ],
+  "seed_first_names_verified": true,
+  "names_persist_after_backend_restart": true,
+  "fixed_native_port": 5098,
+  "public_charts_http_status": 200
+}

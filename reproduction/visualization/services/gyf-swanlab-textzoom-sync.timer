@@ -1,0 +1,8 @@
+[Unit]
+Description=Scan completed TextZoom experiments every minute
+[Timer]
+OnBootSec=30
+OnUnitInactiveSec=60
+Unit=gyf-swanlab-textzoom-sync.service
+[Install]
+WantedBy=timers.target

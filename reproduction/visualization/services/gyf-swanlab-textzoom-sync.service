@@ -1,0 +1,13 @@
+[Unit]
+Description=Register completed TextZoom histories in native SwanLab
+[Service]
+Type=oneshot
+WorkingDirectory=/home/gyf/svtrv2-distillation
+ExecStart=/home/gyf/experiment_hub/venv/bin/python -m reproduction.visualization.research_dashboard.native_sync
+Environment=CUDA_VISIBLE_DEVICES=
+Environment=OPENBLAS_NUM_THREADS=1
+Nice=10
+CPUQuota=25%
+MemoryMax=512M
+StandardOutput=append:/home/gyf/experiment_hub/logs/native-textzoom-sync.log
+StandardError=append:/home/gyf/experiment_hub/logs/native-textzoom-sync.log

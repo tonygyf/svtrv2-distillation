@@ -1,0 +1,426 @@
+{
+  "date": "2026-11-06",
+  "formal_TextZoom_training_runs": 35,
+  "runs_by_method": {
+    "E1": 5,
+    "T": 1,
+    "E2": 3,
+    "E2T": 1,
+    "E3-A": 3,
+    "E3-B": 5,
+    "DLRG-v1": 1,
+    "TAG-v1": 1,
+    "E5-FD": 5,
+    "E1-SW": 5,
+    "E1-C": 5
+  },
+  "directions": {
+    "A": {
+      "status": "prototype_done_single_seed",
+      "experiment": "DLRG-v1 seed42",
+      "definition": "separate HR/LR CTC forward-backward; occurrence-order pooling of full vocabulary distributions; character KL",
+      "last_dev_accuracy_percent": 64.87455197132617,
+      "last_dev_CER_percent": 21.194515454334187,
+      "limits": [
+        "char alignment and reliability added together; no formal separate ablations",
+        "actual HR/LR inputs share fixed32x128 size; unequal time axes covered by unit tests only",
+        "one candidate one seed; no proof all character-aligned KD fails"
+      ]
+    },
+    "B": {
+      "status": "sample_level_done_character_uncertainty_partial",
+      "experiments": [
+        "E3-A three seeds",
+        "E3-B five seeds",
+        "DLRG-v1 pooled target character score one seed",
+        "TAG-v1 student advantage one seed"
+      ],
+      "not_done": [
+        "character entropy driven formal training",
+        "epistemic/aleatoric uncertainty decomposition",
+        "character probability calibration",
+        "independent character uncertainty ablation with matched repeats"
+      ]
+    },
+    "C": {
+      "status": "not_done_as_staged_KD",
+      "related_only": [
+        "frozen fine-tuned HR teacher E2T",
+        "E1-SW five seeds, no KD",
+        "E1-C five seeds, no KD",
+        "official stage1/stage2 STR training, no intermediate degradation domains"
+      ],
+      "not_done": [
+        "teacher-supervised intermediate quality domain sequence",
+        "alternating teacher/student staged knowledge transfer",
+        "isolate intermediate-domain knowledge from data exposure"
+      ]
+    }
+  },
+  "source_sha256": {
+    "reproduction/textzoom/dlrg.py": "83db02f20d9159d97f924c6f51ebcf342212bf4fdaa121b0d5af0f462b3be41d",
+    "reproduction/textzoom/train_dlrg.py": "16eb4ff92e9dcad9f922a1efa1b41ef1fc7ba8ef52dfaa99bb7f2d581066bfb3",
+    "reproduction/textzoom/reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52",
+    "reproduction/textzoom/tag.py": "59623cb0f55fc8641945f98fa08c80721d869754f1710ef3296291302de5fa11",
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/supervised_schedules.py": "87caf57c83a4d5882d8e6465259ff847212f0d79eb928d7dc57e3fc984fe5dd8",
+    "reproduction/textzoom/train_supervised_schedule.py": "296abf442701f3ceaa7844fc97bf6a675c53700fd6c3074cb66e86d5a1ec8e7e",
+    "reproduction/train.py": "8c2ca4c748b35d3cb91cf1fd76c58c002431a3ce66b7f5d437e3d90fbc9a4e61",
+    "reproduction/results/textzoom/dlrg/summary.json": "4aaf81bc3aa45adef6b1477fc4f9292c72ba08d35fe58d512ca8d9b01e3f806c",
+    "reproduction/results/textzoom/e3-repeat/three-seed-analysis.json": "371652fdcec4adec8f87507fee4fead153a88c4f951936d864ba13cddf95f678",
+    "reproduction/results/textzoom/fd-five/five-seed-analysis.json": "39e9b3216d6c8ffccb4012568f08de5286b2edf8e95f8e291fdce72e9d5f2002",
+    "reproduction/results/textzoom/supervised-schedules/analysis.json": "501a9f1a4cc290d3eff5cd0cee7c7a2152d1532eb41db92cf186d8232a687c3f"
+  },
+  "runs": [
+    {
+      "method": "E1",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E1-lrft",
+      "source_sha256": {
+        "config.json": "62f9dd06ddec2ed84d9e7c7c5351f5ac7277f5d493a6a5b08a2daa135da4e938",
+        "events.jsonl": "3d50ec9525c7319ecabe3e1977ca2563662bf07af6831d33e7ccfb6027e52c87",
+        "completed.json": "7c7bebc1cf75ce1d635c3d5c953152df189c6396f5dfeb359c009f2a5741ad37"
+      }
+    },
+    {
+      "method": "T",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/T-hrft",
+      "source_sha256": {
+        "config.json": "b4222daf1784458e5b8ad5be969afaab865ed183e6411da40a3c37cafc40b0f3",
+        "events.jsonl": "068a15c9921c80ddf917151f8100a187866f27d975d0fc4261e183c069bba899",
+        "completed.json": "a8ef5224aedb876f100d1f175bc946fc17fffba31229996e7d02ae92e575b558"
+      }
+    },
+    {
+      "method": "E2",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E2-rawKD",
+      "source_sha256": {
+        "config.json": "c6f0a6fca4de076eae407205dab6fd7d2c06e911d02d4f7a0fa190de94a990be",
+        "events.jsonl": "e1454b3a7f6979b94e428efd6474630743ebac90726ff9fd0f944460c4a77260",
+        "completed.json": "3e9bf2f0f0e921045f0e054791351b82e8476356082be94642d6aa4f1c140434"
+      }
+    },
+    {
+      "method": "E2T",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom/E2-adaptedKD",
+      "source_sha256": {
+        "config.json": "fc6620662255864106cbcbe551658342a1e15c45851a61aaaa82ab6dfbf215d4",
+        "events.jsonl": "65d0d40a07a2d752f0618dff629bac8be45b60c10cfd166e53341beef884c3b8",
+        "completed.json": "99ae665f48c6c55fda060663347996a1845dda1fec84cb124b19d52e6979442f"
+      }
+    },
+    {
+      "method": "E1",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E1-seed43",
+      "source_sha256": {
+        "config.json": "c520de4abfae86b805f8ddfd793a4ff9fca33ef1df9d722accaaa9bef81e35bb",
+        "events.jsonl": "664339e0f2c5e48c8e43ce4217c64755f5d911824592a86c5583ae5c00bed7ae",
+        "completed.json": "63c0a387115379905f343b1157c517e411a63b1169e199a9dfc36885d1da916e"
+      }
+    },
+    {
+      "method": "E2",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E2-seed43",
+      "source_sha256": {
+        "config.json": "71f3f6d32719fd54ff4999b921ee7adb4a98a1f64604cb787a240004f06885f2",
+        "events.jsonl": "f66614609f1f351032301da84f56697c5f1fd63b20b903a5e845989d4da666fc",
+        "completed.json": "e82e07a7f7ec865102cf75cb4a9bf98678f00da5fb5d5095f36e8e835242c58f"
+      }
+    },
+    {
+      "method": "E1",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E1-seed44",
+      "source_sha256": {
+        "config.json": "521ab8fafca2b8df89dc801d660960529c60824984cd0bd0f53e6d502259494d",
+        "events.jsonl": "4d0afa27bd30cc6c924f75ab9dd23f068975f29c7d8d96b45a95d3f270dcc693",
+        "completed.json": "ecf7ce0a817733cd4fc5aa2d72889ab604549710da8696a7fd04e8f8cf8c6b92"
+      }
+    },
+    {
+      "method": "E2",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-followup/E2-seed44",
+      "source_sha256": {
+        "config.json": "de47bb21c4a3a6a3b5c2d0cd6cb9ec0e31a8516ca2596fd2ae23a6f2ebaeb26f",
+        "events.jsonl": "ccb28af201f6c4f842ac2bd6cc635df07586731469659526e0771ce9ca6927b3",
+        "completed.json": "c03f89ac779c56ee302fbf0af02bf67833c79e1afc72ae4432638bab1426c4d2"
+      }
+    },
+    {
+      "method": "E3-A",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3/E3-A",
+      "source_sha256": {
+        "config.json": "75982e007a621cd5b055b011b1a64b6468f1465120dfa42f88af6659974ac33c",
+        "events.jsonl": "46b0ad9fd153bef7ea2e21c281a00281bb9394b70eb9454222cb00301ec7c050",
+        "completed.json": "ea8f8c298c29597c2c792c404a051994c45d8719955b0969dc8edc039bda66a0"
+      }
+    },
+    {
+      "method": "E3-B",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3/E3-B",
+      "source_sha256": {
+        "config.json": "89e945e3e8cb57b97d46624a3fc0f7783d75de897ce2c9d6dbbb945eb19be355",
+        "events.jsonl": "898edbfe2d61f3b88408c61b344cf016533be917d05a76c0ffa3167df5aa1750",
+        "completed.json": "b19384e40330754794f72d2869aa540b51c5e899f7e0a1d69e572b6f9a0343b2"
+      }
+    },
+    {
+      "method": "E3-A",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-A-seed43",
+      "source_sha256": {
+        "config.json": "4db2241606e94fca61578284996a4a26df33813a019ad6da608e86157720b624",
+        "events.jsonl": "dfacb9a6cbbe0e24ffee5d8cbc97ec5dabe692d148e6b17d4698887bccf43747",
+        "completed.json": "f92546eb266329d179e0e0d4c499c092e55256d4d25e7b6e455974445d41c7a0"
+      }
+    },
+    {
+      "method": "E3-B",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-B-seed43",
+      "source_sha256": {
+        "config.json": "383ac4bcb4de12c59968b9218d723777a2c947d060257077dfb01f10a5fcb5ec",
+        "events.jsonl": "938600a8e50d300c0be118133babddb5d39adfa0a451bb096a47b056db31b62a",
+        "completed.json": "168cd48df25489f5905a3d03b8b039bb13c7c425a7f6a98395cdebe9cd54b389"
+      }
+    },
+    {
+      "method": "E3-A",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-A-seed44",
+      "source_sha256": {
+        "config.json": "b2ac10c108e5c4095cf15e2de9687445a87600080c682f7f193d88b3d6e2c3a9",
+        "events.jsonl": "96a7fa811e049722da2db409d26935491cefa9431aa6688806e8a9fdb7db9558",
+        "completed.json": "83a5a1a81338450c9aeec4a9d7ba94ca64933e5abd01305798267cedb577eb44"
+      }
+    },
+    {
+      "method": "E3-B",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-e3-repeat/E3-B-seed44",
+      "source_sha256": {
+        "config.json": "431073a48fd11588462cf6e08e0ca64f08d268f2a4b78f9cdd35ded71fafbefc",
+        "events.jsonl": "7f5da8e09ca457b2514981f037d5b7e0132d8d4bbcba6b570e72d6b0daf71f37",
+        "completed.json": "b0c59bc1e5a39dac5b52a2c72929b6b3b7883e0155825d8938cc7ec9e508544b"
+      }
+    },
+    {
+      "method": "DLRG-v1",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-dlrg/DLRG-v1-seed42",
+      "source_sha256": {
+        "config.json": "d2da394e838e838d238e23711d2e553641c8b5383c7df9ebc38814bf851bde7d",
+        "events.jsonl": "ead4248e5213d2dbdec6087b5be813ce8b2aedc4f20e97c81047b72286ad07bf",
+        "completed.json": "bde1fb876ecdad8b6d0ed163d1e98d37ceaf4e3f0c36906c1164cac855385f82"
+      }
+    },
+    {
+      "method": "TAG-v1",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-tag/TAG-v1-seed42",
+      "source_sha256": {
+        "config.json": "4f0f790d2883eefbd830a29469cc442868e9a84c591c912878884629d37d070c",
+        "events.jsonl": "f374b08397efb06599fbafa8336c85dfe87edf03b2c58563efe67918389207b5",
+        "completed.json": "e6cae8e3077dd68f23dfb60bdea90f03ffe8d925dcc4839bd13d09a11bf6f748"
+      }
+    },
+    {
+      "method": "E5-FD",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed42",
+      "source_sha256": {
+        "config.json": "b86c62098183437405ed473247e38338825c7166c2cfe950ae0cfd384ca01168",
+        "events.jsonl": "00711a5aca5162553d107884d9670a7e68628cbee2ce491a370ed842ddf45271",
+        "completed.json": "d81331f176232f93413c2fe961a079c6e9fb9a50a45fe029746078a084eb92dc"
+      }
+    },
+    {
+      "method": "E5-FD",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed43",
+      "source_sha256": {
+        "config.json": "d617c5f65ea68c0d3c243881d0198cfcb3f99e1ab7980d7ecca949f43b8ed201",
+        "events.jsonl": "032cd6cd3f2667f12166a1bfe8139cfaf209388a6332f44915f4226047aa6338",
+        "completed.json": "3e7c390e078f2f8b26e1012acff2d8ac5b8cc5f9037dc7eab84149790d998c80"
+      }
+    },
+    {
+      "method": "E5-FD",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed44",
+      "source_sha256": {
+        "config.json": "c8d71b124c395b2e1ba3a199404dddc72ee9d9871a2c6bf8d3c0d7eb0ac36ff4",
+        "events.jsonl": "891ea72790ff2de88b36014187ae4c8e4a5a96fddb506639cf9efdf4d7c8ec1e",
+        "completed.json": "a994caff934346d393e3ddd89ea616e14ffab72dee108d3a5475d7851ef51628"
+      }
+    },
+    {
+      "method": "E1",
+      "seed": 123,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E1-seed123",
+      "source_sha256": {
+        "config.json": "73e498f4454887ce5939d28ab73f4739b1741b02a4e65dba0136201a06c31604",
+        "events.jsonl": "f6dde27ecc25aa543b6c3b6bf41c416f8ecb4a1bbf07278fdf221662aef8f53c",
+        "completed.json": "0cf1d718eb9b8b7bf6edbe29c23d4e9ed34d9c38c59918e72ae6a56747c2e500"
+      }
+    },
+    {
+      "method": "E3-B",
+      "seed": 123,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E3-B-seed123",
+      "source_sha256": {
+        "config.json": "89fe3ef63def36054feca1914dc232aa3853d54400c8f179dfa5cb254a4def53",
+        "events.jsonl": "4fc1e074b8d1e3cf4c47cba02bad37ade824030af4a022374da97a91d23d42fc",
+        "completed.json": "fbb4902b2f9f08462110c8f53bda25262a9666aaca3bf3f4f12bd782f62f8cba"
+      }
+    },
+    {
+      "method": "E5-FD",
+      "seed": 123,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed123",
+      "source_sha256": {
+        "config.json": "c72fe097d19dfdbc8f7e87cc84b6a696c84c98adb79a3c3451153d13d5e73a8e",
+        "events.jsonl": "0480e03067004fc7339c520526c4c89922150f7114da926cab4637e46c7b1382",
+        "completed.json": "a5cb776fc0e4e1ae9ae871c69edc39999e80a1a390ad94c1c2eb85901533e996"
+      }
+    },
+    {
+      "method": "E1",
+      "seed": 2024,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E1-seed2024",
+      "source_sha256": {
+        "config.json": "fb3c1a9613c7e37526992016949b0a9c6e2e9f58942b765f70d90deb3fcc0c72",
+        "events.jsonl": "68edcbe0bff4bd3144522ca80459fa4ebe6d07744bee1c05713b0ac0cbc43b55",
+        "completed.json": "8d9622c77ea231209e6e1ff8c96f5615792bf27c4027b1888f2514a809559610"
+      }
+    },
+    {
+      "method": "E3-B",
+      "seed": 2024,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E3-B-seed2024",
+      "source_sha256": {
+        "config.json": "2baa3dfffcbe434add084e089370ef2380a7e69bfdd038e2e23722f836cc81fd",
+        "events.jsonl": "019fd9a3691516c18a15711337e7f5c3ce063242ac85098286ac0b787832c59e",
+        "completed.json": "36371e4cc05f3febf56194b589e94753b68c880d895d5e5a8445c0c05120b8f8"
+      }
+    },
+    {
+      "method": "E5-FD",
+      "seed": 2024,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-fd-five/E5-FD-seed2024",
+      "source_sha256": {
+        "config.json": "c840583575eb1f4a345a0582aa4edb24305a9816c5761e8d6f705c3fdaf8a30c",
+        "events.jsonl": "71a18a93a792ad7c45a22ab4e4e65ce8c10a44f4706b94bdca49b43f3f532962",
+        "completed.json": "63706b8901d73ca10b38053c072c4b610cb99b8ad614f347894666e04f3c9b3f"
+      }
+    },
+    {
+      "method": "E1-SW",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed42",
+      "source_sha256": {
+        "config.json": "3d4421b709347d1de6ca5cd8f15473f3efe3034c95bdea108fd4d538a16620e9",
+        "events.jsonl": "33ea912d124a7073f3d6210627709f4742d7efe39a33442452a5404dc49d0533",
+        "completed.json": "80d262614c9c26aee3c302268a7e0a12260cea5f237fb85e361ececb64d3cf7c"
+      }
+    },
+    {
+      "method": "E1-C",
+      "seed": 42,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed42",
+      "source_sha256": {
+        "config.json": "cb1d5fb802c16f790c5f52a6bffd59a5e53446adf128ecd62585abe3b4363f40",
+        "events.jsonl": "351b106d2970a81ada1e9986a56a55a37511c08626b139687125336b9e92d36c",
+        "completed.json": "5883cec0514c8664a7bd9343e59b0f08422cb08dfd22ba4925f3e8b81114d45c"
+      }
+    },
+    {
+      "method": "E1-SW",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed43",
+      "source_sha256": {
+        "config.json": "20a94760c2db5126f9c9843cc24fa6c216d9232aadf88887056bde8179034cca",
+        "events.jsonl": "738341cb3e60320d23d5e7d512a30d40803afe0b7e32f10372245f6b605fe18b",
+        "completed.json": "03f8dbb439ab56cf8392ef0db57404f08abaf42a75d6c6de6cb107f5e8fa5c70"
+      }
+    },
+    {
+      "method": "E1-C",
+      "seed": 43,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed43",
+      "source_sha256": {
+        "config.json": "e6198adc2bc493ce9aa1ea0cfbad61f3cac860ba4d114270bf300397abb025b5",
+        "events.jsonl": "5c5b737d0a4bff0c762d3e599cf346f39c51df9d51ebaccbc8b64a6d60138cfc",
+        "completed.json": "e5b3cd30fbf37ed54f814a20108b85fd536f9ad4902a278b5b8b3e5a2753ed29"
+      }
+    },
+    {
+      "method": "E1-SW",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed44",
+      "source_sha256": {
+        "config.json": "2217d0ccbb3f311430af0d2d0a61f2f6411329e20c7e282c8454d4e0a92cbfa6",
+        "events.jsonl": "9e27584c3af19eac4e0ecc5e2ace35bfa824a4e5ac36db5e4eddc74a5a266ebc",
+        "completed.json": "d6c463bb05547857f4653d94896acd3475969386c06a5276d1d545b275813604"
+      }
+    },
+    {
+      "method": "E1-C",
+      "seed": 44,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed44",
+      "source_sha256": {
+        "config.json": "871166b96dfabb66916003277fa1559c86877c09e3d3acce9375c8242d888c61",
+        "events.jsonl": "9f2cb7cbdd8223033f1f17a46fe33964b01192b81ad62758212b036da2fd02e7",
+        "completed.json": "be349f99e861926641766ecd09e7cd283bcbf1a47174dddb4b64e9980e9725b8"
+      }
+    },
+    {
+      "method": "E1-SW",
+      "seed": 123,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed123",
+      "source_sha256": {
+        "config.json": "f5d91ebd931b35f5e6a24497b8754224fe4b8b3b28f41b5c28e0edd6f14fe361",
+        "events.jsonl": "75775795368d520caf792bdf6b6d78e50f50b0a45b6bb6eb1d58b0e3cf135fd1",
+        "completed.json": "2de9b9b55b03ce1e0bc41b1c2d9fae9337fc17da8afd0edd266fc961dcc4304a"
+      }
+    },
+    {
+      "method": "E1-C",
+      "seed": 123,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed123",
+      "source_sha256": {
+        "config.json": "e961a01b1ab2105dfdddba95c52bf6b3269e4b63fa6be23a9180ecdad26cc734",
+        "events.jsonl": "0af5af83bfd621d54e13f122208a28e764bb429b97c06122d8cd29368c6b0659",
+        "completed.json": "ebcf4df1fa8d4b56e78070d763262e0ad44bbbf0dd573af413ee5c362f975d08"
+      }
+    },
+    {
+      "method": "E1-SW",
+      "seed": 2024,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed2024",
+      "source_sha256": {
+        "config.json": "0c59a803ea43d5722269e57b2ac82f418eb34ddc1fde3c90025a3bdfceecdce7",
+        "events.jsonl": "a3af28066506e806b64bb925967058e60460ab4dcb43f28c5d18afcce1b10414",
+        "completed.json": "d9202e078e5a267768406a071867d65b3e50cc13b41845bd02c74b4985da609a"
+      }
+    },
+    {
+      "method": "E1-C",
+      "seed": 2024,
+      "folder": "/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-supervised-schedules/E1-C-seed2024",
+      "source_sha256": {
+        "config.json": "82a2d4631a58b2f3f2f8ee0811ef264290ceb4fc34916eb65919edab112b84dc",
+        "events.jsonl": "a9fde696a65449d3b525d879638b29e7aec3283affabdc68bfe930afe9ab1914",
+        "completed.json": "3d10fde13b46053f2409f952b0057d26d6feeaafbd82aaa733bd16a3f2b71176"
+      }
+    }
+  ]
+}

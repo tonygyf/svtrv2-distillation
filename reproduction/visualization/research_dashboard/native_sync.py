@@ -1,0 +1,81 @@
+"""Register completed TextZoom training histories in native SwanLab, CPU/local only."""
+import fcntl,hashlib,json,math,time
+from pathlib import Path
+import swanlab
+ROOT=Path('/home/gyf/svtrv2-distillation')
+HUB=Path('/home/gyf/experiment_hub')
+DEST=HUB/'swanlog/svtrv2-distillation'
+STATE=HUB/'reports/native-textzoom-sync.json'
+LABELS={'E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
+SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
+
+def identify(folder,cfg):
+    if cfg.get('method') in LABELS:return cfg['method']
+    name=folder.name
+    for code in ['E1-SW','E1-C','E5-FD','DLRG-v1','TAG-v1','E3-A','E3-B']:
+        if name.startswith(code):return code
+    if name=='T-hrft':return 'T'
+    if name=='E2-adaptedKD':return 'E2T'
+    if name.startswith('E1'):return 'E1'
+    if name.startswith('E2'):return 'E2'
+    raise ValueError('Unclassified formal TextZoom run: '+str(folder))
+
+def discover():
+    items=[]
+    for parent in (ROOT/'reproduction/runs').glob('textzoom*'):
+        for donepath in parent.rglob('completed.json'):
+            folder=donepath.parent
+            if 'diagnostics' in folder.parts:continue
+            done=json.loads(donepath.read_text())
+            if done.get('smoke') or done.get('global_step',0)<=0:continue
+            files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
+            if not all(p.is_file() for p in files):continue
+            cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
+            hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
+            relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
+            items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})
+    return sorted(items,key=lambda r:(r['folder']/'completed.json').stat().st_mtime)
+
+def save(state):
+    STATE.parent.mkdir(parents=True,exist_ok=True);tmp=STATE.with_suffix('.tmp');tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n');tmp.replace(STATE)
+
+def import_one(item):
+    records=[json.loads(x) for x in (item['folder']/'events.jsonl').read_text().splitlines()]
+    validation=[r for r in records if r['event']=='validation'];assert validation
+    rows={}
+    for r in records:
+        if r['event']=='train':
+            values={'TextZoom/训练/'+k:float(v) for k,v in r.items() if k not in ['event','step','epoch'] and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)}
+        elif r['event']=='validation':
+            m=r['metrics'];values={'TextZoom/开发/词准确率_percent':100*m['accuracy']}
+            if 'cer' in m:values['TextZoom/开发/CER_percent']=100*m['cer']
+        else:continue
+        rows.setdefault(r['step'],{}).update(values)
+    run=swanlab.init(project='svtrv2-distillation',name=item['name'],group='TextZoom/'+item['code'],tags=['TextZoom','正式训练',item['code']],id=item['run_id'],mode='local',log_dir=str(DEST),settings=SETTINGS,
+        description='已完成训练日志的本地回填；不重新训练。完成状态指训练及导入完成，不代表方法有效。',
+        config={'source_file':str(item['folder']/'events.jsonl'),'source_project':'svtrv2-distillation','scope':'completed recorded training, local CPU import; no new training or test inference','method':item['code'],'seed':item['seed'],'original_config':item['config'],'completion':item['completion'],'latest_validation':validation[-1]['metrics'],'best_validation_epoch':max(validation,key=lambda r:r['metrics']['accuracy'])['epoch'],'final_metric_policy':'Final Best/Last comparisons live in the research overview; do not log one-point final numeric lines.','source_sha256':item['source_sha256']})
+    try:
+        for step,values in sorted(rows.items()):run.log(values,step=step)
+        run.finish()
+    except Exception:
+        run.finish(state='crashed');raise
+    return {'name':item['name'],'code':item['code'],'seed':item['seed'],'run_id':item['run_id'],'folder':str(item['folder']),'source_sha256':item['source_sha256'],'history_points':len(rows),'last_step':max(rows),'imported_at':time.time()}
+
+def main():
+    STATE.parent.mkdir(parents=True,exist_ok=True)
+    with STATE.with_suffix('.lock').open('w') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        state=json.loads(STATE.read_text()) if STATE.exists() else {'sources':{},'errors':{}}
+        items=discover();new=0
+        for item in items:
+            key=item['signature']
+            if key in state['sources']:continue
+            try:
+                state['sources'][key]=import_one(item);state['errors'].pop(key,None);new+=1
+                print('IMPORTED',item['name'],flush=True)
+            except Exception as e:
+                state['errors'][key]=str(e);save(state);raise
+            save(state)
+        state.update(updated=time.time(),discovered_formal_runs=len(items),registered_runs=len(state['sources']),last_scan_new_runs=new)
+        save(state);print('SYNC',len(items),'formal,',new,'new,',len(state['errors']),'errors',flush=True)
+if __name__=='__main__':main()

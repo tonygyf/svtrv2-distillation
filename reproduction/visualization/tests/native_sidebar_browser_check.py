@@ -1,0 +1,29 @@
+"""Verify imported histories really exist in native sidebar and open their source curves."""
+import json,urllib.request
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+HUB=Path('/home/gyf/experiment_hub');state=json.loads((HUB/'reports/native-textzoom-sync.json').read_text())
+assert len(state['sources'])==state['discovered_formal_runs']==35 and not state['errors']
+api=json.load(urllib.request.urlopen('http://127.0.0.1:5098/api/v1/project'))['data'];experiments=api['experiments'];assert len(experiments)==52
+lookup={r['run_id'].rsplit('-',1)[-1]:r for r in experiments}
+for r in state['sources'].values():
+    actual=lookup[r['run_id']]
+    assert actual['name']==r['name'] and actual['status']==1
+    assert actual['config']['source_file']['value']==str(Path(r['folder'])/'events.jsonl')
+original=[p.name for p in (HUB/'swanlog/svtrv2-distillation').glob('run-20261104_*')]
+assert len(original)==17 and set(original)<={r['run_id'] for r in experiments}
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True,args=['--no-sandbox','--disable-gpu'])
+    page=browser.new_page(viewport={'width':1600,'height':1100});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+    page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle');page.wait_for_selector('#ocr-native-research iframe')
+    search=page.get_by_placeholder('Search Lab...');search.fill('E1-SW');page.wait_for_timeout(350)
+    for seed in [42,43,44,123,2024]:page.get_by_text(f'E1-SW s{seed} | 逐步冻结·无KD · TextZoom',exact=True).first.wait_for(state='visible')
+    page.screenshot(path=str(HUB/'reports/research-dashboard/swanlab-native-sidebar.png'),full_page=True)
+    search.fill('DLRG');page.wait_for_timeout(350)
+    page.get_by_text('DLRG-v1 s42 | 字符对齐KD原型 · TextZoom',exact=True).first.click()
+    page.wait_for_url('**/experiment/**',timeout=15000)
+    page.locator('.chart-container').first.wait_for(state='visible')
+    page.screenshot(path=str(HUB/'reports/research-dashboard/swanlab-native-dlrg-curves.png'),full_page=True)
+    assert not errors,errors
+    browser.close()
+print('PASS: 17 original +35 formal histories, native sidebar search and DLRG source curves')

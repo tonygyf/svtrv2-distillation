@@ -1,0 +1,177 @@
+[
+  {
+    "id": 18,
+    "before": "TextZoom E1 | LR监督微调 | seed42",
+    "after": "E1 s42 | LR监督微调 · TextZoom"
+  },
+  {
+    "id": 19,
+    "before": "TextZoom T | HR教师微调 | seed42",
+    "after": "T s42 | HR教师微调 · TextZoom"
+  },
+  {
+    "id": 20,
+    "before": "TextZoom E2 | HR→LR普通KD | seed42",
+    "after": "E2 s42 | HR→LR普通KD · TextZoom"
+  },
+  {
+    "id": 21,
+    "before": "TextZoom E2T | 微调HR教师KD | seed42",
+    "after": "E2T s42 | 微调HR教师KD · TextZoom"
+  },
+  {
+    "id": 22,
+    "before": "TextZoom E1 | LR监督微调 | seed43",
+    "after": "E1 s43 | LR监督微调 · TextZoom"
+  },
+  {
+    "id": 23,
+    "before": "TextZoom E2 | HR→LR普通KD | seed43",
+    "after": "E2 s43 | HR→LR普通KD · TextZoom"
+  },
+  {
+    "id": 24,
+    "before": "TextZoom E1 | LR监督微调 | seed44",
+    "after": "E1 s44 | LR监督微调 · TextZoom"
+  },
+  {
+    "id": 25,
+    "before": "TextZoom E2 | HR→LR普通KD | seed44",
+    "after": "E2 s44 | HR→LR普通KD · TextZoom"
+  },
+  {
+    "id": 26,
+    "before": "TextZoom E3-A | 教师正确性门控 | seed42",
+    "after": "E3-A s42 | 教师正确性门控 · TextZoom"
+  },
+  {
+    "id": 27,
+    "before": "TextZoom E3-B | 教师置信度KD | seed42",
+    "after": "E3-B s42 | 教师置信度KD · TextZoom"
+  },
+  {
+    "id": 28,
+    "before": "TextZoom E3-A | 教师正确性门控 | seed43",
+    "after": "E3-A s43 | 教师正确性门控 · TextZoom"
+  },
+  {
+    "id": 29,
+    "before": "TextZoom E3-B | 教师置信度KD | seed43",
+    "after": "E3-B s43 | 教师置信度KD · TextZoom"
+  },
+  {
+    "id": 30,
+    "before": "TextZoom E3-A | 教师正确性门控 | seed44",
+    "after": "E3-A s44 | 教师正确性门控 · TextZoom"
+  },
+  {
+    "id": 31,
+    "before": "TextZoom E3-B | 教师置信度KD | seed44",
+    "after": "E3-B s44 | 教师置信度KD · TextZoom"
+  },
+  {
+    "id": 32,
+    "before": "TextZoom DLRG-v1 | 字符对齐KD原型 | seed42",
+    "after": "DLRG-v1 s42 | 字符对齐KD原型 · TextZoom"
+  },
+  {
+    "id": 33,
+    "before": "TextZoom TAG-v1 | 教师优势门控 | seed42",
+    "after": "TAG-v1 s42 | 教师优势门控 · TextZoom"
+  },
+  {
+    "id": 34,
+    "before": "TextZoom E5-FD | 末层特征KD | seed42",
+    "after": "E5-FD s42 | 末层特征KD · TextZoom"
+  },
+  {
+    "id": 35,
+    "before": "TextZoom E5-FD | 末层特征KD | seed43",
+    "after": "E5-FD s43 | 末层特征KD · TextZoom"
+  },
+  {
+    "id": 36,
+    "before": "TextZoom E5-FD | 末层特征KD | seed44",
+    "after": "E5-FD s44 | 末层特征KD · TextZoom"
+  },
+  {
+    "id": 37,
+    "before": "TextZoom E1 | LR监督微调 | seed123",
+    "after": "E1 s123 | LR监督微调 · TextZoom"
+  },
+  {
+    "id": 38,
+    "before": "TextZoom E3-B | 教师置信度KD | seed123",
+    "after": "E3-B s123 | 教师置信度KD · TextZoom"
+  },
+  {
+    "id": 39,
+    "before": "TextZoom E5-FD | 末层特征KD | seed123",
+    "after": "E5-FD s123 | 末层特征KD · TextZoom"
+  },
+  {
+    "id": 40,
+    "before": "TextZoom E1 | LR监督微调 | seed2024",
+    "after": "E1 s2024 | LR监督微调 · TextZoom"
+  },
+  {
+    "id": 41,
+    "before": "TextZoom E3-B | 教师置信度KD | seed2024",
+    "after": "E3-B s2024 | 教师置信度KD · TextZoom"
+  },
+  {
+    "id": 42,
+    "before": "TextZoom E5-FD | 末层特征KD | seed2024",
+    "after": "E5-FD s2024 | 末层特征KD · TextZoom"
+  },
+  {
+    "id": 43,
+    "before": "TextZoom E1-SW | 逐步冻结·无KD | seed42",
+    "after": "E1-SW s42 | 逐步冻结·无KD · TextZoom"
+  },
+  {
+    "id": 44,
+    "before": "TextZoom E1-C | 像素课程·无KD | seed42",
+    "after": "E1-C s42 | 像素课程·无KD · TextZoom"
+  },
+  {
+    "id": 45,
+    "before": "TextZoom E1-SW | 逐步冻结·无KD | seed43",
+    "after": "E1-SW s43 | 逐步冻结·无KD · TextZoom"
+  },
+  {
+    "id": 46,
+    "before": "TextZoom E1-C | 像素课程·无KD | seed43",
+    "after": "E1-C s43 | 像素课程·无KD · TextZoom"
+  },
+  {
+    "id": 47,
+    "before": "TextZoom E1-SW | 逐步冻结·无KD | seed44",
+    "after": "E1-SW s44 | 逐步冻结·无KD · TextZoom"
+  },
+  {
+    "id": 48,
+    "before": "TextZoom E1-C | 像素课程·无KD | seed44",
+    "after": "E1-C s44 | 像素课程·无KD · TextZoom"
+  },
+  {
+    "id": 49,
+    "before": "TextZoom E1-SW | 逐步冻结·无KD | seed123",
+    "after": "E1-SW s123 | 逐步冻结·无KD · TextZoom"
+  },
+  {
+    "id": 50,
+    "before": "TextZoom E1-C | 像素课程·无KD | seed123",
+    "after": "E1-C s123 | 像素课程·无KD · TextZoom"
+  },
+  {
+    "id": 51,
+    "before": "TextZoom E1-SW | 逐步冻结·无KD | seed2024",
+    "after": "E1-SW s2024 | 逐步冻结·无KD · TextZoom"
+  },
+  {
+    "id": 52,
+    "before": "TextZoom E1-C | 像素课程·无KD | seed2024",
+    "after": "E1-C s2024 | 像素课程·无KD · TextZoom"
+  }
+]
