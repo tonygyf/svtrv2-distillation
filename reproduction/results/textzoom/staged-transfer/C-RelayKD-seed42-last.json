@@ -1,0 +1,27 @@
+{
+  "experiment": "C-RelayKD · seed42 · C五种子阶段迁移",
+  "research_family": "C-RelayKD",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed42/last.pth",
+  "checkpoint_sha256": "553d423c8601f84b2868c8ad373eb7fb095a3e4e16b850046d2d6a379a0d77e6",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "C-RelayKD-seed42-last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6367980884109916,
+      "strict_accuracy": 0.6129032258064516,
+      "correct": 533,
+      "character_errors": 1009,
+      "characters": 4303,
+      "cer": 0.2344875668138508
+    }
+  ]
+}

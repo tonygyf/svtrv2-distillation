@@ -9,14 +9,21 @@ with sync_playwright() as p:
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
     page.wait_for_selector('#ocr-native-research iframe')
     frame=page.locator('#ocr-native-research iframe').content_frame
-    frame.locator('#ccsdTable tbody tr').first.wait_for()
+    frame.locator('#e6Table tbody tr').first.wait_for()
+    assert frame.locator('#e6Table tbody tr').count()==3
+    assert page.frames[1].evaluate("charts.e6Cer.getOption().series[0].type==='bar'")
+    page.screenshot(path=str(OUT/'swanlab-E6-stagewise.png'),full_page=True)
+    frame.locator('#stageResults > summary').click()
+    frame.locator('#stageTable tbody tr').first.wait_for()
     assert page.locator('#ocr-bridge-toolbar > button').count()==2
     assert frame.locator('nav').count()==0
-    assert frame.locator('#ccsdTable tbody tr').count()==4
-    assert frame.locator('#ccsdExamples tbody tr').count()==6
-    assert 'CCSD' in frame.locator('#status').inner_text()
-    assert page.frames[1].evaluate("charts.ccsdCer.getOption().series[0].type==='bar'")
-    page.screenshot(path=str(OUT/'swanlab-ccsd.png'),full_page=True)
+    assert frame.locator('#stageTable tbody tr').count()==5
+    assert frame.locator('#stageJobs tbody tr').count()==15
+    assert frame.locator('#stageQuality tbody tr').count()==4
+    assert '阶段式' in frame.locator('#status').inner_text()
+    assert page.frames[1].evaluate("charts.stageCer.getOption().series[0].type==='bar'")
+    frame.locator('#stageCer').scroll_into_view_if_needed()
+    page.screenshot(path=str(OUT/'swanlab-staged-transfer.png'),full_page=True)
     page.locator('#ocr-proof-tab').click()
     frame.locator('#archiveTable tbody tr').first.wait_for()
     assert frame.locator('#archiveTable tbody tr').count()==3
@@ -35,7 +42,7 @@ with sync_playwright() as p:
     page.locator('#ocr-original-tab').click();page.wait_for_timeout(500)
     assert page.locator('.chart-container').first.is_visible()
     page.locator('#ocr-enhanced-tab').click()
-    frame.locator('#ccsdTable tbody tr').first.wait_for()
+    frame.locator('#e6Table tbody tr').first.wait_for()
     assert not errors,errors
     browser.close()
-print('PASS: two stage entries, CCSD candidates and training, one-page archive, frozen Proof and native SwanLab')
+print('PASS: two stage entries, C staged transfer and training, one-page archive, frozen Proof and native SwanLab')

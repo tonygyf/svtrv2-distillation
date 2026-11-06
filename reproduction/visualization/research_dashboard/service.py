@@ -33,6 +33,62 @@ def catalog_for(proof=''):
     return json.loads(path.read_text())
 @app.get('/focused')
 def focused():return FileResponse(HERE/'static/focused.html')
+@app.get('/api/staged-transfer')
+def staged_transfer(code:str='C-Sup',seed:int=42):
+    import statistics
+    if code not in ['C-Sup','C-FixedKD','C-RelayKD'] or seed not in [42,43,44,123,2024]:raise HTTPException(400,'无效实验')
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/staged-transfer'
+    def read(name,default):
+        p=folder/name
+        return json.loads(p.read_text()) if p.is_file() else default
+    data=read('summary.json',{'status':'checking','jobs':[],'runs':[],'controls':[],'current':None})
+    data.update(protocol=read('locked-protocol.json',{}),quality=read('quality-preflight.json',{}),calibration=read('domain-calibration.json',{}),dry_run=read('dry-run.json',{}),analysis=read('analysis.json',{}),completion_audit=read('completion-audit.json',{}))
+    data['aggregate']=[]
+    for name in ['E1','E3-B','C-Sup','C-FixedKD','C-RelayKD']:
+        rows=[r for r in data['runs']+data['controls'] if r['code']==name];r={'code':name,'n':len(rows)}
+        for key in ['accuracy_percent','cer_percent']:
+            values=[x['last_'+key] for x in rows];r[key+'_mean']=statistics.mean(values) if values else None;r[key+'_std']=statistics.stdev(values) if len(values)>1 else None
+        data['aggregate'].append(r)
+    selected=[]
+    for job in data['jobs']:
+        path=Path(job['folder'].replace('/workspace',str(root)))/'events.jsonl';events=[]
+        if path.is_file():
+            for line in path.read_text().splitlines():
+                try:events.append(json.loads(line))
+                except json.JSONDecodeError:continue
+        last=events[-1] if events else {};job['epoch']=last.get('epoch',0);job['step']=last.get('step',0);job['stage']=last.get('stage',min(3,max(1,(job['epoch']-1)//10+1)))
+        if job['code']==code and job['seed']==seed:selected=[r for r in events if r.get('event')=='train']
+    data['training']=selected
+    lookup={(r['code'],r['seed']):r for r in data['runs']};data['stage1_identity']=[{'seed':s,'matched':lookup['C-FixedKD',s]['boundary_hashes']['10']==lookup['C-RelayKD',s]['boundary_hashes']['10']} for s in [42,43,44,123,2024] if ('C-FixedKD',s) in lookup and ('C-RelayKD',s) in lookup]
+    return data
+@app.get('/api/stagewise-e3b')
+def stagewise_e3b():
+    root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom/stagewise-e3b'
+    def read(name,default):
+        p=base/name
+        return json.loads(p.read_text()) if p.is_file() else default
+    data=read('status.json',{'status':'not_started'});data.update(summary=read('summary.json',{}),protocol=read('locked-protocol.json',{}),dry_run=read('dry-run.json',{}))
+    events=[];p=root/'reproduction/runs/textzoom-stagewise-e3b/E6-Stagewise-seed42/events.jsonl'
+    if p.is_file():
+        for line in p.read_text().splitlines():
+            try:events.append(json.loads(line))
+            except json.JSONDecodeError:continue
+    data['latest']=events[-1] if events else {}
+    return data
+@app.get('/api/stagewise-e3b/export.{kind}')
+def stagewise_e3b_export(kind:str):
+    names={'json':'summary.json','report':'E6单种子检查.md','protocol':'locked-protocol.json','dryrun':'dry-run.json'}
+    if kind not in names:raise HTTPException(404,'不支持的格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/stagewise-e3b')/names[kind]
+    if not path.is_file():raise HTTPException(404,'结果尚未完成')
+    return FileResponse(path,filename=path.name)
+@app.get('/api/staged-transfer/export.{kind}')
+def staged_transfer_export(kind:str):
+    names={'json':'analysis.json','csv':'comparison.csv','paired':'paired-seed-differences.csv','report':'C阶段迁移五种子结果.md','protocol':'locked-protocol.json','quality':'domain-calibration.json','progress':'summary.json','audit':'completion-audit.json','png':'C-staged-transfer.png','svg':'C-staged-transfer.svg'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-transfer')/names[kind]
+    if not path.exists():raise HTTPException(404,'该阶段尚未完成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/ccsd')
 def ccsd():
     root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom';folder=base/'ccsd'

@@ -1,0 +1,30 @@
+{
+  "method": "E6-Stagewise",
+  "seed": 42,
+  "epochs": 30,
+  "steps": 3900,
+  "course": "HR10 -> MR6x24 down/up10 -> actualLR10",
+  "MR_selection": "closest existing training-only teacher CTC to midpoint HR/LR, no dev search",
+  "MR_preflight": {
+    "level": "6",
+    "size": [
+      6,
+      24
+    ],
+    "mean_label_CTC": 0.807864785194397,
+    "accuracy_percent": 68.9453125,
+    "samples": 1024
+  },
+  "teacher": "official Tiny, fixed HR input, frozen throughout",
+  "loss": "exact E3-B confidence-weighted K4 MC CTC transcript CE + GT CTC; warmup130; no frame KL/character loss",
+  "optimizer": "unchanged AdamW1e-4 wd.05 cosine3900 bf16 clip5; no stage reset",
+  "primary": "fixedLast dev CER, seed42 screening only",
+  "test_evaluated": false,
+  "source_sha256": {
+    "train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52",
+    "stagewise_e3b.py": "bc5d3ceb2722e059c1bec4b6aa57a951aa77a90f1b94d27f271fd47280875679",
+    "train_stagewise_e3b.py": "5010fed1903304709c6a2e477a7bcc97f04452b51ec257eed60aea6be6bf1062",
+    "run_stagewise_e3b.py": "f49775160c54af924b8836710e6dbd712196269805e6594d00e89f23c78c9d6e"
+  }
+}

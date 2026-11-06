@@ -1,0 +1,7 @@
+[
+  {
+    "original_folder": "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed42",
+    "retained_folder": "/workspace/reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42",
+    "selection_use": "not used to choose domains; calibration uses fixed teacher on training-only subset"
+  }
+]

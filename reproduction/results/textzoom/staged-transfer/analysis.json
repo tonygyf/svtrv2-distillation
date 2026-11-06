@@ -1,0 +1,511 @@
+{
+  "status": "complete",
+  "aggregate": [
+    {
+      "code": "E1",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n": 5,
+      "last_accuracy_percent_mean": 66.3321385902031,
+      "last_accuracy_percent_std": 0.6400523410264646,
+      "last_cer_percent_mean": 20.54380664652568,
+      "last_cer_percent_std": 0.2091564025098774,
+      "best_accuracy_percent_mean": 66.95340501792114,
+      "best_accuracy_percent_std": 0.5316271316914454,
+      "best_cer_percent_mean": 20.450848245410178,
+      "best_cer_percent_std": 0.24039229451054012,
+      "last5_accuracy_percent_mean": 66.17921146953405,
+      "last5_accuracy_percent_std": 0.6437437411441332,
+      "last5_cer_percent_mean": null,
+      "last5_cer_percent_std": null
+    },
+    {
+      "code": "E3-B",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n": 5,
+      "last_accuracy_percent_mean": 66.18876941457587,
+      "last_accuracy_percent_std": 0.4853069536819515,
+      "last_cer_percent_mean": 20.432256565187078,
+      "last_cer_percent_std": 0.4046627721994688,
+      "best_accuracy_percent_mean": 66.8100358422939,
+      "best_accuracy_percent_std": 0.3523985950717514,
+      "best_cer_percent_mean": 20.539158726469903,
+      "best_cer_percent_std": 0.37125215984598436,
+      "last5_accuracy_percent_mean": 66.13620071684588,
+      "last5_accuracy_percent_std": 0.40353322499564076,
+      "last5_cer_percent_mean": 20.47501742970021,
+      "last5_cer_percent_std": 0.38461924616100057
+    },
+    {
+      "code": "C-Sup",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n": 5,
+      "last_accuracy_percent_mean": 64.85065710872163,
+      "last_accuracy_percent_std": 0.2448494806680925,
+      "last_cer_percent_mean": 22.477341389728096,
+      "last_cer_percent_std": 0.149168547858529,
+      "best_accuracy_percent_mean": 65.18518518518519,
+      "best_accuracy_percent_std": 0.26175510513986355,
+      "best_cer_percent_mean": 22.579595630955147,
+      "best_cer_percent_std": 0.08314452158958088,
+      "last5_accuracy_percent_mean": 64.85543608124253,
+      "last5_accuracy_percent_std": 0.14960550387095153,
+      "last5_cer_percent_mean": 22.4689751336277,
+      "last5_cer_percent_std": 0.21221712799232986
+    },
+    {
+      "code": "C-FixedKD",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n": 5,
+      "last_accuracy_percent_mean": 64.42054958183991,
+      "last_accuracy_percent_std": 0.4502137080386363,
+      "last_cer_percent_mean": 22.556356030676273,
+      "last_cer_percent_std": 0.15380331961677293,
+      "best_accuracy_percent_mean": 64.82676224611708,
+      "best_accuracy_percent_std": 0.34420215748836264,
+      "best_cer_percent_mean": 22.649314431791773,
+      "best_cer_percent_std": 0.3205885801451718,
+      "last5_accuracy_percent_mean": 64.54480286738352,
+      "last5_accuracy_percent_std": 0.34436799809422197,
+      "last5_cer_percent_mean": 22.559144782709737,
+      "last5_cer_percent_std": 0.13813787306267092
+    },
+    {
+      "code": "C-RelayKD",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n": 5,
+      "last_accuracy_percent_mean": 64.18160095579451,
+      "last_accuracy_percent_std": 0.36238353376590876,
+      "last_cer_percent_mean": 23.48594004183128,
+      "last_cer_percent_std": 0.1502508006065046,
+      "best_accuracy_percent_mean": 64.46833930704898,
+      "best_accuracy_percent_std": 0.4596268592991985,
+      "best_cer_percent_mean": 23.44875668138508,
+      "best_cer_percent_std": 0.2409533041288381,
+      "last5_accuracy_percent_mean": 64.28673835125448,
+      "last5_accuracy_percent_std": 0.4202372034156778,
+      "last5_cer_percent_mean": 23.44132000929584,
+      "last5_cer_percent_std": 0.14947959480094547
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "C-RelayKD",
+      "baseline": "E1",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -2.942133395305601,
+      "word_improvement_pp": -2.1505376344086025,
+      "cer_per_seed_pp": [
+        -2.974668835696026,
+        -2.5795956309551475,
+        -2.974668835696026,
+        -2.85847083430165,
+        -3.323262839879154
+      ],
+      "word_per_seed_pp": [
+        -2.7479091995221028,
+        -1.0752688172043012,
+        -2.3894862604540026,
+        -1.7921146953405016,
+        -2.7479091995221028
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -3.8839092947635194,
+          -2.0730351826982836
+        ],
+        "word": [
+          -3.512544802867383,
+          -0.836320191158901
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -3.921504607756924,
+          -2.007113717807234
+        ],
+        "word": [
+          -3.7275985663082443,
+          -0.6212664277180405
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -3.2740375318109085,
+          -2.610229258800293
+        ],
+        "word": [
+          -3.0406193535510875,
+          -1.2604559152661174
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "C-RelayKD",
+      "baseline": "C-Sup",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -1.0085986521031838,
+      "word_improvement_pp": -0.6690561529271206,
+      "cer_per_seed_pp": [
+        -0.8831048105972578,
+        -0.790146409481757,
+        -1.4640948175691377,
+        -0.9528236114338834,
+        -0.9528236114338834
+      ],
+      "word_per_seed_pp": [
+        -1.5531660692951015,
+        -0.4778972520908005,
+        -0.7168458781362007,
+        -0.4778972520908005,
+        -0.11947431302270012
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -1.609360187915056,
+          -0.4445494841487165
+        ],
+        "word": [
+          -1.5531660692951015,
+          0.21505376344086025
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -1.682917707865607,
+          -0.36226491475821443
+        ],
+        "word": [
+          -1.7921146953405016,
+          0.5017921146953405
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -1.335446832190177,
+          -0.6817504720161907
+        ],
+        "word": [
+          -1.337441083916623,
+          -0.0006712219376180384
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "C-RelayKD",
+      "baseline": "C-FixedKD",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.9295840111550081,
+      "word_improvement_pp": -0.2389486260454002,
+      "cer_per_seed_pp": [
+        -0.6739484080873809,
+        -0.9295840111550081,
+        -1.0690216128282592,
+        -0.8366256100395073,
+        -1.1387404136648849
+      ],
+      "word_per_seed_pp": [
+        -0.4778972520908005,
+        -0.7168458781362007,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -1.4667996225069857,
+          -0.41441017188603724
+        ],
+        "word": [
+          -1.003584229390681,
+          0.5256869772998806
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -1.5377851010320007,
+          -0.35968743892464744
+        ],
+        "word": [
+          -1.1708482676224612,
+          0.7168458781362006
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -1.15952670004743,
+          -0.6996413222625861
+        ],
+        "word": [
+          -0.6585371723226209,
+          0.1806399202318205
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "C-RelayKD",
+      "baseline": "E3-B",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -3.053683476644202,
+      "word_improvement_pp": -2.0071684587813623,
+      "cer_per_seed_pp": [
+        -3.6021380432256564,
+        -3.160585637927028,
+        -2.9281896351382755,
+        -2.6957936323495235,
+        -2.8817104345805253
+      ],
+      "word_per_seed_pp": [
+        -3.106332138590203,
+        -2.1505376344086025,
+        -1.7921146953405016,
+        -1.3142174432497014,
+        -1.6726403823178015
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -3.993555385220988,
+          -2.1714913048760756
+        ],
+        "word": [
+          -3.440860215053764,
+          -0.6212664277180405
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -4.078892106590052,
+          -2.098259134969143
+        ],
+        "word": [
+          -3.632019115890084,
+          -0.3823178016726405
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -3.4863276870264523,
+          -2.6210392662619513
+        ],
+        "word": [
+          -2.855474397480804,
+          -1.1588625200819207
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "C-FixedKD",
+      "baseline": "C-Sup",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.0790146409481757,
+      "word_improvement_pp": -0.4301075268817205,
+      "cer_per_seed_pp": [
+        -0.20915640250987683,
+        0.13943760167325123,
+        -0.3950732047408785,
+        -0.11619800139437601,
+        0.18591680223100163
+      ],
+      "word_per_seed_pp": [
+        -1.0752688172043012,
+        0.23894862604540024,
+        -0.7168458781362007,
+        -0.4778972520908005,
+        -0.11947431302270012
+      ],
+      "cer_improved_seeds": 2,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.4842511579431906,
+          0.3206464024633299
+        ],
+        "word": [
+          -1.3620071684587816,
+          0.4778972520908005
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.5934247477634058,
+          0.4365448268469291
+        ],
+        "word": [
+          -1.5770609318996418,
+          0.7168458781362007
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.38069207391457416,
+          0.22266279201822273
+        ],
+        "word": [
+          -1.06471352979383,
+          0.20449847603038906
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "C-Sup",
+      "baseline": "E1",
+      "seeds": [
+        42,
+        43,
+        44,
+        123,
+        2024
+      ],
+      "n_seeds": 5,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -1.9335347432024172,
+      "word_improvement_pp": -1.4814814814814814,
+      "cer_per_seed_pp": [
+        -2.0915640250987684,
+        -1.7894492214733906,
+        -1.5105740181268883,
+        -1.9056472228677668,
+        -2.370439228445271
+      ],
+      "word_per_seed_pp": [
+        -1.1947431302270013,
+        -0.5973715651135006,
+        -1.6726403823178015,
+        -1.3142174432497014,
+        -2.6284348864994027
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -2.7065236379487745,
+          -1.201890297445261
+        ],
+        "word": [
+          -2.819593787335723,
+          -0.19115890083632014
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -2.785100725788089,
+          -1.123272475494761
+        ],
+        "word": [
+          -3.106332138590203,
+          5.305725326762994e-17
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -2.334100297359245,
+          -1.5329691890455894
+        ],
+        "word": [
+          -2.411464259747048,
+          -0.5514987032159149
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    }
+  ],
+  "absolute_gain_rule_passed": false,
+  "added_relay_benefit_rule_passed": false,
+  "decision": "C_relay_not_supported_under_fixed_protocol",
+  "test_evaluated": false,
+  "scope": "five matched seeds on reused dev; not independent confirmation"
+}

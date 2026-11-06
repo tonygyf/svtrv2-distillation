@@ -6,13 +6,13 @@ ROOT=Path('/home/gyf/svtrv2-distillation')
 HUB=Path('/home/gyf/experiment_hub')
 DEST=HUB/'swanlog/svtrv2-distillation'
 STATE=HUB/'reports/native-textzoom-sync.json'
-LABELS={'CCSD-v1':'混淆序列间隔KD','AGRD-v1':'识别敏感残差KD','E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
+LABELS={'E6-Stagewise':'固定HR教师·E3-B阶段课程','C-Sup':'质量课程·无KD','C-FixedKD':'质量课程·固定HR教师','C-RelayKD':'阶段教师接力KD','CCSD-v1':'混淆序列间隔KD','AGRD-v1':'识别敏感残差KD','E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
     if cfg.get('method') in LABELS:return cfg['method']
     name=folder.name
-    for code in ['CCSD-v1','AGRD-v1','E1-SW','E1-C','E5-FD','DLRG-v1','TAG-v1','E3-A','E3-B']:
+    for code in ['E6-Stagewise','C-Sup','C-FixedKD','C-RelayKD','CCSD-v1','AGRD-v1','E1-SW','E1-C','E5-FD','DLRG-v1','TAG-v1','E3-A','E3-B']:
         if name.startswith(code):return code
     if name=='T-hrft':return 'T'
     if name=='E2-adaptedKD':return 'E2T'

@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "scope": "1024 fixed training-only pairs; no size search or validation tuning",
+  "rows": [
+    {
+      "level": 0,
+      "domain": "paired HR",
+      "samples": 1024,
+      "accuracy_percent": 89.94140625,
+      "mean_label_CTC": 0.2818660829216242
+    },
+    {
+      "level": 1,
+      "domain": "HR down24x96 up32x128",
+      "samples": 1024,
+      "accuracy_percent": 90.4296875,
+      "mean_label_CTC": 0.2819656301289797
+    },
+    {
+      "level": 2,
+      "domain": "HR down16x64 up32x128",
+      "samples": 1024,
+      "accuracy_percent": 89.35546875,
+      "mean_label_CTC": 0.2873965613543987
+    },
+    {
+      "level": 3,
+      "domain": "paired actual LR",
+      "samples": 1024,
+      "accuracy_percent": 54.8828125,
+      "mean_label_CTC": 1.3995893001556396
+    }
+  ],
+  "teacher_frozen": true,
+  "note": "Nominal quality order is not guaranteed for every real pair; this is not a physical degradation-identification claim."
+}

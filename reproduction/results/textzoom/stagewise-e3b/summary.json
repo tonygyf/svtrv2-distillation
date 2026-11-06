@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "seed": 42,
+  "formal_new_runs": 1,
+  "steps": 3900,
+  "rows": [
+    {
+      "code": "E1",
+      "word_accuracy_percent": 66.42771804062126,
+      "CER_percent": 20.474087845689056
+    },
+    {
+      "code": "E3-B",
+      "word_accuracy_percent": 66.78614097968936,
+      "CER_percent": 19.846618638159423
+    },
+    {
+      "code": "E6-Stagewise",
+      "word_accuracy_percent": 65.35244922341697,
+      "CER_percent": 21.821984661863816
+    }
+  ],
+  "reports": {
+    "last": "/workspace/reproduction/results/textzoom/stagewise-e3b/E6-seed42-last.json",
+    "best": "/workspace/reproduction/results/textzoom/stagewise-e3b/E6-seed42-best.json"
+  },
+  "comparisons": [
+    {
+      "candidate": "E6-Stagewise",
+      "baseline": "E1",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -1.3478968161747618,
+      "word_improvement_pp": -1.0752688172043012,
+      "cer_per_seed_pp": [
+        -1.3478968161747618
+      ],
+      "word_per_seed_pp": [
+        -1.0752688172043012
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -2.2865546589525145,
+          -0.39132639848066325
+        ],
+        "word": [
+          -2.986857825567503,
+          0.8363201911589008
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -2.2865546589525145,
+          -0.39132639848066325
+        ],
+        "word": [
+          -2.986857825567503,
+          0.8363201911589008
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "E6-Stagewise",
+      "baseline": "E3-B",
+      "n_seeds": 1,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -1.9753660237043922,
+      "word_improvement_pp": -1.4336917562724014,
+      "cer_per_seed_pp": [
+        -1.9753660237043922
+      ],
+      "word_per_seed_pp": [
+        -1.4336917562724014
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -2.961209996404171,
+          -0.9939862734685814
+        ],
+        "word": [
+          -3.345280764635603,
+          0.4778972520908005
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -2.961209996404171,
+          -0.9939862734685814
+        ],
+        "word": [
+          -3.345280764635603,
+          0.4778972520908005
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": null,
+        "word": null
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    }
+  ],
+  "best_epoch": 28,
+  "last5_CER_percent": 21.831280501975368,
+  "teacher_frozen": true,
+  "optimizer_tensors": 174,
+  "source_hashes_match": true,
+  "test_evaluated": false,
+  "scope": "single-seed development check; no method selection or generalization claim"
+}

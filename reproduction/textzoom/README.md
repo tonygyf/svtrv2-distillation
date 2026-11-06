@@ -1,5 +1,11 @@
 # TextZoom HR→LR 首轮对照
 
+当前阶段入口：[C阶段迁移完整验证方案](C阶段迁移完整验证方案.md)。C-Sup、C-FixedKD、C-RelayKD各五种子，固定30轮3900步；与既有五种子E1/E3-B比较。这里的C指分阶段教师接力，和下文首轮实验及后来的无KD像素课程E1-C分开记录。协议与结果在 `../results/textzoom/staged-transfer/`，当前页仍为 [SwanLab图表页](http://100.88.81.10:5094/charts)，旧实验在同页归档入口。
+
+另按用户提出的严格E3-B Stage-wise方案补做一次seed42，见 [E6方案](E6Stagewise验证方案.md) 与 `../results/textzoom/stagewise-e3b/E6单种子检查.md`；这轮合计16次新正式训练，E6与C五种子分表，不混合统计。
+
+容器内执行 `python -m reproduction.textzoom.run_staged_transfer` 可继续固定协议队列；完成后执行 `python -m reproduction.textzoom.audit_staged_transfer` 做CPU审计。脚本会核对冻结源码、数据及预检协议，不能在续跑时更换方法。`plot_staged_transfer` 模块仅导出已完成结果的PNG/SVG，无训练或测试推理。
+
 执行依据：[用户研究方案](../docs/textzoom-research-proposal.md)。本轮完成 E0～E2 及教师适配对照；对齐感知、正确性门控、质量加权和多层特征作为后续有条件的研究步骤，不宣称已经实现创新。
 
 ## 数据与划分

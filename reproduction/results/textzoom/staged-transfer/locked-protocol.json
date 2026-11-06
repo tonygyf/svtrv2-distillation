@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "domain_calibration_sha256": "28bab7ffbbefcbc039b351ae1ed8aaf49250de7e99ecf91be7cb4800f985e91a",
+  "domain_selection": "fixed training-only teacher CTC gap thirds; rejected nearly-HR v1 preflight retained, no dev outcome used",
+  "methods": [
+    "C-Sup",
+    "C-FixedKD",
+    "C-RelayKD"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    123,
+    2024
+  ],
+  "new_jobs": 15,
+  "reused_controls": "E1 and E3-B five each",
+  "epochs": 30,
+  "steps": 3900,
+  "stage_boundaries": [
+    1300,
+    2600,
+    3900
+  ],
+  "stage_epochs": [
+    10,
+    10,
+    10
+  ],
+  "intermediate_inputs": [
+    "HR down7x28→up32x128",
+    "HR down5x20→up32x128",
+    "paired actual LR"
+  ],
+  "resize": "torch bicubic align_cornersFalse antialiasTrue, clamp[-1,1]",
+  "teacher_inputs_fixed": [
+    "HR",
+    "HR",
+    "HR"
+  ],
+  "teacher_inputs_relay": [
+    "HR",
+    "Q1",
+    "Q2"
+  ],
+  "teacher_snapshots": "fixed Student stage Last at1300/2600, not dev-selected",
+  "KD": "unchanged E2 MC CTC transcript CE K4 T1 lambda1, first130 global updates warmup only",
+  "optimizer": "AdamW1e-4 wd.05 cosine3900 bf16 clip5, no resets",
+  "student_initial": "official Tiny, same E1",
+  "data": "16522 train/837 dev, same sample order for matched seed,495660 exposures per run",
+  "primary": "fixedLast CER; Best earliest dev word maximum supplemental",
+  "continue_rule": "Relay vs E1 CER mean>=0.3pp and>=4/5; Relay vs each same-curriculum control mean>0 and>=4/5; exploratory dev rule",
+  "test_evaluated": false,
+  "scope": "cross-resolution candidate, not literal original dark-detection bilevel reproduction",
+  "source_sha256": {
+    "reproduction/textzoom/calibrate_C_domains.py": "8660d9977c2f86325b61cf12b75a490ddec46b4d5a04b23fe994338402961c2f",
+    "reproduction/textzoom/staged_transfer.py": "299e71daee73f1ec6f5b154977c9b26ac6bcb1b0f943b101f1df4aec1c909b33",
+    "reproduction/textzoom/train_staged_transfer.py": "edb3207fa365fc72b520bf7b67e36ccd2a0692a739ad3429b25748655e3de663",
+    "reproduction/textzoom/run_staged_transfer.py": "ec909ffc997e21e1f13218ce76edbc5a3940fde10bbd85c0c334505e3a9955b3",
+    "reproduction/tests/test_staged_transfer.py": "5b8996d95ce81c3fa1349663f7b37d326f37c73800de05ced218cef6ec10cb4b",
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/paired_comparison.py": "2cddd6bcb9ce123f815bf553bc27d553491a3215974c7003740f7812a078e384"
+  },
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6"
+}

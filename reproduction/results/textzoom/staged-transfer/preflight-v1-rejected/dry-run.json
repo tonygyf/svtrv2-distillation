@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "unit_tests": 3,
+  "direct_supervised_exact_E1": true,
+  "direct_fixed_and_relay_exact_E2": true,
+  "stage1_fixed_and_relay_exact": true,
+  "teacher_copy_RNG_neutral": true
+}

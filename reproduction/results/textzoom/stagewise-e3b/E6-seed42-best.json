@@ -1,0 +1,25 @@
+{
+  "experiment": "E6固定HR教师·E3-B原损失·HR/MR/LR",
+  "seed": 42,
+  "checkpoint_kind": "best",
+  "checkpoint_sha256": "998218209e336e9af24a40a7fc5abbd84a70f2d891302a43a3d9a20984ca0425",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-stagewise-e3b/E6-Stagewise-seed42/best.pth",
+  "evaluation_split": "development_only",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6571087216248507,
+      "strict_accuracy": 0.6356033452807647,
+      "correct": 550,
+      "character_errors": 936,
+      "characters": 4303,
+      "cer": 0.2175226586102719
+    }
+  ],
+  "predictions_glob": "E6-seed42-best-dev-predictions.jsonl"
+}

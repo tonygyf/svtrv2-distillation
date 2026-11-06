@@ -89,3 +89,10 @@ test_output/
 
 /reproduction/runs/textzoom-ccsd/
 /reproduction/results/textzoom/ccsd/*-predictions.jsonl
+
+/reproduction/runs/textzoom-staged-transfer/
+/reproduction/results/textzoom/staged-transfer/*-predictions.jsonl
+
+/reproduction/runs/textzoom-stagewise-e3b/
+
+/reproduction/results/textzoom/stagewise-e3b/*-predictions.jsonl

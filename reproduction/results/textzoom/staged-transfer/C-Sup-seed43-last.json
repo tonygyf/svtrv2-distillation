@@ -1,0 +1,27 @@
+{
+  "experiment": "C-Sup · seed43 · C五种子阶段迁移",
+  "research_family": "C-Sup",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed43/last.pth",
+  "checkpoint_sha256": "94024f9582500cfd67f1eca93850f941211111510b196800bad1da846c4cd950",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "C-Sup-seed43-last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6487455197132617,
+      "strict_accuracy": 0.6236559139784946,
+      "correct": 543,
+      "character_errors": 970,
+      "characters": 4303,
+      "cer": 0.22542412270508946
+    }
+  ]
+}

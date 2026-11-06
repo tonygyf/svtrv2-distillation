@@ -1,0 +1,27 @@
+{
+  "experiment": "C-FixedKD · seed42 · C五种子阶段迁移",
+  "research_family": "C-FixedKD",
+  "seed": 42,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed42/best.pth",
+  "checkpoint_sha256": "7d4e151d13e166003860bb97d378b3a07a408dfd08a5495f914fb53e753f046e",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "normalization": "lower_alnum",
+  "evaluation_split": "development_only",
+  "predictions_glob": "C-FixedKD-seed42-best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6475507765830346,
+      "strict_accuracy": 0.6224611708482676,
+      "correct": 542,
+      "character_errors": 978,
+      "characters": 4303,
+      "cer": 0.2272832907273995
+    }
+  ]
+}

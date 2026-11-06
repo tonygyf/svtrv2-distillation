@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/C-Sup-seed42",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    },
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    },
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    },
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    },
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    },
+    {
+      "old_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum",
+      "retained_path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum",
+      "reason": "Initial intermediate domains nearly indistinguishable from HR; retained, not formal v2"
+    }
+  ]
+}

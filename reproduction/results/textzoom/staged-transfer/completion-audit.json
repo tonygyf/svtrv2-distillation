@@ -1,0 +1,599 @@
+{
+  "status": "passed",
+  "frozen_sources_match": true,
+  "initialization": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "runs": [
+    {
+      "code": "C-Sup",
+      "seed": 42,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 42,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 42,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-Sup",
+      "seed": 43,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 43,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 43,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-Sup",
+      "seed": 44,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 44,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 44,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-Sup",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-Sup",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": 3900,
+      "exposures": 495660,
+      "finite_state": true,
+      "teacher_snapshot_sources_checked": true
+    }
+  ],
+  "stage1_identity": [
+    {
+      "seed": 42,
+      "stage1_training_events_exact": true,
+      "stage1_state_hash_exact": true
+    },
+    {
+      "seed": 43,
+      "stage1_training_events_exact": true,
+      "stage1_state_hash_exact": true
+    },
+    {
+      "seed": 44,
+      "stage1_training_events_exact": true,
+      "stage1_state_hash_exact": true
+    },
+    {
+      "seed": 123,
+      "stage1_training_events_exact": true,
+      "stage1_state_hash_exact": true
+    },
+    {
+      "seed": 2024,
+      "stage1_training_events_exact": true,
+      "stage1_state_hash_exact": true
+    }
+  ],
+  "teacher_frozen_within_stages": "asserted during training and recorded; final state hash independently rechecked",
+  "all_evaluation_development_only": true,
+  "new_test_inference": false,
+  "stage_end_rows": [
+    {
+      "code": "C-Sup",
+      "seed": 42,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 58.30346475507766,
+      "dev_LR_CER_percent": 26.98117592377411
+    },
+    {
+      "code": "C-Sup",
+      "seed": 42,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 54.360812425328554,
+      "dev_LR_CER_percent": 28.979781547757376
+    },
+    {
+      "code": "C-Sup",
+      "seed": 42,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 65.23297491039428,
+      "dev_LR_CER_percent": 22.56565187078782
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 42,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 56.63082437275986,
+      "dev_LR_CER_percent": 28.5847083430165
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 42,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.25448028673835,
+      "dev_LR_CER_percent": 31.652335579828026
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 42,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.15770609318996,
+      "dev_LR_CER_percent": 22.7748082732977
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 42,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 56.63082437275986,
+      "dev_LR_CER_percent": 28.5847083430165
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 42,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.25448028673835,
+      "dev_LR_CER_percent": 30.978387171740646
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 42,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 63.67980884109916,
+      "dev_LR_CER_percent": 23.44875668138508
+    },
+    {
+      "code": "C-Sup",
+      "seed": 43,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 57.94504181600956,
+      "dev_LR_CER_percent": 26.586102719033235
+    },
+    {
+      "code": "C-Sup",
+      "seed": 43,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 53.16606929510155,
+      "dev_LR_CER_percent": 30.14176156170114
+    },
+    {
+      "code": "C-Sup",
+      "seed": 43,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.87455197132617,
+      "dev_LR_CER_percent": 22.542412270508947
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 43,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 57.825567502986864,
+      "dev_LR_CER_percent": 28.422031141064373
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 43,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.01553166069295,
+      "dev_LR_CER_percent": 31.861491982337903
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 43,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 65.11350059737157,
+      "dev_LR_CER_percent": 22.402974668835697
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 43,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 57.825567502986864,
+      "dev_LR_CER_percent": 28.422031141064373
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 43,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 52.56869772998806,
+      "dev_LR_CER_percent": 30.885428770625147
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 43,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.39665471923537,
+      "dev_LR_CER_percent": 23.332558679990704
+    },
+    {
+      "code": "C-Sup",
+      "seed": 44,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 57.22819593787336,
+      "dev_LR_CER_percent": 26.70230072042761
+    },
+    {
+      "code": "C-Sup",
+      "seed": 44,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 54.121863799283155,
+      "dev_LR_CER_percent": 29.07273994887288
+    },
+    {
+      "code": "C-Sup",
+      "seed": 44,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.63560334528077,
+      "dev_LR_CER_percent": 22.24029746688357
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 44,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.91397849462365,
+      "dev_LR_CER_percent": 29.467813153613758
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 44,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 50.89605734767025,
+      "dev_LR_CER_percent": 31.37346037648153
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 44,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 63.91875746714456,
+      "dev_LR_CER_percent": 22.635370671624447
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 44,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.91397849462365,
+      "dev_LR_CER_percent": 29.467813153613758
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 44,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.37395459976105,
+      "dev_LR_CER_percent": 30.9319079711829
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 44,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 63.91875746714456,
+      "dev_LR_CER_percent": 23.70439228445271
+    },
+    {
+      "code": "C-Sup",
+      "seed": 123,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 58.422939068100355,
+      "dev_LR_CER_percent": 26.56286311875436
+    },
+    {
+      "code": "C-Sup",
+      "seed": 123,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 54.59976105137395,
+      "dev_LR_CER_percent": 29.398094352777132
+    },
+    {
+      "code": "C-Sup",
+      "seed": 123,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.87455197132617,
+      "dev_LR_CER_percent": 22.42621426911457
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 123,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.67502986857825,
+      "dev_LR_CER_percent": 29.07273994887288
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 123,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 52.56869772998806,
+      "dev_LR_CER_percent": 30.76923076923077
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 123,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.39665471923537,
+      "dev_LR_CER_percent": 22.542412270508947
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 123,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.67502986857825,
+      "dev_LR_CER_percent": 29.07273994887288
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 123,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.13500597371565,
+      "dev_LR_CER_percent": 31.257262375087148
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 123,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.39665471923537,
+      "dev_LR_CER_percent": 23.379037880548452
+    },
+    {
+      "code": "C-Sup",
+      "seed": 2024,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 57.70609318996416,
+      "dev_LR_CER_percent": 26.53962351847548
+    },
+    {
+      "code": "C-Sup",
+      "seed": 2024,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 52.68817204301075,
+      "dev_LR_CER_percent": 30.11852196142226
+    },
+    {
+      "code": "C-Sup",
+      "seed": 2024,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.63560334528077,
+      "dev_LR_CER_percent": 22.612131071345573
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 2024,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.794504181600956,
+      "dev_LR_CER_percent": 28.282593539391122
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 2024,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 51.732377538829155,
+      "dev_LR_CER_percent": 31.512897978154776
+    },
+    {
+      "code": "C-FixedKD",
+      "seed": 2024,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.51612903225806,
+      "dev_LR_CER_percent": 22.42621426911457
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 2024,
+      "stage": 1,
+      "step": 1300,
+      "dev_LR_accuracy_percent": 55.794504181600956,
+      "dev_LR_CER_percent": 28.282593539391122
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 2024,
+      "stage": 2,
+      "step": 2600,
+      "dev_LR_accuracy_percent": 52.09080047789725,
+      "dev_LR_CER_percent": 30.606553567278645
+    },
+    {
+      "code": "C-RelayKD",
+      "seed": 2024,
+      "stage": 3,
+      "step": 3900,
+      "dev_LR_accuracy_percent": 64.51612903225806,
+      "dev_LR_CER_percent": 23.564954682779458
+    }
+  ],
+  "stage_end_aggregate": [
+    {
+      "code": "C-Sup",
+      "stage": 1,
+      "n": 5,
+      "dev_LR_CER_mean": 26.67441320009296,
+      "dev_LR_CER_std": 0.18254554391499309
+    },
+    {
+      "code": "C-Sup",
+      "stage": 2,
+      "n": 5,
+      "dev_LR_CER_mean": 29.542179874506157,
+      "dev_LR_CER_std": 0.5588145399080817
+    },
+    {
+      "code": "C-Sup",
+      "stage": 3,
+      "n": 5,
+      "dev_LR_CER_mean": 22.477341389728096,
+      "dev_LR_CER_std": 0.149168547858529
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 1,
+      "n": 5,
+      "dev_LR_CER_mean": 28.765977225191726,
+      "dev_LR_CER_std": 0.4928220122909657
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 2,
+      "n": 5,
+      "dev_LR_CER_mean": 31.433883337206602,
+      "dev_LR_CER_std": 0.41298541726106286
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 3,
+      "n": 5,
+      "dev_LR_CER_mean": 22.556356030676273,
+      "dev_LR_CER_std": 0.15380331961677293
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 1,
+      "n": 5,
+      "dev_LR_CER_mean": 28.765977225191726,
+      "dev_LR_CER_std": 0.4928220122909657
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 2,
+      "n": 5,
+      "dev_LR_CER_mean": 30.9319079711829,
+      "dev_LR_CER_std": 0.2323960027887509
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 3,
+      "n": 5,
+      "dev_LR_CER_mean": 23.48594004183128,
+      "dev_LR_CER_std": 0.1502508006065046
+    }
+  ]
+}

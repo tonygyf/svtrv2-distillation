@@ -1,0 +1,14 @@
+{
+  "reason": "Training-only quality check: original Q1/Q2 CTC nearly equal HR; poor intermediate difficulty bridge. No dev outcome consulted for size calibration.",
+  "old_sizes": [
+    [
+      24,
+      96
+    ],
+    [
+      16,
+      64
+    ]
+  ],
+  "matrix": "aborted before full five-seed completion; existing work retained"
+}

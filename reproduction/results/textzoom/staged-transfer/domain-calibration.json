@@ -1,0 +1,150 @@
+{
+  "status": "complete",
+  "partition": "train_only",
+  "samples": 1024,
+  "selection_seed": 20261106,
+  "candidate_heights": [
+    16,
+    12,
+    10,
+    8,
+    7,
+    6,
+    5,
+    4
+  ],
+  "criterion": "closest pair to1/3 and2/3 of teacher mean GT CTC gap from HR to actualLR, with strict mean difficulty and descending resolution; no dev/model outcome",
+  "target_CTC": [
+    0.654440488666296,
+    1.0270148944109678
+  ],
+  "selected_sizes": [
+    [
+      7,
+      28
+    ],
+    [
+      5,
+      20
+    ]
+  ],
+  "selected_rows": [
+    {
+      "level": "7",
+      "size": [
+        7,
+        28
+      ],
+      "mean_label_CTC": 0.5764804668724537,
+      "accuracy_percent": 75.78125,
+      "samples": 1024
+    },
+    {
+      "level": "5",
+      "size": [
+        5,
+        20
+      ],
+      "mean_label_CTC": 1.2405657768249512,
+      "accuracy_percent": 55.17578125,
+      "samples": 1024
+    }
+  ],
+  "all_rows": [
+    {
+      "level": "HR",
+      "size": null,
+      "mean_label_CTC": 0.2818660829216242,
+      "accuracy_percent": 89.94140625,
+      "samples": 1024
+    },
+    {
+      "level": "LR",
+      "size": null,
+      "mean_label_CTC": 1.3995893001556396,
+      "accuracy_percent": 54.8828125,
+      "samples": 1024
+    },
+    {
+      "level": "16",
+      "size": [
+        16,
+        64
+      ],
+      "mean_label_CTC": 0.2873965613543987,
+      "accuracy_percent": 89.35546875,
+      "samples": 1024
+    },
+    {
+      "level": "12",
+      "size": [
+        12,
+        48
+      ],
+      "mean_label_CTC": 0.31918189488351345,
+      "accuracy_percent": 88.18359375,
+      "samples": 1024
+    },
+    {
+      "level": "10",
+      "size": [
+        10,
+        40
+      ],
+      "mean_label_CTC": 0.3646845668554306,
+      "accuracy_percent": 85.9375,
+      "samples": 1024
+    },
+    {
+      "level": "8",
+      "size": [
+        8,
+        32
+      ],
+      "mean_label_CTC": 0.46228262037038803,
+      "accuracy_percent": 81.54296875,
+      "samples": 1024
+    },
+    {
+      "level": "7",
+      "size": [
+        7,
+        28
+      ],
+      "mean_label_CTC": 0.5764804668724537,
+      "accuracy_percent": 75.78125,
+      "samples": 1024
+    },
+    {
+      "level": "6",
+      "size": [
+        6,
+        24
+      ],
+      "mean_label_CTC": 0.807864785194397,
+      "accuracy_percent": 68.9453125,
+      "samples": 1024
+    },
+    {
+      "level": "5",
+      "size": [
+        5,
+        20
+      ],
+      "mean_label_CTC": 1.2405657768249512,
+      "accuracy_percent": 55.17578125,
+      "samples": 1024
+    },
+    {
+      "level": "4",
+      "size": [
+        4,
+        16
+      ],
+      "mean_label_CTC": 2.122396305203438,
+      "accuracy_percent": 34.27734375,
+      "samples": 1024
+    }
+  ],
+  "teacher_unchanged": true
+}

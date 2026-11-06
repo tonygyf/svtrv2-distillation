@@ -1,0 +1,216 @@
+{
+  "status": "complete",
+  "scope": "posthoc reused development teacher probes, bf16 teacher forward matching KD; no new training or test inference; not causal identification or algorithm selection",
+  "teacher_rows": [
+    {
+      "teacher": "original official Tiny",
+      "seed": null,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 88.17204301075269,
+      "CER_percent": 5.740181268882175,
+      "mean_label_CTC": 0.32687816426175753,
+      "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337"
+    },
+    {
+      "teacher": "original official Tiny",
+      "seed": null,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 52.44922341696535,
+      "CER_percent": 36.8347664420172,
+      "mean_label_CTC": 1.2929441846257328,
+      "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 42,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 84.46833930704898,
+      "CER_percent": 8.133860097606322,
+      "mean_label_CTC": 0.3736682365444826,
+      "teacher_state_sha256": "15103b2794433e06662104cafedeeebce73fbd4379f9ef28e4656f7070ab3eb5"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 42,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 70.72879330943847,
+      "CER_percent": 18.777597025331165,
+      "mean_label_CTC": 0.5717711545518079,
+      "teacher_state_sha256": "15103b2794433e06662104cafedeeebce73fbd4379f9ef28e4656f7070ab3eb5"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 43,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 84.82676224611708,
+      "CER_percent": 7.9247036950964445,
+      "mean_label_CTC": 0.36066279986710814,
+      "teacher_state_sha256": "3dfa19cd16cc6bb132355bc1614115422e573ffb14951f902a7dbca74efa5635"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 43,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 70.37037037037037,
+      "CER_percent": 19.172670230072043,
+      "mean_label_CTC": 0.5996997404839118,
+      "teacher_state_sha256": "3dfa19cd16cc6bb132355bc1614115422e573ffb14951f902a7dbca74efa5635"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 44,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 84.58781362007169,
+      "CER_percent": 8.203578898442947,
+      "mean_label_CTC": 0.37695951359246366,
+      "teacher_state_sha256": "5992bbd760fac33dbdec3c9967db67f88bdd2b62315b3318bb1b1c590ff90a4b"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 44,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 70.25089605734767,
+      "CER_percent": 19.056472228677666,
+      "mean_label_CTC": 0.592058662587739,
+      "teacher_state_sha256": "5992bbd760fac33dbdec3c9967db67f88bdd2b62315b3318bb1b1c590ff90a4b"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 123,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 84.82676224611708,
+      "CER_percent": 8.064141296769696,
+      "mean_label_CTC": 0.37277314198629546,
+      "teacher_state_sha256": "43f2b3c15141691750e6ab85f56ca280a61ae135f7fc1f3a64cd503117767c33"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 123,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 71.08721624850656,
+      "CER_percent": 18.89379502672554,
+      "mean_label_CTC": 0.6010958171375052,
+      "teacher_state_sha256": "43f2b3c15141691750e6ab85f56ca280a61ae135f7fc1f3a64cd503117767c33"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 2024,
+      "samples": 837,
+      "input_level": 0,
+      "word_accuracy_percent": 84.94623655913979,
+      "CER_percent": 8.435974901231699,
+      "mean_label_CTC": 0.3831714404526577,
+      "teacher_state_sha256": "1f595089967161424943f7aa4751468fdb6b84f2deed690021cf4eb54939c128"
+    },
+    {
+      "teacher": "Relay stage3 teacher = Student step2600",
+      "seed": 2024,
+      "samples": 837,
+      "input_level": 2,
+      "word_accuracy_percent": 70.01194743130227,
+      "CER_percent": 18.70787822449454,
+      "mean_label_CTC": 0.5990506266750031,
+      "teacher_state_sha256": "1f595089967161424943f7aa4751468fdb6b84f2deed690021cf4eb54939c128"
+    }
+  ],
+  "sampled_training_statistics": [
+    {
+      "code": "C-Sup",
+      "stage": 1,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 8.479119260196502,
+      "logged_fraction_grad_norm_gt5": 0.4492307692307692,
+      "mean_CTC": 0.2527250975682042,
+      "mean_KD": 0.0
+    },
+    {
+      "code": "C-Sup",
+      "stage": 2,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 12.062954378311451,
+      "logged_fraction_grad_norm_gt5": 0.7061538461538461,
+      "mean_CTC": 0.3948939573664505,
+      "mean_KD": 0.0
+    },
+    {
+      "code": "C-Sup",
+      "stage": 3,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 13.05456725707421,
+      "logged_fraction_grad_norm_gt5": 0.8984615384615384,
+      "mean_CTC": 0.7716548633804688,
+      "mean_KD": 0.0
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 1,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 10.840901827995594,
+      "logged_fraction_grad_norm_gt5": 0.6661538461538462,
+      "mean_CTC": 0.3038405968707341,
+      "mean_KD": 0.49435541403264954
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 2,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 16.700948272485,
+      "logged_fraction_grad_norm_gt5": 0.9692307692307692,
+      "mean_CTC": 0.45082522159012467,
+      "mean_KD": 0.667760354819206
+    },
+    {
+      "code": "C-FixedKD",
+      "stage": 3,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 24.499560930545513,
+      "logged_fraction_grad_norm_gt5": 0.9984615384615385,
+      "mean_CTC": 0.7946454258033863,
+      "mean_KD": 0.9737607698142529
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 1,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 10.840901827995594,
+      "logged_fraction_grad_norm_gt5": 0.6661538461538462,
+      "mean_CTC": 0.3038405968707341,
+      "mean_KD": 0.49435541403264954
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 2,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 20.850053074543293,
+      "logged_fraction_grad_norm_gt5": 0.9738461538461538,
+      "mean_CTC": 0.43280863953897586,
+      "mean_KD": 0.5594136441556307
+    },
+    {
+      "code": "C-RelayKD",
+      "stage": 3,
+      "logged_points": 650,
+      "logged_grad_norm_mean": 25.049557237625123,
+      "logged_fraction_grad_norm_gt5": 0.9984615384615385,
+      "mean_CTC": 0.7979788988140913,
+      "mean_KD": 1.0227478012671838
+    }
+  ],
+  "LR_update_budget": {
+    "true_LR_steps": 1300,
+    "total_steps": 3900,
+    "first_true_LR_update_rate": 2.500000000000001e-05,
+    "true_LR_fraction_of_sum_learning_rates": 0.05771820355347377,
+    "interpretation": "Learning-rate sum is a descriptive proxy, not an AdamW effective-step equivalence."
+  }
+}
