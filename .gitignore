@@ -105,3 +105,6 @@ test_output/
 /reproduction/runs/textzoom-attribution/
 /reproduction/results/textzoom/apcrd-attribution/*-dev-predictions.jsonl
 /reproduction/results/textzoom/apcrd-attribution/error-cases.jsonl
+
+/reproduction/runs/textzoom-geometry/
+/reproduction/results/textzoom/geometry/*-predictions.jsonl

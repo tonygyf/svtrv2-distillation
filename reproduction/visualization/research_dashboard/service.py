@@ -32,7 +32,31 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused():return FileResponse(HERE/'static/focused.html')
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html'))
+@app.get('/api/geometry')
+def geometry():
+    base=Path('/home/gyf/svtrv2-distillation/reproduction')
+    path=base/'results/textzoom/geometry/suite.json'
+    data=json.loads(path.read_text()) if path.exists() else {'status':'not_started','jobs':[]}
+    data['training']=[]
+    for job in data['jobs']:
+        path=base/f"runs/textzoom-geometry/{job['code']}-seed42/events.jsonl"
+        records=[]
+        if path.exists():
+            for line in path.read_text().splitlines():
+                try:records.append(json.loads(line))
+                except json.JSONDecodeError:pass
+        job['step']=records[-1].get('step',0) if records else 0
+        job['epoch']=records[-1].get('epoch',0) if records else 0
+        if job['code']==data.get('current'):data['training']=[r for r in records if r['event']=='validation']
+    return data
+@app.get('/api/geometry/export.{kind}')
+def geometry_export(kind:str):
+    names={'json':'suite.json','protocol':'研究协议.md','diagnostic':'input-diagnostic.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/geometry')/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/staged-transfer')
 def staged_transfer(code:str='C-Sup',seed:int=42):
     import statistics

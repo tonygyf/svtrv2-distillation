@@ -9,6 +9,9 @@ with sync_playwright() as p:
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
     page.wait_for_selector('#ocr-native-research iframe')
     frame=page.locator('#ocr-native-research iframe').content_frame
+    frame.locator('#grJobs tbody tr').first.wait_for()
+    assert frame.locator('#grJobs tbody tr').count()==9
+    frame.get_by_text('APCRD归因结果',exact=True).click()
     frame.locator('#apTable tbody tr').first.wait_for()
     assert frame.locator('#apTable tbody tr').count()==5
     assert frame.locator('#apPairs tbody tr').count()==6
@@ -48,7 +51,7 @@ with sync_playwright() as p:
     page.locator('#ocr-original-tab').click();page.wait_for_timeout(500)
     assert page.locator('.chart-container').first.is_visible()
     page.locator('#ocr-enhanced-tab').click()
-    frame.locator('#apTable tbody tr').first.wait_for()
+    frame.locator('#grJobs tbody tr').first.wait_for()
     assert not errors,errors
     browser.close()
 print('PASS: two stage entries, APCRD gradients, archived C/E6, one-page archive, frozen Proof and native SwanLab')
