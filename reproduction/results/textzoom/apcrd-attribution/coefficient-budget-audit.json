@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "budget": [
+    {
+      "code": "APCRD-E1",
+      "scheduled_coefficient_sum_per_run": 0.0,
+      "same_for_all_3_seeds": true
+    },
+    {
+      "code": "APCRD-E3B",
+      "scheduled_coefficient_sum_per_run": 3835.5,
+      "same_for_all_3_seeds": true
+    },
+    {
+      "code": "APCRD-Schedule",
+      "scheduled_coefficient_sum_per_run": 2275.0,
+      "same_for_all_3_seeds": true
+    },
+    {
+      "code": "APCRD-Cap",
+      "scheduled_coefficient_sum_per_run": 2275.0,
+      "same_for_all_3_seeds": true
+    },
+    {
+      "code": "APCRD-Full",
+      "scheduled_coefficient_sum_per_run": 2275.0,
+      "same_for_all_3_seeds": true
+    }
+  ],
+  "scheduled_vs_e3b_ratio": 0.5931430061269717,
+  "interpretation": "Same3900 optimizer steps does not imply same integrated KD coefficient. Schedule changes timing and coefficient mass; sums are not AdamW update or gradient budgets."
+}

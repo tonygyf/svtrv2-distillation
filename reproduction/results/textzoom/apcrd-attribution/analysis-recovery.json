@@ -1,0 +1,7 @@
+{
+  "issue": "Final CPU evidence packaging missed importing sha; all15 trainings and dev evaluations completed before error.",
+  "failed_summary_sha256": "c13042e678abed0df58d6fb4313d15cee0aa5c3759f0f453b9cab258b6556509",
+  "training_rerun": false,
+  "fix": "Import existing SHA helper; rerun CPU analysis and verify evidence manifest.",
+  "recovered_unix": 1793975547.946377
+}

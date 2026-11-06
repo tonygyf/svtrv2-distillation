@@ -75,6 +75,46 @@ def stagewise_e3b():
             except json.JSONDecodeError:continue
     data['latest']=events[-1] if events else {}
     return data
+@app.get('/api/attribution')
+def attribution(seed:int=42,policy:str='auto'):
+    import statistics
+    policies={'supervised':'APCRD-E1','e3b':'APCRD-E3B','progressive':'APCRD-Schedule','capped':'APCRD-Cap','adaptive':'APCRD-Full'}
+    labels={'APCRD-E1':'E1统一入口','APCRD-E3B':'E3-B统一入口','APCRD-Schedule':'仅渐进调度','APCRD-Cap':'调度+范数限制','APCRD-Full':'完整APCRD'}
+    if seed not in [42,43,44] or policy not in ['auto',*policies]:raise HTTPException(400,'无效种子或策略')
+    root=Path('/home/gyf/svtrv2-distillation');base=root/'reproduction/results/textzoom/apcrd-attribution'
+    def read(name,default):
+        path=base/name
+        return json.loads(path.read_text()) if path.is_file() else default
+    data=read('summary.json',{'status':'checking','runs':[],'current':None})
+    if policy=='auto':
+        current=data.get('current') or {'seed':42,'policy':'adaptive'}
+        seed=current['seed'];policy=current['policy']
+    data.update(protocol=read('locked-protocol.json',{}),analysis=read('analysis.json',{}),errors_analysis=read('error-analysis.json',{}),review=read('review.json',{}),dry_run=read('preflight.json',{}),selected_seed=seed,selected_policy=policy)
+    path=root/f'reproduction/runs/textzoom-attribution/{policies[policy]}-seed{seed}/events.jsonl';events=[]
+    if path.is_file():
+        for line in path.read_text().splitlines():
+            try:events.append(json.loads(line))
+            except json.JSONDecodeError:continue
+    data['latest']=events[-1] if events else {}
+    data['epochs']=[e for e in events if e['event']=='transfer_epoch']
+    data['validation']=[e for e in events if e['event']=='validation']
+    sets=[{r['seed'] for r in data['runs'] if r['code']==code} for code in policies.values()]
+    matched=sorted(set.intersection(*sets));data['matched_seeds']=matched;data['aggregate']=[]
+    for code in policies.values():
+        rows=[r for r in data['runs'] if r['code']==code and r['seed'] in matched];row={'code':code,'label':labels[code],'n':len(rows)}
+        for metric in ['accuracy','cer']:
+            values=[r['last_'+metric+'_percent'] for r in rows]
+            row[metric+'_mean']=statistics.mean(values) if values else None
+            row[metric+'_std']=statistics.stdev(values) if len(values)>1 else None
+        data['aggregate'].append(row)
+    return data
+@app.get('/api/attribution/export.{kind}')
+def attribution_export(kind:str):
+    names={'json':'analysis.json','csv':'comparison.csv','report':'APCRD三种子归因结果.md','protocol':'locked-protocol.json','checks':'preflight.json','errors':'error-analysis.json','cases':'error-cases.jsonl','evidence':'exact-evidence.json.gz','png':'APCRD-attribution.png','svg':'APCRD-attribution.svg','review':'审核结论.md'}
+    if kind not in names:raise HTTPException(404,'不支持的格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/apcrd-attribution')/names[kind]
+    if not path.is_file():raise HTTPException(404,'完整结果尚未完成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/progressive-transfer')
 def progressive_transfer(seed:int=42):
     import statistics

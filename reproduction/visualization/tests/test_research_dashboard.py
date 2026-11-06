@@ -11,6 +11,7 @@ class DashboardChecks(unittest.TestCase):
         self.assertEqual(len(paths),len(set(paths)))
         self.assertIn('/api/transfer',paths)
         self.assertIn('/api/progressive-transfer',paths)
+        self.assertIn('/api/attribution',paths)
     def test_report_keeps_best_last_and_excludes_partial_coverage(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d)/'project';root.mkdir();path=root/'E1-last.json'

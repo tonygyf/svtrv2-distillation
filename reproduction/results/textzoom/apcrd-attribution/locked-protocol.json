@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "policies": [
+    "supervised",
+    "e3b",
+    "progressive",
+    "capped",
+    "adaptive"
+  ],
+  "formal_runs": 15,
+  "epochs": 30,
+  "steps": 3900,
+  "phases": [
+    5,
+    10,
+    10,
+    5
+  ],
+  "student": "Tiny, real LR throughout",
+  "teacher": "official Tiny frozen, HR throughout",
+  "optimizer": "AdamW1e-4 wd.05 cosine3900 bf16 clip5; no stage reset",
+  "primary": "fixedLast pooled dev CER; word accuracy secondary; Best supplemental",
+  "loss": "historical E3-B confidence-weighted K4 MC CTC, unchanged",
+  "changes": "capped removes projection only; progressive removes projection and norm cap; zero-coefficient phases apply supervised.backward directly",
+  "expansion": "all fifteen runs fixed in advance, no success-conditioned seeds",
+  "test_inference": false,
+  "source_sha256": {
+    "train_attribution.py": "5261683a46bac791f59b34de11664d612246170ba610d08fb1a01cb4e9fa8574",
+    "run_attribution.py": "aedf532befb36c190da719b2df936b5adfe4c6fac900c5920cfce553cfc6eb54",
+    "transfer_control.py": "4518b0ea59ff98948313f08a33b7a3fbdd61ef2856381d19101ba7cd7bf8f142",
+    "train_transfer.py": "0484c10855bcdf4a3d456f92841fae51ca60b02137496159c9374e12db225631",
+    "train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52"
+  },
+  "tests_sha256": "a9b2525d1a7b3fbcf7b5a258365205712fd2d8d40178b8bc9ba6fef9508d4942",
+  "data_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6"
+}

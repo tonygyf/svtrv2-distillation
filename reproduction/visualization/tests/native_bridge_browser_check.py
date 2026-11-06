@@ -10,7 +10,9 @@ with sync_playwright() as p:
     page.wait_for_selector('#ocr-native-research iframe')
     frame=page.locator('#ocr-native-research iframe').content_frame
     frame.locator('#apTable tbody tr').first.wait_for()
-    assert frame.locator('#apTable tbody tr').count()==3
+    assert frame.locator('#apTable tbody tr').count()==5
+    assert frame.locator('#apPairs tbody tr').count()==6
+    assert frame.locator('#apJobs tbody tr').count()==15
     assert page.frames[1].evaluate("charts.apCer.getOption().series[0].type==='bar'")
     assert 'APCRD' in frame.locator('#status').inner_text()
     assert page.locator('#ocr-bridge-toolbar > button').count()==2

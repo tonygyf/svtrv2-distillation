@@ -1,0 +1,26 @@
+{
+  "experiment": "APCRD-Full seed42",
+  "research_family": "APCRD-Full",
+  "seed": 42,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-attribution/APCRD-Full-seed42/best.pth",
+  "checkpoint_sha256": "7567e15fb228e39354cc893615a8da7a2e14be50d217285ce50bb08f7ae78a37",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "evaluation_split": "development_only",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6774193548387096,
+      "strict_accuracy": 0.6523297491039427,
+      "correct": 567,
+      "character_errors": 886,
+      "characters": 4303,
+      "cer": 0.2059028584708343
+    }
+  ],
+  "predictions_glob": "APCRD-Full-seed42-best-dev-predictions.jsonl"
+}

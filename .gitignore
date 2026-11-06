@@ -100,3 +100,8 @@ test_output/
 /reproduction/runs/textzoom-transfer/
 
 /reproduction/results/textzoom/apcrd/*-predictions.jsonl
+
+# Attribution raw predictions are preserved with exact text in compressed evidence.
+/reproduction/runs/textzoom-attribution/
+/reproduction/results/textzoom/apcrd-attribution/*-dev-predictions.jsonl
+/reproduction/results/textzoom/apcrd-attribution/error-cases.jsonl

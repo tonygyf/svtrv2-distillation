@@ -1,0 +1,791 @@
+{
+  "status": "complete",
+  "aggregate": [
+    {
+      "code": "APCRD-E1",
+      "label": "E1统一入口",
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "accuracy_mean": 66.06929510155317,
+      "accuracy_std": 0.5207764568148866,
+      "cer_mean": 20.652258114493765,
+      "cer_std": 0.15473688399905616
+    },
+    {
+      "code": "APCRD-E3B",
+      "label": "E3-B统一入口",
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "accuracy_mean": 66.34806849860614,
+      "accuracy_std": 0.5646135754184654,
+      "cer_mean": 20.264931443179176,
+      "cer_std": 0.4717123664927825
+    },
+    {
+      "code": "APCRD-Schedule",
+      "label": "仅渐进调度",
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "accuracy_mean": 66.50736758263639,
+      "accuracy_std": 0.06897852678490533,
+      "cer_mean": 20.512820512820515,
+      "cer_std": 0.1774953789974368
+    },
+    {
+      "code": "APCRD-Cap",
+      "label": "调度+范数限制",
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "accuracy_mean": 66.82596575069692,
+      "accuracy_std": 0.41957999812237273,
+      "cer_mean": 20.512820512820515,
+      "cer_std": 0.05848504481579174
+    },
+    {
+      "code": "APCRD-Full",
+      "label": "完整APCRD",
+      "n": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "accuracy_mean": 66.46754281162883,
+      "accuracy_std": 0.5893527911966876,
+      "cer_mean": 20.613525447362306,
+      "cer_std": 0.11619800139437686
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "APCRD-Schedule",
+      "baseline": "APCRD-E3B",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.2478890696413355,
+      "word_improvement_pp": 0.1592990840302668,
+      "cer_per_seed_pp": [
+        -0.6274692075296305,
+        -0.5345108064141296,
+        0.41831280501975365
+      ],
+      "word_per_seed_pp": [
+        -0.35842293906810035,
+        0.0,
+        0.8363201911589008
+      ],
+      "cer_improved_seeds": 1,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.6471937694696238,
+          0.13792114701377067
+        ],
+        "word": [
+          -0.6371963361210673,
+          0.9159697331740342
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.952613070658367,
+          0.5049464598346307
+        ],
+        "word": [
+          -0.9956192751891675,
+          1.354042214257268
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -1.6857499928243653,
+          1.1899718535416945
+        ],
+        "word": [
+          -1.3637122250789693,
+          1.682310393139503
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-Cap",
+      "baseline": "APCRD-Schedule",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": 0.0,
+      "word_improvement_pp": 0.3185981680605336,
+      "cer_per_seed_pp": [
+        -0.04647920055775041,
+        0.2556356030676272,
+        -0.20915640250987683
+      ],
+      "word_per_seed_pp": [
+        0.8363201911589008,
+        -0.11947431302270012,
+        0.23894862604540024
+      ],
+      "cer_improved_seeds": 1,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.32177346227410325,
+          0.3156292284467804
+        ],
+        "word": [
+          -0.398247710075667,
+          1.0354440461967342
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.4707308752009655,
+          0.45850528323354395
+        ],
+        "word": [
+          -0.7168458781362007,
+          1.3540422142572681
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.5858992393445964,
+          0.5858992393445964
+        ],
+        "word": [
+          -0.880866949736081,
+          1.5180632858571483
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-Full",
+      "baseline": "APCRD-Cap",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.10070493454179254,
+      "word_improvement_pp": -0.35842293906810035,
+      "cer_per_seed_pp": [
+        -0.09295840111550081,
+        -0.27887520334650245,
+        0.06971880083662561
+      ],
+      "word_per_seed_pp": [
+        -0.11947431302270012,
+        -0.35842293906810035,
+        -0.5973715651135006
+      ],
+      "cer_improved_seeds": 1,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.43097077493146796,
+          0.23116878065303142
+        ],
+        "word": [
+          -1.0752688172043012,
+          0.35842293906810035
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.5480104836788182,
+          0.360118888533065
+        ],
+        "word": [
+          -1.354042214257268,
+          0.557546794105934
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.5340032960419077,
+          0.33259342695832256
+        ],
+        "word": [
+          -0.9520042321910505,
+          0.2351583540548498
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-Full",
+      "baseline": "APCRD-Schedule",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.10070493454179257,
+      "word_improvement_pp": -0.039824771007566706,
+      "cer_per_seed_pp": [
+        -0.13943760167325123,
+        -0.023239600278875203,
+        -0.13943760167325123
+      ],
+      "word_per_seed_pp": [
+        0.7168458781362007,
+        -0.4778972520908005,
+        -0.35842293906810035
+      ],
+      "cer_improved_seeds": 0,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.45214207759811126,
+          0.249406835764783
+        ],
+        "word": [
+          -0.7168458781362007,
+          0.6371963361210673
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.530168859581942,
+          0.34333782677261815
+        ],
+        "word": [
+          -1.0752688172043012,
+          1.0354440461967342
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.26735815050337525,
+          0.06594828141979013
+        ],
+        "word": [
+          -1.6744201947195456,
+          1.594770652704412
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-Full",
+      "baseline": "APCRD-E1",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": 0.03873266713145867,
+      "word_improvement_pp": 0.3982477100756671,
+      "cer_per_seed_pp": [
+        -0.13943760167325123,
+        0.023239600278875203,
+        0.23239600278875203
+      ],
+      "word_per_seed_pp": [
+        0.7168458781362007,
+        0.5973715651135006,
+        -0.11947431302270012
+      ],
+      "cer_improved_seeds": 2,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.3490973857317689,
+          0.4383904806638484
+        ],
+        "word": [
+          -0.35842293906810035,
+          1.1549183592194348
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -0.47653962059261834,
+          0.550010026580057
+        ],
+        "word": [
+          -0.7168458781362007,
+          1.473516527279968
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -0.4243114265501352,
+          0.5017767608130526
+        ],
+        "word": [
+          -0.7253835430666127,
+          1.521878963217947
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    },
+    {
+      "candidate": "APCRD-Full",
+      "baseline": "APCRD-E3B",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_seeds": 3,
+      "n_images": 837,
+      "characters_per_seed": 4303,
+      "cer_improvement_pp": -0.3485940041831281,
+      "word_improvement_pp": 0.11947431302270012,
+      "cer_per_seed_pp": [
+        -0.7669068092028817,
+        -0.5577504066930049,
+        0.27887520334650245
+      ],
+      "word_per_seed_pp": [
+        0.35842293906810035,
+        -0.4778972520908005,
+        0.4778972520908005
+      ],
+      "cer_improved_seeds": 1,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.7735767457132076,
+          0.0878666433800211
+        ],
+        "word": [
+          -0.7168458781362007,
+          0.9956192751891675
+        ]
+      },
+      "crossed_seed_image_ci95": {
+        "cer": [
+          -1.0720270036043675,
+          0.4158724686602367
+        ],
+        "word": [
+          -1.0752688172043012,
+          1.3142174432497011
+        ]
+      },
+      "paired_seed_t_ci95": {
+        "cer": [
+          -1.723255762696324,
+          1.0260677543300678
+        ],
+        "word": [
+          -1.1742061227268668,
+          1.4131547487722669
+        ]
+      },
+      "resamples": 10000,
+      "bootstrap_seed": 20261105,
+      "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+    }
+  ],
+  "historical_baseline_reproduction": [
+    {
+      "code": "APCRD-E1",
+      "seed": 42,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    },
+    {
+      "code": "APCRD-E1",
+      "seed": 43,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    },
+    {
+      "code": "APCRD-E1",
+      "seed": 44,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    },
+    {
+      "code": "APCRD-E3B",
+      "seed": 42,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    },
+    {
+      "code": "APCRD-E3B",
+      "seed": 43,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    },
+    {
+      "code": "APCRD-E3B",
+      "seed": 44,
+      "accuracy_change_pp": 0.0,
+      "cer_change_pp": 0.0,
+      "final_weights_exact": true,
+      "optimizer_state_exact": true
+    }
+  ],
+  "consistency": [
+    {
+      "seed": 42,
+      "code": "APCRD-E3B",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true
+    },
+    {
+      "seed": 42,
+      "code": "APCRD-Schedule",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 42,
+      "code": "APCRD-Cap",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 42,
+      "code": "APCRD-Full",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 43,
+      "code": "APCRD-E3B",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true
+    },
+    {
+      "seed": 43,
+      "code": "APCRD-Schedule",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 43,
+      "code": "APCRD-Cap",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 43,
+      "code": "APCRD-Full",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 44,
+      "code": "APCRD-E3B",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true
+    },
+    {
+      "seed": 44,
+      "code": "APCRD-Schedule",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 44,
+      "code": "APCRD-Cap",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    },
+    {
+      "seed": 44,
+      "code": "APCRD-Full",
+      "same_all_30_epoch_data_order": true,
+      "same_all_30_epoch_cuda_rng": true,
+      "same_initialization": true,
+      "first_logged_warmup_ctc_difference_step": null,
+      "warmup_dev_accuracy_exact": true,
+      "warmup_epoch5_weights_exact": true
+    }
+  ],
+  "phase_endpoints": [
+    {
+      "code": "APCRD-E1",
+      "epoch": 5,
+      "n": 3,
+      "cer_mean": 22.186071732899528,
+      "accuracy_mean": 64.11788132218238
+    },
+    {
+      "code": "APCRD-E1",
+      "epoch": 15,
+      "n": 3,
+      "cer_mean": 20.590285847083432,
+      "accuracy_mean": 66.42771804062126
+    },
+    {
+      "code": "APCRD-E1",
+      "epoch": 25,
+      "n": 3,
+      "cer_mean": 20.667751181346347,
+      "accuracy_mean": 65.94982078853047
+    },
+    {
+      "code": "APCRD-E1",
+      "epoch": 30,
+      "n": 3,
+      "cer_mean": 20.652258114493762,
+      "accuracy_mean": 66.06929510155317
+    },
+    {
+      "code": "APCRD-E3B",
+      "epoch": 5,
+      "n": 3,
+      "cer_mean": 22.124099465489195,
+      "accuracy_mean": 64.87455197132617
+    },
+    {
+      "code": "APCRD-E3B",
+      "epoch": 15,
+      "n": 3,
+      "cer_mean": 20.7142303819041,
+      "accuracy_mean": 65.9099960175229
+    },
+    {
+      "code": "APCRD-E3B",
+      "epoch": 25,
+      "n": 3,
+      "cer_mean": 20.45859477883647,
+      "accuracy_mean": 66.268418956591
+    },
+    {
+      "code": "APCRD-E3B",
+      "epoch": 30,
+      "n": 3,
+      "cer_mean": 20.264931443179176,
+      "accuracy_mean": 66.34806849860614
+    },
+    {
+      "code": "APCRD-Schedule",
+      "epoch": 5,
+      "n": 3,
+      "cer_mean": 22.186071732899528,
+      "accuracy_mean": 64.11788132218238
+    },
+    {
+      "code": "APCRD-Schedule",
+      "epoch": 15,
+      "n": 3,
+      "cer_mean": 20.629018514214888,
+      "accuracy_mean": 65.98964555953803
+    },
+    {
+      "code": "APCRD-Schedule",
+      "epoch": 25,
+      "n": 3,
+      "cer_mean": 20.621271980788595,
+      "accuracy_mean": 66.1489446435683
+    },
+    {
+      "code": "APCRD-Schedule",
+      "epoch": 30,
+      "n": 3,
+      "cer_mean": 20.51282051282051,
+      "accuracy_mean": 66.5073675826364
+    },
+    {
+      "code": "APCRD-Cap",
+      "epoch": 5,
+      "n": 3,
+      "cer_mean": 22.186071732899528,
+      "accuracy_mean": 64.11788132218238
+    },
+    {
+      "code": "APCRD-Cap",
+      "epoch": 15,
+      "n": 3,
+      "cer_mean": 20.791695716167016,
+      "accuracy_mean": 66.1489446435683
+    },
+    {
+      "code": "APCRD-Cap",
+      "epoch": 25,
+      "n": 3,
+      "cer_mean": 20.574792780230847,
+      "accuracy_mean": 66.5073675826364
+    },
+    {
+      "code": "APCRD-Cap",
+      "epoch": 30,
+      "n": 3,
+      "cer_mean": 20.51282051282051,
+      "accuracy_mean": 66.82596575069694
+    },
+    {
+      "code": "APCRD-Full",
+      "epoch": 5,
+      "n": 3,
+      "cer_mean": 22.186071732899528,
+      "accuracy_mean": 64.11788132218238
+    },
+    {
+      "code": "APCRD-Full",
+      "epoch": 15,
+      "n": 3,
+      "cer_mean": 20.690990781625224,
+      "accuracy_mean": 66.6268418956591
+    },
+    {
+      "code": "APCRD-Full",
+      "epoch": 25,
+      "n": 3,
+      "cer_mean": 20.59803238050972,
+      "accuracy_mean": 66.7463162086818
+    },
+    {
+      "code": "APCRD-Full",
+      "epoch": 30,
+      "n": 3,
+      "cer_mean": 20.613525447362306,
+      "accuracy_mean": 66.46754281162883
+    }
+  ],
+  "gradient_summary": [
+    {
+      "code": "APCRD-E1",
+      "scope": "epochs16-25, same 10-step logging interval, descriptive",
+      "ctc_grad_norm": 10.179656048615774,
+      "kd_grad_norm": 0.0,
+      "effective_kd_scale": 0.0,
+      "conflict_fraction": 0.0,
+      "cap_active_fraction": 0
+    },
+    {
+      "code": "APCRD-E3B",
+      "scope": "epochs16-25, same 10-step logging interval, descriptive",
+      "ctc_grad_norm": 9.75055113205543,
+      "kd_grad_norm": 8.330265791293902,
+      "effective_kd_scale": 1.0,
+      "conflict_fraction": 0.05384615384615385,
+      "cap_active_fraction": 0
+    },
+    {
+      "code": "APCRD-Schedule",
+      "scope": "epochs16-25, same 10-step logging interval, descriptive",
+      "ctc_grad_norm": 10.215579894872812,
+      "kd_grad_norm": 9.238961165990585,
+      "effective_kd_scale": 1.0,
+      "conflict_fraction": 0.09230769230769231,
+      "cap_active_fraction": 0
+    },
+    {
+      "code": "APCRD-Cap",
+      "scope": "epochs16-25, same 10-step logging interval, descriptive",
+      "ctc_grad_norm": 10.631428283911484,
+      "kd_grad_norm": 8.897009325638795,
+      "effective_kd_scale": 0.9150811871119269,
+      "conflict_fraction": 0.10256410256410256,
+      "cap_active_fraction": 0.358974358974359
+    },
+    {
+      "code": "APCRD-Full",
+      "scope": "epochs16-25, same 10-step logging interval, descriptive",
+      "ctc_grad_norm": 9.524642348595155,
+      "kd_grad_norm": 8.401690586713643,
+      "effective_kd_scale": 0.9214473311908734,
+      "conflict_fraction": 0.08205128205128205,
+      "cap_active_fraction": 0.34102564102564104
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "formal_new_runs": 15,
+  "test_evaluated": false,
+  "limitations": [
+    "All comparisons reuse the same837 development images. No independent generalization or novelty claim.",
+    "Three seeds and six exploratory contrasts, without multiplicity correction, are descriptive.",
+    "CUDA CTC backward lacks a strict deterministic implementation; exact numerical repeatability is audited separately.",
+    "Schedule changes include the five-epoch warmup and late decay; they are one prespecified schedule, not four separate causal modules.",
+    "Edit-operation counts use one optimal Levenshtein alignment; ambiguous alignments need not be linguistically unique."
+  ]
+}

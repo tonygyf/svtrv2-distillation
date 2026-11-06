@@ -1,0 +1,1997 @@
+{
+  "status": "complete",
+  "created_unix": 1793975632.0306597,
+  "policy": "Formal runs, configs, logs, predictions, Best/Last/stage checkpoints, original weights and datasets untouched. Only explicitly selected diagnostics/smoke/preflight artifacts removed. Two canonical3-step reference Last checkpoints retained.",
+  "archive_sha256": "dc157aa089ff96b6f49bbe128db04cf2dbbad08e87266dfc59d34d043ac3b801",
+  "archive": "reproduction/results/paper-evidence/diagnostic-text-evidence.tar.gz",
+  "files": [
+    {
+      "path": "reproduction/runs/batch1024-check/completed.json",
+      "bytes": 361,
+      "sha256": "d94dfbbfe1e43fa99d426de74671bdd8ee08c5b9b34cb661cb764c341a5e9cd3",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/batch1024-check/config.yml",
+      "bytes": 4804,
+      "sha256": "4087f442c717df549f5cc03efd65081980a829786120689efd5ff75435c45d78",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/batch1024-check/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "082e7c304c4a3472d77e435e680c55b540cfa344381dd3681d2986e694f6d7e3",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/batch1024-check/latest.pth",
+      "bytes": 68783011,
+      "sha256": "98eed449a200ae1ef926920f8d557e63a0239b387276eac31fd8739719562368",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/batch1024-check/requested.yml",
+      "bytes": 4784,
+      "sha256": "cb1d7216159f2a7066cbed177f9e71025f91f27d8a45df222186272a2f7ce418",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/batch1024-check/train.log",
+      "bytes": 16055,
+      "sha256": "d6e2036d4a32fc5077a911ceb6fb97774da1872388582d3a28395fecbb58f4e1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/kd/stage1/best.pth",
+      "bytes": 20577769,
+      "sha256": "67bb6bc23b927706c926dc7ca1ab53bad8129099041a7094c453b8e57e3e4524",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/kd/stage1/config.yml",
+      "bytes": 4008,
+      "sha256": "8b5bb63d9ec755442d2e8e97db0e8350e7c23b05971579d3c620152f37998e74",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/kd/stage1/console.log",
+      "bytes": 23715,
+      "sha256": "84796ed7151cc568c8a17b86b7c487365b0177764b326c9d41527aee8dc9bd2d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/kd/stage1/requested.yml",
+      "bytes": 3988,
+      "sha256": "5c41f53aeab8e8619139edfb55856185bcb75e71ee65ad8933930bfb985e82eb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/kd/stage1/train.log",
+      "bytes": 22288,
+      "sha256": "a8a272c5acdec1675a8fa0ab45fcb2d07ccb1c1d8266a467bda76933499dcff2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/none/stage1/best.pth",
+      "bytes": 20577769,
+      "sha256": "ddd29b8384f0b71a72e372db79ec3aa9a0aba9f3e1dfc1ced93826e55a52dcc0",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/none/stage1/config.yml",
+      "bytes": 4016,
+      "sha256": "6b5bc07b5e5816c913f74be288a89b70a05e953092d5d1389752462c40d4c8c2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/none/stage1/console.log",
+      "bytes": 23827,
+      "sha256": "9e5a99f9e311cf72feea50c43cca38ec44344db0c9b03f570e88b3d23d7bae58",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/none/stage1/requested.yml",
+      "bytes": 3996,
+      "sha256": "72a3ce8fef40e788ff86cc17ad3dc9a82aff2a83aff4bf6e54c8fde6b13ccca4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/none/stage1/train.log",
+      "bytes": 22334,
+      "sha256": "a48bbb5c5eb4aab3fa94322d90a1b32fccbf9c10c7a0af67bbb3cdbecf2848f2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/rld/stage1/best.pth",
+      "bytes": 20577769,
+      "sha256": "98eb16b28a0761a4a11c818486ce6f009c573d861e76d0a89d5f828ce102f25a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/rld/stage1/config.yml",
+      "bytes": 4012,
+      "sha256": "1cf7439129aec9f75c41e413939b008153c467af64deaaa648c39762420d0ef9",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/rld/stage1/console.log",
+      "bytes": 23829,
+      "sha256": "ee815a9901aceb7161b87b27909bbd28e8a3acea1b4a479cb9dee8aae36a158b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/rld/stage1/requested.yml",
+      "bytes": 3992,
+      "sha256": "2cb37562e788c949b3fd261dfdbecfa831e91e32e59612ed84c1089857a4bc6f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/bs256-preflight/rld/stage1/train.log",
+      "bytes": 22327,
+      "sha256": "927675439fc2b6144115f396345ca62e3166057545b88f31d993f4cf552676a5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/diagnostics/textzoom-E2-unmatched-dropout/best.pth",
+      "bytes": 61735469,
+      "sha256": "59609f48c1a57d92a15b0cdc249dbc42398f4c4956c8d9caf5e01b4fa7cb89df",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/diagnostics/textzoom-E2-unmatched-dropout/config.json",
+      "bytes": 729,
+      "sha256": "c6f0a6fca4de076eae407205dab6fd7d2c06e911d02d4f7a0fa190de94a990be",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/diagnostics/textzoom-E2-unmatched-dropout/events.jsonl",
+      "bytes": 32775,
+      "sha256": "10a51304b87a892f39167efc4b09fc0d886a4b9a2e9556fc28047c0d4f430722",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/diagnostics/textzoom-E2-unmatched-dropout/last.pth",
+      "bytes": 61735469,
+      "sha256": "3b17d2bc9f299d4e35f9125b5c9303a90faf4de82e25c78c906a28ea40b3c321",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/completed.json",
+      "bytes": 318,
+      "sha256": "2aabd654ca13619c81bfc5033c2acded162f9eef36abaa01e898443aec16bac4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/config.yml",
+      "bytes": 4740,
+      "sha256": "226922932ec7fe1e4649c8d2c7caab691941ea456e728c54edeef61ba75b1992",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/epoch_1.pth",
+      "bytes": 68789531,
+      "sha256": "9c548bc987a1d5ba999cfb98dd4ee393e54a55a897e5c07f5c8f970e30a04cfa",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/latest.pth",
+      "bytes": 68782947,
+      "sha256": "c197abc23250df3dcb833fcd1d8df2ea2c707043b6a4ac737e9a5e40ab2c71b8",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/requested.yml",
+      "bytes": 4720,
+      "sha256": "5842a0fba81b5173e30b23c6fc8634bbc6caf802d7222fcf0bd9300a3cde5665",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/full-batch-check/train.log",
+      "bytes": 15860,
+      "sha256": "f20d177c8014187455b73bafc78df557166f6b142f6778993e8cc1c5fc37032c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/evaluation.log",
+      "bytes": 11757,
+      "sha256": "ded9018349d0881fccfa557bbd065bb8740cc554d29f6427aeae3393c85926c7",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/completed.json",
+      "bytes": 323,
+      "sha256": "6662e4ebeca35c5c2753a2dd481c9a3f37005f6baef399b6491f0ba42af6b3e4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/config.yml",
+      "bytes": 3953,
+      "sha256": "26cb04677521d1c7bfc0bc17bb7a870492513ec8d9f25f92c050005e0fb06597",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/console.log",
+      "bytes": 14850,
+      "sha256": "8ab6ca673a51ca94b624888c3ac82f523a1a8e4447f4afbc69d4544afb4ecdb1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/epoch_1.pth",
+      "bytes": 61761923,
+      "sha256": "a2aa9d0f95909d0975c1686b63333f50f748c2ee14187a7ba6938a633cd43088",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/latest.pth",
+      "bytes": 61755455,
+      "sha256": "30f02c3c3b1c2db081f10755e95d036a4c717c54c379e9c35bd848fdf2871233",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/requested.yml",
+      "bytes": 3933,
+      "sha256": "4f5baabc9ff527a58e11997b423124fbdc464c0d24935b682ca2b25924f5f475",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage1/train.log",
+      "bytes": 14506,
+      "sha256": "768e36360f57f3dcfc35b0830adc0d8c74156437890fdf9f921d6ca0bca42ca6",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/completed.json",
+      "bytes": 323,
+      "sha256": "5688b4232ae72bda40af60050cbe946c8cba1d3bf0f791e2b112d73279952ddc",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/config.yml",
+      "bytes": 4756,
+      "sha256": "720aeca4bc27ef04bdd73a01b576d8ce90decf304ee801924ebfd400cb50684f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/console.log",
+      "bytes": 17338,
+      "sha256": "c675886ebc5e2437661f177cb8bf630e41cf254d56a4cf9721475d77ff6314a1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "d6c613e314881e5910ec524b09cb91f9d552d227d156d9bf4b25e4fe7e89030b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/latest.pth",
+      "bytes": 68783011,
+      "sha256": "057863276d5c79e58f6f9ae42d623e5efe69d25b43fdc28bfe33ccf1d76a3baa",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/requested.yml",
+      "bytes": 4736,
+      "sha256": "59a0ceede401b68890d52c851e320ade6e15ae791ac09d767c5e35fa91f5de1f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/kd/stage2/train.log",
+      "bytes": 16738,
+      "sha256": "c55f5b2f9941eb7742202e270a04dfb11c8089bae620728f756baf542fdf05d8",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/evaluation.log",
+      "bytes": 11757,
+      "sha256": "597fcd666239fdab9fca797d5ff1e34bda71ab94228037c5bfb438f12fc8d120",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/completed.json",
+      "bytes": 328,
+      "sha256": "8a8f1eedd291d22b53b4521d681fdf04affbc617ce3e07e7ecba2d40951996fb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/config.yml",
+      "bytes": 3961,
+      "sha256": "68bae05aa7355685d933bd16cdcb8f6d69704268db2c08c4b8ab58630723f43e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/console.log",
+      "bytes": 14607,
+      "sha256": "8a2fef04ab4b4dd859b01f820b22770df43542acad2acfb06672cbaf7490876b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/epoch_1.pth",
+      "bytes": 61761923,
+      "sha256": "752eee3fcf054a93b9b16f77298c23580f392aef49ec4e39c2cd390777bc7448",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/latest.pth",
+      "bytes": 61755455,
+      "sha256": "852464b37d1c7a0b30433a5e9021d93ab178a16099f719625be1edb49d0a2eea",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/requested.yml",
+      "bytes": 3941,
+      "sha256": "668a8fe6fa6fa053e6d7d29d7fb81a39a86293b0775353c5f78e5b0a18e1b84e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage1/train.log",
+      "bytes": 14263,
+      "sha256": "c69c41f206362d4e10ae9d000faa1eabbb619029f09076e77ad6387916f468a5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/completed.json",
+      "bytes": 328,
+      "sha256": "2bc6e1e3856f91f9b556684b4ca835d612bbf43c5dc0dd91f9f850e83cdf5833",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/config.yml",
+      "bytes": 4766,
+      "sha256": "4cc112d2d09f9b6638ff86ea6182067a034fc341d45c38a184f6bcc7dc49edc4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/console.log",
+      "bytes": 17097,
+      "sha256": "156a18e1dc034018179830c5b23ff9a256b4e947238f98dfe51e770a58f81b5c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "4b0389523cffdd7da949b9180944d8f7766d84e8ef489ccca0255c061048a634",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/latest.pth",
+      "bytes": 68783011,
+      "sha256": "06c5e9b42a5ef0b6525d4e169c4e3c7fd4f0d8af41f3ab384c3debf10acfa1a6",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/requested.yml",
+      "bytes": 4746,
+      "sha256": "0d5de013d83dce181a14f62324bb06fa2965b666723b56702f71414c3cbbeff2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/none/stage2/train.log",
+      "bytes": 16497,
+      "sha256": "675730f4454c73cbd2d4f137e0219218ac7d11b06c78c9ac04b6450aa00c697f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/evaluation.log",
+      "bytes": 11757,
+      "sha256": "588255506731b858ca28ba894f689b292ee59caba5229d44047981b94b30963d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/completed.json",
+      "bytes": 325,
+      "sha256": "6d58d9efda21e635d83a6884e8ed5a7e5528ec185bd6f3877e6885a6d02ee1e8",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/config.yml",
+      "bytes": 3957,
+      "sha256": "352f1de679fb096c7d47eda514e380715d67ad8882220229d554f4fbe9dd3e37",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/console.log",
+      "bytes": 14866,
+      "sha256": "613a003215ca557159920fd77141cbbfd7f9c403c3a2bafddd32a20a227f91be",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/epoch_1.pth",
+      "bytes": 61761923,
+      "sha256": "82fa0141ac7ea001ca15c9f4fcfe883db2c76dc4c214ea25b72d388da37d40ba",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/latest.pth",
+      "bytes": 61755455,
+      "sha256": "5facb18520f15a320dfe61cfcfbaabb19aeb92a9958f5c839c96a10820271f0a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/requested.yml",
+      "bytes": 3937,
+      "sha256": "39668c5703fd42050252feb07c952535bd09389b04480809c568ff3c58aec400",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage1/train.log",
+      "bytes": 14522,
+      "sha256": "619709f4d1aa3484570674513ec95c95e4bf6e33e54b81c5ebf312b92286a345",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/completed.json",
+      "bytes": 325,
+      "sha256": "7a8e32b307ed6221c82604c398a362de69ab7faeb02313726b82c890ea146edb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/config.yml",
+      "bytes": 4761,
+      "sha256": "f2e0ebd43ed89a54271c29bf679946633faedd759123730732d2e59e896022a4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/console.log",
+      "bytes": 17350,
+      "sha256": "c89e8948d388a562f0ffd6480436af084109e9984a2869c8f88818c8a2b5d279",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "43d9bf8c1a6ea30ccdfffc7ec8d51620b17f6dea781cd4f8ec0e21855cdbab07",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/latest.pth",
+      "bytes": 68783011,
+      "sha256": "c89c513dad3fbe36dee97586aaccae2ba2de5cec47b3dade22a19f70b1d52b7a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/requested.yml",
+      "bytes": 4741,
+      "sha256": "144bf1f328c412e713b987086d9dfc5ec7432109a8199e877c8fcd3d7ef0aa9b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld/stage2/train.log",
+      "bytes": 16750,
+      "sha256": "93ef0a8a686be265e90379a999f44e4664b436a88b17212b3744fe457d1a713d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/evaluation.log",
+      "bytes": 11757,
+      "sha256": "54dbe4bf78ba2aef19705f32c60600a75430e16d2b8a4e509a4e51b35fc65396",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/completed.json",
+      "bytes": 333,
+      "sha256": "d28e742ad766c9f14a45334e96463ab0ef15b4a1084f6849631e51a5cc3f4209",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/config.yml",
+      "bytes": 3973,
+      "sha256": "7deb58f41c7bad5dbf3afae1e5c2cc21d55e4de3bd990a417ce794c70de3f149",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/console.log",
+      "bytes": 15035,
+      "sha256": "bcde440685ded0b073c1c96ab9caa0d8a82b5323929fda3ae7744d6ec5bb1c9b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/epoch_1.pth",
+      "bytes": 61761923,
+      "sha256": "2f4f7708bc6caa8f4aaad5c3b2717602e74107a8e7e5adeb1e08f21c87740da2",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/latest.pth",
+      "bytes": 61755455,
+      "sha256": "591db139fe950d0aae6dbf56248b8c8ca80f8af2dd2a62f50e3f67a4406b79fb",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/requested.yml",
+      "bytes": 3953,
+      "sha256": "49f3953ec3cf678174544b64c72d711b3e8968f3c8a5982fcdcb922140877b8d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage1/train.log",
+      "bytes": 14691,
+      "sha256": "f9f989f55069c65325b9747bfbc4c5f1776c2c3c554c7ac868445703cce9dba2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/completed.json",
+      "bytes": 333,
+      "sha256": "2a86ec299729dd459c8b5889128b420c36f122ec2969e967327fdd1213530020",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/config.yml",
+      "bytes": 4781,
+      "sha256": "44128760bee8114895f93102faacbf6b6ba757d82df219aef51b35ddb9dc0deb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/console.log",
+      "bytes": 17523,
+      "sha256": "acfecf09c300f7189ce77a57e562a5a18b551dedc061420317ac68acebf0847b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "bf135db25dd9b7c98650eaa774a84e9e0009653216281e518df6c324b1323c96",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/latest.pth",
+      "bytes": 68783011,
+      "sha256": "5e1722acd0de7966d9913569a46115431496b9cb8276e89c3b739f74d9a21f61",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/requested.yml",
+      "bytes": 4761,
+      "sha256": "a97b7bea807e41f8394bbb5d384c85998e6c8c876d2733ca7de4265fb804b76c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/rld_skd/stage2/train.log",
+      "bytes": 16923,
+      "sha256": "b4fc3dff15cb4f70af00292a6deb53523e0bfb01e8357cb1d86cd6805de396fb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/evaluation.log",
+      "bytes": 11742,
+      "sha256": "6aecf3f8889750f95ce3cbf6c3222d2e530bad2944d2a14d222788039195b94b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/completed.json",
+      "bytes": 325,
+      "sha256": "5e82a2fc41d67cd2a259382cfc14602cc558f08f63903fd4eb43daca2a2c6da7",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/config.yml",
+      "bytes": 3957,
+      "sha256": "517056dc05301c5921617defb249d3f2e9b9371bbc5d325d846e03f84140175e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/console.log",
+      "bytes": 15001,
+      "sha256": "ff81e358a0cc68f6000a3e90c6d9cb3c8f05e6edaaba34ffb2199112c77a491f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/epoch_1.pth",
+      "bytes": 61761923,
+      "sha256": "668731dce58f8877bec03d164a88a5355496803ecaea0c253d74b2b052697959",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/latest.pth",
+      "bytes": 61755455,
+      "sha256": "f620be5ac0ccb2802d4a8b0dc35ff4eead5e690f5476a17879a4e3d385f1547d",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/requested.yml",
+      "bytes": 3937,
+      "sha256": "535dcc489789b07425405ebebaa7842365842ab4da01c36781970e5ee1f615b2",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage1/train.log",
+      "bytes": 14657,
+      "sha256": "74252078d098fcae36367a807ed513941f8e883a5ad0bad28ddf0278a7775d38",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/completed.json",
+      "bytes": 325,
+      "sha256": "61b2e9f041850d1e010015fc53aeb909717e44728bde2da75d4d664ec9c1ffc1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/config.yml",
+      "bytes": 4761,
+      "sha256": "d8f48bcc1be28877a1ab682979fdc3b886b9bbbcd9fa188232fe8ae36436512c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/console.log",
+      "bytes": 17490,
+      "sha256": "92683e1cf969c48f4d8b704a5c9d8298527ca0eeda05f1e50e55f31fb45513d0",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/epoch_1.pth",
+      "bytes": 68789595,
+      "sha256": "f10a5b2098585ecd68fb5de913087cc65efa911193993af604d1673b5b9e55c8",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/latest.pth",
+      "bytes": 68783011,
+      "sha256": "f5e239e3f3bad0fa3d71dbde4bc80e73383271cfd60bb25fb43675be80480f14",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/requested.yml",
+      "bytes": 4741,
+      "sha256": "aa4ee2f44af98dcf18f52bd61f1a8c9b0482c07b1cb707bdf9f901461d4c17f1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke/skd/stage2/train.log",
+      "bytes": 16890,
+      "sha256": "29fbec7a917bc6fd715b123392e7849791132a7cda7e2469bb2558000af80f38",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/completed.json",
+      "bytes": 320,
+      "sha256": "983325f3a6ef952a5215ab3650ef241aa7b17245841e07ba29e8ea596251ee1c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/config.yml",
+      "bytes": 4144,
+      "sha256": "f1438fd51db2d77b9c9aae2c99b97c1cdf5009ac7eb6aa4ec4c47a9e2bc45d37",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/epoch_1.pth",
+      "bytes": 68788699,
+      "sha256": "9d2b9d7c8f74a1eb3077817bb36888a57df2d69d5546af6ce9dd8fe2caf526a9",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/latest.pth",
+      "bytes": 68782115,
+      "sha256": "33c3ffd95c6204ed69ab71f04162cc800b3b04fc5a2583933d206f38f7fe3756",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/requested.yml",
+      "bytes": 4124,
+      "sha256": "801a93751d65b42ff96ea9357e96479db8b0030445e2127df38d775bc89a4a95",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/smoke-filter-check/train.log",
+      "bytes": 15148,
+      "sha256": "44ace331a4623c6d895333ae882cb0d1fc560fdb93b4c36fc87bfaf5c43376aa",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-E2/best.pth",
+      "bytes": 61735405,
+      "sha256": "e53d16be260497281248fd7f55a7ff07660aa43efc7c52c0334b75fbb5fcc700",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-E2/completed.json",
+      "bytes": 320,
+      "sha256": "5e43650005dd2606c0481895032d955bb0bf000ef6dc8f4b9f8090f5fe201dcb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-E2/config.json",
+      "bytes": 676,
+      "sha256": "2efd8a7a2f836ba3f20788bea4b7262c9a3f20a986e80fef7125d311d2f2d993",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-E2/events.jsonl",
+      "bytes": 529,
+      "sha256": "51ae9cb8bc296c11785f9bff9cbd043c15bb5748ec443c7ddadc3b50ccc67b05",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-E2/last.pth",
+      "bytes": 61735405,
+      "sha256": "d240f29bc2914409809de230fe051c655e9b480beff9fa9d2df75c0804d4b4df",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-control/best.pth",
+      "bytes": 61735341,
+      "sha256": "d1d10d619367abd6444244a33974d3184547056152f8c91db7eda7ba311697b7",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-control/completed.json",
+      "bytes": 333,
+      "sha256": "7b7b1fed7b35239fd401ede9fe0c5bad68d76cc95cedd47066d131334c5d872e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-control/config.json",
+      "bytes": 607,
+      "sha256": "8758954c5aa40adc44d861d48440ababa49c53e01ca914524a59fc0a62a8a699",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-control/events.jsonl",
+      "bytes": 501,
+      "sha256": "cd92d9786363d6ee8ba814975d4db2e055afa38593cde33107ebf87a17419d9b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-control/last.pth",
+      "bytes": 61735341,
+      "sha256": "de6a28444ebbeca2af6b1c2f51e7c4e7e7b67c27e020855ccbc12a0e8f826415",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-teacher/best.pth",
+      "bytes": 61735405,
+      "sha256": "5a9e9c93c2e58a5fcee1f028fb70b590302940038a00af52034beca1a095a3c7",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-teacher/completed.json",
+      "bytes": 332,
+      "sha256": "6eee4248cdcf590500d0ddf5b0391a4010b926adf50de1e26405d02329a751d9",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-teacher/config.json",
+      "bytes": 688,
+      "sha256": "9e55973d4ed41e99731749cb2cd3d3f2e6518389727dd8fc2fb5011cee19ba20",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-teacher/events.jsonl",
+      "bytes": 530,
+      "sha256": "6ee0e961847722cf5a93a0b0cf74bebc7c6a07df8f9c5f694c2880fb6cddb63d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom/smoke-rng-teacher/last.pth",
+      "bytes": 61735405,
+      "sha256": "b2b906f37582da866482661e6fbbbb290821ee63f6de4b3872136c716783d88a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-off/best.pth",
+      "bytes": 62071503,
+      "sha256": "4197e7f2d846ac746ce2e0ecf8c3fe0e1707d698ec0efe3676b51ca63152f58d",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-off/completed.json",
+      "bytes": 354,
+      "sha256": "09e35c002a5944ac85f6931504fa846ff7861aee0c30fc53c8920bff799710e6",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-off/config.json",
+      "bytes": 771,
+      "sha256": "970e3f053ea98e7b43717b0dd4006794b95ef645362d9f81b2bbc6a534af680f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-off/events.jsonl",
+      "bytes": 888,
+      "sha256": "cc878ffa213a64712de5d81dd2edfec14aa0933de2721e0ab3aa020e40f8d201",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-off/last.pth",
+      "bytes": 62071503,
+      "sha256": "a5b2564876b8c86ec1d4d63a8c3293d6ec9a4a8f7991f9f8697980ba68a64879",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-on/best.pth",
+      "bytes": 62731987,
+      "sha256": "19e6fc7c04cdd3994a18b5b3109935a322d830f1b4c11873dc28463a01d2a916",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-on/completed.json",
+      "bytes": 354,
+      "sha256": "09e35c002a5944ac85f6931504fa846ff7861aee0c30fc53c8920bff799710e6",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-on/config.json",
+      "bytes": 785,
+      "sha256": "917757125e99789cf1de2b3f6dc499a7e52724bf96d7630bdbba0f339ebbdc91",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-on/events.jsonl",
+      "bytes": 1020,
+      "sha256": "4da3c9877f9ce49327b8c806f27455911237fc8ddc3d07b4a1ee6c96789a71af",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/compensation-on/last.pth",
+      "bytes": 62731987,
+      "sha256": "2080321f46e6705f7b01eea723be0954c4d0712367a4273012fe7071aea0aec7",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/dev.pth",
+      "bytes": 329170789,
+      "sha256": "c2f155236bc3c179929644d3f6ffa5cc94297fff9c2bb188be5bf3a4e424bb81",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/fixed-dev-examples.pth",
+      "bytes": 616325,
+      "sha256": "6f96d7de96f17f02e91a8b859ae5be582829e2a25c9513962243c8f0f6af63aa",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/full-targets.pth",
+      "bytes": 1083219150,
+      "sha256": "2bc616dd3d26fa7d561cb35e229fa5d1e103aaf96947bf8cd8b7fc5a5a38f280",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/probe-aligned.pth",
+      "bytes": 334495,
+      "sha256": "2062afc542ae9c927db39a735144260a03a5eb7a87fd71a1722fceb09762daf1",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/probe-raw.pth",
+      "bytes": 334443,
+      "sha256": "cb4abbf2b3e90b4309f06029eb83f9cf1310692627259dba256a34bc99cde946",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/probe-sensitive.pth",
+      "bytes": 334521,
+      "sha256": "d2c05dd235af75c1c819d153f133bfe6142bc56474408012638aedc44edd8239",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-agrd/diagnostics/train.pth",
+      "bytes": 805422205,
+      "sha256": "7b49f272c270e4db7d5bd642562dc47735985ddf683fca624844892858e09004",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-transfer/best.pth",
+      "bytes": 61736685,
+      "sha256": "eff4a34795cc4f31ea301f7bbd5d0e743d6ba15de63472de63076fcde3dfb30f",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-transfer/completed.json",
+      "bytes": 490,
+      "sha256": "437d53ab0c537c5beefa2c4d850709975168fe3df9e7a164b6124454a049712d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-transfer/config.json",
+      "bytes": 1684,
+      "sha256": "235377e0ab795df25b4c45f260abc558e4ce0cb560d76c94a1a581719fab1bae",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-transfer/events.jsonl",
+      "bytes": 3546,
+      "sha256": "3e812dac06c635e7b8056c8932a3df006eda6819a3cc3205ef64c64116cd526d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-transfer/last.pth",
+      "bytes": 61736685,
+      "sha256": "fecde82d9f93b5c961ef838fd0d7b3ae51a612086cca178cceb45d05a6a85a16",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-warmup/best.pth",
+      "bytes": 61736685,
+      "sha256": "676b5eecec32daac8ec4a7e2bdbcdaa3f9da4566ebaed76b14c1186696e02f8a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-warmup/completed.json",
+      "bytes": 490,
+      "sha256": "437d53ab0c537c5beefa2c4d850709975168fe3df9e7a164b6124454a049712d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-warmup/config.json",
+      "bytes": 1680,
+      "sha256": "527f5d7a041978ee139a765396801ecf63cff657d18c870479c8adbe42ff6cca",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-warmup/events.jsonl",
+      "bytes": 3499,
+      "sha256": "4320266cd424540ac5293954d4905169e3a91b54fa7f130304d599d150cf424b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/adaptive-warmup/last.pth",
+      "bytes": 61736685,
+      "sha256": "f2819ab382597aa6ea6c4ecffa9ee2d1ac0a0a9384796b8320884c79ef8f60b8",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-transfer/best.pth",
+      "bytes": 61736685,
+      "sha256": "daad680d9e4f53fc3a048d332f61fd3b72d1a84dff1b0b23041a8f2ce617853b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-transfer/completed.json",
+      "bytes": 487,
+      "sha256": "827b030b7e2340521805753a0e329a09565c6a35eb0ff0f6afd13d7ac49bf8ae",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-transfer/config.json",
+      "bytes": 1679,
+      "sha256": "254af9ac1e4340b73251bf19f3b9fefcb9e435e99f158b1a4943178124050d0f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-transfer/events.jsonl",
+      "bytes": 3546,
+      "sha256": "58c0e9a5214ad99927d09795b99e4ff929079295e108e1782bc4c07b28c6b6fe",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-transfer/last.pth",
+      "bytes": 61736685,
+      "sha256": "ee3cac969a6a6b4ce7316d0b9577ca4f81985e6658f817a8b9fd88bbb9e3a4d1",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-warmup/best.pth",
+      "bytes": 61736685,
+      "sha256": "83d49773c9e7ec6065b40284e4f1a1e22e4a8d7d537020e6d0c0c7cbc7171867",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-warmup/completed.json",
+      "bytes": 487,
+      "sha256": "827b030b7e2340521805753a0e329a09565c6a35eb0ff0f6afd13d7ac49bf8ae",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-warmup/config.json",
+      "bytes": 1675,
+      "sha256": "edd830283545b9fba2d925c373efdd1e0f3999065811882cf5ca778011971cd5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-warmup/events.jsonl",
+      "bytes": 3499,
+      "sha256": "373de8c2228c04d728d5681b0ec5da19cd7486744244a17606ba1932b364b63e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/capped-warmup/last.pth",
+      "bytes": 61736685,
+      "sha256": "c9bbdf9d3d4232977306058eb0dbdadf732ac289fc71fdf1777b4d0f8ca96d5c",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/e3b-warmup/best.pth",
+      "bytes": 61736685,
+      "sha256": "d6e9a240537dd7d771dbc3aff6e30723b725678337dba966cc034706c3479aa1",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/e3b-warmup/completed.json",
+      "bytes": 484,
+      "sha256": "6a9cb7b04cbc5af5d8d735568b6f04878a215356a85b7f86fd872f0b8da01d03",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/e3b-warmup/config.json",
+      "bytes": 1669,
+      "sha256": "3a39ddbac47c9868dc68dc661578ba480b7d243c51a4a5e7ac1076ef7511a918",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/e3b-warmup/events.jsonl",
+      "bytes": 3697,
+      "sha256": "13ffb855ff9fbae1d1786dcd467257a427982d0bbf9a01300f59dfaf8fc8aca0",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/e3b-warmup/last.pth",
+      "bytes": 61736685,
+      "sha256": "be1d1483faaae64acbd514b8fc01b8f38b0f479a611297b4f3641938acd6d76b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/progressive-warmup/best.pth",
+      "bytes": 61736685,
+      "sha256": "4b51501e125a686025ecebf042d7143826f0f243ab4826c9c1bd2ef033c1f198",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/progressive-warmup/completed.json",
+      "bytes": 497,
+      "sha256": "82df83312e64e3b8d7da4213040b87e534e0b904cfa3073105b7cf8fb03cc1f8",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/progressive-warmup/config.json",
+      "bytes": 1690,
+      "sha256": "944e51d24b06f9bcd4918be20939d407c88a41cb6857e5f9ec36e40b9f7482ed",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/progressive-warmup/events.jsonl",
+      "bytes": 3499,
+      "sha256": "a6ced5de871182d75fcd8286bcd07ca702d755d21ff5d24ba0ee1266e290c192",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/progressive-warmup/last.pth",
+      "bytes": 61736685,
+      "sha256": "93337b777cea0edf43ed5083495dc78bcffd55bc3aecdb34a43a104b7c357f0b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/supervised-warmup/best.pth",
+      "bytes": 61736621,
+      "sha256": "0dd3a6d04fc803a088852fdc96016f9fc80974eb5a7d951128ce43aecc8cd6e0",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/supervised-warmup/completed.json",
+      "bytes": 429,
+      "sha256": "5e422769d124e09b55e278cd086dce903db6b4762fffe86cfe87335b2198213e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/supervised-warmup/config.json",
+      "bytes": 1620,
+      "sha256": "1895c29fca20f0d252077bf47c931b4c7b5e333b85a1d468eb77b3a2a9ab50ea",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/supervised-warmup/events.jsonl",
+      "bytes": 2701,
+      "sha256": "bad8a07c09ab28b6d68337d4ef43dc29c23b9d21fad61c60ea7440fa6b4fc00e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-attribution/diagnostics/supervised-warmup/last.pth",
+      "bytes": 61736621,
+      "sha256": "41fddfc7e60cdd634d4a7b74fde67540141872b41f0f79da836ba6f70e64d447",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/candidates.jsonl",
+      "bytes": 13971363,
+      "sha256": "9bbfb68fa38ea69a4bab2c8a9cad61b6b8f2e53faa6bb94995b564849b2e3c30",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/dev-candidates.jsonl",
+      "bytes": 704487,
+      "sha256": "f4220847b7104ed0a85ba3644c71547d145a6ab2e0fb25efe4c1fc724f005b51",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-off/best.pth",
+      "bytes": 61735533,
+      "sha256": "1db42cb0da45cfca11ae0ee794c2482e7c1659a9130b225da8107bea12b3e589",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-off/completed.json",
+      "bytes": 327,
+      "sha256": "5d3502f860d94dc583ed9ab32cf761ce619e412786f4ed7ba72aa99c7588aef3",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-off/config.json",
+      "bytes": 796,
+      "sha256": "1234c1450ece6a6190ba179336f1062e81769d68bfcd55948e8ea4dedad3dbb4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-off/events.jsonl",
+      "bytes": 875,
+      "sha256": "2daeee44baecf2571853811c82bf2168e11bc6dc98e242a19b8019399436b0fa",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-off/last.pth",
+      "bytes": 61735533,
+      "sha256": "615a5e0bc5377b116a7231d3dc7d2edf99af614593d301022002c5cdfa1ecda6",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-on/best.pth",
+      "bytes": 61735533,
+      "sha256": "f279f1e12daa76af3d8f6622fb19248673c1007e72dee4554b15df2c0ac0f003",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-on/completed.json",
+      "bytes": 327,
+      "sha256": "5d3502f860d94dc583ed9ab32cf761ce619e412786f4ed7ba72aa99c7588aef3",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-on/config.json",
+      "bytes": 810,
+      "sha256": "0abf4db1e35db41977f6e467fa2a69c4bfd5663fa3b7976fdc89d1a8ebb99fb0",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-on/events.jsonl",
+      "bytes": 1637,
+      "sha256": "1da59f20e14f31930209841de334aa4e765b479a4bf21e731b24a3e7b5d903d9",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-ccsd/diagnostics/margin-on/last.pth",
+      "bytes": 61735533,
+      "sha256": "820dcf373ab9a5e6aee638b09df5148e0027ce40c35411242fbbc5e5937fefd3",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-off/best.pth",
+      "bytes": 61736045,
+      "sha256": "be3c73a1d9fcb6285a9461eedc8aabe9f131fdf9a1983e37433941beb96818b3",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-off/completed.json",
+      "bytes": 357,
+      "sha256": "a0d394d2cfdf14218e01c7748b963e8a5af911e717affff10db20525727ce786",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-off/config.json",
+      "bytes": 1267,
+      "sha256": "4f1f8d8af168ddcf3b498436b1885c4ced585ab3d0a6806c0b75a38e7cf48e21",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-off/events.jsonl",
+      "bytes": 2250,
+      "sha256": "007863b63da400c95f96603d098770715d5e845dd270b1849e0449eace121a59",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-off/last.pth",
+      "bytes": 61736045,
+      "sha256": "8b5d15628bc5bc70d206fb1b70cc1a328d604b55e0b35e6d95a9689200c7f24f",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-on/best.pth",
+      "bytes": 61736045,
+      "sha256": "5886a7546036f6a3283593fcbb47025863b381a881005725097aaa4a6cbf8443",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-on/completed.json",
+      "bytes": 355,
+      "sha256": "c9fb25cfe4247b721d1596bb1419c69b712839091d4dd0b7c06581b6e955e6ac",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-on/config.json",
+      "bytes": 1265,
+      "sha256": "688d6f815d95ed6793d05f1ef38e393c502a1a7151748b515ab0a6da2537397c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-on/events.jsonl",
+      "bytes": 2815,
+      "sha256": "8cca81b096f18dd8be718a4afed38c4f612d0e611b5ea7c2e07073544ff586c0",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/DLRG-character-on/last.pth",
+      "bytes": 61736045,
+      "sha256": "75f0edf0ad78a525e171a267c002548f8e9ec7e75de9beaa65d66ec9daee72c4",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-dlrg/diagnostics/E3B-baseline/best.pth",
+      "bytes": 61735597,
+      "sha256": "7e15668c33ec9b0e42d73d120e360f3495ab11b95673c3fa706dbef9c1c0e978",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-off/best.pth",
+      "bytes": 61735917,
+      "sha256": "3da12059a795bf7df97fa99b4e97989c4ab63bfd9c78efcc387e466df5a6abcd",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-off/completed.json",
+      "bytes": 336,
+      "sha256": "3af7f9f00317f9324a57553c915eab53c8e38e43711cca8cb2cd4a4c9fcc611d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-off/config.json",
+      "bytes": 1112,
+      "sha256": "90d1b9ecc6a21ff5931b2ceb69ce3cf3e1dfb1a52faf236edbe228ea858a6ade",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-off/events.jsonl",
+      "bytes": 2129,
+      "sha256": "3f01a0bafd9a69ab3802b60597e6c73d0bd7fc20a3f92c0cae5666b50ac4378d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-off/last.pth",
+      "bytes": 61735917,
+      "sha256": "df75ae3f4b6144c3c1098a820885e44a6b2f72b9d7b2643369274025fdcd3ceb",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-on/best.pth",
+      "bytes": 61735917,
+      "sha256": "47b508adf381497bb7ba01fc108f3fd5546d75c34689a3cb04a3f9c445adc20c",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-on/completed.json",
+      "bytes": 334,
+      "sha256": "ab29908363584941ee16657c92dd8f028df1f06dc89d99c3278146a6e24fd5cd",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-on/config.json",
+      "bytes": 1124,
+      "sha256": "5eacdd5206fef3bee1af3c67ee9820bb88980fbcdb34552d0d53dcc65d9c777a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-on/events.jsonl",
+      "bytes": 2259,
+      "sha256": "d7019dd4317742d8315f29a1aba22e80b6ef027d45417ec58538ec40abada3cb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-fd-five/diagnostics/FD-on/last.pth",
+      "bytes": 61735917,
+      "sha256": "cf4cd582e2c9c88e85a6c835af0b8315a6911d3dc657b9d1a0960c3b4f0097ae",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/E2-original/best.pth",
+      "bytes": 61735533,
+      "sha256": "5e58e17a9dee89debb7074e468716a66eb9a3bc7b6ec15cca60fa2d334f7fe2c",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/E2-original/completed.json",
+      "bytes": 356,
+      "sha256": "01e5f298af9fd3aa2832c92a194500faad72f59943f9925636c97e79186237b3",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/E2-original/config.json",
+      "bytes": 790,
+      "sha256": "74e4f871b55087e03b93aab2a3915fc4f5e0a813c74501623b2e96a07c721936",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/E2-original/events.jsonl",
+      "bytes": 722,
+      "sha256": "7d0986033b9c68693e041fc7a0c2ef04b8f5f6354bc9fc0649d9c8d62e86e093",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/E2-original/last.pth",
+      "bytes": 61735533,
+      "sha256": "262c2e9635a83a0be6c7be05d5495e2a4633481321916cfb9d913d67d682e277",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum/best.pth",
+      "bytes": 82307753,
+      "sha256": "8937416a0d091bbf9ee8c6ed730e4daaa5d6683e66178a76d3952a5204fb7f30",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum/completed.json",
+      "bytes": 660,
+      "sha256": "23306b5204d43da3ad2c5da86f36812d5fae3565387aa2734d03f41b22784864",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum/config.json",
+      "bytes": 675,
+      "sha256": "b485c707030824ef9bac9a7c4a4f089372bd7cf118a676e52afcd8198099e31c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum/events.jsonl",
+      "bytes": 1205,
+      "sha256": "b577ad05031b5dbed5e7491720aac40cdb8ff7ffaa1d4651e57b863f5aef9f3f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-curriculum/last.pth",
+      "bytes": 82307753,
+      "sha256": "45aebccadbb212a047444f64cb1751dfaf0851264efb0006d93470816135a05b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct/best.pth",
+      "bytes": 82307753,
+      "sha256": "8145c488e166945b1fd79b088b75bfb1eb87db2119837ac8ae56baed59e6fd1a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct/completed.json",
+      "bytes": 660,
+      "sha256": "5deb1fe2d34e7a21986cb5885ff819004bb338f66e3e616fc0e7eb73799edb6a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct/config.json",
+      "bytes": 670,
+      "sha256": "1963b0553c22308e866be6df4f77152d13a13a0fc7bbdaeb072eb104a5d3a9a3",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct/events.jsonl",
+      "bytes": 1199,
+      "sha256": "f1abec1bf79b142dff00f17b96412dada91bf178479921a087d89ea7a84d9e16",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/fixed-direct/last.pth",
+      "bytes": 82307753,
+      "sha256": "90da2ce35187a4f84ae5af58e243a1f6135ed6ef014cccbcedb6b5e3bc0a5c08",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42/best.pth",
+      "bytes": 61735853,
+      "sha256": "1e5d33d3e865d95eacb069a0f124a0f2d155058054da08a5a4d316ed94477bf0",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42/config.json",
+      "bytes": 640,
+      "sha256": "f8d8594dc39f36a301de515defdb2701503330eb43136238e22beb584a13bbc1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42/events.jsonl",
+      "bytes": 58050,
+      "sha256": "6a9e25a09e621407087f698d72b5b0b55ccb38c8ae57450af1fb186f48263817",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-C-Sup-seed42/last.pth",
+      "bytes": 61735853,
+      "sha256": "e7d5ae0eb082b5b1d786716199e4e27dd82466a8eb8e85961dcf89206c621a5f",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum/best.pth",
+      "bytes": 82307753,
+      "sha256": "cedbd8c440bc1cc630cd62cf1bb889c2e83a54ae7fe409aac809844161daa80f",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum/completed.json",
+      "bytes": 660,
+      "sha256": "23306b5204d43da3ad2c5da86f36812d5fae3565387aa2734d03f41b22784864",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum/config.json",
+      "bytes": 677,
+      "sha256": "6de169f09468b07b7d6c24a20ed78a666d78c4bcde4fc4e83ed63c87b53e724c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum/events.jsonl",
+      "bytes": 1207,
+      "sha256": "3989ef0ad360124aecfef7f23b50a856a3891945bca5e049e73e4dd9c2975774",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-curriculum/last.pth",
+      "bytes": 82307753,
+      "sha256": "cc7e89fef2409f0796113df6ef5ffe98e542912c21badd3660b714bcb2a44d43",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct/best.pth",
+      "bytes": 82307753,
+      "sha256": "901fb6be51e8375c009ce30f19d5a346b9dc4492ee25d5b9e1e71f7f732f2e90",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct/completed.json",
+      "bytes": 660,
+      "sha256": "5deb1fe2d34e7a21986cb5885ff819004bb338f66e3e616fc0e7eb73799edb6a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct/config.json",
+      "bytes": 672,
+      "sha256": "31f47f1c7a33f3c9426908744f9c4d9e00ba7ba7c65fe07156f26a300cfdb427",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct/events.jsonl",
+      "bytes": 1199,
+      "sha256": "89a475637cff5e9a8685195af35f1e051753230461bf615538ee3a9df36bfd4b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-fixed-direct/last.pth",
+      "bytes": 82307753,
+      "sha256": "0a29e245617839b09dcd73699ad53d921721b5a75c2c36927e671d39ccf773df",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum/best.pth",
+      "bytes": 82307753,
+      "sha256": "9b49d0bffd27e16893fbed7ca32cc9e1a428dc53f68d12a52175e47ff4f7abd5",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum/completed.json",
+      "bytes": 680,
+      "sha256": "534b9fc1d70651fa776573ac3c718afd6a40211e19660c73e670ca9dffe26c69",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum/config.json",
+      "bytes": 688,
+      "sha256": "f406ebb11f48ec00276790d61bf11b8043886c1490ffad338add9a02af3029d0",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum/events.jsonl",
+      "bytes": 1228,
+      "sha256": "eaf5c749f9fb676280b0ea36e80aad86f6bc316739acd7a3254da68425cff8ee",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-curriculum/last.pth",
+      "bytes": 82307753,
+      "sha256": "e2ae8ad3aa49ce05ab2842bcfc61bfd704e97bd7950275596e0483a376229c3c",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct/best.pth",
+      "bytes": 82307753,
+      "sha256": "981f2d6f0e9fb7400df716d19d522c71c85895a245de9c368697871d0a8230b6",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct/completed.json",
+      "bytes": 680,
+      "sha256": "b24d95c60907b1b0dab17650ef7823dc81e995234d458595d4c2734f4dc2022c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct/config.json",
+      "bytes": 683,
+      "sha256": "a00c28a21a03ff41bde5263c8af24a1bc20c70b72c33f9a0bb1f647cf6ac8b68",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct/events.jsonl",
+      "bytes": 1219,
+      "sha256": "50c422372f3132f64c416aef680a3682b9fa2d30a0d475575f785092fbaa966a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-relay-direct/last.pth",
+      "bytes": 82307753,
+      "sha256": "0986a3fd9a13fbe22925083f0887ff062e5f786013bde52374dba55a826768e5",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct/best.pth",
+      "bytes": 61735725,
+      "sha256": "3a9da99735e510560cafe215dea695ad6272e4843ff09db6e1cf46871bf1876c",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct/completed.json",
+      "bytes": 588,
+      "sha256": "26c4a266a5dd7ba255e579dd8049c6ce46c2353c626e1a700c847f7ca179c3b4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct/config.json",
+      "bytes": 648,
+      "sha256": "c3fa7b29342709a0a49bdea88da02cbe20b20f1911c06d15ac1c9da8c810d9bd",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct/events.jsonl",
+      "bytes": 1097,
+      "sha256": "011d14c47e435f37c2e0e4fdc67455254f8581612c415ee0e374c44b8e50acf5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/rejected-v1-sup-direct/last.pth",
+      "bytes": 61735725,
+      "sha256": "726e84eb90ed75b4b427e545a52d8fb3bfbe1a2a300cc772ba4cbdf830498403",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum/best.pth",
+      "bytes": 82307753,
+      "sha256": "6d2c2ed82766984c6c8c9e80d62243aacffc53756abe62ce412742bdc62d4e0b",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum/completed.json",
+      "bytes": 680,
+      "sha256": "534b9fc1d70651fa776573ac3c718afd6a40211e19660c73e670ca9dffe26c69",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum/config.json",
+      "bytes": 686,
+      "sha256": "d2a2a0d6476161f369d6219ea2a99f7fd80ca89a689ff5dbc34f52b295b6af2a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum/events.jsonl",
+      "bytes": 1225,
+      "sha256": "33b1819f62d4714979c20c2ca84676056d667b700ecbf99838999a72259b8388",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-curriculum/last.pth",
+      "bytes": 82307753,
+      "sha256": "eb1b91536e73c4dee41df80e3fb2c4afec8a2ec467396f7a58f5334190f64b58",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct/best.pth",
+      "bytes": 82307753,
+      "sha256": "396dee4d24e5a70a0b4005684227c8675069880585178bc134de47c0399a5021",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct/completed.json",
+      "bytes": 680,
+      "sha256": "b24d95c60907b1b0dab17650ef7823dc81e995234d458595d4c2734f4dc2022c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct/config.json",
+      "bytes": 681,
+      "sha256": "9ac2b800b3639fe7bb5fbda373ac7a671acbdf0a880c43e85f1275611a2e849e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct/events.jsonl",
+      "bytes": 1218,
+      "sha256": "e0b4b9f728fc55589c1402feea8c9ee2db27a682b61722de5bb1cc2db16d15c8",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/relay-direct/last.pth",
+      "bytes": 82307753,
+      "sha256": "9f5d3b2fcd197a9106660238ed023048a6cfac76729b34798a94531b624778ec",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct/best.pth",
+      "bytes": 61735661,
+      "sha256": "06bbb66a2454ee16abdcad8aeb6ece62705958816d570f57405ddc0173d18650",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct/completed.json",
+      "bytes": 588,
+      "sha256": "26c4a266a5dd7ba255e579dd8049c6ce46c2353c626e1a700c847f7ca179c3b4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct/config.json",
+      "bytes": 646,
+      "sha256": "5b119ccf092242fc2cbb4ec1752dabca7ac11da2d665bceda10355aa8398a98d",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct/events.jsonl",
+      "bytes": 1097,
+      "sha256": "ce598dc53b77e512532814d3e6170a4e38dac34d6c8dad30b249128857aaddf6",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-staged-transfer/diagnostics/sup-direct/last.pth",
+      "bytes": 61735661,
+      "sha256": "213215a6454b10bb3a537698ab6ed0a2cf3f00582f522c9b13bfa2df219757b4",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-stagewise-e3b/diagnostics/direct-E3B/best.pth",
+      "bytes": 61735725,
+      "sha256": "f935c4f247a476a1ae4d4ed5bb2bd6d04059232fccc43768605862b5e3ec3d4a",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-stagewise-e3b/diagnostics/direct-E3B/completed.json",
+      "bytes": 352,
+      "sha256": "04de4caf08dfa24dd83ff35bbf288510aa923b8a55e9524702dabd144f1623eb",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-stagewise-e3b/diagnostics/direct-E3B/config.json",
+      "bytes": 947,
+      "sha256": "d1c8792fa82c63a3e0d5dbf9dec7f970ec8cce8399b146dde50ca490c0efeaf6",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-stagewise-e3b/diagnostics/direct-E3B/events.jsonl",
+      "bytes": 1980,
+      "sha256": "8ad062b69f42ba4296aced1fd633ab07290b5514f5dbcd21b171babeb9ff6a81",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-stagewise-e3b/diagnostics/direct-E3B/last.pth",
+      "bytes": 61735725,
+      "sha256": "09b7f7fb13b289af1f614a5779c8064b7902155b3f94cfb179539b17f04e8008",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-identity/best.pth",
+      "bytes": 61735277,
+      "sha256": "b672af829753b327865196e3d9fd57c2788ea77801b2ff80e3b512e1622a7d19",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-identity/completed.json",
+      "bytes": 457,
+      "sha256": "c1333f3c5e90306751b0b3eb7e9fc3402688ba67e857dadcc81a96a865896980",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-identity/config.json",
+      "bytes": 564,
+      "sha256": "d24e7e09c0b5d55a9a75a57bc26fb47515f79670f28783492f4d7a2af5af8a95",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-identity/events.jsonl",
+      "bytes": 992,
+      "sha256": "e99756578a994037216b7de6339ee88d57e9567d3f6bc6b8451690e871926a00",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-identity/last.pth",
+      "bytes": 61735277,
+      "sha256": "49e5a248d00b6a695240a8139e48de62b026b7a7798ae36535790200d782aebb",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-supervised-schedules/diagnostics/E1-original/best.pth",
+      "bytes": 61735405,
+      "sha256": "f7090d5765a668de7d154f3922b59ac6a0583338c9cca95d8b89b08bf6c78593",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-advantage/best.pth",
+      "bytes": 61735853,
+      "sha256": "8b7c105aa8c9318af8789c6e5cfeee8407e130f1e18d81e28534540d44872031",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-advantage/completed.json",
+      "bytes": 356,
+      "sha256": "de0c2ebfd56ba5afde5d63823f0ba040a594d414825097cccaec43710e32cd44",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-advantage/config.json",
+      "bytes": 1049,
+      "sha256": "1151b135742f164064c1d59cc5aefab9f7fff62b55b5fc2a444035cde4360195",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-advantage/events.jsonl",
+      "bytes": 3182,
+      "sha256": "4167b221ea6aa312323e0dc4cc7424484d0fd8d85e974185d0f4854a6a8a79b4",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-advantage/last.pth",
+      "bytes": 61735853,
+      "sha256": "9c30ef16a334682259f13ef2b7965d8060b59f4a5394544f959f9b26337fd3b2",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-identity/best.pth",
+      "bytes": 61735853,
+      "sha256": "f91b32e294f06021fc3c0d2075b48318b9fd29b32c75adec7a0e573dca49acf8",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-identity/completed.json",
+      "bytes": 354,
+      "sha256": "b68b3b17a3adb9693e52d5c5bfc8b4582768475c326f584ec5938255a2804cd8",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-identity/config.json",
+      "bytes": 1046,
+      "sha256": "bd2ba34a01b6fb67fef372e5737d8f4cf38afa472aeef2b11bfffabd07f0af7b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-identity/events.jsonl",
+      "bytes": 2912,
+      "sha256": "0efe2de8a97e2c79d06edc43a5aca1c990bd3615a267256311008326e1106bac",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-tag/diagnostics/TAG-gate-identity/last.pth",
+      "bytes": 61735853,
+      "sha256": "a42b689dc42d18dbc4410439770d27d2c51c9f45be44adce9672a9281c454d7e",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive/best.pth",
+      "bytes": 61736685,
+      "sha256": "54405ed20fa4d2eec33efe64641426678cb3df374e43be233c3f5a48e4fc1cc2",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive/completed.json",
+      "bytes": 461,
+      "sha256": "eb2cd238968eae0a65c6d918a0a04b0880db7442e270461bf273ab0d14195ff5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive/config.json",
+      "bytes": 1665,
+      "sha256": "a1ba00f8ef8ab639a9e60bae4b894a3693454223eb83a8f2a98c250fe2d65edf",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive/events.jsonl",
+      "bytes": 3320,
+      "sha256": "2cb12a8b4506a79c61acff771a6af57ae8073c5b8334df6c91fc8178243b9f70",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive/last.pth",
+      "bytes": 61736685,
+      "sha256": "165592aa17e7577cd6fa37c00f6ed7e7ac9b3dffbddd96d03953021745bf87de",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive-active/best.pth",
+      "bytes": 61736685,
+      "sha256": "606462aaa3cbe35fbbfcd0d89afaf2e4d3511d37002b54ddee70c5a78842eb39",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive-active/completed.json",
+      "bytes": 461,
+      "sha256": "eb2cd238968eae0a65c6d918a0a04b0880db7442e270461bf273ab0d14195ff5",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive-active/config.json",
+      "bytes": 1674,
+      "sha256": "e7c4f769f49de4edcf168faec3e6eab2640203fc4e5dd749d50c1224c2fd87b1",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive-active/events.jsonl",
+      "bytes": 3367,
+      "sha256": "43fda9326799d886f423603fb3d6abb08c5fcd59188164bbd1206007a55dd767",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/adaptive-active/last.pth",
+      "bytes": 61736685,
+      "sha256": "a422b3dd7aedb987eb12917d628c0beb375caf7d3799eed77155435cacf909f9",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/e3b/best.pth",
+      "bytes": 61736685,
+      "sha256": "18167568f8a955dfd37db4f7645ecd4a0bfa8d6c2d3bb9e01edbc1973ca0c4b5",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/e3b/completed.json",
+      "bytes": 460,
+      "sha256": "216f369344607f1cb9940b3a6ea4979e5d92b3fd8f360e0214cedffe59eba08a",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/e3b/config.json",
+      "bytes": 1659,
+      "sha256": "a112b9abcb4112a6be483a5a4a4bab627bf16db2202f8385e58fd5033f9f3510",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/e3b/events.jsonl",
+      "bytes": 3519,
+      "sha256": "da3638028cbc04a24c94e8c97c855f724ccade3ea5d65250a176f16fd51b807b",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/e3b/last.pth",
+      "bytes": 61736685,
+      "sha256": "c6cd43c03a5e5ec94b7fe280ec0ddf7b953f8466c4a2299213644f93857f8307",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/progressive/best.pth",
+      "bytes": 61736685,
+      "sha256": "607e619f918e0c9aa908b3406ef6f8ab0b684e8dfe06031f6f386c212007bdbd",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/progressive/completed.json",
+      "bytes": 473,
+      "sha256": "8f5037ddc8d07f124db98061f4f021a1c60aa2a35d0792e86874bb8ca8268e8f",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/progressive/config.json",
+      "bytes": 1680,
+      "sha256": "e0bb2be8cfd77e195f21f5953a77e57e97d77d486aca19f37e0fc8245e9ffdee",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/progressive/events.jsonl",
+      "bytes": 3320,
+      "sha256": "30b203d17a5938fd55f85378d66c78794f04f584ad7c73fbd3e1074ca19e3fe7",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/progressive/last.pth",
+      "bytes": 61736685,
+      "sha256": "34e74517fcc7b36e53283cddd9f00147b68cc77a66ac38ebd6287cd03c5a9818",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/supervised/best.pth",
+      "bytes": 61736621,
+      "sha256": "ced3113d6d19957662f87af7a69ed19509c484bf8641f297e593f35614f032ea",
+      "action": "delete disposable checkpoint"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/supervised/completed.json",
+      "bytes": 413,
+      "sha256": "290686769be5c1d75c27ee926272b1f9b1770d391891799a831121aac224942e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/supervised/config.json",
+      "bytes": 1618,
+      "sha256": "697a2913bee593e47a24fb5ae2300ff1c2fc015c377aaa098e47477f59b6d23e",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/supervised/events.jsonl",
+      "bytes": 2523,
+      "sha256": "519aa5e65b4c24c4bd2968b64ac2dfe5a53e346536657b3edb880972fd736e6c",
+      "action": "archive exact text then remove active copy"
+    },
+    {
+      "path": "reproduction/runs/textzoom-transfer/diagnostics/supervised/last.pth",
+      "bytes": 61736621,
+      "sha256": "3c2921a8fecc0dd6d88800537f5dd8ba14f418c0c0129259e82f2ed697848040",
+      "action": "delete disposable checkpoint"
+    }
+  ],
+  "formal_completion_hashes_before": {
+    "/workspace/reproduction/runs/textzoom-ccsd/CCSD-v1-seed42/completed.json": "9707d54f311af03ddf3c3ca3c3199bfa5402577ddbf58d957fcadc1f1b9c0a4b",
+    "/workspace/reproduction/runs/textzoom-followup/E2-seed43/completed.json": "e82e07a7f7ec865102cf75cb4a9bf98678f00da5fb5d5095f36e8e835242c58f",
+    "/workspace/reproduction/runs/textzoom-followup/E2-seed44/completed.json": "c03f89ac779c56ee302fbf0af02bf67833c79e1afc72ae4432638bab1426c4d2",
+    "/workspace/reproduction/runs/textzoom-followup/E1-seed44/completed.json": "ecf7ce0a817733cd4fc5aa2d72889ab604549710da8696a7fd04e8f8cf8c6b92",
+    "/workspace/reproduction/runs/textzoom-followup/E1-seed43/completed.json": "63c0a387115379905f343b1157c517e411a63b1169e199a9dfc36885d1da916e",
+    "/workspace/reproduction/runs/textzoom-transfer/APCRD-v1-seed42/completed.json": "22b3e406b1ed624ac8e754f975cceaf88338d5cd77420a7b367ca0388a18243d",
+    "/workspace/reproduction/runs/textzoom-dlrg/DLRG-v1-seed42/completed.json": "bde1fb876ecdad8b6d0ed163d1e98d37ceaf4e3f0c36906c1164cac855385f82",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed42/completed.json": "710b9f005a939a333a12d01d3d82ec76229b9733077268329015c16d7cc889e7",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed42/completed.json": "60607ef324b11537901f28beef4720105790b811829a9e02b9c49a55d244a7fb",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed43/completed.json": "845fce258313ec1a7a30a00022fba5d5b1fb4afd3819de6358be720733d8dae8",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed123/completed.json": "e61d98edf99804970aff877cd1a8b045e40bf1c31b54c83610565bc22039b2c7",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed2024/completed.json": "7feef472a18e0b35e3b1fbf0812ca9915ff33c9e678e88a66c6d81eb1360a1f9",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed2024/completed.json": "3dc0c73f3dc1a801d324e0f9492a8101156a2015166314f1435bfa2c32aa8215",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed42/completed.json": "f26e4c3abf37c357533a14e9d2dfa35a10bc2b5f0491e8c606b647e0920f0466",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed123/completed.json": "9e247fe5093051e806b73144dbb0ee9ae3e5a0aec5d30f250e56c55247734231",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed44/completed.json": "ebbbeeb0697f17078a61f7da94c6b7af15f557bdecd1e7e31efd688d1af76855",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed43/completed.json": "0cc9182a6f85c3ad91cee579e9bd19b7278db2b4dc25ce4bc50cb0bb16dfd5c1",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed2024/completed.json": "a01c6a11fbdc10f38cca7c0fc67a5f3aca767cdc65b01141ea546f4f25a8efdf",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed43/completed.json": "e7ac4caf297a19173f36ca3b5b607188e910d008bd82211ce8de311ce871972b",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed44/completed.json": "3fd64870041f005ad4661ba42ab46873b137d2223e832fffbb58e22450efa9ce",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-Sup-seed44/completed.json": "2be375c15ac265f07069e8ffa14e027bec0b769e25664e87a7ac0a7fa9a11a79",
+    "/workspace/reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed123/completed.json": "7fcedec5daf9467937a0ece7f839ba78ca2052262a2ae5d2b47a761346b57072",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Full-seed42/completed.json": "66bfa2a7f2f99025bb36e02ebb26489f3a681d52ac1aad6d24e95d902ed44274",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E3B-seed44/completed.json": "553d1adbab0375690f71182c90941ac11bc6bcec545e0ca3588ad4135e479822",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E1-seed42/completed.json": "74abddd53396fd68103fbd7f96764cdb19c8bd43f371226fd8a832785d58277d",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Cap-seed43/completed.json": "3d21f62de6e6cd5bb4801be3bbae0101fa00e49abc297fd4fffcd76423b09365",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Cap-seed42/completed.json": "5fc163d8644257a2f4ba920cc11171c033102e30bd9a89fca10cb017f46c7098",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Schedule-seed44/completed.json": "a9fe990ca9f34091039060263971e9c3e5853bc947c594cc169e1e930b53722d",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Schedule-seed42/completed.json": "385561b76a67d9d44206e59259a57a097f8697205914717bc54827a57ba13408",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Schedule-seed43/completed.json": "c7214c997ad333f9d53b78491f0136c8a47911f4177b74dea651f64fee4f3db4",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Full-seed44/completed.json": "d9a1637cb4bb3e3638e65112c888e1e4dfc61ec6272e93d222b81105dbd67be0",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Full-seed43/completed.json": "f2ce2cfd20c76a750c3d090b102c415dc50033300516659d3bb1b14099082e87",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-Cap-seed44/completed.json": "3678269c633c5d506fe8351730877faf370a185f1b9f770430f20dd96314010d",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E3B-seed43/completed.json": "af0ee9b90e393422f5341c6b8d92247e36d4867f2c201ed3b88b8f1aeca2e499",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E3B-seed42/completed.json": "1095a5a34e2e134c1208f1a3c6e1aaa131ea80c2d3f086497a764f14b4bfa1c5",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E1-seed44/completed.json": "3c986719fd5255056ce39c8cb84f9d4ab29bbe29c98344a5496b4b2a7871fa83",
+    "/workspace/reproduction/runs/textzoom-attribution/APCRD-E1-seed43/completed.json": "6bd8f1fde55917c261d08a024169616c46adbe4ad408b85ca555bd8a9599f740",
+    "/workspace/reproduction/runs/textzoom-stagewise-e3b/E6-Stagewise-seed42/completed.json": "0e483854f298d001e9490d16337e0b33ef27cf9517b27034b98f39e30109ae31",
+    "/workspace/reproduction/runs/textzoom-agrd/AGRD-v1-seed42/completed.json": "d95b2613d2053a187afa3d73fbec22f9507596b7a32b63360fb8d63553b93cf8",
+    "/workspace/reproduction/runs/textzoom-e3/E3-A/completed.json": "ea8f8c298c29597c2c792c404a051994c45d8719955b0969dc8edc039bda66a0",
+    "/workspace/reproduction/runs/textzoom-e3/E3-B/completed.json": "b19384e40330754794f72d2869aa540b51c5e899f7e0a1d69e572b6f9a0343b2",
+    "/workspace/reproduction/runs/textzoom-tag/TAG-v1-seed42/completed.json": "e6cae8e3077dd68f23dfb60bdea90f03ffe8d925dcc4839bd13d09a11bf6f748",
+    "/workspace/reproduction/runs/textzoom-e3-repeat/E3-B-seed44/completed.json": "b0c59bc1e5a39dac5b52a2c72929b6b3b7883e0155825d8938cc7ec9e508544b",
+    "/workspace/reproduction/runs/textzoom-e3-repeat/E3-A-seed43/completed.json": "f92546eb266329d179e0e0d4c499c092e55256d4d25e7b6e455974445d41c7a0",
+    "/workspace/reproduction/runs/textzoom-e3-repeat/E3-A-seed44/completed.json": "83a5a1a81338450c9aeec4a9d7ba94ca64933e5abd01305798267cedb577eb44",
+    "/workspace/reproduction/runs/textzoom-e3-repeat/E3-B-seed43/completed.json": "168cd48df25489f5905a3d03b8b039bb13c7c425a7f6a98395cdebe9cd54b389",
+    "/workspace/reproduction/runs/textzoom-fd-five/E1-seed2024/completed.json": "8d9622c77ea231209e6e1ff8c96f5615792bf27c4027b1888f2514a809559610",
+    "/workspace/reproduction/runs/textzoom-fd-five/E5-FD-seed2024/completed.json": "63706b8901d73ca10b38053c072c4b610cb99b8ad614f347894666e04f3c9b3f",
+    "/workspace/reproduction/runs/textzoom-fd-five/E3-B-seed2024/completed.json": "36371e4cc05f3febf56194b589e94753b68c880d895d5e5a8445c0c05120b8f8",
+    "/workspace/reproduction/runs/textzoom-fd-five/E3-B-seed123/completed.json": "fbb4902b2f9f08462110c8f53bda25262a9666aaca3bf3f4f12bd782f62f8cba",
+    "/workspace/reproduction/runs/textzoom-fd-five/E5-FD-seed43/completed.json": "3e7c390e078f2f8b26e1012acff2d8ac5b8cc5f9037dc7eab84149790d998c80",
+    "/workspace/reproduction/runs/textzoom-fd-five/E5-FD-seed44/completed.json": "a994caff934346d393e3ddd89ea616e14ffab72dee108d3a5475d7851ef51628",
+    "/workspace/reproduction/runs/textzoom-fd-five/E1-seed123/completed.json": "0cf1d718eb9b8b7bf6edbe29c23d4e9ed34d9c38c59918e72ae6a56747c2e500",
+    "/workspace/reproduction/runs/textzoom-fd-five/E5-FD-seed123/completed.json": "a5cb776fc0e4e1ae9ae871c69edc39999e80a1a390ad94c1c2eb85901533e996",
+    "/workspace/reproduction/runs/textzoom-fd-five/E5-FD-seed42/completed.json": "d81331f176232f93413c2fe961a079c6e9fb9a50a45fe029746078a084eb92dc",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed42/completed.json": "5883cec0514c8664a7bd9343e59b0f08422cb08dfd22ba4925f3e8b81114d45c",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed42/completed.json": "80d262614c9c26aee3c302268a7e0a12260cea5f237fb85e361ececb64d3cf7c",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed44/completed.json": "be349f99e861926641766ecd09e7cd283bcbf1a47174dddb4b64e9980e9725b8",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed44/completed.json": "d6c463bb05547857f4653d94896acd3475969386c06a5276d1d545b275813604",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed43/completed.json": "03f8dbb439ab56cf8392ef0db57404f08abaf42a75d6c6de6cb107f5e8fa5c70",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed2024/completed.json": "d9202e078e5a267768406a071867d65b3e50cc13b41845bd02c74b4985da609a",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-SW-seed123/completed.json": "2de9b9b55b03ce1e0bc41b1c2d9fae9337fc17da8afd0edd266fc961dcc4304a",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed2024/completed.json": "3d10fde13b46053f2409f952b0057d26d6feeaafbd82aaa733bd16a3f2b71176",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed123/completed.json": "ebcf4df1fa8d4b56e78070d763262e0ad44bbbf0dd573af413ee5c362f975d08",
+    "/workspace/reproduction/runs/textzoom-supervised-schedules/E1-C-seed43/completed.json": "e5b3cd30fbf37ed54f814a20108b85fd536f9ad4902a278b5b8b3e5a2753ed29",
+    "/workspace/reproduction/runs/textzoom/T-hrft/completed.json": "a8ef5224aedb876f100d1f175bc946fc17fffba31229996e7d02ae92e575b558",
+    "/workspace/reproduction/runs/textzoom/E1-lrft/completed.json": "7c7bebc1cf75ce1d635c3d5c953152df189c6396f5dfeb359c009f2a5741ad37",
+    "/workspace/reproduction/runs/textzoom/E2-rawKD/completed.json": "3e9bf2f0f0e921045f0e054791351b82e8476356082be94642d6aa4f1c140434",
+    "/workspace/reproduction/runs/textzoom/E2-adaptedKD/completed.json": "99ae665f48c6c55fda060663347996a1845dda1fec84cb124b19d52e6979442f",
+    "/workspace/reproduction/runs/full/kd/stage1/completed.json": "356dee3360325a935084a65587bff08f50edd7d13886355bdaf349c007da02dd",
+    "/workspace/reproduction/runs/full/kd/stage2/completed.json": "c135e7c94737da09901cf19646082d15c3b44937a9a43700d6483df20e882fcc",
+    "/workspace/reproduction/runs/full/skd/stage1/completed.json": "c66cfe0c9d378a5887e584ad0306a3d749b4ef0b961b6ee2ebf74e82ffe49eff",
+    "/workspace/reproduction/runs/full/skd/stage2/completed.json": "cc6f32ccc9fefea8eefbc843d1ed72c8b112e124afb27e09b9c9ef268bbc7842",
+    "/workspace/reproduction/runs/full/none/stage1/completed.json": "b3b048021e53e8da3c524c58d3895079fe63a575365cf2bf9e53201478de1845",
+    "/workspace/reproduction/runs/full/none/stage2/completed.json": "f530959aeccc089cef94f0752819ea538ee2950b79cdb17c46bfb43c48ea28c3",
+    "/workspace/reproduction/runs/full/rld_skd/stage1/completed.json": "9958703f06812a4d6f3fecb8f808bd37a8a3c2cc8e014663d268351f1bbd6283",
+    "/workspace/reproduction/runs/full/rld_skd/stage2/completed.json": "f05f0761a8988e2c6c82f6ff2f9525b52abe4073fb57d1bc49233d3800da08a1",
+    "/workspace/reproduction/runs/full/rld/stage1/completed.json": "c1bb85d0dc844b3b3024f08c6dc50a36daf4d9c50384526ef6a590046353507b",
+    "/workspace/reproduction/runs/full/rld/stage2/completed.json": "de89b0cc760d5fdeb6eab33dcf7b5b84502fd6a8736d0d9a35c610e00bbd46b6"
+  },
+  "removed_files": 317,
+  "removed_bytes": 9409105824,
+  "archive_bytes": 3652944,
+  "formal_completions_unchanged": true,
+  "finished_unix": 1793975639.8590806
+}

@@ -32,6 +32,13 @@ with sync_playwright() as p:
         page.get_by_text('C-RelayKD s42 | 阶段教师接力KD · TextZoom',exact=True).first.click()
         page.wait_for_url('**/experiment/**',timeout=15000);page.locator('.chart-container').first.wait_for(state='visible')
         page.screenshot(path=str(HUB/'reports/research-dashboard/swanlab-native-C-curves.png'),full_page=True)
+    if sum(r['code']=='APCRD-Full' for r in state['sources'].values())==3:
+        page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
+        page.get_by_placeholder('Search Lab...').fill('APCRD-Full');page.wait_for_timeout(350)
+        for seed in [42,43,44]:page.get_by_text(f'APCRD-Full s{seed} | 渐进调度+范数限制+投影 · TextZoom',exact=True).first.wait_for(state='visible')
+        page.screenshot(path=str(HUB/'reports/research-dashboard/swanlab-native-APCRD-sidebar.png'),full_page=True)
+        page.get_by_text('APCRD-Full s42 | 渐进调度+范数限制+投影 · TextZoom',exact=True).first.click()
+        page.wait_for_url('**/experiment/**',timeout=15000);page.locator('.chart-container').first.wait_for(state='visible')
     assert not errors,errors
     browser.close()
 print(f'PASS: 17 original +{len(state["sources"])} formal histories, native sidebar search and DLRG source curves')

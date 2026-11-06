@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "formal_runs": 15,
+  "steps_per_run": 3900,
+  "optimizer_tensors": 174,
+  "frozen_teacher_and_finite_parameters": true,
+  "source_hashes_match": true,
+  "Best_Last_dev_reports_match": true,
+  "evidence_files_verified": 75,
+  "no_new_training_or_test_inference": true,
+  "debug_cleanup_did_not_remove_formal_artifacts": true
+}

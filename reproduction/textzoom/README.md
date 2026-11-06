@@ -1,6 +1,8 @@
 # TextZoom HR→LR 首轮对照
 
-当前阶段：[APCRD渐进自适应训练框架](APCRD训练框架.md)，四个可切换分支，正式seed42已完成；结果在 `../results/textzoom/apcrd/`。
+当前阶段：[APCRD统一入口三种子归因比较](APCRD归因比较方案.md)已完成，五策略各42/43/44种子共15次完整训练。[审核结论](../results/textzoom/apcrd-attribution/审核结论.md)与[论文证据总入口](../results/paper-evidence/README.md)。
+
+上一轮：[APCRD渐进自适应训练框架](APCRD训练框架.md)，四个可切换分支，正式seed42已完成；结果在 `../results/textzoom/apcrd/`。
 
 上一阶段入口：[C阶段迁移完整验证方案](C阶段迁移完整验证方案.md)。C-Sup、C-FixedKD、C-RelayKD各五种子，固定30轮3900步；与既有五种子E1/E3-B比较。这里的C指分阶段教师接力，和下文首轮实验及后来的无KD像素课程E1-C分开记录。协议与结果在 `../results/textzoom/staged-transfer/`，当前页仍为 [SwanLab图表页](http://100.88.81.10:5094/charts)，旧实验在同页归档入口。
 

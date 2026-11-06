@@ -1,0 +1,26 @@
+{
+  "experiment": "APCRD-Schedule seed42",
+  "research_family": "APCRD-Schedule",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-attribution/APCRD-Schedule-seed42/last.pth",
+  "checkpoint_sha256": "f11a8b47e0cb035a6b56ae213886c20f517cf41cabac704810a89a02ae0a50b3",
+  "input_protocol": "RGB bicubic 32x128 [-1,1]",
+  "evaluation_split": "development_only",
+  "rows": [
+    {
+      "dataset": "TextZoom/dev",
+      "condition": "lr",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6642771804062126,
+      "strict_accuracy": 0.6403823178016727,
+      "correct": 556,
+      "character_errors": 881,
+      "characters": 4303,
+      "cer": 0.20474087845689054
+    }
+  ],
+  "predictions_glob": "APCRD-Schedule-seed42-last-dev-predictions.jsonl"
+}
