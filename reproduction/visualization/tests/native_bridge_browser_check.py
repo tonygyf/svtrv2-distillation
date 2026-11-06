@@ -11,6 +11,17 @@ with sync_playwright() as p:
  assert focused['count']=='3' and focused['bars']=='bar',focused
  assert len(focused['labels'])==3
  page.screenshot(path=str(OUT/'swanlab-focused-research.png'),full_page=True)
+ frame.locator('#fdTab').click();page.wait_for_timeout(650)
+ assert frame.locator('#fdAudit').inner_text()=='完全一致'
+ assert frame.locator('#fdTable tbody tr').count()==3
+ assert frame.locator('#fdJobs tbody tr').count()==15
+ assert frame.locator('#fdExisting tbody tr').count()==6
+ five=page.frames[1].evaluate("({accuracy:charts.fdAccuracy.getOption().series[0].type,cer:charts.fdCer.getOption().series[0].type,paired:charts.fdPairedChart.getOption().series[0].type,loss:charts.fdLoss.getOption().series.map(r=>r.type)})")
+ assert five=={'accuracy':'bar','cer':'bar','paired':'scatter','loss':['line']*3},five
+ if frame.locator('#fdCount').inner_text()=='15/15':
+  assert frame.locator('#fdSeeds tbody tr').count()==15
+  assert frame.locator('#fdIntervals tbody tr').count()==3
+ page.screenshot(path=str(OUT/'swanlab-fd-five.png'),full_page=True)
  frame.locator('#tagTab').click();page.wait_for_timeout(600)
  assert frame.locator('#tagAudit').inner_text()=='完全一致'
  assert frame.locator('#tagTable tbody tr').count() in [3,4]

@@ -71,3 +71,5 @@ test_output/
 /reproduction/results/textzoom/dlrg/*-predictions.jsonl
 
 /reproduction/results/textzoom/tag/*-predictions.jsonl
+
+/reproduction/results/textzoom/fd-five/*-predictions.jsonl

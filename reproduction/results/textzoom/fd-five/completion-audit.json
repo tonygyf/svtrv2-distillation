@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "frozen_sources_match": true,
+  "new_runs_checked": 9,
+  "runs": [
+    {
+      "code": "E5-FD",
+      "seed": 42,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E5-FD",
+      "seed": 43,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E5-FD",
+      "seed": 44,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E1",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E3-B",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E5-FD",
+      "seed": 123,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E1",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E3-B",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    },
+    {
+      "code": "E5-FD",
+      "seed": 2024,
+      "optimizer_parameter_tensors": 174,
+      "optimizer_steps": [
+        3900
+      ],
+      "finite_parameters": true
+    }
+  ]
+}

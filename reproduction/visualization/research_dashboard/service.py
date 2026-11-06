@@ -99,6 +99,40 @@ def e3_repeat_export(kind:str):
     path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/e3-repeat')/names[kind]
     if not path.exists():raise HTTPException(404,'三种子汇总尚未完成')
     return FileResponse(path,filename=names[kind],media_type='application/json' if kind=='json' else 'text/csv')
+@app.get('/api/fd-five')
+def fd_five():
+    import statistics
+    root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/fd-five'
+    def read(name,default):
+        path=folder/name
+        return json.loads(path.read_text()) if path.is_file() else default
+    data=read('summary.json',{'status':'not_started','runs':[],'jobs':[]})
+    data.update(protocol=read('locked-protocol.json',{}),calibration=read('calibration.json',{}),dry_run=read('dry-run.json',{}),analysis=read('five-seed-analysis.json',{}),existing=read('existing-paired-bootstrap.json',{}))
+    data['aggregate']=[];data['fd_curves']={}
+    for kind in ['last','best','last5']:
+        for code in ['E1','E3-B','E5-FD']:
+            rows=[r for r in data['runs'] if r['code']==code];item={'code':code,'kind':kind,'n_seeds':len(rows),'seeds':[r['seed'] for r in rows]}
+            for metric in ['accuracy_percent','cer_percent']:
+                values=[r[kind+'_'+metric] for r in rows]
+                item[metric+'_mean']=statistics.mean(values) if values and all(v is not None for v in values) else None
+                item[metric+'_std']=statistics.stdev(values) if len(values)>1 and all(v is not None for v in values) else None
+            data['aggregate'].append(item)
+    for job in data['jobs']:
+        events=Path(job['folder'].replace('/workspace',str(root)))/'events.jsonl';records=[]
+        if events.is_file():
+            for line in events.read_text().splitlines():
+                try:records.append(json.loads(line))
+                except json.JSONDecodeError:continue
+        latest=records[-1] if records else {};job['epoch']=latest.get('epoch',0);job['step']=latest.get('step',0)
+        if job['code']=='E5-FD':data['fd_curves'][str(job['seed'])]=[{k:r[k] for k in ['step','epoch','loss','ctc_loss','kd_loss','fd_loss','fd_term','grad_norm'] if k in r} for r in records if r.get('event')=='train']
+    return data
+@app.get('/api/fd-five/export.{kind}')
+def fd_five_export(kind:str):
+    names={'json':'five-seed-analysis.json','progress':'summary.json','protocol':'locked-protocol.json','csv':'five-seed-comparison.csv','paired':'paired-seed-differences.csv','existing':'existing-paired-bootstrap.json','report':'E5-FD五种子开发验证结果.md'}
+    if kind not in names:raise HTTPException(404,'不支持的导出格式')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/fd-five')/names[kind]
+    if not path.is_file():raise HTTPException(404,'结果尚未生成')
+    return FileResponse(path,filename=names[kind])
 @app.get('/api/tag')
 def tag():
     root=Path('/home/gyf/svtrv2-distillation');folder=root/'reproduction/results/textzoom/tag'
@@ -106,7 +140,7 @@ def tag():
         path=folder/name
         return json.loads(path.read_text()) if path.is_file() else default
     data=read('status.json',{'status':'not_started'})
-    data.update(protocol=read('locked-protocol.json',{}),dry_run=read('dry-run.json',{}),summary=read('summary.json',{}))
+    data.update(protocol=read('locked-protocol.json',{}),dry_run=read('dry-run.json',{}),summary=read('summary.json',{}),interpretation=read('interpretation-update.json',{}))
     data.update(training=[],validation=[],gate_epochs=[])
     events=root/'reproduction/runs/textzoom-tag/TAG-v1-seed42/events.jsonl'
     mapping={'train':'training','validation':'validation','tag_gate':'gate_epochs'}

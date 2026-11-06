@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-06",
+  "scope": "interpretation update only; original result and historical stop decision preserved",
+  "statement": "TAG仅有seed42，原停止记录是当时的单种子筛选决定，不能视为跨种子方法无效结论。",
+  "paired_image_result": "固定seed42，TAG相对E3-B的CER增加0.837pp；未校正多重比较的逐图95%百分位bootstrap区间为[0.164,1.505]pp。该区间条件于已训练模型，不覆盖未知种子的训练随机性。",
+  "mean_sd_warning": "落在另一方法的均值±SD范围内不是等效检验，也不能据此消除已有配对差值。",
+  "next": "本轮不继续TAG权重变体；E1/E3-B/E5-FD开展五种子配对验证。"
+}

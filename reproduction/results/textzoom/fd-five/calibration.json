@@ -1,0 +1,264 @@
+{
+  "status": "complete",
+  "calibration_seed": 20261105,
+  "source": "train only; first8 batches from a fixed shuffled loader; 1024 images; no optimizer step",
+  "samples": 1024,
+  "sample_ids_sha256": "701ecfe5ee2fd8e689a92f8f55fe316a061f2036536421ef93c4b65069963fe0",
+  "student_initial_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "teacher_state_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "teacher_checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "lambda_rule": "mean initial supervised CTC / mean confidence-weighted feature cosine distance; no rounding or search",
+  "lambda": 5.911069881608882,
+  "mean_initial_ctc": 1.37164968252182,
+  "mean_initial_fd": 0.23204761743545532,
+  "nominal_scaled_fd": 1.37164968252182,
+  "feature_layout": "B,C,H,W; channel cosine at corresponding grid locations; same resolution verified, interpolation unused",
+  "batches": [
+    {
+      "batch": 0,
+      "samples": 128,
+      "ctc": 1.293687343597412,
+      "fd": 0.22556981444358826,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 1,
+      "samples": 128,
+      "ctc": 1.345003604888916,
+      "fd": 0.22316651046276093,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 2,
+      "samples": 128,
+      "ctc": 1.4392727613449097,
+      "fd": 0.24616950750350952,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 3,
+      "samples": 128,
+      "ctc": 1.4906827211380005,
+      "fd": 0.24093708395957947,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 4,
+      "samples": 128,
+      "ctc": 1.2670440673828125,
+      "fd": 0.21205490827560425,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 5,
+      "samples": 128,
+      "ctc": 1.2919524908065796,
+      "fd": 0.24360500276088715,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 6,
+      "samples": 128,
+      "ctc": 1.363038182258606,
+      "fd": 0.2254682332277298,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    },
+    {
+      "batch": 7,
+      "samples": 128,
+      "ctc": 1.4825162887573242,
+      "fd": 0.23940987884998322,
+      "student_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "teacher_feature_shape": [
+        128,
+        256,
+        4,
+        32
+      ],
+      "student_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ],
+      "teacher_input_shape": [
+        128,
+        3,
+        32,
+        128
+      ]
+    }
+  ],
+  "probe_samples": 8,
+  "ctc_encoder_gradient_norm": 54.401368472915394,
+  "scaled_fd_encoder_gradient_norm": 5.164240151915963,
+  "gradient_ratio_fd_over_ctc": 0.09492849714777053,
+  "teacher_unchanged": true,
+  "new_parameters": 0
+}

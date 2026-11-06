@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "fd_off_parameter_max_difference": 0.0,
+  "fd_off_optimizer_exact_match": true,
+  "three_step_enabled_teacher_unchanged": true,
+  "lambda": 5.911069881608882,
+  "baseline_reused": "/workspace/reproduction/runs/textzoom-dlrg/diagnostics/E3B-baseline"
+}

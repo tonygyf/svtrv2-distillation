@@ -1,0 +1,60 @@
+{
+  "algorithm": "E5-FD",
+  "seeds": [
+    42,
+    43,
+    44,
+    123,
+    2024
+  ],
+  "methods": [
+    "E1",
+    "E3-B",
+    "E5-FD"
+  ],
+  "reused_runs": 6,
+  "new_runs": 9,
+  "epochs": 30,
+  "steps_per_run": 3900,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "kd_lambda": 1.0,
+  "kd_samples": 4,
+  "kd_temperature": 1.0,
+  "fd_lambda": 5.911069881608882,
+  "fd_schedule": "constant from step1; original sample-KD first-epoch warmup unchanged",
+  "feature": "last encoder output B,256,4,32; cosine along channels then mean over4x32 grid; no projection; same paired spatial coordinates, not CTC character timing",
+  "interpolation": "bilinear teacher grid to student grid only if sizes differ; unused under current32x128 protocol",
+  "teacher": "original official Tiny HR, frozen",
+  "student": "same official Tiny initial checkpoint, LR, all parameters",
+  "loss": "supervised CTC on all16522 images + unchanged E3-B KD + lambda*sum(w*per_image_FD)/(sum(w)+1e-6)",
+  "calibration": "1024 training-only images, seed20261105, no optimizer; meanCTC/meanFD once; shared across5 seeds",
+  "calibration_sha256": "549601c39c8c12b260bf4bd25cd7af8dc90e411f190210285ea6fb830fac140d",
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "teacher_checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "source_sha256": {
+    "reproduction/textzoom/train.py": "a6f598fb2fb1f6096c7e5911840c7aa304576e28686abd1e62062e9b06286795",
+    "reproduction/textzoom/reliability.py": "b7cfd1f0a29d7c43f1398e0c09e49abb8a88b64bea878788128e0d6e2a894d52",
+    "reproduction/textzoom/train_fd.py": "7b2517a2e97e7baa726ba72559a7142cd51a04dd86ee638f11ead34f148ed8ba",
+    "reproduction/textzoom/feature_distillation.py": "571f82a3b74a0b36b2b75e13d920131859fc1347e32d8c024f49c87be2ee1a0b",
+    "reproduction/textzoom/calibrate_fd.py": "920ca707efad09215728aa9372ce045cd92e51368ece7207be3936d933eba45b",
+    "reproduction/textzoom/paired_comparison.py": "2cddd6bcb9ce123f815bf553bc27d553491a3215974c7003740f7812a078e384",
+    "reproduction/textzoom/run_fd_five.py": "263ae5630b4237c343de4ca98ed78c4f9281619150c330587e02114d8e4d5623",
+    "reproduction/textzoom/report_fd_five.py": "b827ccde54f0c5bbe2107974be160849a812b52e3eea6f3d4f9411d4e98a618f",
+    "reproduction/tests/test_feature_distillation.py": "a3759bd65400687ebe24395f14ddce2f420f5ca698e8c7983decb28d20b8a1ba"
+  },
+  "selection": "fixed30-epoch Last CER primary; Best earliest dev word-accuracy maximum secondary; no test inference",
+  "development_images": 837,
+  "continue_rule": "mean paired CER improvement versus E3-B >=0.3 percentage points AND at least4/5 positive seed differences; development screening, not a significance claim",
+  "otherwise": "stop all further method modifications; preserve artifacts and report uncertainty",
+  "inference": "10000 paired image percentile bootstrap; same IDs across methods/seeds; separate crossed seed+image bootstrap and paired seed t interval; exploratory on reused dev, no scene-cluster correction available",
+  "not_started": [
+    "TAG repetitions",
+    "DLRG variants",
+    "FD ablations",
+    "new data augmentation",
+    "Base teacher",
+    "test evaluation"
+  ]
+}
