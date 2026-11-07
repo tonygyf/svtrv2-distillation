@@ -1,0 +1,37 @@
+{
+  "jobs": [
+    {
+      "code": "StageAux-S1",
+      "seed": 43
+    },
+    {
+      "code": "StageAux-S2",
+      "seed": 43
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 44
+    },
+    {
+      "code": "StageAux-S2",
+      "seed": 44
+    }
+  ],
+  "reuse_seed42": true,
+  "epochs": 30,
+  "steps": 3900,
+  "primary": "fixed Last development CER; word accuracy reported jointly",
+  "auxiliary": "Best selected only by earliest strict maximum development word accuracy",
+  "no_test_inference": true,
+  "no_tuning": true,
+  "gpu_uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+  "comparisons": [
+    "S1 vs H",
+    "S2 vs S1",
+    "S2 vs HK",
+    "S1 vs E1",
+    "S2 vs E1"
+  ],
+  "decision_rule": "Exploratory recommendation to test course order only if S1 vs H mean CER improvement >=0.3pp, all3 seeds improve CER, and mean word accuracy does not decline. Retain KD for that follow-up only if S2 vs S1 meets the same rule. Other outcomes are reported as tradeoffs/insufficient evidence; no new experiment auto-starts.",
+  "limits": "Same837 development images across3 seeds, not2511 independent samples; reused development and no scene clusters limit inference."
+}

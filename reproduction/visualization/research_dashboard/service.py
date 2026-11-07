@@ -1,5 +1,5 @@
 """Lightweight read-only OCR comparison dashboard beside native SwanLab."""
-import asyncio,csv,io,json,math,re,threading
+import asyncio,csv,gzip,io,json,math,re,statistics,threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI,HTTPException,Query
@@ -32,7 +32,92 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html'))
+REPEAT=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux-repeat')
+repeat_dev_ids=None
+REPEAT_CODES=['Aligned-E1','Domain-H','Domain-HK','StageAux-S1','StageAux-S2']
+def repeat_folder(code,seed):
+    if code not in REPEAT_CODES or seed not in [42,43,44]:raise HTTPException(400,'无效实验或种子')
+    base='textzoom-aligned' if code=='Aligned-E1' else 'textzoom-domain' if code.startswith('Domain-') else 'textzoom-staged-aux'
+    return Path('/home/gyf/svtrv2-distillation/reproduction/runs')/base/f'{code}-seed{seed}'
+def repeat_events(folder):
+    p=folder/'events.jsonl';result=[]
+    if p.exists():
+        for line in p.read_text().splitlines():
+            try:result.append(json.loads(line))
+            except json.JSONDecodeError:pass
+    return result
+@app.get('/api/staged-repeat')
+def staged_repeat():
+    progress=json.loads((REPEAT/'progress.json').read_text()) if (REPEAT/'progress.json').exists() else dict(status='checking',jobs=[])
+    if (REPEAT/'comparison.json').exists():data=json.loads((REPEAT/'comparison.json').read_text())
+    else:
+        rows=[];summary={}
+        for code in REPEAT_CODES:
+            for seed in [42,43,44]:
+                folder=repeat_folder(code,seed)
+                if not (folder/'completed.json').exists():continue
+                vals=[r for r in repeat_events(folder) if r['event']=='validation']
+                if not vals:continue
+                for kind,r in [('last',vals[-1]),('best',max(vals,key=lambda r:r['metrics']['accuracy']))]:
+                    rows.append(dict(code=code,seed=seed,kind=kind,epoch=r['epoch'],accuracy=100*r['metrics']['accuracy'],cer=100*r['metrics']['cer']))
+        for kind in ['last','best']:
+            summary[kind]=[]
+            for code in REPEAT_CODES:
+                selected=[r for r in rows if r['code']==code and r['kind']==kind]
+                if not selected:continue
+                r=dict(code=code,n=len(selected),seeds=[r['seed'] for r in selected])
+                for key in ['accuracy','cer']:
+                    v=[r[key] for r in selected];r[key+'_mean']=statistics.mean(v);r[key+'_std']=statistics.stdev(v) if len(v)>1 else None
+                summary[kind].append(r)
+        data=dict(summary=summary,rows=rows,comparisons=[],decision=None)
+    data['progress']=progress
+    data['audits']=[json.loads(p.read_text()) for p in sorted(REPEAT.glob('audit-*.json'))]
+    data['gpu_release']=json.loads((REPEAT/'gpu-release.json').read_text()) if (REPEAT/'gpu-release.json').exists() else None
+    return data
+@app.get('/api/staged-repeat/curves')
+def repeat_curves(code:str='StageAux-S1',seed:int=42):
+    rows=repeat_events(repeat_folder(code,seed));return dict(training=[r for r in rows if r['event']=='train'],validation=[r for r in rows if r['event']=='validation'])
+@app.get('/api/staged-repeat/errors')
+def repeat_errors(candidate:str='StageAux-S1',control:str='Domain-H',seed:int=42,kind:str='last',category:str='all',offset:int=0,limit:int=20):
+    if kind not in ['last','best'] or category not in ['all','corrected','regressed','both_wrong'] or not 0<=offset<=837 or not 1<=limit<=100:raise HTTPException(400,'无效错误样本筛选')
+    a=repeat_folder(candidate,seed)/f'{kind}-dev-predictions.jsonl';b=repeat_folder(control,seed)/f'{kind}-dev-predictions.jsonl'
+    if not a.exists() or not b.exists():return dict(available=False,total=0,rows=[])
+    left={r['sample_id']:r for r in map(json.loads,a.read_text().splitlines())};right={r['sample_id']:r for r in map(json.loads,b.read_text().splitlines())}
+    if left.keys()!=right.keys():raise HTTPException(500,'配对样本不一致')
+    cases=[];counts=dict(corrected=0,regressed=0,both_wrong=0)
+    for key in sorted(left):
+        x,y=left[key],right[key]
+        if x['correct'] and y['correct']:continue
+        tag='corrected' if x['correct'] else 'regressed' if y['correct'] else 'both_wrong';counts[tag]+=1
+        if category!='all' and tag!=category:continue
+        cases.append(dict(sample_id=key,ground_truth=x['ground_truth'],candidate_prediction=x['prediction'],control_prediction=y['prediction'],candidate_edits=x['edits'],control_edits=y['edits'],category=tag))
+    return dict(available=True,total=len(cases),counts=counts,rows=cases[offset:offset+limit])
+@app.get('/api/staged-repeat/image')
+def repeat_image(sample_id:str):
+    if not re.fullmatch(r'train[12]/\d{9}',sample_id):raise HTTPException(400,'仅显示开发集训练来源图')
+    global repeat_dev_ids
+    with image_env_lock:
+        if repeat_dev_ids is None:
+            meta=json.loads(Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/data-audit.json').read_text())
+            repeat_dev_ids={f"{s}/{r['index']:09d}" for s,items in meta['splits'].items() for r in items if r.get('partition')=='dev'}
+    split,index=sample_id.split('/')
+    if sample_id not in repeat_dev_ids:raise HTTPException(403,'仅显示固定开发集样本')
+    import lmdb
+    path=Path('/home/gyf/svtrv2-distillation/data/TextZoom')/split
+    with image_env_lock:
+        if str(path) not in image_envs:image_envs[str(path)]=lmdb.open(str(path),readonly=True,lock=False,readahead=False,max_readers=256)
+        env=image_envs[str(path)]
+    with env.begin() as txn:data=txn.get(f'image_lr-{int(index):09d}'.encode())
+    if not data:raise HTTPException(404,'图像不存在')
+    return Response(data,media_type='image/jpeg' if data.startswith(b'\xff\xd8') else 'image/png')
+@app.get('/api/staged-repeat/export.{kind}')
+def repeat_export(kind:str):
+    names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','data':'data-and-ctc-audit.json','release':'gpu-release.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=REPEAT/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/staged-aux')
 def staged_aux():
     folder=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux')

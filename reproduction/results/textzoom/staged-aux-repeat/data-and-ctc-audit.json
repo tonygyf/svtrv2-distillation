@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "counts": {
+    "train": 16522,
+    "dev": 837,
+    "test": 4373
+  },
+  "ids_disjoint": true,
+  "raw_image_hashes_disjoint": true,
+  "data_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "time_steps_by_shape": {
+    "(48, 96)": 24,
+    "(64, 64)": 16,
+    "(32, 128)": 32,
+    "(32, 160)": 40,
+    "(40, 112)": 28,
+    "(32, 192)": 48,
+    "(32, 352)": 88,
+    "(32, 224)": 56,
+    "(32, 256)": 64,
+    "(32, 288)": 72,
+    "(32, 320)": 80
+  },
+  "infeasible": {
+    "train": [
+      {
+        "sample_id": "train1/000008472",
+        "shape": [
+          64,
+          64
+        ],
+        "available_steps": 16,
+        "required_steps": 17
+      },
+      {
+        "sample_id": "train1/000013384",
+        "shape": [
+          64,
+          64
+        ],
+        "available_steps": 16,
+        "required_steps": 19
+      }
+    ],
+    "dev": []
+  },
+  "policy": "Preserve official zero_infinity=True and SGM supervision; record known infeasible labels, do not drop or resize samples",
+  "test_images_inferred": false,
+  "limits": "Exact split/hash isolation; scene-level near-duplicates and pretraining overlap not newly resolved. Geometry matches fixed MSR buckets; actual epoch infeasible IDs checked per run."
+}
