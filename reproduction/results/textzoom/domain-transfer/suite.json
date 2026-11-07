@@ -1,0 +1,788 @@
+{
+  "status": "complete",
+  "current": null,
+  "seed": null,
+  "error": null,
+  "jobs": [
+    {
+      "code": "Domain-A",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.19195909830350918,
+        "samples": 837,
+        "character_errors": 826,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-A",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 495660,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6774193548387096,
+          "cer": 0.19195909830350918,
+          "samples": 837,
+          "character_errors": 826,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-AK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6738351254480287,
+        "cer": 0.1933534743202417,
+        "samples": 837,
+        "character_errors": 832,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-AK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 495660,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6738351254480287,
+          "cer": 0.1933534743202417,
+          "samples": 837,
+          "character_errors": 832,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-L",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18870555426446664,
+        "samples": 837,
+        "character_errors": 812,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-L",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.18870555426446664,
+          "samples": 837,
+          "character_errors": 812,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-H",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19056472228677668,
+        "samples": 837,
+        "character_errors": 820,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-H",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19056472228677668,
+          "samples": 837,
+          "character_errors": 820,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-LK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6750298685782556,
+        "cer": 0.19056472228677668,
+        "samples": 837,
+        "character_errors": 820,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-LK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6750298685782556,
+          "cer": 0.19056472228677668,
+          "samples": 837,
+          "character_errors": 820,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-HK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.1875435742505229,
+        "samples": 837,
+        "character_errors": 807,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-HK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.1875435742505229,
+          "samples": 837,
+          "character_errors": 807,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-ALK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6690561529271206,
+        "cer": 0.19265628631187542,
+        "samples": 837,
+        "character_errors": 829,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-ALK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6690561529271206,
+          "cer": 0.19265628631187542,
+          "samples": 837,
+          "character_errors": 829,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-AHK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6690561529271206,
+        "cer": 0.19172670230072042,
+        "samples": 837,
+        "character_errors": 825,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-AHK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6690561529271206,
+          "cer": 0.19172670230072042,
+          "samples": 837,
+          "character_errors": 825,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-HK",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.19079711828956541,
+        "samples": 837,
+        "character_errors": 821,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-HK",
+        "seed": 43,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19079711828956541,
+          "samples": 837,
+          "character_errors": 821,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-H",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6857825567502986,
+        "cer": 0.19195909830350918,
+        "samples": 837,
+        "character_errors": 826,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-H",
+        "seed": 43,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6857825567502986,
+          "cer": 0.19195909830350918,
+          "samples": 837,
+          "character_errors": 826,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-LK",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19172670230072042,
+        "samples": 837,
+        "character_errors": 825,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-LK",
+        "seed": 43,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19172670230072042,
+          "samples": 837,
+          "character_errors": 825,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-HK",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.19102951429235418,
+        "samples": 837,
+        "character_errors": 822,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-HK",
+        "seed": 44,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19102951429235418,
+          "samples": 837,
+          "character_errors": 822,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-H",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19102951429235418,
+        "samples": 837,
+        "character_errors": 822,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-H",
+        "seed": 44,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19102951429235418,
+          "samples": 837,
+          "character_errors": 822,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-LK",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6762246117084827,
+        "cer": 0.19265628631187542,
+        "samples": 837,
+        "character_errors": 829,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-LK",
+        "seed": 44,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.19265628631187542,
+          "samples": 837,
+          "character_errors": 829,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    }
+  ],
+  "references": [
+    {
+      "code": "Aligned-E1",
+      "seed": 42,
+      "teacher": "tiny",
+      "policy": "supervised",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.1924238903090867,
+        "samples": 837,
+        "character_errors": 828,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.19102951429235418,
+          "samples": 837,
+          "character_errors": 822,
+          "characters": 4303
+        },
+        "epoch_seconds": 10.008649919647723
+      },
+      "completion": {
+        "method": "Aligned-E1",
+        "seed": 42,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "warmup_hash": "23ecd9122a18afea5ab2c7a3a5d3396fe1fdb64b8eebd9603d6e9dc6399978a3",
+        "last": {
+          "accuracy": 0.6774193548387096,
+          "cer": 0.1924238903090867,
+          "samples": 837,
+          "character_errors": 828,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Aligned-E3B",
+      "seed": 42,
+      "teacher": "tiny",
+      "policy": "e3b",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6762246117084827,
+        "cer": 0.1928886823146642,
+        "samples": 837,
+        "character_errors": 830,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 24,
+        "step": 3120,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.1947478503369742,
+          "samples": 837,
+          "character_errors": 838,
+          "characters": 4303
+        },
+        "epoch_seconds": 9.763418240938336
+      },
+      "completion": {
+        "method": "Aligned-E3B",
+        "seed": 42,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "warmup_hash": "248faa61be4b33f592f12f1a9a7940e247530c4cdb3a54f3120b56f7bdc6b0f4",
+        "last": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.1928886823146642,
+          "samples": 837,
+          "character_errors": 830,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 43,
+      "teacher": "tiny",
+      "policy": "supervised",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6750298685782556,
+        "cer": 0.1875435742505229,
+        "samples": 837,
+        "character_errors": 807,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 18,
+        "step": 2340,
+        "metrics": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19195909830350918,
+          "samples": 837,
+          "character_errors": 826,
+          "characters": 4303
+        },
+        "epoch_seconds": 10.011581555008888
+      },
+      "completion": {
+        "method": "Aligned-E1",
+        "seed": 43,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "warmup_hash": "011c99f0815fee60608bc19cfba5005f33a8b8667f1b02dedf17942deb168b18",
+        "last": {
+          "accuracy": 0.6750298685782556,
+          "cer": 0.1875435742505229,
+          "samples": 837,
+          "character_errors": 807,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Aligned-E3B",
+      "seed": 43,
+      "teacher": "tiny",
+      "policy": "e3b",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.1924238903090867,
+        "samples": 837,
+        "character_errors": 828,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 28,
+        "step": 3640,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.19126191029514292,
+          "samples": 837,
+          "character_errors": 823,
+          "characters": 4303
+        },
+        "epoch_seconds": 10.341660497710109
+      },
+      "completion": {
+        "method": "Aligned-E3B",
+        "seed": 43,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "warmup_hash": "5e0b0fae194aa20cc1c1fc30d4dcbc0754543057b6ab5f8e556aaa15d5c7573c",
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.1924238903090867,
+          "samples": 837,
+          "character_errors": 828,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 44,
+      "teacher": "tiny",
+      "policy": "supervised",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.19195909830350918,
+        "samples": 837,
+        "character_errors": 826,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19358587032303046,
+          "samples": 837,
+          "character_errors": 833,
+          "characters": 4303
+        },
+        "epoch_seconds": 8.969529590103775
+      },
+      "completion": {
+        "method": "Aligned-E1",
+        "seed": 44,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "warmup_hash": "0e04d8125e3ca866f5b90e9df0c4f6e0c3e2bb00ff02f447f03c5f6c5109bd07",
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19195909830350918,
+          "samples": 837,
+          "character_errors": 826,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Aligned-E3B",
+      "seed": 44,
+      "teacher": "tiny",
+      "policy": "e3b",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19544503834534047,
+        "samples": 837,
+        "character_errors": 841,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6821983273596177,
+          "cer": 0.1938182663258192,
+          "samples": 837,
+          "character_errors": 834,
+          "characters": 4303
+        },
+        "epoch_seconds": 9.862560793291777
+      },
+      "completion": {
+        "method": "Aligned-E3B",
+        "seed": 44,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "warmup_hash": "c16ac65e98e5078eebd07b639c16171656fc76b4e39b2f7d8ea5d47f47ab9fe3",
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19544503834534047,
+          "samples": 837,
+          "character_errors": 841,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    }
+  ],
+  "updated": 1794062968.0046442,
+  "scope": "development only; single seed screening followed by conditional paired replication; no test inference"
+}

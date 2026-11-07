@@ -1,0 +1,198 @@
+{
+  "status": "complete",
+  "summaries": [
+    {
+      "code": "Domain-A",
+      "seeds": [
+        42
+      ],
+      "word_mean": 67.74193548387096,
+      "cer_mean": 19.195909830350917,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.04647920055775023,
+      "word_better_seeds": 0,
+      "cer_better_seeds": 1,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-AK",
+      "seeds": [
+        42
+      ],
+      "word_mean": 67.38351254480287,
+      "cer_mean": 19.335347432024168,
+      "word_gain_pp": -0.35842293906809264,
+      "cer_improvement_pp": -0.09295840111550047,
+      "word_better_seeds": 0,
+      "cer_better_seeds": 0,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-L",
+      "seeds": [
+        42
+      ],
+      "word_mean": 67.86140979689367,
+      "cer_mean": 18.870555426446664,
+      "word_gain_pp": 0.11947431302270495,
+      "cer_improvement_pp": 0.37183360446200464,
+      "word_better_seeds": 1,
+      "cer_better_seeds": 1,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-H",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_mean": 68.1800079649542,
+      "cer_mean": 19.118444496088,
+      "word_gain_pp": 0.47789725209080497,
+      "cer_improvement_pp": -0.0542257339840424,
+      "word_better_seeds": 3,
+      "cer_better_seeds": 2,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-LK",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_mean": 67.7021107128634,
+      "cer_mean": 19.16492369664575,
+      "word_gain_pp": 3.700743415417189e-15,
+      "cer_improvement_pp": -0.1007049345417917,
+      "word_better_seeds": 1,
+      "cer_better_seeds": 1,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-HK",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_mean": 67.86140979689367,
+      "cer_mean": 18.97900689441475,
+      "word_gain_pp": 0.15929908403026957,
+      "cer_improvement_pp": 0.08521186768920923,
+      "word_better_seeds": 2,
+      "cer_better_seeds": 2,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-ALK",
+      "seeds": [
+        42
+      ],
+      "word_mean": 66.90561529271206,
+      "cer_mean": 19.265628631187543,
+      "word_gain_pp": -0.8363201911589013,
+      "cer_improvement_pp": -0.02323960027887373,
+      "word_better_seeds": 0,
+      "cer_better_seeds": 0,
+      "stable_candidate": false
+    },
+    {
+      "code": "Domain-AHK",
+      "seeds": [
+        42
+      ],
+      "word_mean": 66.90561529271206,
+      "cer_mean": 19.172670230072043,
+      "word_gain_pp": -0.8363201911589013,
+      "cer_improvement_pp": 0.06971880083662674,
+      "word_better_seeds": 0,
+      "cer_better_seeds": 1,
+      "stable_candidate": false
+    },
+    {
+      "code": "Aligned-E1",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_mean": 67.7021107128634,
+      "cer_mean": 19.06421876210396,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.0,
+      "word_better_seeds": 0,
+      "cer_better_seeds": 0,
+      "stable_candidate": false
+    },
+    {
+      "code": "Aligned-E3B",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_mean": 67.86140979689367,
+      "cer_mean": 19.358587032303046,
+      "word_gain_pp": 0.15929908403027326,
+      "cer_improvement_pp": -0.29436827019908574,
+      "word_better_seeds": 2,
+      "cer_better_seeds": 0,
+      "stable_candidate": false
+    }
+  ],
+  "ablations": [
+    {
+      "treatment": "Domain-AK",
+      "control": "Domain-A",
+      "seeds": [
+        42
+      ],
+      "word_gain_pp": -0.35842293906809264,
+      "cer_improvement_pp": -0.1394376016732507
+    },
+    {
+      "treatment": "Domain-H",
+      "control": "Domain-L",
+      "seeds": [
+        42
+      ],
+      "word_gain_pp": 0.11947431302270495,
+      "cer_improvement_pp": -0.1859168022310037
+    },
+    {
+      "treatment": "Domain-HK",
+      "control": "Domain-H",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_gain_pp": -0.3185981680605354,
+      "cer_improvement_pp": 0.13943760167325162
+    },
+    {
+      "treatment": "Domain-HK",
+      "control": "Domain-LK",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "word_gain_pp": 0.15929908403026585,
+      "cer_improvement_pp": 0.18591680223100093
+    },
+    {
+      "treatment": "Domain-AHK",
+      "control": "Domain-ALK",
+      "seeds": [
+        42
+      ],
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.09295840111550047
+    }
+  ],
+  "scope": "reused development set; matched seeds and fixed Last; no causal or independent-test claim",
+  "target_met": false
+}

@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "runs": 14,
+  "same_data_within_augmentation_groups": true,
+  "test_inference": false
+}

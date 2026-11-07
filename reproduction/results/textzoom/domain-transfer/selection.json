@@ -1,0 +1,9 @@
+{
+  "winner": "Domain-HK",
+  "criterion": "seed42 CER improvement >=0.3pp and word accuracy higher than same-seed E1; exploratory selection",
+  "controls": [
+    "Domain-HK",
+    "Domain-H",
+    "Domain-LK"
+  ]
+}
