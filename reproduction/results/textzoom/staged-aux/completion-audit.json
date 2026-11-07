@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "code": "StageAux-S1",
+      "main_LR_all_3900_steps": true,
+      "matched_initialization_order_augmentation": true,
+      "first10epochs_equal_constant_H_reference": true,
+      "auxiliary_weighted_steps": 1950,
+      "inference_parameters": 5128255
+    },
+    {
+      "code": "StageAux-S2",
+      "main_LR_all_3900_steps": true,
+      "matched_initialization_order_augmentation": true,
+      "first10epochs_equal_constant_H_reference": true,
+      "auxiliary_weighted_steps": 1950,
+      "inference_parameters": 5128255
+    }
+  ],
+  "test_inference": false
+}

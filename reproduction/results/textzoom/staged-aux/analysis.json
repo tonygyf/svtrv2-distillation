@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "scope": "single-seed development; exploratory; no independent test",
+  "comparisons": [
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "word_gain_pp": 0.4778972520907976,
+      "cer_improvement_pp": 0.34859400418312814
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "StageAux-S1",
+      "word_gain_pp": -0.8363201911589013,
+      "cer_improvement_pp": -0.1394376016732507
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "Domain-HK",
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": -0.09295840111550047
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Aligned-E1",
+      "word_gain_pp": 0.7168458781362075,
+      "cer_improvement_pp": 0.5345108064141291
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "Aligned-E1",
+      "word_gain_pp": -0.11947431302269385,
+      "cer_improvement_pp": 0.39507320474087837
+    }
+  ]
+}

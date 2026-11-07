@@ -1,0 +1,237 @@
+{
+  "status": "complete",
+  "current": null,
+  "seed": 42,
+  "error": null,
+  "jobs": [
+    {
+      "code": "StageAux-S1",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6845878136200717,
+        "cer": 0.1870787822449454,
+        "samples": 837,
+        "character_errors": 805,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "StageAux-S1",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "primary_real_lr_samples": 495660,
+        "primary_weighted_steps": 1950.0,
+        "auxiliary_weighted_steps": 1950.0,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6845878136200717,
+          "cer": 0.1870787822449454,
+          "samples": 837,
+          "character_errors": 805,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "StageAux-S2",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6762246117084827,
+        "cer": 0.1884731582616779,
+        "samples": 837,
+        "character_errors": 811,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "StageAux-S2",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "primary_real_lr_samples": 495660,
+        "primary_weighted_steps": 1950.0,
+        "auxiliary_weighted_steps": 1950.0,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.1884731582616779,
+          "samples": 837,
+          "character_errors": 811,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    }
+  ],
+  "references": [
+    {
+      "code": "Aligned-E1",
+      "seed": 42,
+      "teacher": "tiny",
+      "policy": "supervised",
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.1924238903090867,
+        "samples": 837,
+        "character_errors": 828,
+        "characters": 4303
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.19102951429235418,
+          "samples": 837,
+          "character_errors": 822,
+          "characters": 4303
+        },
+        "epoch_seconds": 10.008649919647723
+      },
+      "completion": {
+        "method": "Aligned-E1",
+        "seed": 42,
+        "teacher": "tiny",
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "warmup_hash": "23ecd9122a18afea5ab2c7a3a5d3396fe1fdb64b8eebd9603d6e9dc6399978a3",
+        "last": {
+          "accuracy": 0.6774193548387096,
+          "cer": 0.1924238903090867,
+          "samples": 837,
+          "character_errors": 828,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-H",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19056472228677668,
+        "samples": 837,
+        "character_errors": 820,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-H",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": null,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19056472228677668,
+          "samples": 837,
+          "character_errors": 820,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    },
+    {
+      "code": "Domain-HK",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.1875435742505229,
+        "samples": 837,
+        "character_errors": 807,
+        "characters": 4303
+      },
+      "completion": {
+        "method": "Domain-HK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "supervised_views": 991320,
+        "smoke": false,
+        "teacher_unchanged": true,
+        "student_updated": true,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.1875435742505229,
+          "samples": 837,
+          "character_errors": 807,
+          "characters": 4303
+        },
+        "training_parameters": 5710751,
+        "inference_parameters": 5128255
+      }
+    }
+  ],
+  "updated": 1794067148.0157754,
+  "mr_calibration": {
+    "status": "complete",
+    "partition": "train_only",
+    "seed": 20261108,
+    "requested_samples": 1024,
+    "valid_samples": 1024,
+    "excluded_infeasible_ids": [],
+    "criterion": "closest teacher mean normalized GT CTC to midpoint HR/LR; strict mean HR<MR<LR; no development selection",
+    "candidate_fractions": [
+      0.5,
+      0.375,
+      0.25,
+      0.1875,
+      0.15625,
+      0.125
+    ],
+    "selected_fraction": 0.1875,
+    "target_CTC": 0.6447196460856617,
+    "mean_CTC": {
+      "HR": 0.1994544891907708,
+      "LR": 1.0899848029805526,
+      "0.5": 0.20090708675354563,
+      "0.375": 0.20886735781755306,
+      "0.25": 0.32263908797949625,
+      "0.1875": 0.5802069312967433,
+      "0.15625": 0.9064658896968467,
+      "0.125": 1.7033894980850164
+    },
+    "teacher_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+    "teacher_unchanged": true,
+    "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+    "scope": "average train-subset difficulty; no claim every pair is ordered or equivalent to test easy/medium/hard"
+  },
+  "scope": "seed42 exploratory comparison; no tests; fixed Last primary"
+}
