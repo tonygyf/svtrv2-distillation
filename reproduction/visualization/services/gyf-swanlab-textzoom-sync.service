@@ -4,6 +4,7 @@ Description=Register completed TextZoom histories in native SwanLab
 Type=oneshot
 WorkingDirectory=/home/gyf/svtrv2-distillation
 ExecStart=/home/gyf/experiment_hub/venv/bin/python -m reproduction.visualization.research_dashboard.native_sync
+Environment=SWAN_SYNC_CURRENT=1
 Environment=CUDA_VISIBLE_DEVICES=
 Environment=OPENBLAS_NUM_THREADS=1
 Nice=10

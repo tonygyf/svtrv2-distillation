@@ -1,14 +1,16 @@
 """Register completed TextZoom training histories in native SwanLab, CPU/local only."""
-import fcntl,hashlib,json,math,time
+import fcntl,hashlib,json,math,os,time
 from pathlib import Path
 import swanlab
 ROOT=Path('/home/gyf/svtrv2-distillation')
 HUB=Path('/home/gyf/experiment_hub')
-DEST=HUB/'swanlog/svtrv2-distillation'
-STATE=HUB/'reports/native-textzoom-sync.json'
+CURRENT_ONLY=os.environ.get('SWAN_SYNC_CURRENT')=='1'
+DEST=HUB/('swanlog/svtrv2-alignment' if CURRENT_ONLY else 'swanlog/svtrv2-distillation')
+STATE=HUB/('reports/native-alignment-sync.json' if CURRENT_ONLY else 'reports/native-textzoom-sync.json')
 LABELS={'APCRD-E1':'归因对照·LR监督','APCRD-E3B':'归因对照·原E3-B','APCRD-Schedule':'仅渐进调度','APCRD-Cap':'渐进调度+范数限制','APCRD-Full':'渐进调度+范数限制+投影','APCRD-v1':'渐进自适应·CTC梯度优先','APCRD-Progressive':'全程LR·渐进KD','Transfer-Supervised':'统一入口·LR监督','Transfer-E3B':'统一入口·原E3-B','E6-Stagewise':'固定HR教师·E3-B阶段课程','C-Sup':'质量课程·无KD','C-FixedKD':'质量课程·固定HR教师','C-RelayKD':'阶段教师接力KD','CCSD-v1':'混淆序列间隔KD','AGRD-v1':'识别敏感残差KD','E1':'LR监督微调','E2':'HR→LR普通KD','E2T':'微调HR教师KD','T':'HR教师微调','E3-A':'教师正确性门控','E3-B':'教师置信度KD','DLRG-v1':'字符对齐KD原型','TAG-v1':'教师优势门控','E5-FD':'末层特征KD','E1-SW':'逐步冻结·无KD','E1-C':'像素课程·无KD'}
 LABELS.update({'GR-Fixed':'新入口·固定尺寸对照','GR-Geometry':'比例输入·无KD','GR-K':'比例输入+KD','GR-A':'比例输入+合成增强','GR-AK':'比例输入+增强+KD','GR-R':'比例输入+恢复','GR-RK':'比例输入+恢复+KD','GR-RA':'比例输入+恢复+增强','GR-RAK':'比例输入+恢复+增强+KD'})
 LABELS.update({'Aligned-E1': '官方组件对齐·监督基线', 'Aligned-E3B': '官方组件对齐·置信度KD·Tiny教师', 'Aligned-E3B-BaseT': '官方组件对齐·置信度KD·Base教师', 'Aligned-Cap': '官方组件对齐·调度+范数限制·Tiny教师', 'Aligned-Cap-BaseT': '官方组件对齐·调度+范数限制·Base教师', 'Aligned-Full': '官方组件对齐·调度+范数限制+投影·Tiny教师'})
+LABELS.update({'Aligned-Student-Proj':'官方组件对齐·学生自适应+投影·Tiny教师','Aligned-Student-BaseT-Proj':'官方组件对齐·学生自适应+投影·Base教师','Aligned-Student':'官方组件对齐·学生状态自适应·Tiny教师','Aligned-Student-BaseT':'官方组件对齐·学生状态自适应·Base教师'})
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
@@ -33,6 +35,7 @@ def discover():
             files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
             if not all(p.is_file() for p in files):continue
             cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
+            if CURRENT_ONLY and not code.startswith('Aligned-'):continue
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
             relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
             items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})

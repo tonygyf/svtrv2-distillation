@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "seed": 42,
+      "data_and_augmentation_identical": true,
+      "five_epoch_warmup_equal": true
+    },
+    {
+      "seed": 43,
+      "data_and_augmentation_identical": true,
+      "five_epoch_warmup_equal": true
+    },
+    {
+      "seed": 44,
+      "data_and_augmentation_identical": true,
+      "five_epoch_warmup_equal": true
+    }
+  ],
+  "runs": 18,
+  "test_inference": false
+}

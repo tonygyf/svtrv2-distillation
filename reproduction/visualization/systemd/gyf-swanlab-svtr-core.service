@@ -5,7 +5,7 @@ After=network.target
 [Service]
 Type=simple
 WorkingDirectory=/home/gyf/experiment_hub
-ExecStart=/home/gyf/experiment_hub/venv/bin/swanlab watch /home/gyf/experiment_hub/swanlog/svtrv2-distillation --host 127.0.0.1 --port 5098
+ExecStart=/home/gyf/experiment_hub/venv/bin/swanlab watch /home/gyf/experiment_hub/swanlog/svtrv2-alignment --host 127.0.0.1 --port 5098
 Restart=on-failure
 RestartSec=5
 Environment=CUDA_VISIBLE_DEVICES=

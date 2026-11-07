@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "scope": "CPU tests plus two 3-step GPU1 dry runs; no formal candidate training",
+  "cpu_tests": 3,
+  "locked_sources_unchanged": 160,
+  "checks": {
+    "smoke-tiny": {
+      "method": "Aligned-Student",
+      "global_step": 3,
+      "smoke": true,
+      "teacher_unchanged": true,
+      "student_updated": true,
+      "inference_parameters": 5128255,
+      "student_controller": {
+        "decay": 0.95,
+        "min_factor": 0.5,
+        "steps": 3,
+        "teacher_only_ema": 0.29074218749999997,
+        "student_only_ema": 0.00744140625
+      }
+    },
+    "smoke-tiny-projection": {
+      "method": "Aligned-Student-Proj",
+      "global_step": 3,
+      "smoke": true,
+      "teacher_unchanged": true,
+      "student_updated": true,
+      "inference_parameters": 5128255,
+      "student_controller": {
+        "decay": 0.95,
+        "min_factor": 0.5,
+        "steps": 3,
+        "teacher_only_ema": 0.29074218749999997,
+        "student_only_ema": 0.00744140625
+      }
+    }
+  }
+}
