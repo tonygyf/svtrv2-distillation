@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "partition": "train_only",
+  "seed": 20261108,
+  "requested_samples": 1024,
+  "valid_samples": 1024,
+  "excluded_infeasible_ids": [],
+  "criterion": "closest teacher mean normalized GT CTC to midpoint HR/LR; strict mean HR<MR<LR; no development selection",
+  "candidate_fractions": [
+    0.5,
+    0.375,
+    0.25,
+    0.1875,
+    0.15625,
+    0.125
+  ],
+  "selected_fraction": 0.1875,
+  "target_CTC": 0.6447196460856617,
+  "mean_CTC": {
+    "HR": 0.1994544891907708,
+    "LR": 1.0899848029805526,
+    "0.5": 0.20090708675354563,
+    "0.375": 0.20886735781755306,
+    "0.25": 0.32263908797949625,
+    "0.1875": 0.5802069312967433,
+    "0.15625": 0.9064658896968467,
+    "0.125": 1.7033894980850164
+  },
+  "teacher_sha256": "15a10c9354785e562f6adebd875238f321a5bf30e56c5bcc2f95aae78c3bc337",
+  "teacher_unchanged": true,
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "scope": "average train-subset difficulty; no claim every pair is ordered or equivalent to test easy/medium/hard"
+}

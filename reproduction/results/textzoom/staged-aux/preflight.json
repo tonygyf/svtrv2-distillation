@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "unit_tests": 2,
+  "checks": [
+    {
+      "kd": false,
+      "phase1_exactly_equals_historical_H_or_HK": true
+    },
+    {
+      "kd": true,
+      "phase1_exactly_equals_historical_H_or_HK": true
+    },
+    {
+      "phase_epoch": 11,
+      "active_auxiliary_supervision_and_KD": true
+    },
+    {
+      "phase_epoch": 21,
+      "active_auxiliary_supervision_and_KD": true
+    }
+  ],
+  "test_inference": false
+}

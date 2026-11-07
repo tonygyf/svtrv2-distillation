@@ -32,7 +32,22 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html'))
+@app.get('/api/staged-aux')
+def staged_aux():
+    folder=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux')
+    path=folder/'suite.json'
+    data=json.loads(path.read_text()) if path.exists() else dict(status='checking',jobs=[],references=[])
+    for name in ['preflight','analysis']:
+        path=folder/(name+'.json');data[name]=json.loads(path.read_text()) if path.exists() else None
+    return data
+@app.get('/api/staged-aux/export.{kind}')
+def staged_aux_export(kind:str):
+    names={'json':'suite.json','calibration':'mr-calibration.json','preflight':'preflight.json','report':'结果.md','analysis':'analysis.json','audit':'completion-audit.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux')/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/domain')
 def domain():
     folder=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/domain-transfer')
