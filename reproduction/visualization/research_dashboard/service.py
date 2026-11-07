@@ -32,7 +32,21 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html'))
+@app.get('/api/domain')
+def domain():
+    folder=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/domain-transfer')
+    path=folder/'suite.json'
+    data=json.loads(path.read_text()) if path.exists() else dict(status='checking',jobs=[],references=[])
+    data['decision']=json.loads((folder/'decision.json').read_text()) if (folder/'decision.json').exists() else None
+    return data
+@app.get('/api/domain/export.{kind}')
+def domain_export(kind:str):
+    names={'json':'suite.json','history':'历史九组核查.md','report':'结果.md','preflight':'preflight.json','selection':'selection.json','final':'最终汇总.md','decision':'decision.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/domain-transfer')/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/alignment')
 def alignment():
     base=Path('/home/gyf/svtrv2-distillation/reproduction');folder=base/'results/textzoom/source-alignment'

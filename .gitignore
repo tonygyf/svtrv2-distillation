@@ -113,3 +113,5 @@ test_output/
 /reproduction/results/textzoom/source-alignment/suite.json
 
 /reproduction/runs/textzoom-student/
+
+/reproduction/runs/textzoom-domain/

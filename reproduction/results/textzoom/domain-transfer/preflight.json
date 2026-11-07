@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "unit_tests": 2,
+  "baseline_three_step_state_exactly_equal": true,
+  "full_gpu_steps": 3,
+  "teacher_frozen": true,
+  "auxiliary_and_kd_active": true,
+  "inference_parameters": 5128255,
+  "locked_sources_unchanged": 160,
+  "test_inference": false
+}
