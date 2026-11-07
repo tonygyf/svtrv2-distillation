@@ -32,7 +32,30 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html'))
+@app.get('/api/alignment')
+def alignment():
+    base=Path('/home/gyf/svtrv2-distillation/reproduction');folder=base/'results/textzoom/source-alignment'
+    path=folder/'suite.json'
+    data=json.loads(path.read_text()) if path.exists() else {'status':'checking','jobs':[],'aggregate':[]}
+    data['training']=[]
+    for j in data['jobs']:
+        path=base/f"runs/textzoom-aligned/{j['code']}-seed{j['seed']}/events.jsonl";rows=[]
+        if path.exists():
+            for line in path.read_text().splitlines():
+                try:rows.append(json.loads(line))
+                except json.JSONDecodeError:pass
+        if rows:j.update(epoch=rows[-1].get('epoch',0),step=rows[-1].get('step',0))
+        if (j['code'],j['seed'])==(data.get('current'),data.get('seed')):data['training']=[r for r in rows if r['event']=='validation']
+    data['preflight']=json.loads((folder/'preflight.json').read_text()) if (folder/'preflight.json').exists() else None
+    return data
+@app.get('/api/alignment/export.{kind}')
+def alignment_export(kind:str):
+    names={'json':'suite.json','audit':'差异来源与处理.md','contracts':'contracts.json','preflight':'preflight.json','protocol':'统一比较协议.md','completion':'completion-audit.json','analysis':'paired-analysis.json','csv':'comparison.csv','report':'三种子比较结果.md'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/source-alignment')/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 @app.get('/api/geometry')
 def geometry():
     base=Path('/home/gyf/svtrv2-distillation/reproduction')

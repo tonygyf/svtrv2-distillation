@@ -108,3 +108,6 @@ test_output/
 
 /reproduction/runs/textzoom-geometry/
 /reproduction/results/textzoom/geometry/*-predictions.jsonl
+
+/reproduction/runs/textzoom-aligned/
+/reproduction/results/textzoom/source-alignment/suite.json

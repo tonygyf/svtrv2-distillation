@@ -1,0 +1,244 @@
+{
+  "status": "passed",
+  "scope": "CPU contracts, no training or test inference; not proof of ranking or causality",
+  "upstream_commit": "1ccfc6ee6161f7133b192e16af3a9265273997ba",
+  "source_files": [
+    {
+      "path": "openrec/modeling/encoders/svtrv2_lnconv_two33.py",
+      "sha256": "cdc0ea032be8a2be1ba7a6a433e5493515f9b98f8937e1123a4bbaa594971dde",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/modeling/decoders/rctc_decoder.py",
+      "sha256": "ce20cd2145f6321c87021b07b67de86f24cdb7ea0a20304c65676352c72d05ac",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/modeling/decoders/smtr_decoder.py",
+      "sha256": "9e9bb059990d369ea3574f0ca0f277d663b544bd9ec4dabc6ac99481e4fca0ab",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/losses/ctc_loss.py",
+      "sha256": "66f269e3edd640092b3c9dc0bdba4d1d3c56da872a1cff9815a526a10ced3257",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/optimizer/__init__.py",
+      "sha256": "8d537b39178bc3951234f9ada0bdd1b583a05360c31000312fd2405bcc67cff6",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/optimizer/lr.py",
+      "sha256": "2f61b3c3f71eb9f24a1ac120e22b89b67bc510ce6920b7ac34e2d7fb8ca63311",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/preprocess/resize.py",
+      "sha256": "efb5787178b4f889bbca51e4b4a0b58c51062f58568d53ec7fd5c75b8a9055fb",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/preprocess/ctc_label_encode.py",
+      "sha256": "98c6068aff7d9087fd4297ef0c3636abff54baf2080cd0491e6651a1044eee60",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "openrec/preprocess/rec_aug.py",
+      "sha256": "63d6fd4bf34673ef70a6a13a03b05bb4ab367c0256bbdf85c4e97c84af45b525",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "tools/data/ratio_sampler.py",
+      "sha256": "d257eaf6654b8f5762b941ac45dc757c4b2f643697e6bb9a57f872d151c35647",
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "tools/engine/trainer.py",
+      "sha256": "ab71186a2d9f397c70e0ae3538d98b2c34d52557987e6d71e293053b465e0212",
+      "matches_pinned_upstream": true
+    }
+  ],
+  "weights_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "full_model_tensors": 209,
+  "ctc_model_tensors": 180,
+  "SGM_tensors_in_checkpoint": 29,
+  "full_model_vs_extracted_ctc_max_output_error": 0.0,
+  "character_count_including_blank": 95,
+  "label_parity": {
+    "train": {
+      "images": 16522,
+      "mismatches": []
+    },
+    "dev": {
+      "images": 837,
+      "mismatches": []
+    }
+  },
+  "greedy_decoder_parity": true,
+  "word_metric_parity": true,
+  "supervised_loss": {
+    "official": 49.007972717285156,
+    "historical_length_normalized": 13.113133430480957,
+    "lengths": [
+      3,
+      5
+    ],
+    "matches_official_after_undoing_length_normalization": true,
+    "gradient_norm_official": 1.8101942539215088,
+    "gradient_norm_historical": 0.5119126439094543
+  },
+  "weight_decay": {
+    "historically_decayed_all_tensors": 174,
+    "official_exempt_tensor_count": 119,
+    "official_exempt_parameters": [
+      "encoder.pope.patch_embed.0.conv.weight",
+      "encoder.pope.patch_embed.0.norm.weight",
+      "encoder.pope.patch_embed.0.norm.bias",
+      "encoder.pope.patch_embed.1.conv.weight",
+      "encoder.pope.patch_embed.1.norm.weight",
+      "encoder.pope.patch_embed.1.norm.bias",
+      "encoder.stages.0.blocks.0.norm1.weight",
+      "encoder.stages.0.blocks.0.norm1.bias",
+      "encoder.stages.0.blocks.0.mixer.0.bias",
+      "encoder.stages.0.blocks.0.mixer.1.bias",
+      "encoder.stages.0.blocks.0.norm2.weight",
+      "encoder.stages.0.blocks.0.norm2.bias",
+      "encoder.stages.0.blocks.0.mlp.fc1.bias",
+      "encoder.stages.0.blocks.0.mlp.fc2.bias",
+      "encoder.stages.0.blocks.1.norm1.weight",
+      "encoder.stages.0.blocks.1.norm1.bias",
+      "encoder.stages.0.blocks.1.mixer.0.bias",
+      "encoder.stages.0.blocks.1.mixer.1.bias",
+      "encoder.stages.0.blocks.1.norm2.weight",
+      "encoder.stages.0.blocks.1.norm2.bias",
+      "encoder.stages.0.blocks.1.mlp.fc1.bias",
+      "encoder.stages.0.blocks.1.mlp.fc2.bias",
+      "encoder.stages.0.blocks.2.norm1.weight",
+      "encoder.stages.0.blocks.2.norm1.bias",
+      "encoder.stages.0.blocks.2.mixer.0.bias",
+      "encoder.stages.0.blocks.2.mixer.1.bias",
+      "encoder.stages.0.blocks.2.norm2.weight",
+      "encoder.stages.0.blocks.2.norm2.bias",
+      "encoder.stages.0.blocks.2.mlp.fc1.bias",
+      "encoder.stages.0.blocks.2.mlp.fc2.bias",
+      "encoder.stages.0.downsample.conv.weight",
+      "encoder.stages.0.downsample.conv.bias",
+      "encoder.stages.0.downsample.norm.weight",
+      "encoder.stages.0.downsample.norm.bias",
+      "encoder.stages.1.blocks.0.norm1.weight",
+      "encoder.stages.1.blocks.0.norm1.bias",
+      "encoder.stages.1.blocks.0.mixer.0.bias",
+      "encoder.stages.1.blocks.0.mixer.1.bias",
+      "encoder.stages.1.blocks.0.norm2.weight",
+      "encoder.stages.1.blocks.0.norm2.bias",
+      "encoder.stages.1.blocks.0.mlp.fc1.bias",
+      "encoder.stages.1.blocks.0.mlp.fc2.bias",
+      "encoder.stages.1.blocks.1.norm1.weight",
+      "encoder.stages.1.blocks.1.norm1.bias",
+      "encoder.stages.1.blocks.1.mixer.0.bias",
+      "encoder.stages.1.blocks.1.mixer.1.bias",
+      "encoder.stages.1.blocks.1.norm2.weight",
+      "encoder.stages.1.blocks.1.norm2.bias",
+      "encoder.stages.1.blocks.1.mlp.fc1.bias",
+      "encoder.stages.1.blocks.1.mlp.fc2.bias",
+      "encoder.stages.1.blocks.2.norm1.weight",
+      "encoder.stages.1.blocks.2.norm1.bias",
+      "encoder.stages.1.blocks.2.mixer.0.bias",
+      "encoder.stages.1.blocks.2.mixer.1.bias",
+      "encoder.stages.1.blocks.2.norm2.weight",
+      "encoder.stages.1.blocks.2.norm2.bias",
+      "encoder.stages.1.blocks.2.mlp.fc1.bias",
+      "encoder.stages.1.blocks.2.mlp.fc2.bias",
+      "encoder.stages.1.blocks.4.norm1.weight",
+      "encoder.stages.1.blocks.4.norm1.bias",
+      "encoder.stages.1.blocks.4.mixer.qkv.bias",
+      "encoder.stages.1.blocks.4.mixer.proj.bias",
+      "encoder.stages.1.blocks.4.norm2.weight",
+      "encoder.stages.1.blocks.4.norm2.bias",
+      "encoder.stages.1.blocks.4.mlp.fc1.bias",
+      "encoder.stages.1.blocks.4.mlp.fc2.bias",
+      "encoder.stages.1.blocks.5.norm1.weight",
+      "encoder.stages.1.blocks.5.norm1.bias",
+      "encoder.stages.1.blocks.5.mixer.qkv.bias",
+      "encoder.stages.1.blocks.5.mixer.proj.bias",
+      "encoder.stages.1.blocks.5.norm2.weight",
+      "encoder.stages.1.blocks.5.norm2.bias",
+      "encoder.stages.1.blocks.5.mlp.fc1.bias",
+      "encoder.stages.1.blocks.5.mlp.fc2.bias",
+      "encoder.stages.1.blocks.6.norm1.weight",
+      "encoder.stages.1.blocks.6.norm1.bias",
+      "encoder.stages.1.blocks.6.mixer.qkv.bias",
+      "encoder.stages.1.blocks.6.mixer.proj.bias",
+      "encoder.stages.1.blocks.6.norm2.weight",
+      "encoder.stages.1.blocks.6.norm2.bias",
+      "encoder.stages.1.blocks.6.mlp.fc1.bias",
+      "encoder.stages.1.blocks.6.mlp.fc2.bias",
+      "encoder.stages.1.downsample.conv.weight",
+      "encoder.stages.1.downsample.conv.bias",
+      "encoder.stages.1.downsample.norm.weight",
+      "encoder.stages.1.downsample.norm.bias",
+      "encoder.stages.2.blocks.0.norm1.weight",
+      "encoder.stages.2.blocks.0.norm1.bias",
+      "encoder.stages.2.blocks.0.mixer.qkv.bias",
+      "encoder.stages.2.blocks.0.mixer.proj.bias",
+      "encoder.stages.2.blocks.0.norm2.weight",
+      "encoder.stages.2.blocks.0.norm2.bias",
+      "encoder.stages.2.blocks.0.mlp.fc1.bias",
+      "encoder.stages.2.blocks.0.mlp.fc2.bias",
+      "encoder.stages.2.blocks.1.norm1.weight",
+      "encoder.stages.2.blocks.1.norm1.bias",
+      "encoder.stages.2.blocks.1.mixer.qkv.bias",
+      "encoder.stages.2.blocks.1.mixer.proj.bias",
+      "encoder.stages.2.blocks.1.norm2.weight",
+      "encoder.stages.2.blocks.1.norm2.bias",
+      "encoder.stages.2.blocks.1.mlp.fc1.bias",
+      "encoder.stages.2.blocks.1.mlp.fc2.bias",
+      "encoder.stages.2.blocks.2.norm1.weight",
+      "encoder.stages.2.blocks.2.norm1.bias",
+      "encoder.stages.2.blocks.2.mixer.qkv.bias",
+      "encoder.stages.2.blocks.2.mixer.proj.bias",
+      "encoder.stages.2.blocks.2.norm2.weight",
+      "encoder.stages.2.blocks.2.norm2.bias",
+      "encoder.stages.2.blocks.2.mlp.fc1.bias",
+      "encoder.stages.2.blocks.2.mlp.fc2.bias",
+      "decoder.fc.bias",
+      "decoder.fc_kv.bias",
+      "decoder.w_atten_block.norm1.weight",
+      "decoder.w_atten_block.norm1.bias",
+      "decoder.w_atten_block.attn.proj.bias",
+      "decoder.w_atten_block.norm2.weight",
+      "decoder.w_atten_block.norm2.bias",
+      "decoder.w_atten_block.mlp.fc1.bias",
+      "decoder.w_atten_block.mlp.fc2.bias"
+    ]
+  },
+  "training_recipe": {
+    "official_optimizer": {
+      "name": "AdamW",
+      "lr": 0.00065,
+      "weight_decay": 0.05,
+      "filter_bias_and_bn": true
+    },
+    "official_scheduler": {
+      "name": "OneCycleLR",
+      "warmup_epoch": 1.5,
+      "cycle_momentum": false
+    },
+    "official_loss": {
+      "name": "GTCLoss",
+      "ctc_weight": 0.1,
+      "gtc_loss": {
+        "name": "SMTRLoss"
+      }
+    },
+    "official_augmentation": "PARSeqAugPIL",
+    "historical_textzoom": "CTC-only, length-normalized CTC, all-parameter AdamW wd=.05, cosine lr1e-4, no PARSeqAugPIL, fixed32x128"
+  },
+  "unresolved": [
+    "No training effect or causal attribution tested by this audit",
+    "User chose SGM restoration; aligned training outcomes remain pending",
+    "Pretraining source/scene overlap is not ruled out by exact image hash checks",
+    "Previously reused development and test observations are not fresh independent confirmation"
+  ]
+}

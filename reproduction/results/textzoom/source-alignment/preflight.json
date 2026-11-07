@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "unit_tests": 3,
+  "checks": [
+    {
+      "policy": "supervised",
+      "warmup_equals_supervised": true
+    },
+    {
+      "policy": "capped",
+      "warmup_equals_supervised": true
+    },
+    {
+      "policy": "adaptive",
+      "warmup_equals_supervised": true
+    },
+    {
+      "policy": "e3b",
+      "teacher": "tiny",
+      "active_KD": true
+    },
+    {
+      "policy": "capped",
+      "teacher": "tiny",
+      "active_KD": true
+    },
+    {
+      "policy": "adaptive",
+      "teacher": "tiny",
+      "active_KD": true
+    },
+    {
+      "policy": "e3b",
+      "teacher": "base",
+      "active_KD": true
+    }
+  ],
+  "scope": "three-step diagnostics only, no test inference"
+}

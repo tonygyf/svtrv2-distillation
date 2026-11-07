@@ -1,0 +1,383 @@
+{
+  "status": "complete",
+  "current": null,
+  "error": null,
+  "jobs": [
+    {
+      "code": "GR-Fixed",
+      "seed": 42,
+      "flags": [
+        "--shape",
+        "fixed"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6666666666666667,
+        "cer": 0.20125493841505926,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 15,
+        "step": 1950,
+        "metrics": {
+          "accuracy": 0.6678614097968937,
+          "cer": 0.2035788984429468,
+          "samples": 837
+        },
+        "epoch_seconds": 5.21418503113091
+      },
+      "completion": {
+        "method": "GR-Fixed",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": null,
+        "parameters": 5128255,
+        "last": {
+          "accuracy": 0.6666666666666667,
+          "cer": 0.20125493841505926,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-Geometry",
+      "seed": 42,
+      "flags": [],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6762246117084827,
+        "cer": 0.19590983035091797,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 27,
+        "step": 3510,
+        "metrics": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.19312107831745295,
+          "samples": 837
+        },
+        "epoch_seconds": 7.524549670983106
+      },
+      "completion": {
+        "method": "GR-Geometry",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": null,
+        "parameters": 5128255,
+        "last": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.19590983035091797,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-K",
+      "seed": 42,
+      "flags": [
+        "--kd"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6690561529271207,
+        "cer": 0.200557750406693,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 21,
+        "step": 2730,
+        "metrics": {
+          "accuracy": 0.6750298685782556,
+          "cer": 0.19962816639553801,
+          "samples": 837
+        },
+        "epoch_seconds": 9.141166229033843
+      },
+      "completion": {
+        "method": "GR-K",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": true,
+        "parameters": 5128255,
+        "last": {
+          "accuracy": 0.6690561529271207,
+          "cer": 0.200557750406693,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-A",
+      "seed": 42,
+      "flags": [
+        "--augment"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6726403823178017,
+        "cer": 0.19730420636765048,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 21,
+        "step": 2730,
+        "metrics": {
+          "accuracy": 0.6821983273596177,
+          "cer": 0.19637462235649547,
+          "samples": 837
+        },
+        "epoch_seconds": 7.502960575046018
+      },
+      "completion": {
+        "method": "GR-A",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": null,
+        "parameters": 5128255,
+        "last": {
+          "accuracy": 0.6726403823178017,
+          "cer": 0.19730420636765048,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-AK",
+      "seed": 42,
+      "flags": [
+        "--augment",
+        "--kd"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6833930704898447,
+        "cer": 0.1938182663258192,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 30,
+        "step": 3900,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.1938182663258192,
+          "samples": 837
+        },
+        "epoch_seconds": 9.21064776997082
+      },
+      "completion": {
+        "method": "GR-AK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": true,
+        "parameters": 5128255,
+        "last": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.1938182663258192,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-R",
+      "seed": 42,
+      "flags": [
+        "--restore"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6678614097968937,
+        "cer": 0.19753660237043924,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 17,
+        "step": 2210,
+        "metrics": {
+          "accuracy": 0.6762246117084827,
+          "cer": 0.19730420636765048,
+          "samples": 837
+        },
+        "epoch_seconds": 9.118854658911005
+      },
+      "completion": {
+        "method": "GR-R",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": null,
+        "parameters": 5204002,
+        "last": {
+          "accuracy": 0.6678614097968937,
+          "cer": 0.19753660237043924,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-RK",
+      "seed": 42,
+      "flags": [
+        "--restore",
+        "--kd"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19939577039274922,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.19986056239832675,
+          "samples": 837
+        },
+        "epoch_seconds": 10.91884838603437
+      },
+      "completion": {
+        "method": "GR-RK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": true,
+        "parameters": 5204002,
+        "last": {
+          "accuracy": 0.6798088410991637,
+          "cer": 0.19939577039274922,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-RA",
+      "seed": 42,
+      "flags": [
+        "--restore",
+        "--augment"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.19544503834534044,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 21,
+        "step": 2730,
+        "metrics": {
+          "accuracy": 0.6857825567502986,
+          "cer": 0.19614222635370673,
+          "samples": 837
+        },
+        "epoch_seconds": 9.28797992807813
+      },
+      "completion": {
+        "method": "GR-RA",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": null,
+        "parameters": 5204002,
+        "last": {
+          "accuracy": 0.6786140979689367,
+          "cer": 0.19544503834534044,
+          "samples": 837
+        }
+      }
+    },
+    {
+      "code": "GR-RAK",
+      "seed": 42,
+      "flags": [
+        "--restore",
+        "--augment",
+        "--kd"
+      ],
+      "status": "complete",
+      "epoch": 30,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.19800139437601671,
+        "samples": 837
+      },
+      "best": {
+        "event": "validation",
+        "epoch": 25,
+        "step": 3250,
+        "metrics": {
+          "accuracy": 0.6833930704898447,
+          "cer": 0.1947478503369742,
+          "samples": 837
+        },
+        "epoch_seconds": 11.041317675961182
+      },
+      "completion": {
+        "method": "GR-RAK",
+        "seed": 42,
+        "epochs": 30,
+        "global_step": 3900,
+        "exposures": 495660,
+        "smoke": false,
+        "student_updated": true,
+        "teacher_unchanged": true,
+        "parameters": 5204002,
+        "last": {
+          "accuracy": 0.6774193548387096,
+          "cer": 0.19800139437601671,
+          "samples": 837
+        }
+      }
+    }
+  ],
+  "updated": 1793980585.7498145,
+  "target_word_percent": 76.069295,
+  "scope": "single-seed exploratory dev factorial; not independent evidence"
+}
