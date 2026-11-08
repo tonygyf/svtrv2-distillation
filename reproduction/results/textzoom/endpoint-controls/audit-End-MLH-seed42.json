@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "code": "End-MLH",
+  "seed": 42,
+  "config_and_sources_checked": true,
+  "primary_stream_equal_same_seed_S1": true,
+  "epochs": 30,
+  "steps": 3900,
+  "optimizer_tensors": 203,
+  "encoder_ctc_sgm_updated": true,
+  "finite_positive_sampled_gradients": 390,
+  "learning_rates_match_official": true,
+  "teacher_absent_kd_zero": true,
+  "auxiliary_exposures": {
+    "HR": 165220,
+    "MR": 165220,
+    "LR": 165220
+  },
+  "prefix": {
+    "reference": "Order-MR",
+    "epochs": 10,
+    "validation_and_sampled_training_metrics_exact": true
+  },
+  "known_ctc_infeasible_train_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "data_audit_sha256": "ef21724630a880a99e826b2934ec5bbbdd2c40f5a7d227c7b14fec88e5f51ea9",
+  "last": {
+    "samples": 837,
+    "correct": 569,
+    "character_errors": 808,
+    "characters": 4303,
+    "sha256": "6be9caab5a646e716ea40a45691d0911599288145fcb9cacf86f9b8a8de35ea6"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 571,
+    "character_errors": 823,
+    "characters": 4303,
+    "sha256": "3609b9c074b27c9f7d73086bbcf109580659e74f02bbb732b93ad55cc5df61e4"
+  },
+  "best_epoch": 15,
+  "checkpoint_sha256": {
+    "last": "26b0032ef94f20e13c5d8eef587fde3924fc54cc379bb7a297734c92b0b1b8c3",
+    "best": "cd8b90f15bb5567e7527069f70e781d0879976368361b600a89863b1317cf311"
+  },
+  "test_inference": false
+}

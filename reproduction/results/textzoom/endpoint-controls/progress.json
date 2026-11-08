@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "Domain-L",
+      "seed": 43,
+      "course": null,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18824076225888914,
+        "samples": 837,
+        "character_errors": 810,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Domain-L",
+      "seed": 44,
+      "course": null,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6881720430107527,
+        "cer": 0.1866139902393679,
+        "samples": 837,
+        "character_errors": 803,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "End-HLM",
+      "seed": 42,
+      "course": "hr-lr-mr",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.19079711828956541,
+        "samples": 837,
+        "character_errors": 821,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "End-MLH",
+      "seed": 42,
+      "course": "mr-lr-hr",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.18777597025331164,
+        "samples": 837,
+        "character_errors": 808,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "End-HMH",
+      "seed": 42,
+      "course": "hr-mr-hr",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6893667861409797,
+        "cer": 0.18405763420869162,
+        "samples": 837,
+        "character_errors": 792,
+        "characters": 4303
+      }
+    }
+  ],
+  "error": null,
+  "updated": 1794114159.0763736
+}

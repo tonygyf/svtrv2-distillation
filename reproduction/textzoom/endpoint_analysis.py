@@ -1,5 +1,5 @@
 """Fixed endpoint interventions; three-seed computation controls, no test selection."""
-import csv,json
+import csv,json,statistics
 from reproduction.textzoom import staged_repeat_analysis as common
 from reproduction.textzoom.endpoint_suite import ROOT,OUT,JOBS,folder_for,guard,read,save
 CODES=['Aligned-E1','Domain-L','StageAux-S1','Order-Reverse','End-HLM','End-MLH','End-HMH']
@@ -19,14 +19,33 @@ def decisions(comparisons):
         c=by[key];s=c['statistics'];lo,hi=s['crossed_seed_image_ci95']['cer'];wl,wh=s['crossed_seed_image_ci95']['word']
         word=sum(r['word_gain_pp']>0 for r in c['per_seed'])
         return f"{key}：词准变化{s['word_improvement_pp']:+.3f}pp，{word}/3改善，探索性95%区间[{wl:+.3f},{wh:+.3f}]；CER改善{s['cer_improvement_pp']:+.3f}pp，{s['cer_improved_seeds']}/3改善，区间[{lo:+.3f},{hi:+.3f}]。正数为改善。"
-    return dict(reference_findings=[describe(a+'/'+b) for a,b in PAIRS[:4]],mechanism_screens=screens,next_step='本轮仅完成预定5次训练，不自动扩展种子、不新增KD/控制器。机制对照不足以确认最优顺序；先结合补齐的双LR对照判断多质量是否有增量，再冻结少数候选与独立验证规则。',limits='同一837张开发图反复使用；新增顺序只有seed42。跨零不是等效证据，单种子触发门槛只是重复验证建议。HR→MR→HR与S1改变最后域，也改变总曝光；结论只条件于共同前20轮。辅助LR增强实例随epoch不同，未证明预训练无污染。')
+    return dict(reference_findings=[describe(a+'/'+b) for a,b in PAIRS[:4]],mechanism_screens=screens,next_step='本轮仅完成预定5次训练，不自动扩展种子、不新增KD/控制器。主指标仍是固定Last CER，不能事后因词准更好而换主指标。机制对照不足以确认最优顺序；先结合补齐的双LR对照判断多质量是否有增量，再冻结少数候选与独立验证规则。',limits='同一837张开发图反复使用；新增顺序只有seed42。跨零不是等效证据，单种子触发门槛只是重复验证建议。HR→MR→HR与S1改变最后域，也改变总曝光；结论只条件于共同前20轮。辅助LR增强实例随epoch不同，未证明预训练无污染。')
+
+def trajectories(comparisons):
+    cache={};rows=[];summary=[]
+    for c in comparisons:
+        selected=[]
+        for seed in c['seeds']:
+            for code in [c['candidate'],c['control']]:
+                if (code,seed) not in cache:
+                    vals=[r for r in map(json.loads,(folder_for(code,seed)/'events.jsonl').read_text().splitlines()) if r['event']=='validation']
+                    assert [r['epoch'] for r in vals]==list(range(1,31));cache[code,seed]=vals
+            for a,b in zip(cache[c['candidate'],seed],cache[c['control'],seed]):
+                r=dict(candidate=c['candidate'],control=c['control'],seed=seed,epoch=a['epoch'],word_gain_pp=100*(a['metrics']['accuracy']-b['metrics']['accuracy']),cer_improvement_pp=100*(b['metrics']['cer']-a['metrics']['cer']))
+                rows.append(r);selected.append(r)
+            end=selected[-1];expected=next(r for r in c['per_seed'] if r['seed']==seed)
+            assert abs(end['word_gain_pp']-expected['word_gain_pp'])<1e-10 and abs(end['cer_improvement_pp']-expected['cer_improvement_pp'])<1e-10
+        summary.append(dict(key=c['key'],seeds=c['seeds'],cer_at_phase_ends_pp={str(e):statistics.mean(r['cer_improvement_pp'] for r in selected if r['epoch']==e) for e in [10,20,30]},last5_cer_improvement_pp=statistics.mean(r['cer_improvement_pp'] for r in selected if r['epoch']>=26)))
+    return rows,summary
 
 def main():
     guard();setup()
     for code,seed,_ in [('Domain-L',42,None)]+JOBS:assert read(OUT/f'audit-{code}-seed{seed}.json')['status']=='passed'
     rows,cases=common.collect();assert len(rows)==30
-    summary=common.summarize(rows);comparisons=common.pairwise(cases);decision=decisions(comparisons)
-    save(OUT/'comparison.json',dict(status='complete',rows=rows,summary=summary,comparisons=comparisons,decision=decision,scope='Four reference methods three seeds, three endpoint methods seed42 only. FixedLast primary, Best separate. Five new full trainings plus one3-step diagnostic. No test inference.'))
+    summary=common.summarize(rows);comparisons=common.pairwise(cases);decision=decisions(comparisons);curves,curve_summary=trajectories(comparisons)
+    save(OUT/'comparison.json',dict(status='complete',rows=rows,summary=summary,comparisons=comparisons,trajectory_summary=curve_summary,decision=decision,scope='Four reference methods three seeds, three endpoint methods seed42 only. FixedLast primary, Best separate. Five new full trainings plus one3-step diagnostic. No test inference.'))
+    with (OUT/'epoch-differences.csv').open('w',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(curves[0]),lineterminator='\n');w.writeheader();w.writerows(curves)
     with (OUT/'metrics.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
     with (OUT/'paired-differences.csv').open('w',newline='') as f:
@@ -41,6 +60,11 @@ def main():
         if r['seed']==42 and r['kind']=='last':lines.append(f"|{r['name']}|{r['accuracy']:.3f}|{r['cer']:.3f}|")
     lines+=['','## 配对结论','',*decision['reference_findings'],'','## 预先限定的机制问题','']
     for r in decision['mechanism_screens']:lines.append(f"- {r['key']}：{r['role']}。词准变化{r['word_gain_pp']:+.3f}pp，CER改善{r['cer_improvement_pp']:+.3f}pp；触发重复验证幅度门槛：{r['flag_for_possible_replication']}。{r['interpretation']}")
+    lines+=['','## 阶段末与末五轮的配对CER改善','', '|对照|第10轮 pp|第20轮 pp|第30轮 pp|末五轮平均 pp|','|---|---:|---:|---:|---:|']
+    for r in curve_summary:
+        if r['key']=='Order-Reverse/Domain-L' or r['key'] in MECHANISMS:
+            v=r['cer_at_phase_ends_pp'];lines.append(f"|{r['key']}|{v['10']:+.3f}|{v['20']:+.3f}|{v['30']:+.3f}|{r['last5_cer_improvement_pp']:+.3f}|")
+    lines+=['','逐轮差值固定匹配同种子同Epoch，不选择最优轮次。末五轮均值仅描述稳定性，不能替代预定Last主结果或当作额外独立样本。']
     for c in comparisons:
         lines+=['',f"## {NAMES[c['candidate']]} 对 {NAMES[c['control']]}",'','|种子|词准变化 pp|CER改善 pp|新增正确|丢失正确|编辑错误减少|','|---|---:|---:|---:|---:|---:|']
         for r in c['per_seed']:lines.append(f"|{r['seed']}|{r['word_gain_pp']:+.3f}|{r['cer_improvement_pp']:+.3f}|{r['new_correct']}|{r['lost_correct']}|{r['edit_reduction']}|")

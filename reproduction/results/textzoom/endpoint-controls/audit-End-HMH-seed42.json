@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "code": "End-HMH",
+  "seed": 42,
+  "config_and_sources_checked": true,
+  "primary_stream_equal_same_seed_S1": true,
+  "epochs": 30,
+  "steps": 3900,
+  "optimizer_tensors": 203,
+  "encoder_ctc_sgm_updated": true,
+  "finite_positive_sampled_gradients": 390,
+  "learning_rates_match_official": true,
+  "teacher_absent_kd_zero": true,
+  "auxiliary_exposures": {
+    "HR": 330440,
+    "MR": 165220,
+    "LR": 0
+  },
+  "prefix": {
+    "reference": "StageAux-S1",
+    "epochs": 20,
+    "validation_and_sampled_training_metrics_exact": true
+  },
+  "known_ctc_infeasible_train_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "data_audit_sha256": "ef21724630a880a99e826b2934ec5bbbdd2c40f5a7d227c7b14fec88e5f51ea9",
+  "last": {
+    "samples": 837,
+    "correct": 577,
+    "character_errors": 792,
+    "characters": 4303,
+    "sha256": "491c8a5af02637eeb6fede75ac19e7ba0602da44b7375a0ca7eb5c1689a03088"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 578,
+    "character_errors": 791,
+    "characters": 4303,
+    "sha256": "6d8def507f4d89b8a0a19ce267e27292537d69327c28e1ccf02546bf55b85576"
+  },
+  "best_epoch": 29,
+  "checkpoint_sha256": {
+    "last": "660dc12fff084d995d7736797353ac7a230bb29b95b845876d0391c9f3a2113b",
+    "best": "a4b1db95460bd194d162129d4366208c27b14cdde3ab5f114e90ccb4959f8847"
+  },
+  "test_inference": false
+}

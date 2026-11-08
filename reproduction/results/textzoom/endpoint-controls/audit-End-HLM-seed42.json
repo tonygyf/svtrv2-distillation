@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "code": "End-HLM",
+  "seed": 42,
+  "config_and_sources_checked": true,
+  "primary_stream_equal_same_seed_S1": true,
+  "epochs": 30,
+  "steps": 3900,
+  "optimizer_tensors": 203,
+  "encoder_ctc_sgm_updated": true,
+  "finite_positive_sampled_gradients": 390,
+  "learning_rates_match_official": true,
+  "teacher_absent_kd_zero": true,
+  "auxiliary_exposures": {
+    "HR": 165220,
+    "MR": 165220,
+    "LR": 165220
+  },
+  "prefix": {
+    "reference": "StageAux-S1",
+    "epochs": 10,
+    "validation_and_sampled_training_metrics_exact": true
+  },
+  "known_ctc_infeasible_train_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "data_audit_sha256": "ef21724630a880a99e826b2934ec5bbbdd2c40f5a7d227c7b14fec88e5f51ea9",
+  "last": {
+    "samples": 837,
+    "correct": 568,
+    "character_errors": 821,
+    "characters": 4303,
+    "sha256": "7a256540a49b59308653f17f78cc8526797638ee7b0fb337e7526ceec3440bc6"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 573,
+    "character_errors": 827,
+    "characters": 4303,
+    "sha256": "4f51a8298fc43b4b65899db35f53f5d928d279e13035e0db4fe67713621861d7"
+  },
+  "best_epoch": 22,
+  "checkpoint_sha256": {
+    "last": "f85c69dac67f5f93a5c428f83e0156ba2bb4d52e4fc1ab82416f9a02a9570a18",
+    "best": "f679c55c8ee16c945f53c9538438d224c65424669874bb3258b45ca9c943c7a6"
+  },
+  "test_inference": false
+}

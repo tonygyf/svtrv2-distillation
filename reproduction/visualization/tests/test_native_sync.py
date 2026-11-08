@@ -4,6 +4,15 @@ from unittest.mock import patch,Mock
 from reproduction.visualization.research_dashboard import native_sync as sync
 
 class NativeSyncChecks(unittest.TestCase):
+    def test_endpoint_controls_are_registered_in_current_project(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);folder=root/'reproduction/runs/textzoom-endpoint/End-HMH-seed42';folder.mkdir(parents=True)
+            (folder/'config.json').write_text(json.dumps({'method':'End-HMH','seed':42}))
+            (folder/'completed.json').write_text(json.dumps({'global_step':3900,'smoke':False}))
+            (folder/'events.jsonl').write_text('{}\n')
+            with patch.object(sync,'ROOT',root),patch.object(sync,'CURRENT_ONLY',True):items=sync.discover()
+            self.assertEqual(len(items),1);self.assertEqual(items[0]['code'],'End-HMH')
+            self.assertIn('HR→MR→HR',items[0]['name'])
     def test_discovery_excludes_smoke_and_diagnostics_and_is_stable(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

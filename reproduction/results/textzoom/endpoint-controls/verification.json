@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "formal_new_trainings": 5,
+  "diagnostic_updates": 3,
+  "completed_run_audits": 6,
+  "protected_historical_sources_artifacts_and_report_unchanged": true,
+  "training_and_analysis_unit_tests": 3,
+  "dashboard_unit_tests": 12,
+  "native_sync_unit_tests": 3,
+  "browser_checks": [
+    "Current endpoint page:separate3-seed/seed42 scopes,Last/Best,bars,error images,training curves,HMH20-epoch zero-delta prefix",
+    "Previous3-seed page remains archived with original doubleLR seed42 scope",
+    "Native sidebar:50 completed histories,original archive retained"
+  ],
+  "native_import_errors": 0,
+  "metric_rows": 30,
+  "paired_comparisons": 7,
+  "paired_seed_epoch_rows": 450,
+  "gpu1_gpu2_released": true,
+  "no_test_inference": true,
+  "report_sha256": "231668a875a2bbe5e3dc857f8c0518d8382865f4b772a7ed218e3cbba67f3893"
+}

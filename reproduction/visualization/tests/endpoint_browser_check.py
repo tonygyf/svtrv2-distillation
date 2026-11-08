@@ -14,6 +14,11 @@ with sync_playwright() as p:
     frame.locator('#comparison').select_option('End-HMH/StageAux-S1');frame.locator('#errorSeed').select_option('43')
     frame.get_by_text('所选训练尚未完成；新增顺序只有seed42',exact=True).wait_for()
     frame.locator('#errorSeed').select_option('42');frame.locator('summary').click();frame.locator('#loss canvas').first.wait_for()
+    actual.wait_for_function("echarts.getInstanceByDom(document.getElementById('validation'))!==undefined")
+    trace=actual.evaluate("echarts.getInstanceByDom(document.getElementById('validation')).getOption().series[0].data")
+    assert all(point[1]==0 for point in trace if point[0]<=20),trace
+    if actual.evaluate("cached.progress.status==='complete'"):
+        assert len(trace)==30 and frame.locator('#summary tbody tr').count()==7
     assert actual.evaluate("echarts.getInstanceByDom(document.getElementById('words')).getOption().series[0].type")=='bar'
     frame.get_by_role('link',name='上一轮三种子复核').click();frame.get_by_text('质量顺序与多质量辅助 · 三种子复核',exact=True).wait_for()
     page.reload(wait_until='networkidle');page.screenshot(path='/home/gyf/experiment_hub/reports/research-dashboard/endpoint.png',full_page=True)

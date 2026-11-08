@@ -21,9 +21,9 @@ with sync_playwright() as p:
     frame.locator('#comparison').select_option('Order-Reverse/StageAux-S1')
     frame.locator('summary').click();frame.locator('#loss canvas').first.wait_for()
     assert actual.evaluate("echarts.getInstanceByDom(document.getElementById('words')).getOption().series[0].type")=='bar'
+    page.screenshot(path='/home/gyf/experiment_hub/reports/research-dashboard/order-repeat.png',full_page=True)
     frame.get_by_role('link',name='上一轮seed42顺序对照').click()
     frame.get_by_text('S1：顺序是否重要，还是质量组成在起作用？',exact=True).wait_for()
     page.reload(wait_until='networkidle')
-    page.screenshot(path='/home/gyf/experiment_hub/reports/research-dashboard/order-repeat.png',full_page=True)
     assert not errors,errors;browser.close()
 print('PASS: current SwanLab page, bars,4-job queue,Last/Best,paired seeds,error images,single-seed gap and previous-page archive')

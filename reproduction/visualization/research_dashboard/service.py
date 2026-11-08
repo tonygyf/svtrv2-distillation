@@ -138,7 +138,7 @@ def endpoint_errors(candidate:str='Order-Reverse',control:str='Domain-L',seed:in
     return paired_error_data(endpoint_folder(candidate,seed),endpoint_folder(control,seed),kind,category,offset,limit)
 @app.get('/api/endpoint/export.{kind}')
 def endpoint_export(kind:str):
-    names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','release':'gpu-release.json','preflight':'preflight.json'}
+    names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','epochs':'epoch-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','release':'gpu-release.json','preflight':'preflight.json'}
     if kind not in names:raise HTTPException(404,'未知导出')
     path=ENDPOINT/names[kind]
     if not path.exists():raise HTTPException(404,'尚未生成')
