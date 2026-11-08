@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794068289.4902852
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794068733.705938
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794069228.045157
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794069672.475172
+  }
+]

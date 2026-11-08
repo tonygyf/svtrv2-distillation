@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "current": null,
+  "jobs": [
+    {
+      "code": "StageAux-S1",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "phase": null,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.19079711828956541,
+        "samples": 837,
+        "character_errors": 821,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "StageAux-S2",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "phase": null,
+      "last": {
+        "accuracy": 0.6833930704898447,
+        "cer": 0.1889379502672554,
+        "samples": 837,
+        "character_errors": 813,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "phase": null,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.18591680223100163,
+        "samples": 837,
+        "character_errors": 800,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "StageAux-S2",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "phase": null,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.18870555426446664,
+        "samples": 837,
+        "character_errors": 812,
+        "characters": 4303
+      }
+    }
+  ],
+  "error": null,
+  "updated": 1794070167.6763496
+}

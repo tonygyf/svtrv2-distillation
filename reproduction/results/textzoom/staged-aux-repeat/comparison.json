@@ -1,0 +1,1451 @@
+{
+  "status": "complete",
+  "summary": {
+    "last": [
+      {
+        "code": "Aligned-E1",
+        "name": "E1·单LR监督",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 67.7021107128634,
+        "accuracy_std": 0.18250002767645954,
+        "cer_mean": 19.06421876210396,
+        "cer_std": 0.26935221397030973
+      },
+      {
+        "code": "Domain-H",
+        "name": "H·固定HR辅助",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.1800079649542,
+        "accuracy_std": 0.3448926339245021,
+        "cer_mean": 19.118444496088,
+        "cer_std": 0.07099815159897464
+      },
+      {
+        "code": "Domain-HK",
+        "name": "HK·固定HR辅助+KD",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 67.86140979689367,
+        "accuracy_std": 0.0,
+        "cer_mean": 18.97900689441475,
+        "cer_std": 0.19489883996295682
+      },
+      {
+        "code": "StageAux-S1",
+        "name": "S1·三阶段辅助",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.2994822779769,
+        "accuracy_std": 0.13795705356980248,
+        "cer_mean": 18.793090092183746,
+        "cer_std": 0.25493040006048917
+      },
+      {
+        "code": "StageAux-S2",
+        "name": "S2·三阶段辅助+KD",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.06053365193151,
+        "accuracy_std": 0.3840561832334907,
+        "cer_mean": 18.870555426446664,
+        "cer_std": 0.023239600278875727
+      }
+    ],
+    "best": [
+      {
+        "code": "Aligned-E1",
+        "name": "E1·单LR监督",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.02070888092393,
+        "accuracy_std": 0.27591410713960496,
+        "cer_mean": 19.219149430629795,
+        "cer_std": 0.12939261823913636
+      },
+      {
+        "code": "Domain-H",
+        "name": "H·固定HR辅助",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.49860613301473,
+        "accuracy_std": 0.13795705356980248,
+        "cer_mean": 19.211402897203502,
+        "cer_std": 0.14008165868793326
+      },
+      {
+        "code": "Domain-HK",
+        "name": "HK·固定HR辅助+KD",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.45878136200717,
+        "accuracy_std": 0.31609932031834614,
+        "cer_mean": 19.0254860949725,
+        "cer_std": 0.058485044815791976
+      },
+      {
+        "code": "StageAux-S1",
+        "name": "S1·三阶段辅助",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.657905217045,
+        "accuracy_std": 0.24870561522892873,
+        "cer_mean": 18.75435742505229,
+        "cer_std": 0.2587852364782724
+      },
+      {
+        "code": "StageAux-S2",
+        "name": "S2·三阶段辅助+KD",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.4189565909996,
+        "accuracy_std": 0.13795705356980248,
+        "cer_mean": 19.002246494693626,
+        "cer_std": 0.0967541714834351
+      }
+    ]
+  },
+  "rows": [
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.74193548387096,
+      "cer": 19.24238903090867,
+      "correct": 567,
+      "character_errors": 828,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed42",
+      "predictions_sha256": "93bf703792bd4f3a8ca9a1e0404694755486b480cc67ea5e5090783236d7e71b"
+    },
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 25,
+      "accuracy": 68.33930704898447,
+      "cer": 19.102951429235418,
+      "correct": 572,
+      "character_errors": 822,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed42",
+      "predictions_sha256": "5afdb6bf7acca8959e6a02590000177f35edc117c3b8de13f109f632de3bf7bf"
+    },
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.50298685782556,
+      "cer": 18.75435742505229,
+      "correct": 565,
+      "character_errors": 807,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed43",
+      "predictions_sha256": "499e7a39c113329a1c82ace0f930a5572ce21fbf8afc3d9be75d0e7978d1a9c0"
+    },
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 18,
+      "accuracy": 67.86140979689367,
+      "cer": 19.195909830350917,
+      "correct": 568,
+      "character_errors": 826,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed43",
+      "predictions_sha256": "9795d06a43cdf0f27f7d82804d86827b648ff37ad4ae545933e93cf839a13306"
+    },
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 19.195909830350917,
+      "correct": 568,
+      "character_errors": 826,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed44",
+      "predictions_sha256": "6236e07fc78f566845af8e2de3ee1022c541500628a1a573f357e7d6519ccbb3"
+    },
+    {
+      "code": "Aligned-E1",
+      "name": "E1·单LR监督",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 25,
+      "accuracy": 67.86140979689367,
+      "cer": 19.358587032303046,
+      "correct": 568,
+      "character_errors": 833,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-aligned/Aligned-E1-seed44",
+      "predictions_sha256": "a0212a8badfd39a1e2c8753979a8e0a294a78ba3b56195b251d0878a071a082e"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.98088410991637,
+      "cer": 19.056472228677666,
+      "correct": 569,
+      "character_errors": 820,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed42",
+      "predictions_sha256": "8cc603ee5eda2763ac7764cc3e0593d1dda6058b3920b046584902e6a2e98091"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 26,
+      "accuracy": 68.57825567502987,
+      "cer": 19.07971182895654,
+      "correct": 574,
+      "character_errors": 821,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed42",
+      "predictions_sha256": "f80f1ca6f546fe88b5968add4ec38a38861b9b0155a936b3956d81973f16829a"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.57825567502987,
+      "cer": 19.195909830350917,
+      "correct": 574,
+      "character_errors": 826,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed43",
+      "predictions_sha256": "1321f180143a69b93370620cde4b403d8071b01d015889f8b76f04e3721c33cd"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 30,
+      "accuracy": 68.57825567502987,
+      "cer": 19.195909830350917,
+      "correct": 574,
+      "character_errors": 826,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed43",
+      "predictions_sha256": "1321f180143a69b93370620cde4b403d8071b01d015889f8b76f04e3721c33cd"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.98088410991637,
+      "cer": 19.102951429235418,
+      "correct": 569,
+      "character_errors": 822,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed44",
+      "predictions_sha256": "1d540347b3d6429cc67899c2e4154e08e7d9848bce4779454408881ca6931a08"
+    },
+    {
+      "code": "Domain-H",
+      "name": "H·固定HR辅助",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 18,
+      "accuracy": 68.33930704898447,
+      "cer": 19.358587032303046,
+      "correct": 572,
+      "character_errors": 833,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-H-seed44",
+      "predictions_sha256": "d4abb5be1ada4f6b97474b8c97de964a04eeec329cdca1bd373e0340aa48ca67"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.75435742505229,
+      "correct": 568,
+      "character_errors": 807,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed42",
+      "predictions_sha256": "c4235afe3d2a4ac3a23e2632ca2179e04c2b5e81bca7451a02f5d1f666c414de"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 19,
+      "accuracy": 68.33930704898447,
+      "cer": 19.07971182895654,
+      "correct": 572,
+      "character_errors": 821,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed42",
+      "predictions_sha256": "f786c92fbb1265d14d9fbf2ed79ae6631aa775d70282318f6d1d35c41f8c7fa3"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 19.07971182895654,
+      "correct": 568,
+      "character_errors": 821,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed43",
+      "predictions_sha256": "8363a465a0a13b4f45394164119b1805ef26567869af388ae1f9796f4a2363f6"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 23,
+      "accuracy": 68.21983273596177,
+      "cer": 19.033232628398792,
+      "correct": 571,
+      "character_errors": 819,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed43",
+      "predictions_sha256": "4260a046c0b850ac1d694ea32314929c7e0ada27496b109c77c2b6360caa3a33"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 19.102951429235418,
+      "correct": 568,
+      "character_errors": 822,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed44",
+      "predictions_sha256": "7e22b3472253e452c416547e0d7904c854dcc385d581207effe2646d039681dc"
+    },
+    {
+      "code": "Domain-HK",
+      "name": "HK·固定HR辅助+KD",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.81720430107526,
+      "cer": 18.963513827562167,
+      "correct": 576,
+      "character_errors": 816,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-domain/Domain-HK-seed44",
+      "predictions_sha256": "0fa3de9d5d93072c5f45e63441697ac34d5234a6a161cb32d28715b4c1215811"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.45878136200717,
+      "cer": 18.70787822449454,
+      "correct": 573,
+      "character_errors": 805,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed42",
+      "predictions_sha256": "f4d1c6f7b37a254e3a811d55a502f3e1cd407eb46edb597c178a349f0e84ec2b"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 24,
+      "accuracy": 68.93667861409797,
+      "cer": 18.521961422263537,
+      "correct": 577,
+      "character_errors": 797,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed42",
+      "predictions_sha256": "5381a2de2ba81a0bd0028c098a0400c481ffe8e1fa98e1ce5fa365108c913aec"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 19.07971182895654,
+      "correct": 571,
+      "character_errors": 821,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed43",
+      "predictions_sha256": "d55b48587b9be0bd5701f3aa8337776871907e2bd8be2af5cd60203a1be773c9"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 20,
+      "accuracy": 68.45878136200717,
+      "cer": 19.033232628398792,
+      "correct": 573,
+      "character_errors": 819,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed43",
+      "predictions_sha256": "864888a6a1fcdfebc2af04eab2e403812ccdb235f609828964a26a723334bd0b"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 18.591680223100163,
+      "correct": 571,
+      "character_errors": 800,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed44",
+      "predictions_sha256": "27940bea32357a2d7f7ac39ff80c2f16090ed8f5a033b61ed8002f4c30c97741"
+    },
+    {
+      "code": "StageAux-S1",
+      "name": "S1·三阶段辅助",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 19,
+      "accuracy": 68.57825567502987,
+      "cer": 18.70787822449454,
+      "correct": 574,
+      "character_errors": 805,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed44",
+      "predictions_sha256": "7f04c5c2f98d8ced846750919b08a71260fde93a0390b36ecc5f8a7ef1385195"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.62246117084827,
+      "cer": 18.84731582616779,
+      "correct": 566,
+      "character_errors": 811,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed42",
+      "predictions_sha256": "590ee596aafb8436936d430cf9c4bd9e366bc95f59988790efb229ec67ff9091"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 19,
+      "accuracy": 68.33930704898447,
+      "cer": 19.033232628398792,
+      "correct": 572,
+      "character_errors": 819,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed42",
+      "predictions_sha256": "2847ec6c9d6d93b78a44067ab76b617983924b39f87746503327911133c12b06"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.33930704898447,
+      "cer": 18.89379502672554,
+      "correct": 572,
+      "character_errors": 813,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed43",
+      "predictions_sha256": "62bae6be939f570fe302e961cc96687a3b700f3ddadd4bef09f66bed75aa67d4"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 25,
+      "accuracy": 68.57825567502987,
+      "cer": 18.89379502672554,
+      "correct": 574,
+      "character_errors": 813,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed43",
+      "predictions_sha256": "da6e146507f5191ecea0fcfc246e1d5c149909106582e6a1773a0efb7b3d74d6"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 18.870555426446664,
+      "correct": 571,
+      "character_errors": 812,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed44",
+      "predictions_sha256": "413c9b035869c0c9dcf0c8ac77a66dc8e14fbe63f58e606009dfa94a47f3d21a"
+    },
+    {
+      "code": "StageAux-S2",
+      "name": "S2·三阶段辅助+KD",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 21,
+      "accuracy": 68.33930704898447,
+      "cer": 19.07971182895654,
+      "correct": 572,
+      "character_errors": 821,
+      "samples": 837,
+      "characters": 4303,
+      "source": "reproduction/runs/textzoom-staged-aux/StageAux-S2-seed44",
+      "predictions_sha256": "e3623fbb2f4f86ed1bed91e04c560265ce26d627149d38e6f13015a9d8319a76"
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "key": "StageAux-S1/Domain-H",
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.4778972520908005,
+          "cer_improvement_pp": 0.348594004183128,
+          "new_correct": 14,
+          "lost_correct": 10,
+          "net_correct": 4,
+          "edit_reduction": 15,
+          "edit_type_reduction": {
+            "replace": 14,
+            "delete": 1,
+            "insert": 0
+          }
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.35842293906810035,
+          "cer_improvement_pp": 0.11619800139437601,
+          "new_correct": 11,
+          "lost_correct": 14,
+          "net_correct": -3,
+          "edit_reduction": 5,
+          "edit_type_reduction": {
+            "replace": -5,
+            "delete": 17,
+            "insert": -7
+          }
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.23894862604540024,
+          "cer_improvement_pp": 0.5112712061352545,
+          "new_correct": 10,
+          "lost_correct": 8,
+          "net_correct": 2,
+          "edit_reduction": 22,
+          "edit_type_reduction": {
+            "replace": 13,
+            "delete": 14,
+            "insert": -5
+          }
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.32535440390425285,
+        "word_improvement_pp": 0.11947431302270012,
+        "cer_per_seed_pp": [
+          0.348594004183128,
+          0.11619800139437601,
+          0.5112712061352545
+        ],
+        "word_per_seed_pp": [
+          0.4778972520908005,
+          -0.35842293906810035,
+          0.23894862604540024
+        ],
+        "cer_improved_seeds": 3,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.07090900205236643,
+            0.7343295199048657
+          ],
+          "word": [
+            -0.7168458781362006,
+            0.9956192751891675
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.1470620097854832,
+            0.8221823465140521
+          ],
+          "word": [
+            -0.9159697331740342,
+            1.1549183592194345
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.16789407187581495,
+            0.8186028796843207
+          ],
+          "word": [
+            -0.9506195812328082,
+            1.1895682072782083
+          ]
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "top_confusion_improvements": [
+        {
+          "truth": "a",
+          "prediction": "o",
+          "net_reduction": 9
+        },
+        {
+          "truth": "i",
+          "prediction": "e",
+          "net_reduction": 8
+        },
+        {
+          "truth": "a",
+          "prediction": "d",
+          "net_reduction": 7
+        },
+        {
+          "truth": "n",
+          "prediction": "m",
+          "net_reduction": 6
+        },
+        {
+          "truth": "c",
+          "prediction": "p",
+          "net_reduction": 5
+        },
+        {
+          "truth": "h",
+          "prediction": "d",
+          "net_reduction": 5
+        },
+        {
+          "truth": "u",
+          "prediction": "c",
+          "net_reduction": 5
+        },
+        {
+          "truth": "r",
+          "prediction": "l",
+          "net_reduction": 4
+        },
+        {
+          "truth": "f",
+          "prediction": "6",
+          "net_reduction": 4
+        },
+        {
+          "truth": "b",
+          "prediction": "t",
+          "net_reduction": 4
+        },
+        {
+          "truth": "t",
+          "prediction": "m",
+          "net_reduction": 4
+        },
+        {
+          "truth": "s",
+          "prediction": "l",
+          "net_reduction": 4
+        }
+      ]
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "StageAux-S1",
+      "key": "StageAux-S2/StageAux-S1",
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.8363201911589008,
+          "cer_improvement_pp": -0.13943760167325123,
+          "new_correct": 10,
+          "lost_correct": 17,
+          "net_correct": -7,
+          "edit_reduction": -6,
+          "edit_type_reduction": {
+            "replace": 18,
+            "delete": -29,
+            "insert": 5
+          }
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.11947431302270012,
+          "cer_improvement_pp": 0.18591680223100163,
+          "new_correct": 14,
+          "lost_correct": 13,
+          "net_correct": 1,
+          "edit_reduction": 8,
+          "edit_type_reduction": {
+            "replace": 31,
+            "delete": -41,
+            "insert": 18
+          }
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": -0.27887520334650245,
+          "new_correct": 10,
+          "lost_correct": 10,
+          "net_correct": 0,
+          "edit_reduction": -12,
+          "edit_type_reduction": {
+            "replace": 13,
+            "delete": -37,
+            "insert": 12
+          }
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": -0.07746533426291735,
+        "word_improvement_pp": -0.2389486260454002,
+        "cer_per_seed_pp": [
+          -0.13943760167325123,
+          0.18591680223100163,
+          -0.27887520334650245
+        ],
+        "word_per_seed_pp": [
+          -0.8363201911589008,
+          0.11947431302270012,
+          0.0
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.5009883259662247,
+            0.3608266388307012
+          ],
+          "word": [
+            -1.115093588211868,
+            0.677021107128634
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.5818114185664135,
+            0.46062784527763273
+          ],
+          "word": [
+            -1.3938669852648349,
+            0.8363201911589008
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.6699638077578887,
+            0.515033139232054
+          ],
+          "word": [
+            -1.532629061794967,
+            1.0547318097041667
+          ]
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "top_confusion_improvements": [
+        {
+          "truth": "a",
+          "prediction": "i",
+          "net_reduction": 5
+        },
+        {
+          "truth": "b",
+          "prediction": "s",
+          "net_reduction": 5
+        },
+        {
+          "truth": "h",
+          "prediction": "m",
+          "net_reduction": 5
+        },
+        {
+          "truth": "t",
+          "prediction": "v",
+          "net_reduction": 5
+        },
+        {
+          "truth": "p",
+          "prediction": "r",
+          "net_reduction": 5
+        },
+        {
+          "truth": "i",
+          "prediction": "a",
+          "net_reduction": 4
+        },
+        {
+          "truth": "c",
+          "prediction": "o",
+          "net_reduction": 4
+        },
+        {
+          "truth": "t",
+          "prediction": "a",
+          "net_reduction": 4
+        },
+        {
+          "truth": "a",
+          "prediction": "r",
+          "net_reduction": 4
+        },
+        {
+          "truth": "h",
+          "prediction": "b",
+          "net_reduction": 4
+        },
+        {
+          "truth": "e",
+          "prediction": "s",
+          "net_reduction": 4
+        },
+        {
+          "truth": "1",
+          "prediction": "e",
+          "net_reduction": 4
+        }
+      ]
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "Domain-HK",
+      "key": "StageAux-S2/Domain-HK",
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.23894862604540024,
+          "cer_improvement_pp": -0.09295840111550081,
+          "new_correct": 8,
+          "lost_correct": 10,
+          "net_correct": -2,
+          "edit_reduction": -4,
+          "edit_type_reduction": {
+            "replace": -7,
+            "delete": 7,
+            "insert": -4
+          }
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.4778972520908005,
+          "cer_improvement_pp": 0.18591680223100163,
+          "new_correct": 13,
+          "lost_correct": 9,
+          "net_correct": 4,
+          "edit_reduction": 8,
+          "edit_type_reduction": {
+            "replace": 1,
+            "delete": 8,
+            "insert": -1
+          }
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.35842293906810035,
+          "cer_improvement_pp": 0.23239600278875203,
+          "new_correct": 14,
+          "lost_correct": 11,
+          "net_correct": 3,
+          "edit_reduction": 10,
+          "edit_type_reduction": {
+            "replace": -12,
+            "delete": 23,
+            "insert": -1
+          }
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.10845146796808429,
+        "word_improvement_pp": 0.1991238550378335,
+        "cer_per_seed_pp": [
+          -0.09295840111550081,
+          0.18591680223100163,
+          0.23239600278875203
+        ],
+        "word_per_seed_pp": [
+          -0.23894862604540024,
+          0.4778972520908005,
+          0.35842293906810035
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.22013879596175862,
+            0.43979702935479537
+          ],
+          "word": [
+            -0.557546794105934,
+            0.955794504181601
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.3171117194402659,
+            0.5293568142345113
+          ],
+          "word": [
+            -0.7566706491437674,
+            1.1947431302270013
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.3286758194500371,
+            0.5455787553862057
+          ],
+          "word": [
+            -0.754924593151553,
+            1.15317230322722
+          ]
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "top_confusion_improvements": [
+        {
+          "truth": "u",
+          "prediction": "e",
+          "net_reduction": 5
+        },
+        {
+          "truth": "t",
+          "prediction": "s",
+          "net_reduction": 4
+        },
+        {
+          "truth": "e",
+          "prediction": "o",
+          "net_reduction": 4
+        },
+        {
+          "truth": "o",
+          "prediction": "a",
+          "net_reduction": 4
+        },
+        {
+          "truth": "t",
+          "prediction": "h",
+          "net_reduction": 4
+        },
+        {
+          "truth": "r",
+          "prediction": "s",
+          "net_reduction": 4
+        },
+        {
+          "truth": "r",
+          "prediction": "p",
+          "net_reduction": 4
+        },
+        {
+          "truth": "s",
+          "prediction": "o",
+          "net_reduction": 3
+        },
+        {
+          "truth": "o",
+          "prediction": "e",
+          "net_reduction": 3
+        },
+        {
+          "truth": "t",
+          "prediction": "m",
+          "net_reduction": 3
+        },
+        {
+          "truth": "m",
+          "prediction": "h",
+          "net_reduction": 3
+        },
+        {
+          "truth": "s",
+          "prediction": "r",
+          "net_reduction": 3
+        }
+      ]
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Aligned-E1",
+      "key": "StageAux-S1/Aligned-E1",
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.7168458781362007,
+          "cer_improvement_pp": 0.5345108064141296,
+          "new_correct": 17,
+          "lost_correct": 11,
+          "net_correct": 6,
+          "edit_reduction": 23,
+          "edit_type_reduction": {
+            "replace": -8,
+            "delete": 29,
+            "insert": 2
+          }
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.7168458781362007,
+          "cer_improvement_pp": -0.32535440390425285,
+          "new_correct": 16,
+          "lost_correct": 10,
+          "net_correct": 6,
+          "edit_reduction": -14,
+          "edit_type_reduction": {
+            "replace": -9,
+            "delete": 11,
+            "insert": -16
+          }
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.35842293906810035,
+          "cer_improvement_pp": 0.6042296072507553,
+          "new_correct": 15,
+          "lost_correct": 12,
+          "net_correct": 3,
+          "edit_reduction": 26,
+          "edit_type_reduction": {
+            "replace": 6,
+            "delete": 21,
+            "insert": -1
+          }
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.2711286699202107,
+        "word_improvement_pp": 0.5973715651135006,
+        "cer_per_seed_pp": [
+          0.5345108064141296,
+          -0.32535440390425285,
+          0.6042296072507553
+        ],
+        "word_per_seed_pp": [
+          0.7168458781362007,
+          0.7168458781362007,
+          0.35842293906810035
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.234760507744125,
+            0.7632492951014825
+          ],
+          "word": [
+            -0.2787733970529669,
+            1.5133412982875347
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.47497832693794634,
+            0.9792811938212653
+          ],
+          "word": [
+            -0.43807248108323377,
+            1.632815611310235
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -1.0150196161994447,
+            1.557276956039866
+          ],
+          "word": [
+            0.08331508605780868,
+            1.1114280441691926
+          ]
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "top_confusion_improvements": [
+        {
+          "truth": "i",
+          "prediction": "n",
+          "net_reduction": 6
+        },
+        {
+          "truth": "p",
+          "prediction": "e",
+          "net_reduction": 6
+        },
+        {
+          "truth": "i",
+          "prediction": "u",
+          "net_reduction": 6
+        },
+        {
+          "truth": "o",
+          "prediction": "e",
+          "net_reduction": 5
+        },
+        {
+          "truth": "t",
+          "prediction": "s",
+          "net_reduction": 5
+        },
+        {
+          "truth": "e",
+          "prediction": "o",
+          "net_reduction": 5
+        },
+        {
+          "truth": "i",
+          "prediction": "e",
+          "net_reduction": 5
+        },
+        {
+          "truth": "r",
+          "prediction": "d",
+          "net_reduction": 5
+        },
+        {
+          "truth": "n",
+          "prediction": "t",
+          "net_reduction": 4
+        },
+        {
+          "truth": "l",
+          "prediction": "g",
+          "net_reduction": 4
+        },
+        {
+          "truth": "u",
+          "prediction": "i",
+          "net_reduction": 4
+        },
+        {
+          "truth": "u",
+          "prediction": "a",
+          "net_reduction": 4
+        }
+      ]
+    },
+    {
+      "candidate": "StageAux-S2",
+      "control": "Aligned-E1",
+      "key": "StageAux-S2/Aligned-E1",
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.11947431302270012,
+          "cer_improvement_pp": 0.3950732047408785,
+          "new_correct": 13,
+          "lost_correct": 14,
+          "net_correct": -1,
+          "edit_reduction": 17,
+          "edit_type_reduction": {
+            "replace": 10,
+            "delete": 0,
+            "insert": 7
+          }
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.8363201911589008,
+          "cer_improvement_pp": -0.13943760167325123,
+          "new_correct": 19,
+          "lost_correct": 12,
+          "net_correct": 7,
+          "edit_reduction": -6,
+          "edit_type_reduction": {
+            "replace": 22,
+            "delete": -30,
+            "insert": 2
+          }
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.35842293906810035,
+          "cer_improvement_pp": 0.32535440390425285,
+          "new_correct": 15,
+          "lost_correct": 12,
+          "net_correct": 3,
+          "edit_reduction": 14,
+          "edit_type_reduction": {
+            "replace": 19,
+            "delete": -16,
+            "insert": 11
+          }
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.19366333565729335,
+        "word_improvement_pp": 0.35842293906810035,
+        "cer_per_seed_pp": [
+          0.3950732047408785,
+          -0.13943760167325123,
+          0.32535440390425285
+        ],
+        "word_per_seed_pp": [
+          -0.11947431302270012,
+          0.8363201911589008,
+          0.35842293906810035
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.2358362844906043,
+            0.6375721182759707
+          ],
+          "word": [
+            -0.557546794105934,
+            1.2743926722421346
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.3670956020240914,
+            0.7574079238189667
+          ],
+          "word": [
+            -0.7566706491437674,
+            1.5531660692951013
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.5281586664753235,
+            0.9154853377899101
+          ],
+          "word": [
+            -0.8287396471777995,
+            1.5455855253140003
+          ]
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "top_confusion_improvements": [
+        {
+          "truth": "e",
+          "prediction": "o",
+          "net_reduction": 7
+        },
+        {
+          "truth": "p",
+          "prediction": "e",
+          "net_reduction": 7
+        },
+        {
+          "truth": "i",
+          "prediction": "n",
+          "net_reduction": 6
+        },
+        {
+          "truth": "r",
+          "prediction": "p",
+          "net_reduction": 6
+        },
+        {
+          "truth": "o",
+          "prediction": "e",
+          "net_reduction": 5
+        },
+        {
+          "truth": "t",
+          "prediction": "s",
+          "net_reduction": 5
+        },
+        {
+          "truth": "c",
+          "prediction": "s",
+          "net_reduction": 5
+        },
+        {
+          "truth": "o",
+          "prediction": "a",
+          "net_reduction": 5
+        },
+        {
+          "truth": "u",
+          "prediction": "s",
+          "net_reduction": 5
+        },
+        {
+          "truth": "r",
+          "prediction": "d",
+          "net_reduction": 5
+        },
+        {
+          "truth": "n",
+          "prediction": "t",
+          "net_reduction": 4
+        },
+        {
+          "truth": "a",
+          "prediction": "i",
+          "net_reduction": 4
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "course_order_ablation_recommended": true,
+    "kd_retention_recommended": false,
+    "course_reason": "S1满足预先记录的开发筛选标准，可继续同组成随机顺序/顺序消融。",
+    "kd_reason": "S2相对S1未满足相同筛选标准，后续不把KD作为默认模块。",
+    "threshold": "CER均值改善≥0.3pp、3/3种子CER同向、平均词准不下降；这是开发资源决策，不是显著性或因果证明。"
+  },
+  "scope": "Fixed Last main; Best separate. Reused development837 images, three paired seeds. No test inference; exploratory bootstrap unadjusted for scene clusters/multiple comparisons."
+}

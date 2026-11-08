@@ -20,11 +20,15 @@ def cases_for(folder,kind):
 
 def collect():
     rows=[];cases={};initial=None;split_hash=None
+    shared=read(RUN/'StageAux-S1-seed42/config.json')
+    shared_keys=['epochs','batch_size','train_samples','dev_samples','official_loss','official_optimizer','official_scheduler','effective_peak_lr']
     for code in CODES:
         for seed in [42,43,44]:
             folder=folder_for(code,seed)
             if not (folder/'completed.json').exists():continue
             cfg=read(folder/'config.json');assert cfg['seed']==seed and cfg['epochs']==30 and cfg['batch_size']==128
+            assert all(cfg[k]==shared[k] for k in shared_keys),'Reference training recipe differs'
+            assert all(sha(ROOT/f)==h for f,h in cfg['source_sha256'].items()),'Reference source changed'
             if initial is None:initial=cfg['student_initial_sha256'];split_hash=cfg['data_audit_sha256']
             assert cfg['student_initial_sha256']==initial and cfg['data_audit_sha256']==split_hash
             events=[json.loads(s) for s in (folder/'events.jsonl').read_text().splitlines()];val=[r for r in events if r['event']=='validation'];assert len(val)==30

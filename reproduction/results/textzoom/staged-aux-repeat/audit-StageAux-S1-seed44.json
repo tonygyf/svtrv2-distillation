@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "code": "StageAux-S1",
+  "seed": 44,
+  "configuration_and_sources_unchanged": true,
+  "epochs": 30,
+  "steps": 3900,
+  "optimizer_parameter_tensors": 203,
+  "all_optimizer_steps_3900": true,
+  "changed_parameter_tensors": 203,
+  "gradient_evidence": "Frozen entry checks nonfinite gradients at every step; 390 sampled preclip norms positive/finite; all203 optimizer states finite at step3900; encoder/CTC/SGM parameters updated. No claim raw per-step gradient tensors were stored.",
+  "teacher_frozen": null,
+  "teacher_evidence": "Frozen trainer requires_grad_(False), no_grad forward, no teacher optimizer; final state digest equal initial and all teacher.grad None; original teacher checkpoint protected by SHA256.",
+  "learning_rates_match_official": true,
+  "final_lr": 3.3960444090820944e-10,
+  "ctc_time_steps_checked": true,
+  "known_infeasible_train_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "same_seed_data_and_augmentation_equal_H_HK": true,
+  "first10_epoch_metrics_equal_H_HK": true,
+  "last": {
+    "samples": 837,
+    "correct": 571,
+    "character_errors": 800,
+    "characters": 4303,
+    "sha256": "27940bea32357a2d7f7ac39ff80c2f16090ed8f5a033b61ed8002f4c30c97741"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 574,
+    "character_errors": 805,
+    "characters": 4303,
+    "sha256": "7f04c5c2f98d8ced846750919b08a71260fde93a0390b36ecc5f8a7ef1385195"
+  },
+  "best_epoch": 19,
+  "checkpoint_sha256": {
+    "last": "2bc5f022b8ae177fea5914420eb1bda49e283872fff24dc9e8b210c7fe86c91a",
+    "best": "c412582e44a45c2771555ec257360b3afcdf741f3b27028403ad24d0416b99ed"
+  },
+  "test_inference": false
+}
