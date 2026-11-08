@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "code": "Order-Reverse",
+  "seed": 44,
+  "config_and_sources_unchanged": true,
+  "main_inputs_equal_same_seed_S1": true,
+  "optimizer_parameter_tensors": 203,
+  "all_optimizer_steps_3900": true,
+  "encoder_ctc_sgm_updated": true,
+  "finite_positive_sampled_gradients": 390,
+  "official_learning_rate_checked": true,
+  "no_kd_or_teacher": true,
+  "auxiliary_domain_exposures": {
+    "HR": 165220,
+    "MR": 165220,
+    "LR": 165220
+  },
+  "per_image_each_domain_10": true,
+  "data_audit_reused_sha256": "ef21724630a880a99e826b2934ec5bbbdd2c40f5a7d227c7b14fec88e5f51ea9",
+  "ctc_infeasible_train_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "last": {
+    "samples": 837,
+    "correct": 579,
+    "character_errors": 795,
+    "characters": 4303,
+    "sha256": "7371e65cf0f225941d0fbbf1be32f5e5755d4aa7520f01c76d560abe32eb2b6a"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 579,
+    "character_errors": 798,
+    "characters": 4303,
+    "sha256": "d5d73d0ca43ba7eeffc5903248b52d088f51d4da5d52e2ecb44b9f96cca0b18a"
+  },
+  "best_epoch": 29,
+  "checkpoint_sha256": {
+    "last": "c5b53151b8bbe40c94606ca1c0c5baa6bccfaf6d6efcfb66008b604f48c88de4",
+    "best": "064b2b76ea41b8d22e50d38b5a75f7c50d9d581db29771f3a7a3ee68852de3fd"
+  },
+  "test_inference": false,
+  "limits": "No no-KD double-LR trajectory exists for seeds43/44. Auxiliary LR augmented instances can differ by scheduling. Exact image/ID separation does not resolve pretraining/scene overlap."
+}

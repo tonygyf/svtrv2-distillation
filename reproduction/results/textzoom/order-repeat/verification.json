@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "new_training_runs": 4,
+  "completed_run_audits": 6,
+  "protected_historical_sources_and_artifacts_unchanged": true,
+  "training_unit_tests": 4,
+  "dashboard_unit_tests": 11,
+  "browser_checks": [
+    "SwanLab current page: bar charts,Last/Best,paired seeds,error images and archive link",
+    "Native sidebar:45 formal histories visible, original archive retained"
+  ],
+  "native_import_errors": 0,
+  "last_best_rows": 32,
+  "paired_comparisons": 5,
+  "gpu_1_2_released": true,
+  "no_test_inference": true,
+  "report_sha256": "0fb4becb54a4561d2ceb4ea06f9ac932ba498d68a93944c97c5feb4cbcf52756",
+  "training_entry_sha256": "fd51ccc59fa87cca216e40435214b903eb358e5ce03d7691fc3b115d4574fce2"
+}

@@ -16,9 +16,10 @@ class OrderRepeatTests(unittest.TestCase):
         self.assertEqual((single['n'],single['cer_std']),(1,None))
         self.assertEqual(result['best'][0]['accuracy_mean'],99)
     def test_cross_zero_is_not_interpreted_as_equivalence(self):
-        comparisons=[dict(key=a+'/'+b,candidate=a,control=b,n_seeds=1 if b=='Domain-L' else 3,statistics=dict(cer_improvement_pp=.1,cer_improved_seeds=2,crossed_seed_image_ci95=dict(cer=[-.2,.4]))) for a,b in report.PAIRS]
+        comparisons=[dict(key=a+'/'+b,candidate=a,control=b,n_seeds=1 if b=='Domain-L' else 3,per_seed=[dict(edit_type_reduction=dict(replace=3,delete=-2,insert=1))],statistics=dict(cer_improvement_pp=.1,cer_improved_seeds=2,crossed_seed_image_ci95=dict(cer=[-.2,.4]))) for a,b in report.PAIRS]
         result=report.interpretation(comparisons)
         self.assertIn('不能确定优劣或等效',result['fixed_stages'])
         self.assertIn('seed42',result['double_lr'])
         self.assertIn('本轮到此停止',result['next_step'])
+        self.assertIn('删除减少-2',result['reverse_errors'])
 if __name__=='__main__':unittest.main()

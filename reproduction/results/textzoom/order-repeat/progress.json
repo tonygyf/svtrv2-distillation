@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "Order-Reverse",
+      "seed": 43,
+      "course": "reverse",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.18963513827562167,
+        "samples": 837,
+        "character_errors": 816,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 43,
+      "course": "mixed",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6833930704898447,
+        "cer": 0.18870555426446664,
+        "samples": 837,
+        "character_errors": 812,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 44,
+      "course": "reverse",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6917562724014337,
+        "cer": 0.18475482221705786,
+        "samples": 837,
+        "character_errors": 795,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 44,
+      "course": "mixed",
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18917034627004414,
+        "samples": 837,
+        "character_errors": 814,
+        "characters": 4303
+      }
+    }
+  ],
+  "error": null,
+  "updated": 1794109941.8419921
+}

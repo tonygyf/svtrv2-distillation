@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794109040.1239393,
+    "course": "reverse",
+    "seed": 43
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794109040.8685572,
+    "course": "mixed",
+    "seed": 43
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794109482.936415,
+    "course": "reverse",
+    "seed": 44
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794109483.634162,
+    "course": "mixed",
+    "seed": 44
+  }
+]

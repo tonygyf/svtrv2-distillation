@@ -21,7 +21,10 @@ def interpretation(comparisons):
         direction='CER改善' if s['cer_improvement_pp']>0 else 'CER变差' if s['cer_improvement_pp']<0 else 'CER均值相同'
         certainty='探索性区间支持改善方向' if ci[0]>0 else '探索性区间支持变差方向' if ci[1]<0 else '不确定区间跨零，不能确定优劣或等效'
         return f"{NAMES[c['candidate']]} 对 {NAMES[c['control']]}：{direction} {abs(s['cer_improvement_pp']):.3f}pp，{s['cer_improved_seeds']}/{c['n_seeds']}种子CER改善；{certainty}。"
-    return dict(order=describe('Order-Reverse/StageAux-S1'),fixed_stages=describe('Order-Mixed/StageAux-S1'),quality_composition=describe('Order-Mixed/Domain-H'),baseline=describe('Order-Mixed/Aligned-E1'),double_lr='双LR只有seed42；其余种子的KD版Domain-LK未用于替代，不能排除三种子下额外LR监督的解释。',next_step='本轮到此停止，不新增KD、自适应选择器或开发集调参。固定本轮完整证据；若准备泛化验证，应先冻结一个简单协议，再预登记独立来源和比较规则。',limits='三个种子、同一837张反复使用的开发图；不确定区间是探索性估计。跨零不是等效证据，辅助LR增强实例的时序也未完全隔离。')
+    def errors(key):
+        rows=by[key]['per_seed'];parts={k:sum(r['edit_type_reduction'][k] for r in rows) for k in ['replace','delete','insert']}
+        return f"{key}三种子计数相加：替换减少{parts['replace']:+d}、删除减少{parts['delete']:+d}、插入减少{parts['insert']:+d}。负数表示增加；同图重复评估，仅描述错误组成，不是独立样本证据。"
+    return dict(order=describe('Order-Reverse/StageAux-S1'),fixed_stages=describe('Order-Mixed/StageAux-S1'),quality_composition=describe('Order-Mixed/Domain-H'),baseline=describe('Order-Mixed/Aligned-E1'),reverse_errors=errors('Order-Reverse/StageAux-S1'),mixed_errors=errors('Order-Mixed/Domain-H'),double_lr='双LR只有seed42；其余种子的KD版Domain-LK未用于替代，不能排除三种子下额外LR监督的解释。',next_step='本轮到此停止，不新增KD、自适应选择器或开发集调参。固定本轮完整证据；若准备泛化验证，应先冻结一个简单协议，再预登记独立来源和比较规则。',limits='三个种子、同一837张反复使用的开发图；不确定区间是探索性估计。跨零不是等效证据，辅助LR增强实例的时序也未完全隔离。')
 
 def main():
     guard();setup()
@@ -43,7 +46,6 @@ def main():
     lines+=['','±为种子间样本标准差，不是置信区间。双LR不纳入三种子排名。','', '|候选 / 对照|词准变化 pp|CER改善 pp|CER改善种子|跨种子与图像bootstrap95%区间（CER pp）|','|---|---:|---:|---:|---|']
     for c in comparisons:
         s=c['statistics'];lo,hi=s['crossed_seed_image_ci95']['cer'];lines.append(f"|{NAMES[c['candidate']]} / {NAMES[c['control']]}|{s['word_improvement_pp']:+.3f}|{s['cer_improvement_pp']:+.3f}|{s['cer_improved_seeds']}/{c['n_seeds']}|[{lo:+.3f}, {hi:+.3f}]|")
-        lines+=[]
     for c in comparisons:
         lines+=['',f"## {NAMES[c['candidate']]} 对 {NAMES[c['control']]}",'','|种子|词准变化 pp|CER改善 pp|新增正确|丢失正确|字符编辑减少|','|---|---:|---:|---:|---:|---:|']
         for r in c['per_seed']:lines.append(f"|{r['seed']}|{r['word_gain_pp']:+.3f}|{r['cer_improvement_pp']:+.3f}|{r['new_correct']}|{r['lost_correct']}|{r['edit_reduction']}|")
