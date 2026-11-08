@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794128916.0140834,
+    "code": "AQ-Rank",
+    "seed": 43
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794128917.1049397,
+    "code": "AQ-Shuffle",
+    "seed": 43
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794129370.3899665,
+    "code": "AQ-Rank",
+    "seed": 44
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794129371.43199,
+    "code": "AQ-Shuffle",
+    "seed": 44
+  }
+]

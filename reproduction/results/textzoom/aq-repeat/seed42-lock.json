@@ -1,0 +1,18 @@
+{
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/config.json": "b3a911d3acfadeba29be2f670a44260f804be3ae5a01a41f2aa2c9b647662921",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/completed.json": "c6697a4c4ff5a2527f91f8902c4755ff246642ba143f90ac2824dcd6720fa135",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/events.jsonl": "729fc185ef01f0a9508c1a94b3956ff346dbe67a5ea83148a0f3c286897cad41",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/last.pth": "c8ad86adffc5aa66d84effffa4c24128840b1a0e5b8beaf2ede5655f55dc8930",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/best.pth": "e49bb10ac55a8174efbe08f7ca9591c365a0e2b6b55bd195a0fa9b63907df4bf",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/last-dev-predictions.jsonl": "13665644f218291ef446ab312539d733c23142f72250428787b1a47bb50c787f",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/best-dev-predictions.jsonl": "b38b6c39409b585c48ee73b6d665aaaef931dc03c269024e526c347072855204",
+  "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/quality-trace.npz": "3f0a6bcfd785fac2f6a75b3655bed062d7180122d60dd325d381baaf78d8874b",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/config.json": "96404f81114741f1475fef68d0b5437bf12a16ce4de75eebd411607813f59c6a",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/completed.json": "868f099e8e77fe8cf1df55a7b9563c36d1534eb182fdf92b20b8a7ab19426e03",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/events.jsonl": "648d8f57dd3c0b76a901a78704a5da6fad5e63bb7e3e92bddfb403a5afad9089",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last.pth": "3c6584b84e844163a16820a46fa1f883d80c447d429a293119dd1ba76467b27c",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/best.pth": "4b9c5857486147c7de3761e553868a8e4c86ee668972e2c2d27dd6983a45d171",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last-dev-predictions.jsonl": "9d87df69c091f18e0c9f8e8fdb3f76484a746235c4ef4bdb563da59bea3940e5",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/best-dev-predictions.jsonl": "b046e3e1fbf3675740d0c193359d8375e4dc658baab5da944b53d4d4751b8078",
+  "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/quality-trace.npz": "f3dfb75e584c77e0417273738a7ed47247ad40ef038ae5396d89ab73533bfd1b"
+}

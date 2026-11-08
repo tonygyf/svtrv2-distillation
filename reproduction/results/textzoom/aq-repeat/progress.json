@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "AQ-Rank",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6857825567502986,
+        "cer": 0.18824076225888914,
+        "samples": 837,
+        "character_errors": 810,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.1903323262839879,
+        "samples": 837,
+        "character_errors": 819,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6845878136200717,
+        "cer": 0.18963513827562167,
+        "samples": 837,
+        "character_errors": 816,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6857825567502986,
+        "cer": 0.1884731582616779,
+        "samples": 837,
+        "character_errors": 811,
+        "characters": 4303
+      },
+      "gpu": null
+    }
+  ],
+  "error": null,
+  "updated": 1794129839.5065668,
+  "scope": "Unchanged AQ three-seed replication on exploratory Dev837; no test access"
+}

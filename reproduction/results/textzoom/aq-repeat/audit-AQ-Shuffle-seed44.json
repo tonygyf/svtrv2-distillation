@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "code": "AQ-Shuffle",
+  "seed": 44,
+  "epochs": 30,
+  "steps": 3900,
+  "encoder_ctc_sgm_updated": true,
+  "initialization_and_primary_stream_matched": true,
+  "teacher_absent": true,
+  "official_learning_rates_matched": true,
+  "finite_sampled_gradients": true,
+  "CTC_infeasible_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "checks": {
+    "last": {
+      "epoch": 30,
+      "step": 3900,
+      "sha256": "577ffbe35e2359fdf5567e1025de6ee4e3e2f60aec58a833c5e8459531300435"
+    },
+    "best": {
+      "epoch": 22,
+      "step": 2860,
+      "sha256": "0a30a4924f86df1a961e7926bfa4d48cbe7b9c37e2933ce9d9b78933cb718673"
+    }
+  },
+  "selector_replayed": true,
+  "common_prefix20_verified": false,
+  "no_test_inference": true
+}

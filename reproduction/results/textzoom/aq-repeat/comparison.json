@@ -1,0 +1,1311 @@
+{
+  "rows": [
+    {
+      "code": "Aligned-E1",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.74193548387096,
+      "cer": 19.24238903090867,
+      "correct": 567,
+      "edits": 828
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 25,
+      "accuracy": 68.33930704898447,
+      "cer": 19.102951429235418,
+      "correct": 572,
+      "edits": 822
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.50298685782556,
+      "cer": 18.75435742505229,
+      "correct": 565,
+      "edits": 807
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 18,
+      "accuracy": 67.86140979689367,
+      "cer": 19.195909830350917,
+      "correct": 568,
+      "edits": 826
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 19.195909830350917,
+      "correct": 568,
+      "edits": 826
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 25,
+      "accuracy": 67.86140979689367,
+      "cer": 19.358587032303046,
+      "correct": 568,
+      "edits": 833
+    },
+    {
+      "code": "Domain-L",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.870555426446664,
+      "correct": 568,
+      "edits": 812
+    },
+    {
+      "code": "Domain-L",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 19,
+      "accuracy": 68.21983273596177,
+      "cer": 18.94027422728329,
+      "correct": 571,
+      "edits": 815
+    },
+    {
+      "code": "Domain-L",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.824076225888916,
+      "correct": 568,
+      "edits": 810
+    },
+    {
+      "code": "Domain-L",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.45878136200717,
+      "cer": 18.84731582616779,
+      "correct": 573,
+      "edits": 811
+    },
+    {
+      "code": "Domain-L",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.81720430107526,
+      "cer": 18.661399023936788,
+      "correct": 576,
+      "edits": 803
+    },
+    {
+      "code": "Domain-L",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 21,
+      "accuracy": 68.81720430107526,
+      "cer": 18.80083662561004,
+      "correct": 576,
+      "edits": 809
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.45878136200717,
+      "cer": 18.70787822449454,
+      "correct": 573,
+      "edits": 805
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 24,
+      "accuracy": 68.93667861409797,
+      "cer": 18.521961422263537,
+      "correct": 577,
+      "edits": 797
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 19.07971182895654,
+      "correct": 571,
+      "edits": 821
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 20,
+      "accuracy": 68.45878136200717,
+      "cer": 19.033232628398792,
+      "correct": 573,
+      "edits": 819
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 18.591680223100163,
+      "correct": 571,
+      "edits": 800
+    },
+    {
+      "code": "StageAux-S1",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 19,
+      "accuracy": 68.57825567502987,
+      "cer": 18.70787822449454,
+      "correct": 574,
+      "edits": 805
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 69.05615292712066,
+      "cer": 18.70787822449454,
+      "correct": 578,
+      "edits": 805
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 27,
+      "accuracy": 69.05615292712066,
+      "cer": 18.56844062282129,
+      "correct": 578,
+      "edits": 799
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.21983273596177,
+      "cer": 18.963513827562167,
+      "correct": 571,
+      "edits": 816
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.57825567502987,
+      "cer": 19.009993028119915,
+      "correct": 574,
+      "edits": 818
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 69.17562724014337,
+      "cer": 18.475482221705786,
+      "correct": 579,
+      "edits": 795
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 29,
+      "accuracy": 69.17562724014337,
+      "cer": 18.54520102254241,
+      "correct": 579,
+      "edits": 798
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.33930704898447,
+      "cer": 18.777597025331165,
+      "correct": 572,
+      "edits": 808
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 21,
+      "accuracy": 68.45878136200717,
+      "cer": 18.80083662561004,
+      "correct": 573,
+      "edits": 809
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.33930704898447,
+      "cer": 18.870555426446664,
+      "correct": 572,
+      "edits": 812
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.93667861409797,
+      "cer": 18.591680223100163,
+      "correct": 577,
+      "edits": 800
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.917034627004416,
+      "correct": 568,
+      "edits": 814
+    },
+    {
+      "code": "Order-Mixed",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 16,
+      "accuracy": 68.10035842293907,
+      "cer": 19.219149430629795,
+      "correct": 570,
+      "edits": 827
+    },
+    {
+      "code": "End-HMH",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.93667861409797,
+      "cer": 18.40576342086916,
+      "correct": 577,
+      "edits": 792
+    },
+    {
+      "code": "End-HMH",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 29,
+      "accuracy": 69.05615292712066,
+      "cer": 18.382523820590286,
+      "correct": 578,
+      "edits": 791
+    },
+    {
+      "code": "End-HMH",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.45878136200717,
+      "cer": 19.102951429235418,
+      "correct": 573,
+      "edits": 822
+    },
+    {
+      "code": "End-HMH",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 24,
+      "accuracy": 68.57825567502987,
+      "cer": 19.126191029514292,
+      "correct": 574,
+      "edits": 823
+    },
+    {
+      "code": "End-HMH",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.57825567502987,
+      "cer": 18.777597025331165,
+      "correct": 574,
+      "edits": 808
+    },
+    {
+      "code": "End-HMH",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 23,
+      "accuracy": 69.05615292712066,
+      "cer": 18.475482221705786,
+      "correct": 578,
+      "edits": 795
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.45224262142691,
+      "correct": 568,
+      "edits": 794
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 21,
+      "accuracy": 68.69772998805257,
+      "cer": 18.382523820590286,
+      "correct": 575,
+      "edits": 791
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.57825567502987,
+      "cer": 18.824076225888916,
+      "correct": 574,
+      "edits": 810
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 24,
+      "accuracy": 68.69772998805257,
+      "cer": 18.75435742505229,
+      "correct": 575,
+      "edits": 807
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.45878136200717,
+      "cer": 18.963513827562167,
+      "correct": 573,
+      "edits": 816
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 26,
+      "accuracy": 68.57825567502987,
+      "cer": 18.80083662561004,
+      "correct": 574,
+      "edits": 809
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 42,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.10035842293907,
+      "cer": 18.80083662561004,
+      "correct": 570,
+      "edits": 809
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 42,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.81720430107526,
+      "cer": 18.684638624215662,
+      "correct": 576,
+      "edits": 804
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 43,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 67.98088410991637,
+      "cer": 19.033232628398792,
+      "correct": 569,
+      "edits": 819
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 43,
+      "kind": "best",
+      "epoch": 21,
+      "accuracy": 68.45878136200717,
+      "cer": 18.870555426446664,
+      "correct": 573,
+      "edits": 812
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 44,
+      "kind": "last",
+      "epoch": 30,
+      "accuracy": 68.57825567502987,
+      "cer": 18.84731582616779,
+      "correct": 574,
+      "edits": 811
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 44,
+      "kind": "best",
+      "epoch": 22,
+      "accuracy": 68.57825567502987,
+      "cer": 18.684638624215662,
+      "correct": 574,
+      "edits": 804
+    }
+  ],
+  "summary": {
+    "last": [
+      {
+        "code": "Aligned-E1",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 67.7021107128634,
+        "accuracy_std": 0.18250002767645954,
+        "cer_mean": 19.06421876210396,
+        "cer_std": 0.26935221397030973
+      },
+      {
+        "code": "Domain-L",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.1800079649542,
+        "accuracy_std": 0.5518282142792099,
+        "cer_mean": 18.785343558757457,
+        "cer_std": 0.109826066145773
+      },
+      {
+        "code": "StageAux-S1",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.2994822779769,
+        "accuracy_std": 0.13795705356980248,
+        "cer_mean": 18.793090092183746,
+        "cer_std": 0.25493040006048917
+      },
+      {
+        "code": "Order-Reverse",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.81720430107526,
+        "accuracy_std": 0.5207764568148915,
+        "cer_mean": 18.715624757920832,
+        "cer_std": 0.24410800614437678
+      },
+      {
+        "code": "Order-Mixed",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.1800079649542,
+        "accuracy_std": 0.27591410713960496,
+        "cer_mean": 18.855062359594083,
+        "cer_std": 0.07099815159897464
+      },
+      {
+        "code": "End-HMH",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.657905217045,
+        "accuracy_std": 0.24870561522892873,
+        "cer_mean": 18.76210395847858,
+        "cer_std": 0.34885212639856616
+      },
+      {
+        "code": "AQ-Rank",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.2994822779769,
+        "accuracy_std": 0.3840561832334907,
+        "cer_mean": 18.746610891626,
+        "cer_std": 0.2642919220579753
+      },
+      {
+        "code": "AQ-Shuffle",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.21983273596177,
+        "accuracy_std": 0.31609932031834614,
+        "cer_mean": 18.89379502672554,
+        "cer_std": 0.12297240581290295
+      }
+    ],
+    "best": [
+      {
+        "code": "Aligned-E1",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.02070888092393,
+        "accuracy_std": 0.27591410713960496,
+        "cer_mean": 19.219149430629795,
+        "cer_std": 0.12939261823913636
+      },
+      {
+        "code": "Domain-L",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.49860613301473,
+        "accuracy_std": 0.3006704275296943,
+        "cer_mean": 18.86280889302037,
+        "cer_std": 0.07099815159897464
+      },
+      {
+        "code": "StageAux-S1",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.657905217045,
+        "accuracy_std": 0.24870561522892873,
+        "cer_mean": 18.75435742505229,
+        "cer_std": 0.2587852364782724
+      },
+      {
+        "code": "Order-Reverse",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.93667861409797,
+        "accuracy_std": 0.3160993203183515,
+        "cer_mean": 18.70787822449454,
+        "cer_std": 0.26189699441284253
+      },
+      {
+        "code": "Order-Mixed",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.49860613301473,
+        "accuracy_std": 0.41957999812237273,
+        "cer_mean": 18.870555426446664,
+        "cer_std": 0.3194916821953884
+      },
+      {
+        "code": "End-HMH",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.8968538430904,
+        "accuracy_std": 0.27591410713960496,
+        "cer_mean": 18.661399023936788,
+        "cer_std": 0.4051962764155864
+      },
+      {
+        "code": "AQ-Rank",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.657905217045,
+        "accuracy_std": 0.06897852678490533,
+        "cer_mean": 18.645905957084207,
+        "cer_std": 0.22927645188548662
+      },
+      {
+        "code": "AQ-Shuffle",
+        "n": 3,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "accuracy_mean": 68.61808044603744,
+        "accuracy_std": 0.18250002767645332,
+        "cer_mean": 18.746610891625995,
+        "cer_std": 0.10733911581494357
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "key": "AQ-Rank/AQ-Shuffle",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.23894862604540024,
+          "cer_improvement_pp": 0.348594004183128,
+          "new_correct": 6,
+          "lost_correct": 8,
+          "edit_types": {
+            "replace": -2,
+            "delete": 7,
+            "insert": 10
+          },
+          "mcnemar_exact_p": 0.79052734375
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.5973715651135006,
+          "cer_improvement_pp": 0.20915640250987683,
+          "new_correct": 9,
+          "lost_correct": 4,
+          "edit_types": {
+            "replace": 11,
+            "delete": -8,
+            "insert": 6
+          },
+          "mcnemar_exact_p": 0.266845703125
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.11947431302270012,
+          "cer_improvement_pp": -0.11619800139437601,
+          "new_correct": 6,
+          "lost_correct": 7,
+          "edit_types": {
+            "replace": -3,
+            "delete": 7,
+            "insert": -9
+          },
+          "mcnemar_exact_p": 1.0
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.14718413509954292,
+        "word_improvement_pp": 0.07964954201513343,
+        "cer_per_seed_pp": [
+          0.348594004183128,
+          0.20915640250987683,
+          -0.11619800139437601
+        ],
+        "word_per_seed_pp": [
+          -0.23894862604540024,
+          0.5973715651135006,
+          -0.11947431302270012
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.25075472949239647,
+            0.5397148811894362
+          ],
+          "word": [
+            -0.4778972520908005,
+            0.677021107128634
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.35096727127179084,
+            0.6460552813510495
+          ],
+          "word": [
+            -0.7168458781362007,
+            0.8761449621664674
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.4453143383954284,
+            0.7396826085945143
+          ],
+          "word": [
+            -1.0439817111271465,
+            1.2032807951574136
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals",
+        "word_improved_seeds": 1,
+        "word_paired_sd_pp": 0.4523224488889107,
+        "cer_paired_sd_pp": 0.2385127324864924
+      }
+    },
+    {
+      "key": "AQ-Rank/Domain-L",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": 0.41831280501975365,
+          "new_correct": 14,
+          "lost_correct": 14,
+          "edit_types": {
+            "replace": -4,
+            "delete": 12,
+            "insert": 10
+          },
+          "mcnemar_exact_p": 1.0
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.7168458781362007,
+          "cer_improvement_pp": 0.0,
+          "new_correct": 18,
+          "lost_correct": 12,
+          "edit_types": {
+            "replace": 3,
+            "delete": -4,
+            "insert": 1
+          },
+          "mcnemar_exact_p": 0.36159460805356514
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.35842293906810035,
+          "cer_improvement_pp": -0.3021148036253776,
+          "new_correct": 12,
+          "lost_correct": 15,
+          "edit_types": {
+            "replace": -15,
+            "delete": 10,
+            "insert": -8
+          },
+          "mcnemar_exact_p": 0.7011080384254456
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.038732667131458676,
+        "word_improvement_pp": 0.11947431302270012,
+        "cer_per_seed_pp": [
+          0.41831280501975365,
+          0.0,
+          -0.3021148036253776
+        ],
+        "word_per_seed_pp": [
+          0.0,
+          0.7168458781362007,
+          -0.35842293906810035
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.4756666842118759,
+            0.547585994138516
+          ],
+          "word": [
+            -0.7964954201513342,
+            1.0354440461967342
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.6098892744275645,
+            0.7082841407507271
+          ],
+          "word": [
+            -1.0752688172043012,
+            1.2743926722421346
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.8599593829452219,
+            0.9374247172081391
+          ],
+          "word": [
+            -1.2405912904001442,
+            1.4795399164455443
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals",
+        "word_improved_seeds": 1,
+        "word_paired_sd_pp": 0.5475000830293716,
+        "cer_paired_sd_pp": 0.36177223421909105
+      }
+    },
+    {
+      "key": "AQ-Shuffle/Domain-L",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.23894862604540024,
+          "cer_improvement_pp": 0.06971880083662561,
+          "new_correct": 13,
+          "lost_correct": 11,
+          "edit_types": {
+            "replace": -2,
+            "delete": 5,
+            "insert": 0
+          },
+          "mcnemar_exact_p": 0.8388197422027588
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.11947431302270012,
+          "cer_improvement_pp": -0.20915640250987683,
+          "new_correct": 15,
+          "lost_correct": 14,
+          "edit_types": {
+            "replace": -8,
+            "delete": 4,
+            "insert": -5
+          },
+          "mcnemar_exact_p": 1.0
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.23894862604540024,
+          "cer_improvement_pp": -0.18591680223100163,
+          "new_correct": 11,
+          "lost_correct": 13,
+          "edit_types": {
+            "replace": -12,
+            "delete": 3,
+            "insert": 1
+          },
+          "mcnemar_exact_p": 0.8388197422027588
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": -0.10845146796808429,
+        "word_improvement_pp": 0.039824771007566706,
+        "cer_per_seed_pp": [
+          0.06971880083662561,
+          -0.20915640250987683,
+          -0.18591680223100163
+        ],
+        "word_per_seed_pp": [
+          0.23894862604540024,
+          0.11947431302270012,
+          -0.23894862604540024
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.5312391672771614,
+            0.30839228214730674
+          ],
+          "word": [
+            -0.8761449621664675,
+            0.8771405814416422
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.6063720782183756,
+            0.39581472183585653
+          ],
+          "word": [
+            -0.9956192751891675,
+            1.0752688172043012
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.4928391969041129,
+            0.27593626096794427
+          ],
+          "word": [
+            -0.5779942268990259,
+            0.6576437689141594
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals",
+        "word_improved_seeds": 2,
+        "word_paired_sd_pp": 0.24870561522892864,
+        "cer_paired_sd_pp": 0.1547368839990563
+      }
+    }
+  ],
+  "conclusion": "同种子三次配对：自适应相对等曝光打乱词准变化+0.080pp，CER改善+0.147pp，CER改善2/3种子，词准改善1/3种子。 按复核前协议，暂停当前“最难→HR”映射的继续开发。 旧Dev837仍是探索集，本轮不自动追加算法或训练。",
+  "decision": {
+    "pause_mapping": true,
+    "preregistered_rule": "If CER direction is inconsistent or mean word accuracy decreases, pause this hard-to-HR mapping. Consistent CER alone is only a character-error candidate, not success at70% words. Never add variants/seeds/epochs automatically."
+  },
+  "audits": [
+    {
+      "status": "passed",
+      "code": "AQ-Rank",
+      "seed": 43,
+      "epochs": 30,
+      "steps": 3900,
+      "encoder_ctc_sgm_updated": true,
+      "initialization_and_primary_stream_matched": true,
+      "teacher_absent": true,
+      "official_learning_rates_matched": true,
+      "finite_sampled_gradients": true,
+      "CTC_infeasible_ids": [
+        "train1/000008472",
+        "train1/000013384"
+      ],
+      "checks": {
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "6b2fe2206bc7ae492919cb0988463106409f2d062fca80913d683528729e43f4"
+        },
+        "best": {
+          "epoch": 24,
+          "step": 3120,
+          "sha256": "bef60549f83a1fb00166b51ddcaab7a7eac65f24deb61ed52a4366c92b2c2e10"
+        }
+      },
+      "selector_replayed": true,
+      "common_prefix20_verified": false,
+      "no_test_inference": true
+    },
+    {
+      "status": "passed",
+      "code": "AQ-Shuffle",
+      "seed": 43,
+      "epochs": 30,
+      "steps": 3900,
+      "encoder_ctc_sgm_updated": true,
+      "initialization_and_primary_stream_matched": true,
+      "teacher_absent": true,
+      "official_learning_rates_matched": true,
+      "finite_sampled_gradients": true,
+      "CTC_infeasible_ids": [
+        "train1/000008472",
+        "train1/000013384"
+      ],
+      "checks": {
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "4097990c8654dc31b2d37839b99315a1b8fe73f3dbb5a8dbac809509f820b2f5"
+        },
+        "best": {
+          "epoch": 21,
+          "step": 2730,
+          "sha256": "ccbbfe650087f54e8a2d997b1b741e83a9637c697781ea0fe810cda689c0121a"
+        }
+      },
+      "selector_replayed": true,
+      "common_prefix20_verified": false,
+      "no_test_inference": true
+    },
+    {
+      "status": "passed",
+      "code": "AQ-Rank",
+      "seed": 44,
+      "epochs": 30,
+      "steps": 3900,
+      "encoder_ctc_sgm_updated": true,
+      "initialization_and_primary_stream_matched": true,
+      "teacher_absent": true,
+      "official_learning_rates_matched": true,
+      "finite_sampled_gradients": true,
+      "CTC_infeasible_ids": [
+        "train1/000008472",
+        "train1/000013384"
+      ],
+      "checks": {
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "12abab096db16b9f22755c212967b49d3a70d135614fee3c4a7114123cd009f0"
+        },
+        "best": {
+          "epoch": 26,
+          "step": 3380,
+          "sha256": "835e53ac8c3e0d4a0afb10470e7099c08f7424b4282326db6265343d26256c79"
+        }
+      },
+      "selector_replayed": true,
+      "common_prefix20_verified": false,
+      "no_test_inference": true
+    },
+    {
+      "status": "passed",
+      "code": "AQ-Shuffle",
+      "seed": 44,
+      "epochs": 30,
+      "steps": 3900,
+      "encoder_ctc_sgm_updated": true,
+      "initialization_and_primary_stream_matched": true,
+      "teacher_absent": true,
+      "official_learning_rates_matched": true,
+      "finite_sampled_gradients": true,
+      "CTC_infeasible_ids": [
+        "train1/000008472",
+        "train1/000013384"
+      ],
+      "checks": {
+        "last": {
+          "epoch": 30,
+          "step": 3900,
+          "sha256": "577ffbe35e2359fdf5567e1025de6ee4e3e2f60aec58a833c5e8459531300435"
+        },
+        "best": {
+          "epoch": 22,
+          "step": 2860,
+          "sha256": "0a30a4924f86df1a961e7926bfa4d48cbe7b9c37e2933ce9d9b78933cb718673"
+        }
+      },
+      "selector_replayed": true,
+      "common_prefix20_verified": false,
+      "no_test_inference": true
+    }
+  ],
+  "word_edit_decomposition": [
+    {
+      "seed": 42,
+      "group": "both_correct",
+      "samples": 562,
+      "net_correct_words": 0,
+      "edit_reduction": 0
+    },
+    {
+      "seed": 42,
+      "group": "corrected",
+      "samples": 6,
+      "net_correct_words": 6,
+      "edit_reduction": 9
+    },
+    {
+      "seed": 42,
+      "group": "regressed",
+      "samples": 8,
+      "net_correct_words": -8,
+      "edit_reduction": -8
+    },
+    {
+      "seed": 42,
+      "group": "both_wrong",
+      "samples": 261,
+      "net_correct_words": 0,
+      "edit_reduction": 14
+    },
+    {
+      "seed": 43,
+      "group": "both_correct",
+      "samples": 565,
+      "net_correct_words": 0,
+      "edit_reduction": 0
+    },
+    {
+      "seed": 43,
+      "group": "corrected",
+      "samples": 9,
+      "net_correct_words": 9,
+      "edit_reduction": 11
+    },
+    {
+      "seed": 43,
+      "group": "regressed",
+      "samples": 4,
+      "net_correct_words": -4,
+      "edit_reduction": -4
+    },
+    {
+      "seed": 43,
+      "group": "both_wrong",
+      "samples": 259,
+      "net_correct_words": 0,
+      "edit_reduction": 2
+    },
+    {
+      "seed": 44,
+      "group": "both_correct",
+      "samples": 567,
+      "net_correct_words": 0,
+      "edit_reduction": 0
+    },
+    {
+      "seed": 44,
+      "group": "corrected",
+      "samples": 6,
+      "net_correct_words": 6,
+      "edit_reduction": 6
+    },
+    {
+      "seed": 44,
+      "group": "regressed",
+      "samples": 7,
+      "net_correct_words": -7,
+      "edit_reduction": -10
+    },
+    {
+      "seed": 44,
+      "group": "both_wrong",
+      "samples": 257,
+      "net_correct_words": 0,
+      "edit_reduction": -1
+    }
+  ],
+  "training_groups": [
+    {
+      "seed": 42,
+      "group": "initial_hard",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 1.715934581567134,
+      "shuffle_epoch30_training_NLL": 1.643350553602717,
+      "rank_HR_fraction": 0.8105232838456384,
+      "shuffle_HR_fraction": 0.3337132051370356
+    },
+    {
+      "seed": 42,
+      "group": "initial_medium",
+      "samples": 5508,
+      "rank_epoch30_training_NLL": 0.2295858734728643,
+      "shuffle_epoch30_training_NLL": 0.2256227562633869,
+      "rank_HR_fraction": 0.17226354143189843,
+      "shuffle_HR_fraction": 0.3339719029374202
+    },
+    {
+      "seed": 42,
+      "group": "initial_easy",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 0.03723061613170161,
+      "shuffle_epoch30_training_NLL": 0.038429155866744176,
+      "rank_HR_fraction": 0.01723824849877585,
+      "shuffle_HR_fraction": 0.3323106015541349
+    },
+    {
+      "seed": 43,
+      "group": "initial_hard",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 1.7195416197433198,
+      "shuffle_epoch30_training_NLL": 1.6359470664252862,
+      "rank_HR_fraction": 0.8111870158982611,
+      "shuffle_HR_fraction": 0.3343205825814168
+    },
+    {
+      "seed": 43,
+      "group": "initial_medium",
+      "samples": 5508,
+      "rank_epoch30_training_NLL": 0.22961121140577395,
+      "shuffle_epoch30_training_NLL": 0.22555093587313446,
+      "rank_HR_fraction": 0.1706733779079959,
+      "shuffle_HR_fraction": 0.3335023664638269
+    },
+    {
+      "seed": 43,
+      "group": "initial_easy",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 0.0334652368026632,
+      "shuffle_epoch30_training_NLL": 0.03582490052853951,
+      "rank_HR_fraction": 0.018164968723192426,
+      "shuffle_HR_fraction": 0.3321728458451
+    },
+    {
+      "seed": 44,
+      "group": "initial_hard",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 1.7174079144431935,
+      "shuffle_epoch30_training_NLL": 1.6397073619518738,
+      "rank_HR_fraction": 0.8099472145169471,
+      "shuffle_HR_fraction": 0.33390731545431207
+    },
+    {
+      "seed": 44,
+      "group": "initial_medium",
+      "samples": 5508,
+      "rank_epoch30_training_NLL": 0.26432789240254206,
+      "shuffle_epoch30_training_NLL": 0.2594541149449113,
+      "rank_HR_fraction": 0.17249517942553777,
+      "shuffle_HR_fraction": 0.3330516114491774
+    },
+    {
+      "seed": 44,
+      "group": "initial_easy",
+      "samples": 5507,
+      "rank_epoch30_training_NLL": 0.0319217730165151,
+      "shuffle_epoch30_training_NLL": 0.03334646488763623,
+      "rank_HR_fraction": 0.017582637771363093,
+      "shuffle_HR_fraction": 0.33303694983813703
+    }
+  ],
+  "diagnosis": "reproduction/results/textzoom/aq-diagnosis/diagnosis.json",
+  "original_stage_unchanged": true
+}

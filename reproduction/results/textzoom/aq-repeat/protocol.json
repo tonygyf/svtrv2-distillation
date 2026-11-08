@@ -1,0 +1,53 @@
+{
+  "new_jobs": [
+    {
+      "code": "AQ-Rank",
+      "seed": 43
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 43
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 44
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 44
+    }
+  ],
+  "reused_seeds": [
+    42
+  ],
+  "max_new_runs": 4,
+  "max_gpus": 2,
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "code": "Unmodified reproduction.textzoom.explore70.train; all source SHA256 locked from original preflight",
+  "epochs": 30,
+  "steps": 3900,
+  "batch_size": 128,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "main_realLR": true,
+  "official_Tiny_MSR_SGM": true,
+  "MR_fraction": 0.1875,
+  "known_seed42": {
+    "CER_improvement_pp": 0.348594004183128,
+    "word_change_pp": -0.23894862604540024,
+    "last5_CER_mean": 0.5623983267487792
+  },
+  "rationale": "Exploratory seed42 character signal with unresolved word trade-off; train-difficulty association does not prove optimal quality. New seeds test replication, not a new algorithm.",
+  "primary": "Paired AQ-Rank vs AQ-Shuffle, fixed Last. CER primary, word accuracy jointly required to claim overall improvement; Best separately by dev word accuracy.",
+  "secondary": "Paired same seeds with existing doubleLR; reverse and fixed courses are descriptive references",
+  "uncertainty": "Shared-ID image and crossed seed-image bootstrap; report all individual seeds, directions and uncertainty; Dev837 reused, no confirmatory significance or independent generalization claim",
+  "decision": "If CER direction is inconsistent or mean word accuracy decreases, pause this hard-to-HR mapping. Consistent CER alone is only a character-error candidate, not success at70% words. Never add variants/seeds/epochs automatically.",
+  "no_algorithm_changes": true,
+  "no_test_or_ESTR_inference": true,
+  "stop_after_four": true
+}

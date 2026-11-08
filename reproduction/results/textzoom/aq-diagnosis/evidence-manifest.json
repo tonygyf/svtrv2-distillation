@@ -1,0 +1,41 @@
+{
+  "files": {
+    "reproduction/results/textzoom/comprehensive-audit-20261108/dev-image-features.json": {
+      "sha256": "1c945b0a72572d53bb5c6bdcefc8c7912e122069dd36cb8a556e95e4ed69f5c5",
+      "bytes": 442836
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/events.jsonl": {
+      "sha256": "729fc185ef01f0a9508c1a94b3956ff346dbe67a5ea83148a0f3c286897cad41",
+      "bytes": 153335
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/last-dev-predictions.jsonl": {
+      "sha256": "13665644f218291ef446ab312539d733c23142f72250428787b1a47bb50c787f",
+      "bytes": 105302
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/events.jsonl": {
+      "sha256": "648d8f57dd3c0b76a901a78704a5da6fad5e63bb7e3e92bddfb403a5afad9089",
+      "bytes": 153059
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last-dev-predictions.jsonl": {
+      "sha256": "9d87df69c091f18e0c9f8e8fdb3f76484a746235c4ef4bdb563da59bea3940e5",
+      "bytes": 105306
+    },
+    "reproduction/runs/textzoom-domain/Domain-L-seed42/events.jsonl": {
+      "sha256": "3518188a2f5337a735d9ea6f990c287239c4dcdd7ff5e3fa4f94c78fdf0f329d",
+      "bytes": 140007
+    },
+    "reproduction/runs/textzoom-domain/Domain-L-seed42/last-dev-predictions.jsonl": {
+      "sha256": "5bb1c2330d4f016fa5b51e1d7c50b366a7cc938a4f814f830625b5e8b6670331",
+      "bytes": 105301
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Rank-seed42/quality-trace.npz": {
+      "sha256": "3f0a6bcfd785fac2f6a75b3655bed062d7180122d60dd325d381baaf78d8874b",
+      "bytes": 2332968
+    },
+    "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/quality-trace.npz": {
+      "sha256": "f3dfb75e584c77e0417273738a7ed47247ad40ef038ae5396d89ab73533bfd1b",
+      "bytes": 2339802
+    }
+  },
+  "all_rechecked_unchanged": true
+}

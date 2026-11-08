@@ -1,0 +1,22 @@
+{
+  "experiment": "训练难度自适应 seed43",
+  "seed": 43,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-explore70/AQ-Rank-seed43/best.pth",
+  "input_protocol": "official MSR nativeLR ratio; official SGM paired auxiliary training",
+  "normalization": "lower_alnum",
+  "predictions_file": "/workspace/reproduction/runs/textzoom-explore70/AQ-Rank-seed43/best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/开发集837",
+      "condition": "lr",
+      "accuracy": 0.6869772998805257,
+      "cer": 0.1875435742505229,
+      "samples": 837,
+      "character_errors": 807,
+      "characters": 4303,
+      "correct": 575
+    }
+  ],
+  "selection": "Paired replication; exploratory reused Dev837, fixed Last primary"
+}

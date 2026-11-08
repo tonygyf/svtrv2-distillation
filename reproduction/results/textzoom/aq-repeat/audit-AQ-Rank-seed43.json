@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "code": "AQ-Rank",
+  "seed": 43,
+  "epochs": 30,
+  "steps": 3900,
+  "encoder_ctc_sgm_updated": true,
+  "initialization_and_primary_stream_matched": true,
+  "teacher_absent": true,
+  "official_learning_rates_matched": true,
+  "finite_sampled_gradients": true,
+  "CTC_infeasible_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "checks": {
+    "last": {
+      "epoch": 30,
+      "step": 3900,
+      "sha256": "6b2fe2206bc7ae492919cb0988463106409f2d062fca80913d683528729e43f4"
+    },
+    "best": {
+      "epoch": 24,
+      "step": 3120,
+      "sha256": "bef60549f83a1fb00166b51ddcaab7a7eac65f24deb61ed52a4366c92b2c2e10"
+    }
+  },
+  "selector_replayed": true,
+  "common_prefix20_verified": false,
+  "no_test_inference": true
+}

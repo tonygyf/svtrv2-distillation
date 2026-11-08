@@ -5,6 +5,7 @@ from fastapi import APIRouter,HTTPException
 from fastapi.responses import FileResponse
 
 ROOT=Path('/home/gyf/svtrv2-distillation');OUT=ROOT/'reproduction/results/textzoom/explore70-v1'
+REPEAT=OUT.parent/'aq-repeat';DIAGNOSIS=OUT.parent/'aq-diagnosis'
 CODES=['Aligned-E1','Domain-L','StageAux-S1','Order-Reverse','Order-Mixed','End-HMH','AQ-Rank','AQ-Shuffle']
 
 def folder(code,seed):
@@ -24,7 +25,8 @@ def make_router(error_loader):
     router=APIRouter()
     @router.get('/api/explore70')
     def data():
-        p=OUT/'comparison.json';result=json.loads(p.read_text()) if p.exists() else dict(rows=[],summary={},comparisons=[])
+        current=REPEAT if (REPEAT/'protocol.json').exists() else OUT
+        p=current/'comparison.json';result=json.loads(p.read_text()) if p.exists() else dict(rows=[],summary={},comparisons=[])
         if not p.exists():
             for code in CODES:
                 for seed in [42,43,44]:
@@ -41,8 +43,13 @@ def make_router(error_loader):
                     for key in ['accuracy','cer']:
                         values=[r[key] for r in rows];item[key+'_mean']=statistics.mean(values);item[key+'_std']=statistics.stdev(values) if len(values)>1 else None
                     result['summary'][kind].append(item)
-        for key,name in [('progress','progress.json'),('independent_validation','independent-validation-register.json')]:
-            p=OUT/name;result[key]=json.loads(p.read_text()) if p.exists() else None
+        p=current/'progress.json';result['progress']=json.loads(p.read_text()) if p.exists() else None
+        for key,p in [('independent_validation',OUT/'independent-validation-register.json'),('diagnosis',DIAGNOSIS/'diagnosis.json')]:
+            result[key]=json.loads(p.read_text()) if p.exists() else None
+        if current==REPEAT and (OUT/'comparison.json').exists():
+            old=json.loads((OUT/'comparison.json').read_text());comparisons={r['key']:r for r in old.get('comparisons',[])}
+            comparisons.update({r['key']:r for r in result.get('comparisons',[])});result['comparisons']=list(comparisons.values())
+        result['stage']='replication' if current==REPEAT else 'seed42_exploration'
         return result
     @router.get('/api/explore70/curves')
     def curves(code:str='AQ-Rank',seed:int=42):
@@ -52,9 +59,16 @@ def make_router(error_loader):
         return error_loader(folder(candidate,seed),folder(control,seed),kind,category,offset,limit)
     @router.get('/api/explore70/export.{kind}')
     def export(kind:str):
-        mapping=dict(json='comparison.json',report='中文实验总结.md',csv='metrics.csv',paired='paired-differences.csv',protocol='protocol.json',validation='independent-validation-register.json')
+        current=REPEAT if (REPEAT/'protocol.json').exists() else OUT
+        if kind=='original':return FileResponse(OUT/'中文实验总结.md',filename='seed42探索与HMH复核.md')
+        diagnosis=dict(diagnosis='中文机制诊断.md',cases='changed-cases.csv',groups='dev-groups.csv',thresholds='quality-rank-thresholds.csv')
+        if kind in diagnosis:
+            path=DIAGNOSIS/diagnosis[kind]
+            if not path.exists():raise HTTPException(404,'诊断尚未生成')
+            return FileResponse(path,filename=path.name)
+        mapping=dict(json='comparison.json',report='中文三种子复核.md' if current==REPEAT else '中文实验总结.md',csv='metrics.csv',paired='paired-differences.csv',protocol='protocol.json',validation='independent-validation-register.json')
         if kind not in mapping:raise HTTPException(404,'未知导出')
-        path=OUT/mapping[kind]
+        path=(OUT if kind=='validation' else current)/mapping[kind]
         if not path.exists():raise HTTPException(404,'尚未生成')
         return FileResponse(path,filename=path.name)
     return router

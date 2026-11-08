@@ -1,0 +1,7 @@
+code,group,samples,HR_fraction_epochs2_30,HR_at_least80percent_fraction
+AQ-Rank,initial_hard,5507,0.8105232838456385,0.6809515162520429
+AQ-Rank,initial_medium,5508,0.17226354143189843,0.01978939724037763
+AQ-Rank,initial_easy,5507,0.01723824849877585,0.0
+AQ-Shuffle,initial_hard,5507,0.3337132051370356,0.0
+AQ-Shuffle,initial_medium,5508,0.3339719029374202,0.0
+AQ-Shuffle,initial_easy,5507,0.33231060155413483,0.0

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "single_page_replication": true,
+  "diagnostic_edit_decomposition": true,
+  "training_groups_separate": true,
+  "final_metric_bars": true,
+  "real_error_images": true,
+  "browser_errors": []
+}

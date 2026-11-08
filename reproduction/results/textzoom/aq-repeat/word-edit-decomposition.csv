@@ -1,0 +1,13 @@
+seed,group,samples,net_correct_words,edit_reduction
+42,both_correct,562,0,0
+42,corrected,6,6,9
+42,regressed,8,-8,-8
+42,both_wrong,261,0,14
+43,both_correct,565,0,0
+43,corrected,9,9,11
+43,regressed,4,-4,-4
+43,both_wrong,259,0,2
+44,both_correct,567,0,0
+44,corrected,6,6,6
+44,regressed,7,-7,-10
+44,both_wrong,257,0,-1

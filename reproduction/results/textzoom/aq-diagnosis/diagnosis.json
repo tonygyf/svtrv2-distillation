@@ -1,0 +1,1061 @@
+{
+  "status": "complete",
+  "scope": "Existing-file CPU diagnosis, no new training/inference/test access",
+  "dev": {
+    "groups": [
+      {
+        "group": "all",
+        "samples": 837,
+        "characters": 4303,
+        "rank_correct": 568,
+        "shuffle_correct": 570,
+        "word_net_correct": -2,
+        "rank_edits": 794,
+        "shuffle_edits": 809,
+        "edit_reduction": 15,
+        "cer_improvement_pp": 0.348594004183128
+      },
+      {
+        "group": "verdict/both_wrong",
+        "samples": 261,
+        "characters": 1600,
+        "rank_correct": 0,
+        "shuffle_correct": 0,
+        "word_net_correct": 0,
+        "rank_edits": 786,
+        "shuffle_edits": 800,
+        "edit_reduction": 14,
+        "cer_improvement_pp": 0.875
+      },
+      {
+        "group": "shuffle_edits/1",
+        "samples": 85,
+        "characters": 428,
+        "rank_correct": 4,
+        "shuffle_correct": 0,
+        "word_net_correct": 4,
+        "rank_edits": 94,
+        "shuffle_edits": 85,
+        "edit_reduction": -9,
+        "cer_improvement_pp": -2.102803738317757
+      },
+      {
+        "group": "fixed_doubleLR_edits/1",
+        "samples": 84,
+        "characters": 444,
+        "rank_correct": 12,
+        "shuffle_correct": 13,
+        "word_net_correct": -1,
+        "rank_edits": 87,
+        "shuffle_edits": 78,
+        "edit_reduction": -9,
+        "cer_improvement_pp": -2.027027027027027
+      },
+      {
+        "group": "length/5-8",
+        "samples": 309,
+        "characters": 1944,
+        "rank_correct": 184,
+        "shuffle_correct": 185,
+        "word_net_correct": -1,
+        "rank_edits": 372,
+        "shuffle_edits": 380,
+        "edit_reduction": 8,
+        "cer_improvement_pp": 0.411522633744856
+      },
+      {
+        "group": "repeat/False",
+        "samples": 740,
+        "characters": 3594,
+        "rank_correct": 509,
+        "shuffle_correct": 513,
+        "word_net_correct": -4,
+        "rank_edits": 671,
+        "shuffle_edits": 677,
+        "edit_reduction": 6,
+        "cer_improvement_pp": 0.1669449081803005
+      },
+      {
+        "group": "quality/proxy_middle",
+        "samples": 276,
+        "characters": 1418,
+        "rank_correct": 202,
+        "shuffle_correct": 203,
+        "word_net_correct": -1,
+        "rank_edits": 202,
+        "shuffle_edits": 204,
+        "edit_reduction": 2,
+        "cer_improvement_pp": 0.14104372355430184
+      },
+      {
+        "group": "verdict/both_correct",
+        "samples": 562,
+        "characters": 2602,
+        "rank_correct": 562,
+        "shuffle_correct": 562,
+        "word_net_correct": 0,
+        "rank_edits": 0,
+        "shuffle_edits": 0,
+        "edit_reduction": 0,
+        "cer_improvement_pp": 0.0
+      },
+      {
+        "group": "shuffle_edits/0",
+        "samples": 570,
+        "characters": 2654,
+        "rank_correct": 562,
+        "shuffle_correct": 570,
+        "word_net_correct": -8,
+        "rank_edits": 8,
+        "shuffle_edits": 0,
+        "edit_reduction": -8,
+        "cer_improvement_pp": -0.30143180105501133
+      },
+      {
+        "group": "fixed_doubleLR_edits/0",
+        "samples": 568,
+        "characters": 2629,
+        "rank_correct": 554,
+        "shuffle_correct": 557,
+        "word_net_correct": -3,
+        "rank_edits": 15,
+        "shuffle_edits": 13,
+        "edit_reduction": -2,
+        "cer_improvement_pp": -0.07607455306200075
+      },
+      {
+        "group": "length/1-4",
+        "samples": 401,
+        "characters": 1108,
+        "rank_correct": 311,
+        "shuffle_correct": 311,
+        "word_net_correct": 0,
+        "rank_edits": 168,
+        "shuffle_edits": 173,
+        "edit_reduction": 5,
+        "cer_improvement_pp": 0.45126353790613716
+      },
+      {
+        "group": "quality/proxy_low",
+        "samples": 282,
+        "characters": 1524,
+        "rank_correct": 185,
+        "shuffle_correct": 184,
+        "word_net_correct": 1,
+        "rank_edits": 262,
+        "shuffle_edits": 273,
+        "edit_reduction": 11,
+        "cer_improvement_pp": 0.7217847769028871
+      },
+      {
+        "group": "repeat/True",
+        "samples": 97,
+        "characters": 709,
+        "rank_correct": 59,
+        "shuffle_correct": 57,
+        "word_net_correct": 2,
+        "rank_edits": 123,
+        "shuffle_edits": 132,
+        "edit_reduction": 9,
+        "cer_improvement_pp": 1.2693935119887165
+      },
+      {
+        "group": "quality/proxy_high",
+        "samples": 279,
+        "characters": 1361,
+        "rank_correct": 181,
+        "shuffle_correct": 183,
+        "word_net_correct": -2,
+        "rank_edits": 330,
+        "shuffle_edits": 332,
+        "edit_reduction": 2,
+        "cer_improvement_pp": 0.14695077149155034
+      },
+      {
+        "group": "length/9+",
+        "samples": 116,
+        "characters": 1251,
+        "rank_correct": 62,
+        "shuffle_correct": 63,
+        "word_net_correct": -1,
+        "rank_edits": 254,
+        "shuffle_edits": 256,
+        "edit_reduction": 2,
+        "cer_improvement_pp": 0.15987210231814547
+      },
+      {
+        "group": "shuffle_edits/2",
+        "samples": 52,
+        "characters": 251,
+        "rank_correct": 1,
+        "shuffle_correct": 0,
+        "word_net_correct": 1,
+        "rank_edits": 104,
+        "shuffle_edits": 104,
+        "edit_reduction": 0,
+        "cer_improvement_pp": 0.0
+      },
+      {
+        "group": "fixed_doubleLR_edits/2",
+        "samples": 51,
+        "characters": 220,
+        "rank_correct": 0,
+        "shuffle_correct": 0,
+        "word_net_correct": 0,
+        "rank_edits": 101,
+        "shuffle_edits": 104,
+        "edit_reduction": 3,
+        "cer_improvement_pp": 1.3636363636363635
+      },
+      {
+        "group": "shuffle_edits/3",
+        "samples": 130,
+        "characters": 970,
+        "rank_correct": 1,
+        "shuffle_correct": 0,
+        "word_net_correct": 1,
+        "rank_edits": 588,
+        "shuffle_edits": 620,
+        "edit_reduction": 32,
+        "cer_improvement_pp": 3.2989690721649483
+      },
+      {
+        "group": "fixed_doubleLR_edits/3",
+        "samples": 134,
+        "characters": 1010,
+        "rank_correct": 2,
+        "shuffle_correct": 0,
+        "word_net_correct": 2,
+        "rank_edits": 591,
+        "shuffle_edits": 614,
+        "edit_reduction": 23,
+        "cer_improvement_pp": 2.277227722772277
+      },
+      {
+        "group": "verdict/regressed",
+        "samples": 8,
+        "characters": 52,
+        "rank_correct": 0,
+        "shuffle_correct": 8,
+        "word_net_correct": -8,
+        "rank_edits": 8,
+        "shuffle_edits": 0,
+        "edit_reduction": -8,
+        "cer_improvement_pp": -15.384615384615385
+      },
+      {
+        "group": "length/0",
+        "samples": 11,
+        "characters": 0,
+        "rank_correct": 11,
+        "shuffle_correct": 11,
+        "word_net_correct": 0,
+        "rank_edits": 0,
+        "shuffle_edits": 0,
+        "edit_reduction": 0,
+        "cer_improvement_pp": null
+      },
+      {
+        "group": "verdict/corrected",
+        "samples": 6,
+        "characters": 49,
+        "rank_correct": 6,
+        "shuffle_correct": 0,
+        "word_net_correct": 6,
+        "rank_edits": 0,
+        "shuffle_edits": 9,
+        "edit_reduction": 9,
+        "cer_improvement_pp": 18.367346938775512
+      }
+    ],
+    "total_edit_reduction": 15,
+    "gross_edit_reduction": 61,
+    "gross_added_errors": 46,
+    "images_edit_improved": 48,
+    "images_edit_worsened": 42,
+    "images_edits_tied": 747,
+    "largest_single_gain": 3,
+    "top5_share_of_gross_gain": 0.19672131147540983,
+    "leave_one_image_out_net_edit_range": [
+      12,
+      17
+    ],
+    "optimal_edit_type_reduction_ranges": {
+      "replace": [
+        -22,
+        36
+      ],
+      "delete": [
+        -12,
+        17
+      ],
+      "insert": [
+        -9,
+        20
+      ]
+    },
+    "ambiguous_type_samples": {
+      "replace": 16,
+      "delete": 16,
+      "insert": 16
+    },
+    "caveat": "Dev groups are posthoc descriptions. Final control-error strata are not randomized pretreatment strata; overlapping groups cannot be summed. Edit type ranges are marginal bounds, not jointly additive."
+  },
+  "training": {
+    "train_samples": 16522,
+    "dev_samples": 837,
+    "ID_intersection": 0,
+    "all30_assignments_replayed": true,
+    "first_epoch_scores_exact": true,
+    "mapping": "Previous epoch CTC NLL/encoded target length; highest third HR, middle MR, lowest LR; per-epoch rotating count remainder; missing/infeasible median",
+    "domain_switch_fraction_epoch1_to2": 0.6729814792398015,
+    "mean_switch_fraction_epoch2_to30": 0.24883488681757657,
+    "initial_raw_word_length_score_spearman": 0.07708674492988028,
+    "behavior": [
+      {
+        "code": "AQ-Rank",
+        "group": "initial_hard",
+        "samples": 5507,
+        "HR_fraction_epochs2_30": 0.8105232838456385,
+        "HR_at_least80percent_fraction": 0.6809515162520429
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_medium",
+        "samples": 5508,
+        "HR_fraction_epochs2_30": 0.17226354143189843,
+        "HR_at_least80percent_fraction": 0.01978939724037763
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_easy",
+        "samples": 5507,
+        "HR_fraction_epochs2_30": 0.01723824849877585,
+        "HR_at_least80percent_fraction": 0.0
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_hard",
+        "samples": 5507,
+        "HR_fraction_epochs2_30": 0.3337132051370356,
+        "HR_at_least80percent_fraction": 0.0
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_medium",
+        "samples": 5508,
+        "HR_fraction_epochs2_30": 0.3339719029374202,
+        "HR_at_least80percent_fraction": 0.0
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_easy",
+        "samples": 5507,
+        "HR_fraction_epochs2_30": 0.33231060155413483,
+        "HR_at_least80percent_fraction": 0.0
+      }
+    ],
+    "trajectory": [
+      {
+        "code": "AQ-Rank",
+        "group": "initial_hard",
+        "epoch": 1,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 3.302315451065425,
+        "median_training_NLL": 3.1387205123901367
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_hard",
+        "epoch": 10,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 2.171339405532364,
+        "median_training_NLL": 1.9387997388839722
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_hard",
+        "epoch": 20,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 1.826282899314783,
+        "median_training_NLL": 1.4481689929962158
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_hard",
+        "epoch": 30,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 1.715934581567134,
+        "median_training_NLL": 1.3424391746520996
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_medium",
+        "epoch": 1,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.394990631152192,
+        "median_training_NLL": 0.2850992977619171
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_medium",
+        "epoch": 10,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.3158189836462815,
+        "median_training_NLL": 0.06516264751553535
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_medium",
+        "epoch": 20,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.2584071202818965,
+        "median_training_NLL": 0.031828416511416435
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_medium",
+        "epoch": 30,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.2295858734728643,
+        "median_training_NLL": 0.024043839424848557
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_easy",
+        "epoch": 1,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.011255047836944329,
+        "median_training_NLL": 0.0072707124054431915
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_easy",
+        "epoch": 10,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.045489482766295886,
+        "median_training_NLL": 0.0010547344572842121
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_easy",
+        "epoch": 20,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.046683541877411056,
+        "median_training_NLL": 0.0005915822694078088
+      },
+      {
+        "code": "AQ-Rank",
+        "group": "initial_easy",
+        "epoch": 30,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.03723061613170161,
+        "median_training_NLL": 0.0005432014004327357
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_hard",
+        "epoch": 1,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 3.302315451065425,
+        "median_training_NLL": 3.1387205123901367
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_hard",
+        "epoch": 10,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 2.108157146427425,
+        "median_training_NLL": 1.8571081161499023
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_hard",
+        "epoch": 20,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 1.7532355439911171,
+        "median_training_NLL": 1.35337233543396
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_hard",
+        "epoch": 30,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 1.643350553602717,
+        "median_training_NLL": 1.2155152559280396
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_medium",
+        "epoch": 1,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.394990631152192,
+        "median_training_NLL": 0.2850992977619171
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_medium",
+        "epoch": 10,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.31179947629280874,
+        "median_training_NLL": 0.06622995808720589
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_medium",
+        "epoch": 20,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.25177078931542995,
+        "median_training_NLL": 0.035479554906487465
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_medium",
+        "epoch": 30,
+        "samples": 5508,
+        "finite_scores": 5506,
+        "mean_training_NLL": 0.2256227562633869,
+        "median_training_NLL": 0.027288303710520267
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_easy",
+        "epoch": 1,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.011255047836944329,
+        "median_training_NLL": 0.0072707124054431915
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_easy",
+        "epoch": 10,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.04628873537809162,
+        "median_training_NLL": 0.0011478656670078635
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_easy",
+        "epoch": 20,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.04674541604668479,
+        "median_training_NLL": 0.0007274042582139373
+      },
+      {
+        "code": "AQ-Shuffle",
+        "group": "initial_easy",
+        "epoch": 30,
+        "samples": 5507,
+        "finite_scores": 5507,
+        "mean_training_NLL": 0.038429155866744176,
+        "median_training_NLL": 0.0006510061793960631
+      }
+    ],
+    "quality_thresholds": [
+      {
+        "epoch": 2,
+        "source_training_epoch": 1,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 1.185168743133545,
+        "MR_max_difficulty": 1.1849009990692139,
+        "MR_min_difficulty": 0.04123968631029129,
+        "LR_max_difficulty": 0.041220176964998245
+      },
+      {
+        "epoch": 3,
+        "source_training_epoch": 2,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.9592871069908142,
+        "MR_max_difficulty": 0.9587641358375549,
+        "MR_min_difficulty": 0.02122541517019272,
+        "LR_max_difficulty": 0.021207118406891823
+      },
+      {
+        "epoch": 4,
+        "source_training_epoch": 3,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.8939036726951599,
+        "MR_max_difficulty": 0.8937456011772156,
+        "MR_min_difficulty": 0.015559762716293335,
+        "LR_max_difficulty": 0.015555634163320065
+      },
+      {
+        "epoch": 5,
+        "source_training_epoch": 4,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.8007691502571106,
+        "MR_max_difficulty": 0.8007354140281677,
+        "MR_min_difficulty": 0.01341365184634924,
+        "LR_max_difficulty": 0.013412845320999622
+      },
+      {
+        "epoch": 6,
+        "source_training_epoch": 5,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.7337815165519714,
+        "MR_max_difficulty": 0.7336429357528687,
+        "MR_min_difficulty": 0.010809390805661678,
+        "LR_max_difficulty": 0.01079785730689764
+      },
+      {
+        "epoch": 7,
+        "source_training_epoch": 6,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.69841468334198,
+        "MR_max_difficulty": 0.698000967502594,
+        "MR_min_difficulty": 0.010203386656939983,
+        "LR_max_difficulty": 0.010200564749538898
+      },
+      {
+        "epoch": 8,
+        "source_training_epoch": 7,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.6304450631141663,
+        "MR_max_difficulty": 0.62994384765625,
+        "MR_min_difficulty": 0.008785678073763847,
+        "LR_max_difficulty": 0.008783889934420586
+      },
+      {
+        "epoch": 9,
+        "source_training_epoch": 8,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.5920155048370361,
+        "MR_max_difficulty": 0.591960072517395,
+        "MR_min_difficulty": 0.007320818956941366,
+        "LR_max_difficulty": 0.007320352829992771
+      },
+      {
+        "epoch": 10,
+        "source_training_epoch": 9,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.5417219996452332,
+        "MR_max_difficulty": 0.5417175889015198,
+        "MR_min_difficulty": 0.006616013590246439,
+        "LR_max_difficulty": 0.00661425618454814
+      },
+      {
+        "epoch": 11,
+        "source_training_epoch": 10,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.5223307013511658,
+        "MR_max_difficulty": 0.5221824645996094,
+        "MR_min_difficulty": 0.005910377949476242,
+        "LR_max_difficulty": 0.0058998363092541695
+      },
+      {
+        "epoch": 12,
+        "source_training_epoch": 11,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.4880700409412384,
+        "MR_max_difficulty": 0.48805317282676697,
+        "MR_min_difficulty": 0.005328979343175888,
+        "LR_max_difficulty": 0.005326839163899422
+      },
+      {
+        "epoch": 13,
+        "source_training_epoch": 12,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.4687296450138092,
+        "MR_max_difficulty": 0.46871399879455566,
+        "MR_min_difficulty": 0.004732498433440924,
+        "LR_max_difficulty": 0.004727921914309263
+      },
+      {
+        "epoch": 14,
+        "source_training_epoch": 13,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.4316430389881134,
+        "MR_max_difficulty": 0.43158969283103943,
+        "MR_min_difficulty": 0.0046174535527825356,
+        "LR_max_difficulty": 0.004608576186001301
+      },
+      {
+        "epoch": 15,
+        "source_training_epoch": 14,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.4252167046070099,
+        "MR_max_difficulty": 0.42484983801841736,
+        "MR_min_difficulty": 0.004034208133816719,
+        "LR_max_difficulty": 0.004026839509606361
+      },
+      {
+        "epoch": 16,
+        "source_training_epoch": 15,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.4025144875049591,
+        "MR_max_difficulty": 0.402359277009964,
+        "MR_min_difficulty": 0.004154503345489502,
+        "LR_max_difficulty": 0.0041442918591201305
+      },
+      {
+        "epoch": 17,
+        "source_training_epoch": 16,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.3813837170600891,
+        "MR_max_difficulty": 0.381116658449173,
+        "MR_min_difficulty": 0.0034480516333132982,
+        "LR_max_difficulty": 0.0034476418513804674
+      },
+      {
+        "epoch": 18,
+        "source_training_epoch": 17,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.36329886317253113,
+        "MR_max_difficulty": 0.3629615008831024,
+        "MR_min_difficulty": 0.003386318450793624,
+        "LR_max_difficulty": 0.0033845785073935986
+      },
+      {
+        "epoch": 19,
+        "source_training_epoch": 18,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.3432970345020294,
+        "MR_max_difficulty": 0.3432415723800659,
+        "MR_min_difficulty": 0.0032306343782693148,
+        "LR_max_difficulty": 0.0032298483420163393
+      },
+      {
+        "epoch": 20,
+        "source_training_epoch": 19,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.35225561261177063,
+        "MR_max_difficulty": 0.3522234559059143,
+        "MR_min_difficulty": 0.0030909585766494274,
+        "LR_max_difficulty": 0.0030872991774231195
+      },
+      {
+        "epoch": 21,
+        "source_training_epoch": 20,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.3411441743373871,
+        "MR_max_difficulty": 0.3411408066749573,
+        "MR_min_difficulty": 0.0029791633132845163,
+        "LR_max_difficulty": 0.0029779751785099506
+      },
+      {
+        "epoch": 22,
+        "source_training_epoch": 21,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.30668196082115173,
+        "MR_max_difficulty": 0.30634164810180664,
+        "MR_min_difficulty": 0.002787509001791477,
+        "LR_max_difficulty": 0.002787067322060466
+      },
+      {
+        "epoch": 23,
+        "source_training_epoch": 22,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.3041643798351288,
+        "MR_max_difficulty": 0.303682804107666,
+        "MR_min_difficulty": 0.0029176385141909122,
+        "LR_max_difficulty": 0.0029176250100135803
+      },
+      {
+        "epoch": 24,
+        "source_training_epoch": 23,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.29339414834976196,
+        "MR_max_difficulty": 0.29303765296936035,
+        "MR_min_difficulty": 0.0027900037821382284,
+        "LR_max_difficulty": 0.00278946734033525
+      },
+      {
+        "epoch": 25,
+        "source_training_epoch": 24,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.2999284565448761,
+        "MR_max_difficulty": 0.2998320162296295,
+        "MR_min_difficulty": 0.0027300771325826645,
+        "LR_max_difficulty": 0.0027282624505460262
+      },
+      {
+        "epoch": 26,
+        "source_training_epoch": 25,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.2993702292442322,
+        "MR_max_difficulty": 0.2985560894012451,
+        "MR_min_difficulty": 0.0028055619914084673,
+        "LR_max_difficulty": 0.0028053894639015198
+      },
+      {
+        "epoch": 27,
+        "source_training_epoch": 26,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.2955879271030426,
+        "MR_max_difficulty": 0.2953072786331177,
+        "MR_min_difficulty": 0.0026629185304045677,
+        "LR_max_difficulty": 0.002661482896655798
+      },
+      {
+        "epoch": 28,
+        "source_training_epoch": 27,
+        "HR_samples": 5508,
+        "MR_samples": 5507,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.27944421768188477,
+        "MR_max_difficulty": 0.27931657433509827,
+        "MR_min_difficulty": 0.002622179687023163,
+        "LR_max_difficulty": 0.002620773622766137
+      },
+      {
+        "epoch": 29,
+        "source_training_epoch": 28,
+        "HR_samples": 5507,
+        "MR_samples": 5508,
+        "LR_samples": 5507,
+        "HR_min_difficulty": 0.27665942907333374,
+        "MR_max_difficulty": 0.2763178050518036,
+        "MR_min_difficulty": 0.002581715816631913,
+        "LR_max_difficulty": 0.0025808527134358883
+      },
+      {
+        "epoch": 30,
+        "source_training_epoch": 29,
+        "HR_samples": 5507,
+        "MR_samples": 5507,
+        "LR_samples": 5508,
+        "HR_min_difficulty": 0.2807484269142151,
+        "MR_max_difficulty": 0.2807146906852722,
+        "MR_min_difficulty": 0.0027309758588671684,
+        "LR_max_difficulty": 0.0027264319360256195
+      }
+    ],
+    "caveat": "Training score is on PARSeq-augmented LR before that batch update, observed only once per ID per epoch at different student states. Initial groups are shared before policies diverge. Future score differences are policy associations, not per-image causal quality utility. No HR/MR/LR counterfactual performance or train word predictions were saved."
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.0
+    },
+    {
+      "epoch": 2,
+      "word_gain_pp": -0.11947431302270495,
+      "cer_improvement_pp": 0.4415524052986314
+    },
+    {
+      "epoch": 3,
+      "word_gain_pp": 0.8363201911589013,
+      "cer_improvement_pp": 0.16267720195212443
+    },
+    {
+      "epoch": 4,
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": 0.09295840111550047
+    },
+    {
+      "epoch": 5,
+      "word_gain_pp": 0.5973715651135025,
+      "cer_improvement_pp": 0.37183360446200187
+    },
+    {
+      "epoch": 6,
+      "word_gain_pp": 0.8363201911589013,
+      "cer_improvement_pp": -0.04647920055775023
+    },
+    {
+      "epoch": 7,
+      "word_gain_pp": -0.5973715651135025,
+      "cer_improvement_pp": -0.48803160585637884
+    },
+    {
+      "epoch": 8,
+      "word_gain_pp": 0.7168458781362075,
+      "cer_improvement_pp": 0.11619800139437697
+    },
+    {
+      "epoch": 9,
+      "word_gain_pp": 0.4778972520908087,
+      "cer_improvement_pp": 0.4183128050197549
+    },
+    {
+      "epoch": 10,
+      "word_gain_pp": 0.4778972520907976,
+      "cer_improvement_pp": 0.25563560306762767
+    },
+    {
+      "epoch": 11,
+      "word_gain_pp": 0.35842293906810374,
+      "cer_improvement_pp": 0.37183360446200464
+    },
+    {
+      "epoch": 12,
+      "word_gain_pp": 0.4778972520907976,
+      "cer_improvement_pp": 0.5809900069718793
+    },
+    {
+      "epoch": 13,
+      "word_gain_pp": -0.11947431302270495,
+      "cer_improvement_pp": 0.32535440390425163
+    },
+    {
+      "epoch": 14,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.32535440390425163
+    },
+    {
+      "epoch": 15,
+      "word_gain_pp": -0.5973715651135025,
+      "cer_improvement_pp": 0.1626772019521272
+    },
+    {
+      "epoch": 16,
+      "word_gain_pp": 0.35842293906809264,
+      "cer_improvement_pp": 0.1859168022310037
+    },
+    {
+      "epoch": 17,
+      "word_gain_pp": 0.2389486260454099,
+      "cer_improvement_pp": 0.20915640250987744
+    },
+    {
+      "epoch": 18,
+      "word_gain_pp": -0.35842293906810374,
+      "cer_improvement_pp": 0.2788752033465042
+    },
+    {
+      "epoch": 19,
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": 0.3253544039042544
+    },
+    {
+      "epoch": 20,
+      "word_gain_pp": 0.4778972520907976,
+      "cer_improvement_pp": 0.650708807808506
+    },
+    {
+      "epoch": 21,
+      "word_gain_pp": 0.4778972520907976,
+      "cer_improvement_pp": 0.37183360446200464
+    },
+    {
+      "epoch": 22,
+      "word_gain_pp": -0.35842293906810374,
+      "cer_improvement_pp": 0.09295840111550047
+    },
+    {
+      "epoch": 23,
+      "word_gain_pp": -0.8363201911589013,
+      "cer_improvement_pp": 0.23239600278875117
+    },
+    {
+      "epoch": 24,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.4183128050197521
+    },
+    {
+      "epoch": 25,
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": 0.48803160585637884
+    },
+    {
+      "epoch": 26,
+      "word_gain_pp": -0.35842293906809264,
+      "cer_improvement_pp": 0.72042760864513
+    },
+    {
+      "epoch": 27,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.48803160585637884
+    },
+    {
+      "epoch": 28,
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": 0.5112712061352526
+    },
+    {
+      "epoch": 29,
+      "word_gain_pp": 0.11947431302270495,
+      "cer_improvement_pp": 0.7436672089240065
+    },
+    {
+      "epoch": 30,
+      "word_gain_pp": -0.2389486260453988,
+      "cer_improvement_pp": 0.34859400418312814
+    }
+  ],
+  "last5": {
+    "mean_CER_improvement_pp": 0.5623983267487792,
+    "positive_CER_epochs": 5
+  },
+  "limits": [
+    "Cannot attach training quality assignments to disjoint development IDs.",
+    "Correct hard-to-HR assignment does not establish HR is helpful for each hard image.",
+    "Seed42 and reused Dev837 do not establish stability or generalization.",
+    "No CTC blank/posterior paths analyzed."
+  ]
+}

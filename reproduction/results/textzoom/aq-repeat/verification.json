@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "formal_new_runs": 4,
+  "reused_seed42_unchanged": true,
+  "epochs": 30,
+  "steps": 3900,
+  "all_formal_run_audits_passed": true,
+  "paired_first_epoch_logs_exact_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selector_rules_unchanged": true,
+  "new_diagnosis_decision_unit_tests": 5,
+  "historical_input_files_rehashed_unchanged": 645,
+  "no_new_algorithm": true,
+  "no_new_test_or_ESTR_inference": true,
+  "experimental_GPUs_released": true,
+  "native_dashboard_browser_check": {
+    "status": "passed",
+    "single_page_replication": true,
+    "diagnostic_edit_decomposition": true,
+    "training_groups_separate": true,
+    "final_metric_bars": true,
+    "real_error_images": true,
+    "browser_errors": []
+  },
+  "report_sha256": "4b0e41a9f58e271021793371e9ee806d9999db20fdd549ad70b5a5528621c1a6",
+  "diagnosis_report_sha256": "b28905ba39e743ce6820f93e3b2660e0df2b813e1e9c9cd27c0aa3b8e524db9a",
+  "source_sha256": {
+    "reproduction/textzoom/aq_repeat.py": "ab993680c13ce806614ae6d3c2e5aae610468a86f2b016866e784560d2d16e14",
+    "reproduction/textzoom/aq_repeat_analysis.py": "d9ce7dfcc74347623eadded77e046b3254469298a0ee24af69eff1f53bbf55c9",
+    "reproduction/textzoom/diagnose_adaptive_quality.py": "2665ffbd34f062b2f75cd94ca2e02da8c8f14aebef8e98273e849630dfe79156",
+    "reproduction/tests/test_adaptive_quality_diagnosis.py": "b9dc917f6afdf8098ce9050bc8979f555df4195d1ae97093b7f188849c912e4c"
+  }
+}
