@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "new_courses": [
+    "reverse",
+    "mr",
+    "mixed"
+  ],
+  "reused": "StageAux-S1, Domain-H, Domain-L and Aligned-E1 seed42; no reruns",
+  "epochs": 30,
+  "steps": 3900,
+  "primary": "fixed Last development CER with word accuracy jointly reported; Best auxiliary",
+  "main": "Real LR every update; official SGM/MSR/optimizer/loss unchanged",
+  "auxiliary": "reverse LR10 MR10 HR10; fixed MR30; per-image balanced mixed HR10 MR10 LR10 with random order over30 visits",
+  "mixed": "Private NumPy generator seed42+20261108; exact ten visits of each auxiliary domain for each training ID; main order/augmentation/model RNG untouched",
+  "weights": "main0.5 auxiliary0.5 all3900 updates;2 supervised forwards per microbatch;MR unchanged3/16",
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "max_parallel_gpus": 2,
+  "no_test_inference": true,
+  "no_tuning": true,
+  "no_adaptive_controller": true,
+  "continuation": "Only single-seed mechanism screen in this queue. Inspect S1 vs mixed/reverse to assess order; prioritize balanced mixed replication before any adaptive controller. No automatic seed expansion or new module."
+}

@@ -32,7 +32,7 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html'))
 REPEAT=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux-repeat')
 repeat_dev_ids=None
 REPEAT_CODES=['Aligned-E1','Domain-H','Domain-HK','StageAux-S1','StageAux-S2']
@@ -47,6 +47,43 @@ def repeat_events(folder):
             try:result.append(json.loads(line))
             except json.JSONDecodeError:pass
     return result
+ORDER=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/order-controls')
+ORDER_CODES=['Order-Reverse','Order-MR','Order-Mixed']
+def order_folder(code):
+    if code in ORDER_CODES:return Path('/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-order')/(code+'-seed42')
+    if code in ['StageAux-S1','Domain-H','Domain-L','Aligned-E1']:return repeat_folder(code,42) if code!='Domain-L' else Path('/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-domain/Domain-L-seed42')
+    raise HTTPException(400,'无效顺序对照')
+@app.get('/api/order')
+def order_data():
+    p=ORDER/'suite.json';data=json.loads(p.read_text()) if p.exists() else dict(status='checking',jobs=[],references=[])
+    p=ORDER/'analysis.json';data['analysis']=json.loads(p.read_text()) if p.exists() else None
+    data['rows']=[]
+    for code in ['StageAux-S1','Domain-H','Domain-L','Aligned-E1']+ORDER_CODES:
+        folder=order_folder(code)
+        if not (folder/'completed.json').exists():continue
+        vals=[r for r in repeat_events(folder) if r['event']=='validation']
+        for kind,r in [('last',vals[-1]),('best',max(vals,key=lambda r:r['metrics']['accuracy']))]:data['rows'].append(dict(code=code,kind=kind,accuracy=100*r['metrics']['accuracy'],cer=100*r['metrics']['cer']))
+    data['release']=json.loads((ORDER/'gpu-release.json').read_text()) if (ORDER/'gpu-release.json').exists() else None
+    return data
+@app.get('/api/order/errors')
+def order_errors(control:str='Order-Mixed',kind:str='last',category:str='all'):
+    if kind not in ['last','best'] or category not in ['all','corrected','regressed','both_wrong']:raise HTTPException(400,'无效筛选')
+    files=[order_folder(code)/f'{kind}-dev-predictions.jsonl' for code in ['StageAux-S1',control]]
+    if not all(p.exists() for p in files):return dict(available=False,rows=[])
+    maps=[{r['sample_id']:r for r in map(json.loads,p.read_text().splitlines())} for p in files];assert maps[0].keys()==maps[1].keys();rows=[];counts=dict(corrected=0,regressed=0,both_wrong=0)
+    for key in sorted(maps[0]):
+        a,b=maps[0][key],maps[1][key]
+        if a['correct'] and b['correct']:continue
+        tag='corrected' if a['correct'] else 'regressed' if b['correct'] else 'both_wrong';counts[tag]+=1
+        if category=='all' or category==tag:rows.append(dict(sample_id=key,ground_truth=a['ground_truth'],candidate_prediction=a['prediction'],control_prediction=b['prediction'],candidate_edits=a['edits'],control_edits=b['edits'],category=tag))
+    return dict(available=True,counts=counts,total=len(rows),rows=rows[:25])
+@app.get('/api/order/export.{kind}')
+def order_export(kind:str):
+    names={'json':'analysis.json','report':'中文报告.md','csv':'metrics.csv','protocol':'protocol.json','preflight':'preflight.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    p=ORDER/names[kind]
+    if not p.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(p,filename=p.name)
 @app.get('/api/staged-repeat')
 def staged_repeat():
     progress=json.loads((REPEAT/'progress.json').read_text()) if (REPEAT/'progress.json').exists() else dict(status='checking',jobs=[])
