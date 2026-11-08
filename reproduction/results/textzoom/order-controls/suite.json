@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "Order-Reverse",
+      "course": "reverse",
+      "seed": 42,
+      "gpu": null,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6905615292712067,
+        "cer": 0.1870787822449454,
+        "samples": 837,
+        "character_errors": 805,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Order-MR",
+      "course": "mr",
+      "seed": 42,
+      "gpu": null,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.1875435742505229,
+        "samples": 837,
+        "character_errors": 807,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Order-Mixed",
+      "course": "mixed",
+      "seed": 42,
+      "gpu": null,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6833930704898447,
+        "cer": 0.18777597025331164,
+        "samples": 837,
+        "character_errors": 808,
+        "characters": 4303
+      }
+    }
+  ],
+  "references": [
+    {
+      "code": "StageAux-S1",
+      "seed": 42,
+      "status": "complete",
+      "last": {
+        "accuracy": 0.6845878136200717,
+        "cer": 0.1870787822449454,
+        "samples": 837,
+        "character_errors": 805,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Domain-H",
+      "seed": 42,
+      "status": "complete",
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19056472228677668,
+        "samples": 837,
+        "character_errors": 820,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Domain-L",
+      "seed": 42,
+      "status": "complete",
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18870555426446664,
+        "samples": 837,
+        "character_errors": 812,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "Aligned-E1",
+      "seed": 42,
+      "status": "complete",
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.1924238903090867,
+        "samples": 837,
+        "character_errors": 828,
+        "characters": 4303
+      }
+    }
+  ],
+  "error": null,
+  "updated": 1794107788.0828836,
+  "scope": "seed42 only; order/composition controls, no adaptive controller or KD; no test inference"
+}

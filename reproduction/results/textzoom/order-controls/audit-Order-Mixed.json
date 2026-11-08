@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "main_inputs_equal_S1": true,
+  "source_config_and_budgets_checked": true,
+  "gradients_and_learning_rate_checked": true,
+  "ctc_infeasible_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "auxiliary_domain_exposures": {
+    "HR": 165220,
+    "MR": 165220,
+    "LR": 165220
+  },
+  "exact_per_image_HR10_MR10_LR10": true,
+  "last": {
+    "samples": 837,
+    "correct": 572,
+    "character_errors": 808,
+    "characters": 4303,
+    "sha256": "682f701df4f6632155711b1cfcd59ecb60509c76b414b64643aec3d571650beb"
+  },
+  "best": {
+    "samples": 837,
+    "correct": 573,
+    "character_errors": 809,
+    "characters": 4303,
+    "sha256": "6303660f0387a1e5474e005bad7c922c26b5d4d0fd0c447f6f05126213393427"
+  },
+  "best_epoch": 21,
+  "test_inference": false
+}

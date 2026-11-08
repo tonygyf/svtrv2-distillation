@@ -68,7 +68,7 @@ def main():
         comparisons.append(dict(candidate='StageAux-S1',control=control,statistics=stats,new_correct=int((words==1).sum()),lost_correct=int((words==-1).sum())))
     by={c['control']:c['statistics'] for c in comparisons};mixed=by['Order-Mixed'];reverse=by['Order-Reverse']
     order_signal=mixed['cer_improvement_pp']>0 and reverse['cer_improvement_pp']>0
-    decision=dict(order_consistent_single_seed=order_signal,adaptive_controller_started=False,next_step='优先补等组成Mixed的43/44种子，与已有S1配对，之后才讨论训练反馈控制器。' if order_signal else '顺序优势尚未在seed42同时超过Mixed和Reverse；暂不开发自适应课程，先解释组成/双LR对照。',limits='One seed on reused development. No publication/novelty claim; reverse and mixed match per-image exposure but single-seed differences do not establish causality.')
+    decision=dict(order_consistent_single_seed=order_signal,adaptive_controller_started=False,next_step='S1的seed42 CER低于Mixed和Reverse；优先补等组成Mixed的43/44种子，与已有S1配对，之后才讨论训练反馈控制器。' if order_signal else 'S1的seed42 CER未同时低于Mixed和Reverse；暂不开发自适应课程，先解释组成/双LR对照。',limits='One seed on reused development. No publication/novelty claim; reverse and mixed match per-image exposure but single-seed differences do not establish causality.')
     save(OUT/'analysis.json',dict(status='complete',rows=rows,comparisons=comparisons,decision=decision,scope='seed42 fixedLast only for main comparisons; Best separate; no test inference'))
     with (OUT/'metrics.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n');writer.writeheader();writer.writerows(rows)
@@ -78,6 +78,6 @@ def main():
     lines+=['','## S1相对对照增量','', '|对照|词准变化 pp|CER改善 pp|新增正确|丢失正确|','|---|---:|---:|---:|---:|']
     for c in comparisons:
         s=c['statistics'];lines.append(f"|{c['control']}|{s['word_improvement_pp']:+.3f}|{s['cer_improvement_pp']:+.3f}|{c['new_correct']}|{c['lost_correct']}|")
-    lines+=['',decision['next_step'],'','Mixed每个训练ID恰好HR/MR/LR各10次，Reverse同样每域10次；MR30和L30用于质量组成/同网络前向次数对照。主LR顺序和增强哈希与S1全30轮一致。输入插值开销可能不同，不能宣称完全相同墙钟成本。','本轮只有seed42，图像bootstrap区间条件于已训练模型，不包含种子不确定性；不得把单种子顺序筛选当成稳定收益。Best只按开发词准选取，单独保留。没有新增测试集推理，没有启动自适应模块。']
+    lines+=['',decision['next_step'],'','Mixed每个训练ID恰好HR/MR/LR各10次，Reverse同样每域10次；MR30和L30用于质量组成/同网络前向次数对照。主LR顺序和增强哈希与S1全30轮一致。输入插值开销可能不同，不能宣称完全相同墙钟成本。','逐图三种质量次数相同，不代表辅助像素多重集完全相同：辅助LR沿用当轮主LR的既定PARSeq增强；各课程在不同Epoch选择LR，因此具体增强实例可能不同。主LR像素流与S1全程严格一致，若要进一步分离辅助增强时序，需另设固定辅助实例对照。','本轮只有seed42，图像bootstrap区间条件于已训练模型，不包含种子不确定性；不得把单种子顺序筛选当成稳定收益。Best只按开发词准选取，单独保留。没有新增测试集推理，没有启动自适应模块。']
     (OUT/'中文报告.md').write_text('\n'.join(lines)+'\n');guard();print('ORDER_ANALYSIS',decision,flush=True)
 if __name__=='__main__':main()

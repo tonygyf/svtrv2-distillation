@@ -1,0 +1,408 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "code": "StageAux-S1",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 68.45878136200717,
+      "cer": 18.70787822449454
+    },
+    {
+      "code": "StageAux-S1",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 24,
+      "accuracy": 68.93667861409797,
+      "cer": 18.521961422263537
+    },
+    {
+      "code": "Domain-H",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 67.98088410991637,
+      "cer": 19.056472228677666
+    },
+    {
+      "code": "Domain-H",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 26,
+      "accuracy": 68.57825567502987,
+      "cer": 19.07971182895654
+    },
+    {
+      "code": "Domain-L",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 67.86140979689367,
+      "cer": 18.870555426446664
+    },
+    {
+      "code": "Domain-L",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 19,
+      "accuracy": 68.21983273596177,
+      "cer": 18.94027422728329
+    },
+    {
+      "code": "Aligned-E1",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 67.74193548387096,
+      "cer": 19.24238903090867
+    },
+    {
+      "code": "Aligned-E1",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 25,
+      "accuracy": 68.33930704898447,
+      "cer": 19.102951429235418
+    },
+    {
+      "code": "Order-Reverse",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 69.05615292712068,
+      "cer": 18.70787822449454
+    },
+    {
+      "code": "Order-Reverse",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 27,
+      "accuracy": 69.05615292712068,
+      "cer": 18.568440622821285
+    },
+    {
+      "code": "Order-MR",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 67.74193548387096,
+      "cer": 18.75435742505229
+    },
+    {
+      "code": "Order-MR",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 21,
+      "accuracy": 68.21983273596177,
+      "cer": 18.89379502672554
+    },
+    {
+      "code": "Order-Mixed",
+      "kind": "last",
+      "seed": 42,
+      "epoch": 30,
+      "accuracy": 68.33930704898447,
+      "cer": 18.777597025331165
+    },
+    {
+      "code": "Order-Mixed",
+      "kind": "best",
+      "seed": 42,
+      "epoch": 21,
+      "accuracy": 68.45878136200717,
+      "cer": 18.80083662561004
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "StageAux-S1",
+      "control": "Order-Reverse",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.0,
+        "word_improvement_pp": -0.5973715651135006,
+        "cer_per_seed_pp": [
+          0.0
+        ],
+        "word_per_seed_pp": [
+          -0.5973715651135006
+        ],
+        "cer_improved_seeds": 0,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.4664224921561153,
+            0.46415020144283614
+          ],
+          "word": [
+            -1.4336917562724014,
+            0.23894862604540024
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.4664224921561153,
+            0.46415020144283614
+          ],
+          "word": [
+            -1.4336917562724014,
+            0.23894862604540024
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 4,
+      "lost_correct": 9
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Order-MR",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.04647920055775041,
+        "word_improvement_pp": 0.7168458781362007,
+        "cer_per_seed_pp": [
+          0.04647920055775041
+        ],
+        "word_per_seed_pp": [
+          0.7168458781362007
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.5315628772221174,
+            0.6175840082746521
+          ],
+          "word": [
+            -0.35842293906810035,
+            1.7921146953405016
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.5315628772221174,
+            0.6175840082746521
+          ],
+          "word": [
+            -0.35842293906810035,
+            1.7921146953405016
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 14,
+      "lost_correct": 8
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Order-Mixed",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.06971880083662561,
+        "word_improvement_pp": 0.11947431302270012,
+        "cer_per_seed_pp": [
+          0.06971880083662561
+        ],
+        "word_per_seed_pp": [
+          0.11947431302270012
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.3461025967955435,
+            0.4889012272186087
+          ],
+          "word": [
+            -0.5973715651135006,
+            0.955794504181601
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.3461025967955435,
+            0.4889012272186087
+          ],
+          "word": [
+            -0.5973715651135006,
+            0.955794504181601
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 6,
+      "lost_correct": 5
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-L",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.16267720195212643,
+        "word_improvement_pp": 0.5973715651135006,
+        "cer_per_seed_pp": [
+          0.16267720195212643
+        ],
+        "word_per_seed_pp": [
+          0.5973715651135006
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.42343253424517463,
+            0.7395635207283439
+          ],
+          "word": [
+            -0.4778972520908005,
+            1.6726403823178015
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.42343253424517463,
+            0.7395635207283439
+          ],
+          "word": [
+            -0.4778972520908005,
+            1.6726403823178015
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 14,
+      "lost_correct": 9
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.348594004183128,
+        "word_improvement_pp": 0.4778972520908005,
+        "cer_per_seed_pp": [
+          0.348594004183128
+        ],
+        "word_per_seed_pp": [
+          0.4778972520908005
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.16675502583901597,
+            0.8712579117622576
+          ],
+          "word": [
+            -0.7168458781362007,
+            1.6726403823178015
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.16675502583901597,
+            0.8712579117622576
+          ],
+          "word": [
+            -0.7168458781362007,
+            1.6726403823178015
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 14,
+      "lost_correct": 10
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Aligned-E1",
+      "statistics": {
+        "n_seeds": 1,
+        "n_images": 837,
+        "characters_per_seed": 4303,
+        "cer_improvement_pp": 0.5345108064141296,
+        "word_improvement_pp": 0.7168458781362007,
+        "cer_per_seed_pp": [
+          0.5345108064141296
+        ],
+        "word_per_seed_pp": [
+          0.7168458781362007
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.07153118471517521,
+            1.1584214923880571
+          ],
+          "word": [
+            -0.4778972520908005,
+            2.031063321385902
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.07153118471517521,
+            1.1584214923880571
+          ],
+          "word": [
+            -0.4778972520908005,
+            2.031063321385902
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": null,
+          "word": null
+        },
+        "resamples": 5000,
+        "bootstrap_seed": 20261108,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "new_correct": 17,
+      "lost_correct": 11
+    }
+  ],
+  "decision": {
+    "order_consistent_single_seed": false,
+    "adaptive_controller_started": false,
+    "next_step": "S1的seed42 CER未同时低于Mixed和Reverse；暂不开发自适应课程，先解释组成/双LR对照。",
+    "limits": "One seed on reused development. No publication/novelty claim; reverse and mixed match per-image exposure but single-seed differences do not establish causality."
+  },
+  "scope": "seed42 fixedLast only for main comparisons; Best separate; no test inference"
+}
