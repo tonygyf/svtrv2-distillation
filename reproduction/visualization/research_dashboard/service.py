@@ -32,7 +32,7 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html' if view=='order' else 'static/order_repeat.html'))
 REPEAT=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux-repeat')
 repeat_dev_ids=None
 REPEAT_CODES=['Aligned-E1','Domain-H','Domain-HK','StageAux-S1','StageAux-S2']
@@ -49,6 +49,52 @@ def repeat_events(folder):
     return result
 ORDER=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/order-controls')
 ORDER_CODES=['Order-Reverse','Order-MR','Order-Mixed']
+ORDER_REPEAT=ORDER.parent/'order-repeat'
+ORDER_REPEAT_CODES=['Aligned-E1','Domain-H','StageAux-S1','Order-Reverse','Order-Mixed','Domain-L']
+def order_repeat_folder(code,seed):
+    if code not in ORDER_REPEAT_CODES or seed not in [42,43,44]:raise HTTPException(400,'无效实验或种子')
+    base='textzoom-order' if code.startswith('Order-') else 'textzoom-aligned' if code=='Aligned-E1' else 'textzoom-domain' if code.startswith('Domain-') else 'textzoom-staged-aux'
+    return Path('/home/gyf/svtrv2-distillation/reproduction/runs')/base/f'{code}-seed{seed}'
+@app.get('/api/order-repeat')
+def order_repeat_data():
+    progress=json.loads((ORDER_REPEAT/'progress.json').read_text()) if (ORDER_REPEAT/'progress.json').exists() else dict(status='checking',jobs=[])
+    path=ORDER_REPEAT/'comparison.json'
+    if path.exists():data=json.loads(path.read_text())
+    else:
+        rows=[];summary={}
+        for code in ORDER_REPEAT_CODES:
+            for seed in ([42] if code=='Domain-L' else [42,43,44]):
+                folder=order_repeat_folder(code,seed)
+                if not (folder/'completed.json').exists():continue
+                vals=[r for r in repeat_events(folder) if r['event']=='validation']
+                for kind,r in [('last',vals[-1]),('best',max(vals,key=lambda r:r['metrics']['accuracy']))]:
+                    rows.append(dict(code=code,seed=seed,kind=kind,epoch=r['epoch'],accuracy=100*r['metrics']['accuracy'],cer=100*r['metrics']['cer']))
+        for kind in ['last','best']:
+            summary[kind]=[]
+            for code in ORDER_REPEAT_CODES:
+                selected=[r for r in rows if r['code']==code and r['kind']==kind]
+                if not selected:continue
+                item=dict(code=code,n=len(selected),seeds=[r['seed'] for r in selected])
+                for key in ['accuracy','cer']:
+                    values=[r[key] for r in selected];item[key+'_mean']=statistics.mean(values);item[key+'_std']=statistics.stdev(values) if len(values)>1 else None
+                summary[kind].append(item)
+        data=dict(rows=rows,summary=summary,comparisons=[],decision=None)
+    data['progress']=progress;data['audits']=[json.loads(p.read_text()) for p in sorted(ORDER_REPEAT.glob('audit-*.json'))]
+    data['gpu_release']=json.loads((ORDER_REPEAT/'gpu-release.json').read_text()) if (ORDER_REPEAT/'gpu-release.json').exists() else None
+    return data
+@app.get('/api/order-repeat/curves')
+def order_repeat_curves(code:str='Order-Reverse',seed:int=42):
+    rows=repeat_events(order_repeat_folder(code,seed));return dict(training=[r for r in rows if r['event']=='train'],validation=[r for r in rows if r['event']=='validation'])
+@app.get('/api/order-repeat/errors')
+def order_repeat_errors(candidate:str='Order-Reverse',control:str='StageAux-S1',seed:int=42,kind:str='last',category:str='all',offset:int=0,limit:int=20):
+    return paired_error_data(order_repeat_folder(candidate,seed),order_repeat_folder(control,seed),kind,category,offset,limit)
+@app.get('/api/order-repeat/export.{kind}')
+def order_repeat_export(kind:str):
+    names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','release':'gpu-release.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=ORDER_REPEAT/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
 def order_folder(code):
     if code in ORDER_CODES:return Path('/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-order')/(code+'-seed42')
     if code in ['StageAux-S1','Domain-H','Domain-L','Aligned-E1']:return repeat_folder(code,42) if code!='Domain-L' else Path('/home/gyf/svtrv2-distillation/reproduction/runs/textzoom-domain/Domain-L-seed42')
@@ -117,8 +163,11 @@ def repeat_curves(code:str='StageAux-S1',seed:int=42):
     rows=repeat_events(repeat_folder(code,seed));return dict(training=[r for r in rows if r['event']=='train'],validation=[r for r in rows if r['event']=='validation'])
 @app.get('/api/staged-repeat/errors')
 def repeat_errors(candidate:str='StageAux-S1',control:str='Domain-H',seed:int=42,kind:str='last',category:str='all',offset:int=0,limit:int=20):
+    return paired_error_data(repeat_folder(candidate,seed),repeat_folder(control,seed),kind,category,offset,limit)
+def paired_error_data(candidate_folder,control_folder,kind,category,offset,limit):
     if kind not in ['last','best'] or category not in ['all','corrected','regressed','both_wrong'] or not 0<=offset<=837 or not 1<=limit<=100:raise HTTPException(400,'无效错误样本筛选')
-    a=repeat_folder(candidate,seed)/f'{kind}-dev-predictions.jsonl';b=repeat_folder(control,seed)/f'{kind}-dev-predictions.jsonl'
+    if not all((folder/'completed.json').exists() for folder in [candidate_folder,control_folder]):return dict(available=False,total=0,rows=[])
+    a=candidate_folder/f'{kind}-dev-predictions.jsonl';b=control_folder/f'{kind}-dev-predictions.jsonl'
     if not a.exists() or not b.exists():return dict(available=False,total=0,rows=[])
     left={r['sample_id']:r for r in map(json.loads,a.read_text().splitlines())};right={r['sample_id']:r for r in map(json.loads,b.read_text().splitlines())}
     if left.keys()!=right.keys():raise HTTPException(500,'配对样本不一致')

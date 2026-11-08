@@ -1,0 +1,16 @@
+{
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/config.json": "e8036975592842c9f679377fd722c7ca3ba5498e15269127d536d9dc5c82578e",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/completed.json": "61110260e62487ad9d3c323980b3edaa20b56d98ac6e120cb23fb480739f5795",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/events.jsonl": "38061fd17d6cc4b845c2a3da7ed49563ce84092d2257558e42ff334431fff95a",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/last.pth": "0b2fd93d9f0d742777f376ab8f4dc593be7ae17ad14abf970d888c5e67c1a9a7",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/best.pth": "f09787d2a21b1950d771c1bff1c2695c2680119d75496db9aaf8eabefda98204",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/last-dev-predictions.jsonl": "7b91ed8b9707c78faac3a631d4525fcece23b39d379c6726a5625cf4934476ce",
+  "reproduction/runs/textzoom-order/Order-Reverse-seed42/best-dev-predictions.jsonl": "f7524d9cca8e6389db12d02760c11122d8fca56639b950ac012ba00e56d9db2a",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/config.json": "44011027898cc8b36e44041377060dfdc6fecc1221e8494eac65922143366e96",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/completed.json": "15a33f9f9401d8eeb93231a5a24ee84ebedf7d0ff6b4d1b3e7e6f2453a5f5a3e",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/events.jsonl": "14a5b6b37b3e2c855939134112b94c43ef58b25d50e466480af00cfd64dafff2",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/last.pth": "c4f5f207e76ed7184126a27da3f90744143866aa1444cc1a056d40ac26c90396",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/best.pth": "009049b58b8dab8caff208983c7e12ac719c55a8759335e6d5ae6a1844408681",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/last-dev-predictions.jsonl": "682f701df4f6632155711b1cfcd59ecb60509c76b414b64643aec3d571650beb",
+  "reproduction/runs/textzoom-order/Order-Mixed-seed42/best-dev-predictions.jsonl": "6303660f0387a1e5474e005bad7c922c26b5d4d0fd0c447f6f05126213393427"
+}

@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    {
+      "course": "reverse",
+      "seed": 43
+    },
+    {
+      "course": "mixed",
+      "seed": 43
+    },
+    {
+      "course": "reverse",
+      "seed": 44
+    },
+    {
+      "course": "mixed",
+      "seed": 44
+    }
+  ],
+  "reuse_seed42": true,
+  "epochs": 30,
+  "steps": 3900,
+  "max_gpus": 2,
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "primary": "fixed Last development CER; word accuracy jointly reported; Best separate",
+  "no_test_inference": true,
+  "no_tuning": true,
+  "no_kd": true,
+  "comparisons": [
+    "Reverse vs S1",
+    "Mixed vs S1",
+    "Mixed vs H",
+    "Mixed vs E1",
+    "Mixed vs double-LR: seed42 only"
+  ],
+  "exposures": "Every training ID HR10/MR10/LR10; primary LR30. Primary augmentation stream identical to same-seed S1. Auxiliary LR uses current-epoch PARSeq, so specific auxiliary augmented instances differ by schedule.",
+  "continuation": "Stop this queue after exactly four additional runs. No adaptive controller or further developer-set algorithm selection. Report uncertainty before deciding any independent-validation work."
+}

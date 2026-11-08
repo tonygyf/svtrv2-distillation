@@ -6,6 +6,16 @@ from research_dashboard.registry import parse_report
 from research_dashboard.charts import specs
 from research_dashboard import service
 class DashboardChecks(unittest.TestCase):
+    def test_order_repeat_does_not_fabricate_double_lr_seeds(self):
+        data=service.order_repeat_data()
+        rows=[r for r in data['rows'] if r['code']=='Domain-L']
+        self.assertEqual({r['seed'] for r in rows},{42})
+        self.assertFalse(service.order_repeat_errors(control='Domain-L',seed=43)['available'])
+        with self.assertRaises(Exception):service.order_repeat_folder('../outside',42)
+    def test_incomplete_predictions_are_not_reported_as_final_last(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d);(folder/'last-dev-predictions.jsonl').write_text('{}\n')
+            self.assertFalse(service.paired_error_data(folder,folder,'last','all',0,20)['available'])
     def test_routes_do_not_shadow_archived_teacher_transfer(self):
         paths=[r.path for r in service.app.routes]
         self.assertEqual(len(paths),len(set(paths)))
