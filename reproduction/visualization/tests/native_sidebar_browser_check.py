@@ -11,7 +11,7 @@ for _ in range(20):
 else:raise AssertionError('Current native sync did not settle')
 lookup={r['run_id'].rsplit('-',1)[-1]:r for r in experiments}
 for r in state['sources'].values():
-    assert r['code'].startswith(('Aligned-','Domain-','StageAux-','Order-'))
+    assert r['code'].startswith(('Aligned-','Domain-','StageAux-','Order-','End-'))
     actual=lookup[r['run_id']];assert actual['name']==r['name'] and actual['status']==1
     assert actual['config']['source_file']['value']==str(Path(r['folder'])/'events.jsonl')
 archive=HUB/'swanlog/svtrv2-distillation';assert len(list(archive.glob('run-*')))>=95

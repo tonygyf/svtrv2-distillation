@@ -1,0 +1,13 @@
+{
+  "reproduction/textzoom/endpoint_controls/train.py": "43b82f991382e64b4980683a085d9094e35b02dac78cc311b219f0603fdf4255",
+  "reproduction/textzoom/endpoint_controls/quality.py": "3942c73af0499de150e5a9ece08adc5c6d559395d8aac5070cab4abbc81ccbd2",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/config.json": "dee317514a810fa68d5c6526c1ce5801aa1a29c7e29904920738355950fd54fe",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/completed.json": "17a65b8971f2c9800cb8afad44460889554e111be1d082195d8a805cac6700b4",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/events.jsonl": "3518188a2f5337a735d9ea6f990c287239c4dcdd7ff5e3fa4f94c78fdf0f329d",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/last.pth": "51a05a166a1ca61d6db8bfbebb4aa57adfc8ec403e258cfd248e664b39c398fc",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/best.pth": "60bce5d58612656e60355910d9d68d4815fc6951bf5688cc208cecc0ee360ef4",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/last-dev-predictions.jsonl": "5bb1c2330d4f016fa5b51e1d7c50b366a7cc938a4f814f830625b5e8b6670331",
+  "reproduction/runs/textzoom-domain/Domain-L-seed42/best-dev-predictions.jsonl": "466245f8fc91535101600e02427c0677dd6b002e880de806042fe70e987e82cd",
+  "reproduction/results/textzoom/order-repeat/comparison.json": "c8e8542d2d5add4b6f4622c3717bbb1a4975cc5f97804854266565155b80a666",
+  "reproduction/results/textzoom/order-repeat/中文总结报告.md": "0fb4becb54a4561d2ceb4ea06f9ac932ba498d68a93944c97c5feb4cbcf52756"
+}

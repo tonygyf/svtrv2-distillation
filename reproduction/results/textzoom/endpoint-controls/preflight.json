@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "unit_tests": 2,
+  "training_body_AST_identical": true,
+  "first3_updates_exact_state_optimizer_scheduler_rng_match_original_S1": true,
+  "smoke_steps": 3,
+  "test_inference": false
+}

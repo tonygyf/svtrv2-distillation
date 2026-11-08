@@ -14,6 +14,7 @@ LABELS.update({'Aligned-Student-Proj':'官方组件对齐·学生自适应+投�
 LABELS.update({'Domain-A':'官方底座·退化增强','Domain-AK':'官方底座·增强+KD','Domain-L':'官方底座·双LR算力对照','Domain-H':'官方底座·共享HR辅助分支','Domain-LK':'官方底座·双LR+KD','Domain-HK':'官方底座·HR辅助+KD','Domain-ALK':'官方底座·增强+双LR+KD','Domain-AHK':'官方底座·增强+HR辅助+KD','Domain-AH':'官方底座·增强+HR辅助','Domain-AL':'官方底座·增强+双LR'})
 LABELS.update({'StageAux-S1':'全程LR·HR→MR→LR辅助课程','StageAux-S2':'全程LR·三阶段辅助课程+固定HR教师KD'})
 LABELS.update({'Order-Reverse':'S1机制·反向LR→MR→HR','Order-MR':'S1机制·固定MR辅助','Order-Mixed':'S1机制·逐图等曝光随机混合'})
+LABELS.update({'End-HLM':'终点机制·HR→LR→MR','End-MLH':'终点机制·MR→LR→HR','End-HMH':'终点机制·HR→MR→HR'})
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
@@ -38,7 +39,7 @@ def discover():
             files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
             if not all(p.is_file() for p in files):continue
             cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
-            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-')):continue
+            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-')):continue
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
             relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
             items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})

@@ -32,7 +32,7 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html' if view=='order' else 'static/order_repeat.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html' if view=='order' else 'static/order_repeat.html' if view=='order-repeat' else 'static/endpoint.html'))
 REPEAT=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux-repeat')
 repeat_dev_ids=None
 REPEAT_CODES=['Aligned-E1','Domain-H','Domain-HK','StageAux-S1','StageAux-S2']
@@ -87,12 +87,60 @@ def order_repeat_curves(code:str='Order-Reverse',seed:int=42):
     rows=repeat_events(order_repeat_folder(code,seed));return dict(training=[r for r in rows if r['event']=='train'],validation=[r for r in rows if r['event']=='validation'])
 @app.get('/api/order-repeat/errors')
 def order_repeat_errors(candidate:str='Order-Reverse',control:str='StageAux-S1',seed:int=42,kind:str='last',category:str='all',offset:int=0,limit:int=20):
-    return paired_error_data(order_repeat_folder(candidate,seed),order_repeat_folder(control,seed),kind,category,offset,limit)
+    a,b=order_repeat_folder(candidate,seed),order_repeat_folder(control,seed)
+    if seed!=42 and 'Domain-L' in [candidate,control]:return dict(available=False,total=0,rows=[])
+    return paired_error_data(a,b,kind,category,offset,limit)
 @app.get('/api/order-repeat/export.{kind}')
 def order_repeat_export(kind:str):
     names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','release':'gpu-release.json'}
     if kind not in names:raise HTTPException(404,'未知导出')
     path=ORDER_REPEAT/names[kind]
+    if not path.exists():raise HTTPException(404,'尚未生成')
+    return FileResponse(path,filename=path.name)
+ENDPOINT=ORDER.parent/'endpoint-controls'
+ENDPOINT_CODES=['Aligned-E1','Domain-L','StageAux-S1','Order-Reverse','End-HLM','End-MLH','End-HMH']
+def endpoint_folder(code,seed):
+    if code not in ENDPOINT_CODES or seed not in [42,43,44]:raise HTTPException(400,'无效实验或种子')
+    base='textzoom-endpoint' if code.startswith('End-') else 'textzoom-order' if code.startswith('Order-') else 'textzoom-domain' if code.startswith('Domain-') else 'textzoom-aligned' if code=='Aligned-E1' else 'textzoom-staged-aux'
+    return Path('/home/gyf/svtrv2-distillation/reproduction/runs')/base/f'{code}-seed{seed}'
+@app.get('/api/endpoint')
+def endpoint_data():
+    progress=json.loads((ENDPOINT/'progress.json').read_text()) if (ENDPOINT/'progress.json').exists() else dict(status='checking',jobs=[])
+    path=ENDPOINT/'comparison.json'
+    if path.exists():data=json.loads(path.read_text())
+    else:
+        rows=[];summary={}
+        for code in ENDPOINT_CODES:
+            for seed in ([42] if code.startswith('End-') else [42,43,44]):
+                folder=endpoint_folder(code,seed)
+                if not (folder/'completed.json').exists():continue
+                vals=[r for r in repeat_events(folder) if r['event']=='validation']
+                for kind,r in [('last',vals[-1]),('best',max(vals,key=lambda r:r['metrics']['accuracy']))]:
+                    rows.append(dict(code=code,seed=seed,kind=kind,epoch=r['epoch'],accuracy=100*r['metrics']['accuracy'],cer=100*r['metrics']['cer']))
+        for kind in ['last','best']:
+            summary[kind]=[]
+            for code in ENDPOINT_CODES:
+                selected=[r for r in rows if r['code']==code and r['kind']==kind]
+                if not selected:continue
+                item=dict(code=code,n=len(selected),seeds=[r['seed'] for r in selected])
+                for key in ['accuracy','cer']:
+                    values=[r[key] for r in selected];item[key+'_mean']=statistics.mean(values);item[key+'_std']=statistics.stdev(values) if len(values)>1 else None
+                summary[kind].append(item)
+        data=dict(rows=rows,summary=summary,comparisons=[],decision=None)
+    data['progress']=progress;data['audits']=[json.loads(p.read_text()) for p in sorted(ENDPOINT.glob('audit-*.json'))]
+    data['gpu_release']=json.loads((ENDPOINT/'gpu-release.json').read_text()) if (ENDPOINT/'gpu-release.json').exists() else None
+    return data
+@app.get('/api/endpoint/curves')
+def endpoint_curves(code:str='Domain-L',seed:int=42):
+    rows=repeat_events(endpoint_folder(code,seed));return dict(training=[r for r in rows if r['event']=='train'],validation=[r for r in rows if r['event']=='validation'])
+@app.get('/api/endpoint/errors')
+def endpoint_errors(candidate:str='Order-Reverse',control:str='Domain-L',seed:int=42,kind:str='last',category:str='all',offset:int=0,limit:int=20):
+    return paired_error_data(endpoint_folder(candidate,seed),endpoint_folder(control,seed),kind,category,offset,limit)
+@app.get('/api/endpoint/export.{kind}')
+def endpoint_export(kind:str):
+    names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','release':'gpu-release.json','preflight':'preflight.json'}
+    if kind not in names:raise HTTPException(404,'未知导出')
+    path=ENDPOINT/names[kind]
     if not path.exists():raise HTTPException(404,'尚未生成')
     return FileResponse(path,filename=path.name)
 def order_folder(code):

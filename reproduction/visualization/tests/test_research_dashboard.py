@@ -6,6 +6,12 @@ from research_dashboard.registry import parse_report
 from research_dashboard.charts import specs
 from research_dashboard import service
 class DashboardChecks(unittest.TestCase):
+    def test_endpoint_controls_keep_single_and_three_seed_scopes(self):
+        data=service.endpoint_data()
+        self.assertEqual(len(data['progress']['jobs']),5)
+        self.assertTrue(all(r['seed']==42 for r in data['rows'] if r['code'].startswith('End-')))
+        self.assertFalse(service.endpoint_errors(candidate='End-HMH',seed=43)['available'])
+        with self.assertRaises(Exception):service.endpoint_folder('../outside',42)
     def test_order_repeat_does_not_fabricate_double_lr_seeds(self):
         data=service.order_repeat_data()
         rows=[r for r in data['rows'] if r['code']=='Domain-L']

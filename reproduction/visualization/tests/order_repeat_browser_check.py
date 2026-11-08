@@ -3,6 +3,7 @@ with sync_playwright() as p:
     browser=p.chromium.launch(headless=True,args=['--no-sandbox','--disable-gpu'])
     page=browser.new_page(viewport={'width':1500,'height':1100});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle');frame=page.frame_locator('#ocr-native-research iframe')
+    frame.get_by_role('link',name='上一轮三种子复核').click()
     frame.get_by_text('质量顺序与多质量辅助 · 三种子复核',exact=True).wait_for()
     frame.locator('#summary tbody tr').first.wait_for();assert frame.locator('#jobs tbody tr').count()==4
     assert frame.locator('#summary tbody tr').count()==6 and frame.locator('#paired tbody tr').count()>=1

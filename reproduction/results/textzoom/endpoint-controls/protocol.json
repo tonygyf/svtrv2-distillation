@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "code": "Domain-L",
+      "seed": 43,
+      "course": null
+    },
+    {
+      "code": "Domain-L",
+      "seed": 44,
+      "course": null
+    },
+    {
+      "code": "End-HLM",
+      "seed": 42,
+      "course": "hr-lr-mr"
+    },
+    {
+      "code": "End-MLH",
+      "seed": 42,
+      "course": "mr-lr-hr"
+    },
+    {
+      "code": "End-HMH",
+      "seed": 42,
+      "course": "hr-mr-hr"
+    }
+  ],
+  "epochs": 30,
+  "steps": 3900,
+  "primary": "fixed Last development CER, word accuracy jointly reported; Best separate",
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "max_gpus": 2,
+  "no_kd": true,
+  "no_tuning": true,
+  "no_test_inference": true,
+  "main": "Unchanged official Tiny/MSR/SGM/optimizer/scheduler, primary realLR throughout, main/auxiliary weights0.5/0.5",
+  "mechanisms": [
+    {
+      "candidate": "End-HMH",
+      "control": "StageAux-S1",
+      "prefix": "HR10 MR10 identical",
+      "question": "Only final10 auxiliary HR vs LR; conditional on this common prefix. Total domain composition changes, so no universal endpoint effect claim."
+    },
+    {
+      "candidate": "End-MLH",
+      "control": "Order-Reverse",
+      "prefix": "both end HR10; each domain10",
+      "question": "Whether earlier LR/MR order matters when final HR and exposure are matched"
+    },
+    {
+      "candidate": "End-HLM",
+      "control": "StageAux-S1",
+      "prefix": "both start HR10; each domain10",
+      "question": "Swap middle/final LR/MR; not an isolated final-domain intervention"
+    }
+  ],
+  "references": "Reverse/E1/S1 three seeds reused; doubleLR seeds43/44 added through unchanged domain_transfer.train",
+  "screening_rule": "Only seed42 for new endpoint controls. Absolute Last CER difference >=0.3pp OR absolute word difference >=0.6pp flags a mechanism contrast for potential paired replication; this is resource screening, not efficacy/significance/equivalence. No automatic extra runs regardless of result.",
+  "limits": "Reused development837; auxiliaryLR uses epoch-dependent PARSeq. Exposure matching does not match auxiliary augmented instances. No adaptive controller, independent test or publication claim."
+}
