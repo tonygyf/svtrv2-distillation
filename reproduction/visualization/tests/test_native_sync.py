@@ -4,6 +4,15 @@ from unittest.mock import patch,Mock
 from reproduction.visualization.research_dashboard import native_sync as sync
 
 class NativeSyncChecks(unittest.TestCase):
+    def test_adaptive_quality_is_discovered_in_current_project(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);folder=root/'reproduction/runs/textzoom-explore70/AQ-Rank-seed42';folder.mkdir(parents=True)
+            for name,data in [('config.json',{'method':'AQ-Rank','seed':42}),('completed.json',{'global_step':3900,'smoke':False})]:
+                (folder/name).write_text(json.dumps(data))
+            (folder/'events.jsonl').write_text('{}\n')
+            with patch.object(sync,'ROOT',root),patch.object(sync,'CURRENT_ONLY',True):items=sync.discover()
+            self.assertEqual(len(items),1);self.assertEqual(items[0]['code'],'AQ-Rank')
+            self.assertIn('训练难度自适应',items[0]['name'])
     def test_endpoint_controls_are_registered_in_current_project(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);folder=root/'reproduction/runs/textzoom-endpoint/End-HMH-seed42';folder.mkdir(parents=True)

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "embedded_native_swanlab": true,
+  "final_metrics_bars": true,
+  "training_curves": true,
+  "real_LR_error_images": true,
+  "three_seed_scope": true,
+  "browser_errors": []
+}

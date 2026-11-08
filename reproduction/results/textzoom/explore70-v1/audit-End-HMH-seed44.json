@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "code": "End-HMH",
+  "seed": 44,
+  "epochs": 30,
+  "steps": 3900,
+  "encoder_ctc_sgm_updated": true,
+  "initialization_and_primary_stream_matched": true,
+  "teacher_absent": true,
+  "official_learning_rates_matched": true,
+  "finite_sampled_gradients": true,
+  "CTC_infeasible_ids": [
+    "train1/000008472",
+    "train1/000013384"
+  ],
+  "checks": {
+    "last": {
+      "epoch": 30,
+      "step": 3900,
+      "sha256": "517c94213026d9f63087873cdf310d0aae14468091926329fa0dd58362378d6a"
+    },
+    "best": {
+      "epoch": 23,
+      "step": 2990,
+      "sha256": "6774206ff7574df0702209e1351f194acaf77a301137be76ffcc5f8e88cc254c"
+    }
+  },
+  "selector_replayed": false,
+  "common_prefix20_verified": true,
+  "no_test_inference": true
+}

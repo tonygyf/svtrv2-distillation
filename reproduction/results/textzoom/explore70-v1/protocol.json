@@ -1,0 +1,38 @@
+{
+  "target": "Old Dev837 word accuracy >=70%; exploratory engineering target, not a generalization claim",
+  "jobs": [
+    {
+      "code": "End-HMH",
+      "seed": 43
+    },
+    {
+      "code": "End-HMH",
+      "seed": 44
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 42
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 42
+    }
+  ],
+  "max_formal_runs": 4,
+  "max_gpus": 2,
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "epochs": 30,
+  "steps": 3900,
+  "student": "Official Tiny/MSR/SGM, unchanged inference; LR only at deployment",
+  "supervision": "main real LR every step, weights0.5/0.5; no KD or new objective; same initialization, LR schedule and batch128",
+  "adaptive": "Previous-epoch training-only length-normalized CTC difficulty; hardest third HR, middle MR, easiest LR; no dev feedback",
+  "control": "Independent randomized assignments with identical per-epoch quality counts and score-computation overhead; same first epoch",
+  "exposure": "Each quality has165220 auxiliary visits over30 epochs, balanced globally; adaptive per-ID counts intentionally need not be10 each",
+  "selection": "Fixed Last primary, earliest maximum dev word accuracy Best separately; never run test here",
+  "analysis": "Report all4 runs. HMH three-seed paired vs S1/doubleLR/reverse. AQ seed42 vs matchedShuffle/doubleLR/mixed; paired image uncertainty only.",
+  "stop": "Stop this queue after4 runs regardless of70% or outcome. No automatic variants, hyperparameter search, extra seeds or test inference.",
+  "independent_validation": "Eligibility/score-access register only until method frozen; no local source is assumed independent without checking transcripts and scene provenance"
+}

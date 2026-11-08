@@ -1,0 +1,60 @@
+{
+  "status": "quarantined_candidate_not_yet_qualified",
+  "dataset": "ESTR real-nighttime subset",
+  "repository": "lumimusta/Low-light_Scene_Text_Dataset",
+  "revision": "619e3c1d3bb27135da785b77d3c414a946e37000",
+  "source": "https://huggingface.co/datasets/lumimusta/Low-light_Scene_Text_Dataset",
+  "paper": "https://arxiv.org/abs/2604.23685",
+  "path": "data/independent-sealed/ESTR-619e3c1d",
+  "annotation_rows": 60,
+  "files": [
+    {
+      "name": "README.md",
+      "url": "https://huggingface.co/datasets/lumimusta/Low-light_Scene_Text_Dataset/resolve/619e3c1d3bb27135da785b77d3c414a946e37000/README.md",
+      "bytes": 5039,
+      "sha256": "d493de41c1d9e2ee8ae7179312227043119ab9d2636f903235fd07877566cb00"
+    },
+    {
+      "name": "low_light_test_real.zip",
+      "url": "https://huggingface.co/datasets/lumimusta/Low-light_Scene_Text_Dataset/resolve/619e3c1d3bb27135da785b77d3c414a946e37000/low_light_test_real.zip",
+      "bytes": 523850,
+      "sha256": "d4865e1790d9d2d5786a736b34934334ef262b3cddebac0e134c363e9465f6b3"
+    },
+    {
+      "name": "low_light_test_real.txt",
+      "url": "https://huggingface.co/datasets/lumimusta/Low-light_Scene_Text_Dataset/resolve/619e3c1d3bb27135da785b77d3c414a946e37000/low_light_test_real.txt",
+      "bytes": 988,
+      "sha256": "3f3bee5083fabf63ea36b504ce2a5fa8ddd5e7ff7d5ddd3bb8ed8d724c54fadc"
+    },
+    {
+      "name": "test_real.jsonl",
+      "url": "https://huggingface.co/datasets/lumimusta/Low-light_Scene_Text_Dataset/resolve/619e3c1d3bb27135da785b77d3c414a946e37000/test_real.jsonl",
+      "bytes": 6088,
+      "sha256": "5bfa06daeb2a4b4e7e1ec995103f518ef0a8a19e180462c29b286b0c9e4dc57b"
+    }
+  ],
+  "model_inference_allowed": false,
+  "model_scores_generated": false,
+  "algorithm_selection_allowed": false,
+  "scope": "Cross-illumination candidate, not a large independent realLR confirmation set. No models run and no score-based filtering.",
+  "pending": [
+    "Verify image/annotation mapping and alphabet before any score",
+    "Compare native images against TextZoom and available pretraining evidence",
+    "Verify scene/session provenance and exposure in other projects",
+    "Register final checkpoints, primary comparison and analysis before unsealing"
+  ],
+  "excluded_sources": [
+    {
+      "dataset": "TextZoom test/Common/Union14M/OST",
+      "reason": "Historical score exposure; not fresh blind tests"
+    },
+    {
+      "dataset": "Local LATeD annotations inspected",
+      "reason": "Detection polygons only; no transcription, not directly usable for OCR recognition"
+    }
+  ],
+  "annotation_image_mapping_verified": true,
+  "alphabet_supported_samples": 60,
+  "image_manifest": "sealed-validation-profile.json",
+  "encoded_TextZoom_matches": 0
+}

@@ -1,0 +1,22 @@
+{
+  "experiment": "等曝光打乱 seed42",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last.pth",
+  "input_protocol": "official MSR nativeLR ratio; official SGM paired auxiliary training",
+  "normalization": "lower_alnum",
+  "predictions_file": "/workspace/reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/开发集837",
+      "condition": "lr",
+      "accuracy": 0.6810035842293907,
+      "cer": 0.1880083662561004,
+      "samples": 837,
+      "character_errors": 809,
+      "characters": 4303,
+      "correct": 570
+    }
+  ],
+  "selection": "Exploratory Dev837; fixed Last primary; not independent test"
+}

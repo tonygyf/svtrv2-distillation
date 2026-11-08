@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "End-HMH",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6845878136200717,
+        "cer": 0.19102951429235418,
+        "samples": 837,
+        "character_errors": 822,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "End-HMH",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6857825567502986,
+        "cer": 0.18777597025331164,
+        "samples": 837,
+        "character_errors": 808,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "AQ-Rank",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18452242621426912,
+        "samples": 837,
+        "character_errors": 794,
+        "characters": 4303
+      },
+      "gpu": null
+    },
+    {
+      "code": "AQ-Shuffle",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6810035842293907,
+        "cer": 0.1880083662561004,
+        "samples": 837,
+        "character_errors": 809,
+        "characters": 4303
+      },
+      "gpu": null
+    }
+  ],
+  "error": null,
+  "updated": 1794127724.3712459,
+  "scope": "exploratory Dev837 only; no test scores"
+}

@@ -1,0 +1,14 @@
+{
+  "openrec/losses/__init__.py": "e87f355d41d1554cf626126d781932f5bb0c4fb5bca0004eb688d18930c808d5",
+  "openrec/losses/ctc_loss.py": "66f269e3edd640092b3c9dc0bdba4d1d3c56da872a1cff9815a526a10ced3257",
+  "reproduction/textzoom/aligned/components.py": "f8d61ce6aa2d100fd57bc03978cf33f354c4605561710c6e7a899014d84f9ef2",
+  "reproduction/textzoom/aligned/run.py": "80cc637e169b6dfac787def7d1e58b60d003fdf942ca82108abdef1245d3747b",
+  "reproduction/textzoom/aligned/train.py": "fbe52f0f18371ec9b83dfb5b7ae55f755dd69df7f63625a09db9dbb2e90959e0",
+  "reproduction/textzoom/domain_transfer/train.py": "a7f0f07746953c513d972358f727a6f00d3dee096ab11ebb76e4ffc0b465af30",
+  "reproduction/textzoom/explore70/preflight.py": "c53f27def6eff31c30d93ad983ae45bbd0fa6f4d1ce068b053ba3352136e6f4c",
+  "reproduction/textzoom/explore70/quality.py": "2850b25852c575b0a2450899612bf8e72c2bc6ef4c5e012ec6c647640e196320",
+  "reproduction/textzoom/explore70/run.py": "a4b401a014b00339bf216f9a90fdc4927fa045c83e19f08dc4baffb63151cbe8",
+  "reproduction/textzoom/explore70/seal.py": "2ddf297675d314dfeec50d8f29b09300b8fdbb6efbf022604a492fbda2b40635",
+  "reproduction/textzoom/explore70/train.py": "97c7876a3676e145935585c91c3d831931c2d9798315c643b43e6ca0fe8a83a1",
+  "reproduction/textzoom/staged_aux/quality.py": "f565fdfa9de50a62648b1c26015195990ee8b825a7ef228acd9e80825d124944"
+}

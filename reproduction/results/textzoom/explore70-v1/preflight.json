@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "unit_tests": 5,
+  "smoke_steps": 3,
+  "smoke_epochs": 2,
+  "first3_updates_exact_model_optimizer_scheduler_rng_match": true,
+  "score_state_exact_first_epoch": true,
+  "second_epoch_policy_activated": true,
+  "student_updated": true,
+  "teacher_absent": true,
+  "no_test_inference": true,
+  "checkpointed_selector_state": true,
+  "gpu_check": {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794127120.2407007
+  }
+}

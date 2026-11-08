@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "formal_new_runs": 4,
+  "all30epochs3900steps": true,
+  "all4_run_audits_passed": true,
+  "historical_evidence_files_rechecked_unchanged": 607,
+  "training_source_lock_unchanged": true,
+  "algorithm_unit_tests": 5,
+  "native_sync_unit_tests": 4,
+  "preflight": "two policies x two diagnostic epochs x three steps; first3 exact parameters/optimizer/scheduler/RNG; second epoch policy activated",
+  "no_test_model_inference": true,
+  "quarantined_external_rows": 60,
+  "external_model_scores_generated": false,
+  "two_experiment_GPUs_released": true,
+  "final_report_sha256": "21697037d0495cdaea7f8e246ad0b3c99829df51abc8f218e501af601f56318b",
+  "analysis_source_sha256": "ff9a2e5d8ce47bc7ef9507dfdd833b7247e8c36552dc17fcbfc4ec7aae110696",
+  "native_dashboard_browser_check": {
+    "status": "passed",
+    "embedded_native_swanlab": true,
+    "final_metrics_bars": true,
+    "training_curves": true,
+    "real_LR_error_images": true,
+    "three_seed_scope": true,
+    "browser_errors": []
+  }
+}

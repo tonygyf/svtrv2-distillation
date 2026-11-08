@@ -1,0 +1,22 @@
+{
+  "experiment": "HMH seed44",
+  "seed": 44,
+  "checkpoint_kind": "best",
+  "checkpoint": "/workspace/reproduction/runs/textzoom-endpoint/End-HMH-seed44/best.pth",
+  "input_protocol": "official MSR nativeLR ratio; official SGM paired auxiliary training",
+  "normalization": "lower_alnum",
+  "predictions_file": "/workspace/reproduction/runs/textzoom-endpoint/End-HMH-seed44/best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/开发集837",
+      "condition": "lr",
+      "accuracy": 0.6905615292712067,
+      "cer": 0.18475482221705786,
+      "samples": 837,
+      "character_errors": 795,
+      "characters": 4303,
+      "correct": 578
+    }
+  ],
+  "selection": "Exploratory Dev837; fixed Last primary; not independent test"
+}
