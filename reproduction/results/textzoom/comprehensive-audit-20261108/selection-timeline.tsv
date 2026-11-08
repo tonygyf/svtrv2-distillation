@@ -1,0 +1,31 @@
+061baca	2026-11-05T16:25:49+08:00	Add paired TextZoom controls and integrated automatic research dashboard
+624c028	2026-11-05T18:03:55+08:00	Audit TextZoom training integrity and record paired three-seed E1 E2 controls
+e48821f	2026-11-05T19:03:30+08:00	Separate focused distillation study from frozen proof archive and analyze teacher transfer
+f80ce30	2026-11-05T19:38:10+08:00	Run development-only E3 reliability pilot and audit pretraining image overlap
+0393cf4	2026-11-05T20:03:15+08:00	Replicate frozen E3 reliability rules across three seeds with paired development analysis
+506c33c	2026-11-05T22:18:44+08:00	Freeze two-level teacher reliability analysis with paired uncertainty and character error decomposition
+dc9e1a3	2026-11-05T22:33:43+08:00	Add DLRG occurrence-aligned distillation pilot and development dashboard
+c108742	2026-11-05T22:34:12+08:00	Use consistent LF newlines for DLRG CSV exports
+a08df72	2026-11-05T23:30:31+08:00	Evaluate teacher-advantage gating with frozen sequence KD and stop rule
+224e9d6	2026-11-06T11:37:25+08:00	Complete five-seed feature distillation study and paired uncertainty dashboard
+11001bd	2026-11-06T11:43:08+08:00	Archive completed studies into one page and audit difficulty before method switch
+dfdb2f8	2026-11-06T12:16:30+08:00	Complete paired five-seed supervised freezing and pixel curriculum study
+4caca41	2026-11-06T13:08:55+08:00	Validate aligned sensitive residual transfer with frozen probes and one AGRD trial
+0d06b01	2026-11-06T13:37:21+08:00	Develop and evaluate CTC confusion-sequence margin distillation
+a1d2fc5	2026-11-06T17:35:14+08:00	Evaluate staged HR-to-LR transfer and strict E3-B stagewise control
+599d085	2026-11-06T18:10:58+08:00	Add progressive CTC-priority distillation branches and APCRD pilot
+6344cb4	2026-11-06T22:41:38+08:00	Audit APCRD attribution across three seeds and archive disposable experiments
+8835590	2026-11-06T23:16:49+08:00	Add LR geometry restoration factorial and compact live research view
+8fbdaa5	2026-11-06T23:48:45+08:00	Audit official MSR versus TextZoom preprocessing and correct baseline scope
+e895a90	2026-11-07T14:31:49+08:00	Trace experimental changes and restore official SVTRv2 training components for paired KD controls
+42f0db2	2026-11-07T20:57:07+08:00	Archive aligned comparison results and prepare isolated student adaptive KD with GPU checks
+d0d813f	2026-11-07T21:13:07+08:00	Add aligned shared HR LR training branches and finite augmentation KD controls
+45e6659	2026-11-07T23:45:46+08:00	Add staged HR MR LR auxiliary supervision while retaining real LR at every step
+62434b4	2026-11-08T00:24:54+08:00	Repeat immutable StageAux seeds43 and44 with independent audits and paired dashboard
+b8f33c4	2026-11-08T10:57:28+08:00	Complete four unchanged StageAux repetitions and retain paired three-seed evidence
+bf25ebb	2026-11-08T11:06:16+08:00	Add matched-exposure quality-order controls on at most two idle GPUs
+15d7009	2026-11-08T11:17:19+08:00	Complete quality-order controls and record counterevidence to unique forward ordering
+bff750f	2026-11-08T11:42:33+08:00	Repeat four immutable quality-order runs on at most two idle GPUs
+987a859	2026-11-08T11:54:16+08:00	Complete four quality-order repetitions and preserve paired three-seed evidence
+9bd955c	2026-11-08T12:46:12+08:00	Add fixed endpoint interventions and complete double-LR computation controls
+cd498ef	2026-11-08T13:04:24+08:00	Complete endpoint controls and separate curriculum effects from double-LR supervision

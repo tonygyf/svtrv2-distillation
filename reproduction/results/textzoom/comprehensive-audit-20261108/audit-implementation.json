@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "reproduction/textzoom/comprehensive_audit.py": "c07e4de588297c701613b9e5f2b8b0ebc6744969d4e7a207b59d4cd7d118e58e",
+    "reproduction/textzoom/audit_integrity.py": "5d9690662182ffd2137a165a53596d670494826b2c5a4783b55197afaa116ee5",
+    "reproduction/textzoom/report_comprehensive.py": "03ed88fce6b22cb0d266e81f1c709f8cb8c6ec668fe72b948a6e95656068b864",
+    "reproduction/tests/test_comprehensive_audit.py": "0697d4acd4fdc02dca86efe1c73b8c20d634e8a01e248d8dbc19b85364b37871"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "rapidfuzz": "3.14.6",
+    "Pillow": "12.0.0"
+  }
+}

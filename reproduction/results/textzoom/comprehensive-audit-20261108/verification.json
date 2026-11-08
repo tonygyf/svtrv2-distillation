@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "audited_runs": 24,
+  "audited_checkpoints": 48,
+  "raw_prediction_files": 48,
+  "all_historical_inputs_unchanged": true,
+  "no_training": true,
+  "no_inference": true,
+  "no_gpu": true,
+  "hmh_missing": [
+    {
+      "code": "End-HMH",
+      "seed": 43,
+      "folder_exists": false,
+      "best_present": false,
+      "last_present": false
+    },
+    {
+      "code": "End-HMH",
+      "seed": 44,
+      "folder_exists": false,
+      "best_present": false,
+      "last_present": false
+    }
+  ],
+  "report_sha256": "966ce13f1e37bf558486ff67ba2f82b2788f55cbe514d5f44e21a8a95b9f819a",
+  "normalization_sensitivity_checked": true,
+  "normalization_empty_gt_images": 11,
+  "controlled_prefix_checks": 9,
+  "historical_retention_weights_matched": true,
+  "paired_contrasts": 19,
+  "protected_files_rehashed": 607,
+  "unit_tests_passed": 5
+}

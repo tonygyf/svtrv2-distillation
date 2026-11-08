@@ -1,0 +1,74 @@
+{
+  "prefix_checks": [
+    {
+      "candidate": "End-HMH",
+      "control": "StageAux-S1",
+      "seed": 42,
+      "prefix_epochs": 20,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "End-HLM",
+      "control": "StageAux-S1",
+      "seed": 42,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "End-MLH",
+      "control": "Order-MR",
+      "seed": 42,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "seed": 42,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "seed": 43,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "StageAux-S1",
+      "control": "Domain-H",
+      "seed": 44,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "Order-Reverse",
+      "control": "Domain-L",
+      "seed": 42,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "Order-Reverse",
+      "control": "Domain-L",
+      "seed": 43,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    },
+    {
+      "candidate": "Order-Reverse",
+      "control": "Domain-L",
+      "seed": 44,
+      "prefix_epochs": 10,
+      "validation_and_training_samples_exact": true
+    }
+  ],
+  "mixed_per_id_exposures_checked_seeds": [
+    42,
+    43,
+    44
+  ],
+  "endpoint_optimization_AST_identical": true,
+  "limits": "Exact logged prefix inputs/validation/sampled losses; no epoch20 parameter checkpoint exists, so do not claim an independently reloaded epoch20 state match."
+}

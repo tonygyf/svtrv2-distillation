@@ -1,0 +1,9 @@
+{
+  "no_training": true,
+  "no_new_model_inference": true,
+  "no_gpu": true,
+  "no_test_model_selection": true,
+  "primary": "read original inputs, preserve historical artifacts",
+  "audit_code_version": "v1",
+  "started": 1794120657.4366322
+}

@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "group": "Common6",
+      "datasets": 6,
+      "pretrained_accuracy": 94.75593303174637,
+      "legacy_e1_accuracy": 91.75523721457122,
+      "change_pp": -3.000695817175142
+    },
+    {
+      "group": "Union14M7",
+      "datasets": 7,
+      "pretrained_accuracy": 78.91339288328713,
+      "legacy_e1_accuracy": 69.95484593955933,
+      "change_pp": -8.958546943727796
+    },
+    {
+      "group": "OST2",
+      "datasets": 2,
+      "pretrained_accuracy": 67.65314569536423,
+      "legacy_e1_accuracy": 60.65811258278146,
+      "change_pp": -6.995033112582767
+    }
+  ],
+  "scope": "Original-Tiny vs oldCTC-only E1 final retention reports, same official MSR evaluation. Not currentHMH/SGM models, not a temporal overfitting test and not a fresh blind test."
+}

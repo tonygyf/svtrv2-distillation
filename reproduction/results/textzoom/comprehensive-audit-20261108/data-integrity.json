@@ -1,0 +1,139 @@
+{
+  "counts": {
+    "test": 4373,
+    "dev": 837,
+    "train": 16522,
+    "excluded": 8
+  },
+  "exact_overlap": {
+    "encoded": {
+      "train/dev": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "train/test": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "dev/test": {
+        "unique_hashes": 0,
+        "examples": []
+      }
+    },
+    "decoded_rgb": {
+      "train/dev": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "train/test": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "dev/test": {
+        "unique_hashes": 0,
+        "examples": []
+      }
+    },
+    "official_MSR": {
+      "train/dev": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "train/test": {
+        "unique_hashes": 0,
+        "examples": []
+      },
+      "dev/test": {
+        "unique_hashes": 0,
+        "examples": []
+      }
+    }
+  },
+  "ctc_infeasible": {
+    "train": [
+      "train1/000008472",
+      "train1/000013384"
+    ]
+  },
+  "quality_proxy": {
+    "definition": "log(nativeLR Laplacian variance/nativeHR Laplacian variance); flatHR unscorable; content/noise/alignment confounded, not official difficulty",
+    "cuts_training_only": [
+      -2.123569639368311,
+      -1.5033819116177864
+    ],
+    "dev_counts": {
+      "proxy_middle": 276,
+      "proxy_low": 282,
+      "proxy_high": 279
+    }
+  },
+  "pretraining_prior_audit": {
+    "total": 3224143,
+    "prior_matches": {
+      "encoded": 0,
+      "decoded_rgb": 0,
+      "network_input_rgb": 1
+    },
+    "subsets": [
+      {
+        "subset": "filter_train_challenging",
+        "images": 481803,
+        "file_bytes": 1562161152,
+        "mtime_ns": 1793352817713869692,
+        "matches": {
+          "encoded": 0,
+          "decoded_rgb": 0,
+          "network_input_rgb": 1
+        }
+      },
+      {
+        "subset": "filter_train_easy",
+        "images": 2073822,
+        "file_bytes": 6427254784,
+        "mtime_ns": 1793353879635805599,
+        "matches": {
+          "encoded": 0,
+          "decoded_rgb": 0,
+          "network_input_rgb": 0
+        }
+      },
+      {
+        "subset": "filter_train_hard",
+        "images": 306771,
+        "file_bytes": 1517391872,
+        "mtime_ns": 1793352675277033626,
+        "matches": {
+          "encoded": 0,
+          "decoded_rgb": 0,
+          "network_input_rgb": 0
+        }
+      },
+      {
+        "subset": "filter_train_medium",
+        "images": 144677,
+        "file_bytes": 405614592,
+        "mtime_ns": 1793351801309320465,
+        "matches": {
+          "encoded": 0,
+          "decoded_rgb": 0,
+          "network_input_rgb": 0
+        }
+      },
+      {
+        "subset": "filter_train_normal",
+        "images": 217070,
+        "file_bytes": 662351872,
+        "mtime_ns": 1793351845886654135,
+        "matches": {
+          "encoded": 0,
+          "decoded_rgb": 0,
+          "network_input_rgb": 0
+        }
+      }
+    ],
+    "scope": "Prior full image scan reused and per-subset records/counts checked; not a new3.2M-image scan. Historical canonical input was fixed128x32, not currentMSR.",
+    "limits": "No scene-ID mapping or exhaustive near-duplicate audit. Uniform-white collision is not evidence of informative same-scene reuse. Current pretraining MDB contents not all rehashed."
+  },
+  "scene_mapping_available": false,
+  "no_model_inference": true
+}
