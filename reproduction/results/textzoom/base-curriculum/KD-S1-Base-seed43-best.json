@@ -1,0 +1,21 @@
+{
+  "experiment": "KD-S1-Base",
+  "seed": 43,
+  "checkpoint_kind": "best",
+  "protocol": "official-components-nativeMSR-SGM-30epoch-v1",
+  "predictions_file": "reproduction/runs/textzoom-base-curriculum/KD-S1-Base-seed43/best-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/train-dev837",
+      "condition": "LR",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6845878136200717,
+      "cer": 0.18917034627004414,
+      "correct": 573,
+      "character_errors": 814,
+      "characters": 4303
+    }
+  ]
+}

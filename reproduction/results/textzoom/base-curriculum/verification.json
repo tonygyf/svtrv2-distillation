@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "new_training_runs": 12,
+  "matched_seed_comparisons": 9,
+  "preserved_historical_artifacts": true,
+  "teacher_frozen_all_runs": true,
+  "student_updated_all_runs": true,
+  "inference_parameters": 5128255,
+  "strict_input_order_auxiliary_lr_audits": 12,
+  "selection": "fixedLast",
+  "no_test_selection": true,
+  "training_unit_tests": 3,
+  "dashboard_api_unit_tests": 3,
+  "browser_check": {
+    "status": "passed",
+    "swanlab_embed": true,
+    "separate_dev_and_estr": true,
+    "final_metric_bars": true,
+    "real_estr_error_images": true,
+    "browser_errors": []
+  },
+  "native_new_runs_imported": 12,
+  "native_import_errors": 0,
+  "gpu_1_2_released": true,
+  "historical_protected_files": 187,
+  "posthoc_output_length_checks": 12,
+  "report_sha256": "fabeb67235d22322f2fe6747ce1884b58d4d8e0d99b7baa8e5009a62cdd6112d",
+  "length_diagnosis_sha256": "a113c9dc538aaf8cf8d7bdf0238fcb12775c8fc6b8ea6e166220c8ba21547be1"
+}

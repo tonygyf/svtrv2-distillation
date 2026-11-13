@@ -1,0 +1,122 @@
+[
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794546287.0327806,
+    "job": [
+      "hr-mr-hr",
+      "base",
+      42
+    ]
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794546287.1599586,
+    "job": [
+      "forward",
+      "base",
+      42
+    ]
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794546827.7673836,
+    "job": [
+      "reverse",
+      "base",
+      43
+    ]
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794546827.8487365,
+    "job": [
+      "reverse",
+      "tiny",
+      43
+    ]
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794547318.7653224,
+    "job": [
+      "hr-mr-hr",
+      "base",
+      43
+    ]
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794547368.9452834,
+    "job": [
+      "forward",
+      "base",
+      43
+    ]
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794547860.0871935,
+    "job": [
+      "reverse",
+      "base",
+      44
+    ]
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794547910.2975867,
+    "job": [
+      "reverse",
+      "tiny",
+      44
+    ]
+  },
+  {
+    "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794548401.874381,
+    "job": [
+      "hr-mr-hr",
+      "base",
+      44
+    ]
+  },
+  {
+    "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+    "processes": "",
+    "memory_mib": 14,
+    "utilization_percent": 0,
+    "time": 1794548401.9558866,
+    "job": [
+      "forward",
+      "base",
+      44
+    ]
+  }
+]

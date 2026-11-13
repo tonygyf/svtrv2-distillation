@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "path": "data/TextZoom/train1/data.mdb",
+      "sha256": "3eeac271f8e124a9ef58fdc84dff48ed2dcf199d101288fbb31196c7f3b4d151",
+      "matches_historical_lock": true
+    },
+    {
+      "path": "data/TextZoom/train2/data.mdb",
+      "sha256": "d92eb5ee2022af0111258905ebd2e3cbcfc76e8e55a85e8c4cfee201d1d8002a",
+      "matches_historical_lock": true
+    }
+  ],
+  "partition_manifest_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952",
+  "basis": "Current native LMDB files match frozen original StageAux-repeat SHA256; fixed train/dev IDs reused."
+}

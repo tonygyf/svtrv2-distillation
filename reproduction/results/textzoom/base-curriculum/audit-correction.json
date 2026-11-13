@@ -1,0 +1,7 @@
+{
+  "time": 1794545885.4522533,
+  "reason": "Compare known CTC infeasible sample IDs to historical baseline rather than assert none. Trainer/loss/checkpoints unchanged; both active training children retained.",
+  "source": "reproduction/textzoom/base_curriculum/run.py",
+  "old_sha256": "ff72928edc2aada78b5a9f0a2d3bc051f8582a129c5fec51927cd571b648ee4b",
+  "new_sha256": "d3d4e024a7643f507a260a9fa1ae7289919c64ff3cf62e42e024bdb2007ab31a"
+}

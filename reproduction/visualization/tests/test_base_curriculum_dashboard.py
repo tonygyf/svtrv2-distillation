@@ -13,6 +13,10 @@ class BaseCurriculumDashboardTests(unittest.TestCase):
     def test_datasets_remain_separate(self):
         r=self.client.get('/api/base-curriculum').json()
         self.assertEqual(r['estr']['samples'],60)
+        old=self.client.get('/api/explore70').json()['independent_validation']
+        self.assertFalse(old['model_scores_generated'])
+        self.assertTrue(old['latest_evaluation']['score_exposed'])
+        self.assertFalse(old['latest_evaluation']['fresh_blind_test_eligible'])
         self.assertTrue(all(x['n']==3 for x in r['summary']['last'] if not x['code'].startswith('KD-')))
         self.assertTrue(all(x['samples']==837 for x in r.get('rows',[]) if 'samples' in x))
 

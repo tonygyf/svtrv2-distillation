@@ -1,0 +1,212 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "KD-Reverse-Base",
+      "course": "reverse",
+      "teacher": "base",
+      "seed": 42,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6810035842293907,
+        "cer": 0.1870787822449454,
+        "samples": 837,
+        "character_errors": 805,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-Reverse-Tiny",
+      "course": "reverse",
+      "teacher": "tiny",
+      "seed": 42,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6786140979689367,
+        "cer": 0.18824076225888914,
+        "samples": 837,
+        "character_errors": 810,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-HMH-Base",
+      "course": "hr-mr-hr",
+      "teacher": "base",
+      "seed": 42,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6857825567502986,
+        "cer": 0.18475482221705786,
+        "samples": 837,
+        "character_errors": 795,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-S1-Base",
+      "course": "forward",
+      "teacher": "base",
+      "seed": 42,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6881720430107527,
+        "cer": 0.18429003021148035,
+        "samples": 837,
+        "character_errors": 793,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "course": "reverse",
+      "teacher": "base",
+      "seed": 43,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19009993028119918,
+        "samples": 837,
+        "character_errors": 818,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-Reverse-Tiny",
+      "course": "reverse",
+      "teacher": "tiny",
+      "seed": 43,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.1884731582616779,
+        "samples": 837,
+        "character_errors": 811,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-HMH-Base",
+      "course": "hr-mr-hr",
+      "teacher": "base",
+      "seed": 43,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6810035842293907,
+        "cer": 0.1894027422728329,
+        "samples": 837,
+        "character_errors": 815,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-S1-Base",
+      "course": "forward",
+      "teacher": "base",
+      "seed": 43,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.18638159423657913,
+        "samples": 837,
+        "character_errors": 802,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "course": "reverse",
+      "teacher": "base",
+      "seed": 44,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6798088410991637,
+        "cer": 0.19102951429235418,
+        "samples": 837,
+        "character_errors": 822,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-Reverse-Tiny",
+      "course": "reverse",
+      "teacher": "tiny",
+      "seed": 44,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6774193548387096,
+        "cer": 0.1898675342784104,
+        "samples": 837,
+        "character_errors": 817,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-HMH-Base",
+      "course": "hr-mr-hr",
+      "teacher": "base",
+      "seed": 44,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6810035842293907,
+        "cer": 0.19195909830350918,
+        "samples": 837,
+        "character_errors": 826,
+        "characters": 4303
+      }
+    },
+    {
+      "code": "KD-S1-Base",
+      "course": "forward",
+      "teacher": "base",
+      "seed": 44,
+      "status": "complete",
+      "gpu": null,
+      "epoch": 30,
+      "step": 3900,
+      "last": {
+        "accuracy": 0.6821983273596177,
+        "cer": 0.19056472228677668,
+        "samples": 837,
+        "character_errors": 820,
+        "characters": 4303
+      }
+    }
+  ],
+  "error": null,
+  "updated": 1794548952.9188013,
+  "max_parallel": 2
+}

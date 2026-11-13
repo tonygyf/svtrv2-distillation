@@ -57,6 +57,7 @@ def make_router(error_loader):
             result=dict(rows=rows,summary=summary,comparisons=[],decisions=[])
         result['progress']=load(OUT/'progress.json',dict(status='checking',jobs=[]))
         result['preflight']=load(OUT/'preflight.json')
+        result['length_diagnosis']=load(OUT/'output-length-diagnosis.json')
         result['estr']=load(ESTR/'comparison.json')
         return result
 
@@ -94,7 +95,9 @@ def make_router(error_loader):
     def export(kind:str):
         mapping={'json':OUT/'comparison.json','report':OUT/'中文三种子总结.md','csv':OUT/'metrics.csv',
                  'paired':OUT/'paired-differences.csv','protocol':OUT/'protocol.json','estr':ESTR/'中文测试报告.md',
-                 'estr-csv':ESTR/'metrics.csv','estr-json':ESTR/'comparison.json'}
+                 'estr-csv':ESTR/'metrics.csv','estr-json':ESTR/'comparison.json',
+                 'diagnosis':OUT/'输出长度事后诊断.md','diagnosis-csv':OUT/'output-length-diagnosis.csv'}
+        mapping.update({'figure':OUT/'model-comparison.pdf','estr-figure':ESTR/'model-comparison.pdf'})
         if kind not in mapping or not mapping[kind].exists():raise HTTPException(404,'尚未生成')
         return FileResponse(mapping[kind],filename=mapping[kind].name)
     return router

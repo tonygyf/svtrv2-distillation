@@ -46,6 +46,9 @@ def make_router(error_loader):
         p=current/'progress.json';result['progress']=json.loads(p.read_text()) if p.exists() else None
         for key,p in [('independent_validation',OUT/'independent-validation-register.json'),('diagnosis',DIAGNOSIS/'diagnosis.json')]:
             result[key]=json.loads(p.read_text()) if p.exists() else None
+        exposure=ROOT/'reproduction/results/estr/fixed-20261113/exposure-ledger.json'
+        if result['independent_validation'] is not None and exposure.exists():
+            result['independent_validation']['latest_evaluation']=json.loads(exposure.read_text())
         if current==REPEAT and (OUT/'comparison.json').exists():
             old=json.loads((OUT/'comparison.json').read_text());comparisons={r['key']:r for r in old.get('comparisons',[])}
             comparisons.update({r['key']:r for r in result.get('comparisons',[])});result['comparisons']=list(comparisons.values())

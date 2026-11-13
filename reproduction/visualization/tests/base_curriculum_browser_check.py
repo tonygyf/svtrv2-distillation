@@ -26,6 +26,10 @@ with sync_playwright() as p:
     page.screenshot(path=str(DEST/'swanlab-estr.png'),full_page=True)
     frame.locator('#dataset').select_option('dev')
     child.wait_for_function("!document.querySelector('#summary tbody').textContent.includes('官方 Base')")
+    child.wait_for_function("(()=>{const i=document.querySelector('#errors img');return i && i.src.includes('staged-repeat/image') && i.complete && i.naturalWidth>0})()")
+    if child.evaluate("data.progress.status === 'complete'"):
+        assert frame.locator('#paired tbody tr').count()==3
+        assert '未达到预设门槛' in frame.locator('#conclusion').inner_text()
     assert '当前任务 · Base→Tiny蒸馏' in page.locator('#ocr-bridge-toolbar').inner_text()
     page.screenshot(path=str(DEST/'swanlab-base-curriculum.png'),full_page=True)
     assert not errors,errors

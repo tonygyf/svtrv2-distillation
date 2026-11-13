@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "comparison": [
+    "KD-HMH-Base",
+    "KD-S1-Base"
+  ],
+  "shared_epochs": 20,
+  "validation_metrics_exactly_equal": true,
+  "interpretation": "Same Base KD and HR/MR auxiliary inputs in epochs1..20; only last10 auxiliary HR vs LR differ. Single-seed controlled trajectory, not causal generalization proof."
+}

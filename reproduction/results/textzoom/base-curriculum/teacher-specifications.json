@@ -1,0 +1,16 @@
+[
+  {
+    "size": "tiny",
+    "inference_parameters": 5128255,
+    "vocabulary_size": 95,
+    "checkpoint": "weights/tiny/best.pth",
+    "encoder": "SVTRv2LNConvTwo33"
+  },
+  {
+    "size": "base",
+    "inference_parameters": 19755551,
+    "vocabulary_size": 95,
+    "checkpoint": "weights/base/best.pth",
+    "encoder": "SVTRv2LNConvTwo33"
+  }
+]

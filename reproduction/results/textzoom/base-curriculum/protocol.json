@@ -1,0 +1,57 @@
+{
+  "registered_at": 1794545637.941692,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "settings": [
+    [
+      "reverse",
+      "base"
+    ],
+    [
+      "reverse",
+      "tiny"
+    ],
+    [
+      "hr-mr-hr",
+      "base"
+    ],
+    [
+      "forward",
+      "base"
+    ]
+  ],
+  "new_runs": 12,
+  "question": "Does frozen official Base HR -> Tiny LR KD add value above reverse curriculum, HMH and S1? Capacity contrast: reverse Base vs reverse Tiny.",
+  "selected_before_new_scores": true,
+  "student": "official Tiny initial weights; same MSR/SGM/supervision/optimizer; unmodified Tiny LR-only inference",
+  "teachers": "official frozen published Base HR; identical KD Tiny HR on reverse; teacher creation restores student CPU/CUDA RNG",
+  "kd": "historical E3-B confidence-normalized K4 MC CTC transcript CE, no frame KL; unchanged one-epoch warmup to1; main LR only",
+  "supervision": "main LR .5 + auxiliary .5; same native LR augmentation and auxiliary course; MR fraction3/16 from existing training-only calibration",
+  "budget": "30 epochs,3900 optimizer steps,16522 training/837 development images; seeds42/43/44; exact main/aux sample hashes verified against original matched-seed course",
+  "selection": "fixed epoch30 Last primary; earliest strict maximum development word accuracy Best auxiliary only",
+  "primary_comparison": "KD-Reverse-Base vs Order-Reverse",
+  "secondary_comparisons": [
+    "KD-Reverse-Base vs KD-Reverse-Tiny",
+    "KD-HMH-Base vs End-HMH",
+    "KD-S1-Base vs StageAux-S1",
+    "each Base candidate vs Order-Reverse"
+  ],
+  "success_rule": {
+    "cer_mean_improvement_pp_at_least": 0.3,
+    "cer_improved_seeds_at_least": 2,
+    "word_accuracy_mean_must_not_decrease": true,
+    "interpretation": "Engineering continuation criterion only, not a significance claim; report paired image/seed intervals and all outcomes."
+  },
+  "no_tuning": true,
+  "no_estr_or_test_model_selection": true,
+  "estr": "Earlier authorized fixed-checkpoint ESTR test is a separate score-exposed evaluation; no new model selection or automatic inference on it in this queue.",
+  "gpu_uuids": [
+    "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+    "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9"
+  ],
+  "max_parallel": 2,
+  "source_sha256": "3272c3deb18cc7da64b090b5094d73ab240c57432f4968948a67f1faf15e3bb6"
+}

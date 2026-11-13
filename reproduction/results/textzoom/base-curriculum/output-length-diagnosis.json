@@ -1,0 +1,140 @@
+{
+  "scope": "Post-hoc descriptive diagnosis on fixed Last Dev837 predictions; not a new selection criterion.",
+  "rows": [
+    {
+      "candidate": "KD-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 42,
+      "predicted_characters_delta": -26,
+      "images_shorter": 53,
+      "images_longer": 34,
+      "deletion_error_increase": 19,
+      "insertion_error_increase": -7,
+      "substitution_error_reduction": 12
+    },
+    {
+      "candidate": "KD-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 43,
+      "predicted_characters_delta": -34,
+      "images_shorter": 53,
+      "images_longer": 32,
+      "deletion_error_increase": 31,
+      "insertion_error_increase": -3,
+      "substitution_error_reduction": 26
+    },
+    {
+      "candidate": "KD-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 44,
+      "predicted_characters_delta": -41,
+      "images_shorter": 55,
+      "images_longer": 26,
+      "deletion_error_increase": 42,
+      "insertion_error_increase": 1,
+      "substitution_error_reduction": 16
+    },
+    {
+      "candidate": "KD-Reverse-Tiny",
+      "control": "Order-Reverse",
+      "seed": 42,
+      "predicted_characters_delta": -37,
+      "images_shorter": 60,
+      "images_longer": 30,
+      "deletion_error_increase": 31,
+      "insertion_error_increase": -6,
+      "substitution_error_reduction": 20
+    },
+    {
+      "candidate": "KD-Reverse-Tiny",
+      "control": "Order-Reverse",
+      "seed": 43,
+      "predicted_characters_delta": -45,
+      "images_shorter": 59,
+      "images_longer": 29,
+      "deletion_error_increase": 39,
+      "insertion_error_increase": -6,
+      "substitution_error_reduction": 38
+    },
+    {
+      "candidate": "KD-Reverse-Tiny",
+      "control": "Order-Reverse",
+      "seed": 44,
+      "predicted_characters_delta": -46,
+      "images_shorter": 59,
+      "images_longer": 24,
+      "deletion_error_increase": 41,
+      "insertion_error_increase": -5,
+      "substitution_error_reduction": 14
+    },
+    {
+      "candidate": "KD-S1-Base",
+      "control": "StageAux-S1",
+      "seed": 42,
+      "predicted_characters_delta": -29,
+      "images_shorter": 56,
+      "images_longer": 36,
+      "deletion_error_increase": 26,
+      "insertion_error_increase": -3,
+      "substitution_error_reduction": 35
+    },
+    {
+      "candidate": "KD-S1-Base",
+      "control": "StageAux-S1",
+      "seed": 43,
+      "predicted_characters_delta": -41,
+      "images_shorter": 62,
+      "images_longer": 33,
+      "deletion_error_increase": 25,
+      "insertion_error_increase": -16,
+      "substitution_error_reduction": 28
+    },
+    {
+      "candidate": "KD-S1-Base",
+      "control": "StageAux-S1",
+      "seed": 44,
+      "predicted_characters_delta": -37,
+      "images_shorter": 50,
+      "images_longer": 27,
+      "deletion_error_increase": 32,
+      "insertion_error_increase": -5,
+      "substitution_error_reduction": 7
+    },
+    {
+      "candidate": "KD-HMH-Base",
+      "control": "End-HMH",
+      "seed": 42,
+      "predicted_characters_delta": -45,
+      "images_shorter": 57,
+      "images_longer": 28,
+      "deletion_error_increase": 40,
+      "insertion_error_increase": -5,
+      "substitution_error_reduction": 32
+    },
+    {
+      "candidate": "KD-HMH-Base",
+      "control": "End-HMH",
+      "seed": 43,
+      "predicted_characters_delta": -35,
+      "images_shorter": 53,
+      "images_longer": 33,
+      "deletion_error_increase": 20,
+      "insertion_error_increase": -15,
+      "substitution_error_reduction": 12
+    },
+    {
+      "candidate": "KD-HMH-Base",
+      "control": "End-HMH",
+      "seed": 44,
+      "predicted_characters_delta": -41,
+      "images_shorter": 53,
+      "images_longer": 25,
+      "deletion_error_increase": 33,
+      "insertion_error_increase": -8,
+      "substitution_error_reduction": 7
+    }
+  ],
+  "validated": "Prediction length differences are exact; edit-type counts use one RapidFuzz optimal path and can be ambiguous.",
+  "hypothesis": "The existing KD objective averages teacher-sampled transcript NLL divided by each sampled transcript length. Audit its length weighting and blank behavior before adding mechanisms.",
+  "limits": "No blank posterior or training-gradient causal intervention was measured; increased deletion is not proof of a blank mechanism."
+}

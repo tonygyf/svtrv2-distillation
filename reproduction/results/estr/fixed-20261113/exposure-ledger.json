@@ -1,0 +1,14 @@
+{
+  "dataset": "ESTR/test_real",
+  "revision": "619e3c1d3bb27135da785b77d3c414a946e37000",
+  "score_exposed": true,
+  "fresh_blind_test_eligible": false,
+  "algorithm_selection_allowed": false,
+  "authorized_by": "Explicit user request to test ESTR, followed by request to continue prior work.",
+  "evaluations": 23,
+  "unique_images": 60,
+  "protocol": "reproduction/results/estr/fixed-20261113/protocol.json",
+  "completed": "reproduction/results/estr/fixed-20261113/completed.json",
+  "created_at": 1794547787.0190732,
+  "note": "Historical independent-validation-register.json remains an immutable pre-evaluation snapshot. This ledger records the later authorized exposure."
+}

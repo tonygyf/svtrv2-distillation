@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "seed": 42,
+      "epochs": 20,
+      "exact_validation_match": true
+    },
+    {
+      "seed": 43,
+      "epochs": 20,
+      "exact_validation_match": true
+    },
+    {
+      "seed": 44,
+      "epochs": 20,
+      "exact_validation_match": true
+    }
+  ],
+  "interpretation": "All three paired S1/HMH Base KD trajectories match over shared first20 epochs; only last10 auxiliary quality differs."
+}

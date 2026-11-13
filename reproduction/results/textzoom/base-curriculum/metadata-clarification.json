@@ -1,0 +1,11 @@
+{
+  "field": "config.exposure_contract",
+  "issue": "The frozen trainer retained the old order-control descriptive string, which explicitly describes reverse/mixed and fixed-MR controls, not HMH. Use actual course selection, frozen protocol and event hashes for HMH.",
+  "actual_auxiliary_exposure": {
+    "reverse": "LR10/MR10/HR10",
+    "forward": "HR10/MR10/LR10",
+    "HMH": "HR20/MR10/LR0"
+  },
+  "primary": "real LR30 for all",
+  "effect_on_training": "none; original course_input delegates exactly to historical matching course; original numeric trajectories preserved"
+}

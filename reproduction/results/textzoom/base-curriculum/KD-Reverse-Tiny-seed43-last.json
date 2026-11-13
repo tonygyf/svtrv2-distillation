@@ -1,0 +1,21 @@
+{
+  "experiment": "KD-Reverse-Tiny",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "protocol": "official-components-nativeMSR-SGM-30epoch-v1",
+  "predictions_file": "reproduction/runs/textzoom-base-curriculum/KD-Reverse-Tiny-seed43/last-dev-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "TextZoom/train-dev837",
+      "condition": "LR",
+      "samples": 837,
+      "dataset_samples": 837,
+      "partial": false,
+      "accuracy": 0.6798088410991637,
+      "cer": 0.1884731582616779,
+      "correct": 569,
+      "character_errors": 811,
+      "characters": 4303
+    }
+  ]
+}

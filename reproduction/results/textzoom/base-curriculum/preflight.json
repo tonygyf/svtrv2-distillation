@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "no_kd_reverse_exact_model_optimizer_scheduler_rng": true
+    },
+    {
+      "tiny_forward_matches_historical_S2": true
+    },
+    {
+      "stage": 1,
+      "base_teacher_frozen": true,
+      "kd_reaches_encoder": true,
+      "student_updated": true
+    },
+    {
+      "stage": 11,
+      "base_teacher_frozen": true,
+      "kd_reaches_encoder": true,
+      "student_updated": true
+    },
+    {
+      "stage": 21,
+      "base_teacher_frozen": true,
+      "kd_reaches_encoder": true,
+      "student_updated": true
+    }
+  ],
+  "unit_tests": 3
+}
