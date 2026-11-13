@@ -1,0 +1,25 @@
+{
+  "registered_at": 1794569543.4210331,
+  "new_formal_runs": 1,
+  "seed": 42,
+  "epochs": 30,
+  "steps": 3900,
+  "course": "Reverse LR10/MR10/HR10; main real LR always present",
+  "teacher": "frozen official Base HR",
+  "student": "unchanged official Tiny with MSR/SGM",
+  "selection": "for each of the existing K4 sampled teacher transcripts, accept iff token edit distance to the training GT is strictly lower than that of the current student greedy transcript; detached binary selection",
+  "loss": "same old per-transcript NLL/length, confidence weights, K4 denominator, logical confidence denominator and warmup; no renormalization by accepted mass",
+  "differences_from_history": "E3-A gated whole images by teacher greedy correctness; TAG used sequence-probability advantage; this selects actual sampled targets by hard edit improvement over the current student",
+  "budget": "one seed42 pilot only; no hyperparameter search, no new length terms, no automatic extra variants or seeds",
+  "decision": "promising only if fixed Last CER improves >=0.3pp over same-seed noKD Reverse and word accuracy does not decline; also report old Base KD; single seed does not prove stability",
+  "limits": [
+    "GT used only from training labels; no access to Dev labels during optimization.",
+    "Selection lowers effective KD strength, so an improvement would not isolate conditional selection from reduced KD budget.",
+    "Tokenized training-label comparison differs from normalized scoring; no gate tuned on Dev."
+  ],
+  "no_test_or_estr_evaluation": true,
+  "sources": {
+    "reproduction/textzoom/conditional_kd/train.py": "54385859711d3739e62a860d48711a8d880026d464faa821b7f50ee21682454c",
+    "reproduction/textzoom/conditional_kd/loss.py": "ef9faaa4d8200c409b5ab919d26bc3cebe55f705b34280eb9a67facf2a4db1ab"
+  }
+}

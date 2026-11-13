@@ -1,0 +1,412 @@
+{
+  "status": "complete",
+  "dataset": "TextZoom/reused-Dev837",
+  "seed": 42,
+  "checkpoint": "Last30",
+  "metrics": [
+    {
+      "code": "Select-Reverse-Base",
+      "seed": 42,
+      "accuracy": 67.62246117084827,
+      "cer": 18.870555426446664,
+      "predicted_characters": 4031,
+      "substitutions": 452,
+      "deletions": 316,
+      "insertions": 44
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 42,
+      "accuracy": 69.05615292712066,
+      "cer": 18.70787822449454,
+      "predicted_characters": 4055,
+      "substitutions": 465,
+      "deletions": 294,
+      "insertions": 46
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "seed": 42,
+      "accuracy": 68.10035842293907,
+      "cer": 18.70787822449454,
+      "predicted_characters": 4029,
+      "substitutions": 453,
+      "deletions": 313,
+      "insertions": 39
+    }
+  ],
+  "pairs": [
+    {
+      "control": "Order-Reverse",
+      "samples": 837,
+      "new_correct": 8,
+      "lost_correct": 20,
+      "word_gain_pp": -1.4336917562724014,
+      "cer_improvement_pp": -0.16267720195212643,
+      "predicted_characters_delta": -24,
+      "length_ratio_delta": -0.005795465455208032,
+      "baseline_wrong": 259,
+      "baseline_correct": 578,
+      "substitutions_increase": -13,
+      "deletions_increase": 22,
+      "insertions_increase": -2,
+      "deletion_increase_min_all_optimal_paths": 3,
+      "deletion_increase_max_all_optimal_paths": 41,
+      "rescue_rate": 0.03088803088803089,
+      "regression_rate": 0.03460207612456748,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.7010983874737088,
+          0.3706817214760942
+        ],
+        "word": [
+          -2.7479091995221028,
+          -0.23894862604540024
+        ]
+      }
+    },
+    {
+      "control": "KD-Reverse-Base",
+      "samples": 837,
+      "new_correct": 10,
+      "lost_correct": 14,
+      "word_gain_pp": -0.4778972520908005,
+      "cer_improvement_pp": -0.16267720195212643,
+      "predicted_characters_delta": 2,
+      "length_ratio_delta": 0.0016716111720572028,
+      "baseline_wrong": 267,
+      "baseline_correct": 570,
+      "substitutions_increase": -1,
+      "deletions_increase": 3,
+      "insertions_increase": 5,
+      "deletion_increase_min_all_optimal_paths": -14,
+      "deletion_increase_max_all_optimal_paths": 19,
+      "rescue_rate": 0.03745318352059925,
+      "regression_rate": 0.02456140350877193,
+      "conditional_image_ci95": {
+        "cer": [
+          -0.5936276628395688,
+          0.2815034816104298
+        ],
+        "word": [
+          -1.6726403823178015,
+          0.7168458781362007
+        ]
+      }
+    }
+  ],
+  "decision": "未达到单种子探索门槛",
+  "promising": false,
+  "epochs": [
+    {
+      "epoch": 1,
+      "accepted_fraction": 0.4321510712988742,
+      "active_fraction": 0.4498850018157608,
+      "student_correct_fraction": 0.5266311584553928,
+      "student_edit_mean": 1.5884880765040552,
+      "kd_loss": 1.0012744361116008,
+      "historical_kd_loss": 1.14181524781433,
+      "effective_confidence_fraction": 0.4266676220425069
+    },
+    {
+      "epoch": 2,
+      "accepted_fraction": 0.40048117661300087,
+      "active_fraction": 0.4191986442319332,
+      "student_correct_fraction": 0.5561070088367026,
+      "student_edit_mean": 1.4538796755840697,
+      "kd_loss": 0.8603862557276558,
+      "historical_kd_loss": 1.0133827790342775,
+      "effective_confidence_fraction": 0.3942483360775416
+    },
+    {
+      "epoch": 3,
+      "accepted_fraction": 0.38640903038373076,
+      "active_fraction": 0.4055804382036073,
+      "student_correct_fraction": 0.5685147076625106,
+      "student_edit_mean": 1.3885122866481057,
+      "kd_loss": 0.8049473463708842,
+      "historical_kd_loss": 0.9593590404918145,
+      "effective_confidence_fraction": 0.38009593354297927
+    },
+    {
+      "epoch": 4,
+      "accepted_fraction": 0.3775874591453819,
+      "active_fraction": 0.39728846386636,
+      "student_correct_fraction": 0.5768066819997579,
+      "student_edit_mean": 1.3271395714804504,
+      "kd_loss": 0.7613874881322797,
+      "historical_kd_loss": 0.9189327545761999,
+      "effective_confidence_fraction": 0.37087267428719817
+    },
+    {
+      "epoch": 5,
+      "accepted_fraction": 0.36486200217891296,
+      "active_fraction": 0.3838518339184118,
+      "student_correct_fraction": 0.5910906669894685,
+      "student_edit_mean": 1.2936085219707056,
+      "kd_loss": 0.7348002373789806,
+      "historical_kd_loss": 0.8954300468545948,
+      "effective_confidence_fraction": 0.35801948992304405
+    },
+    {
+      "epoch": 6,
+      "accepted_fraction": 0.35973247790824353,
+      "active_fraction": 0.38003873623048057,
+      "student_correct_fraction": 0.5952669168381551,
+      "student_edit_mean": 1.2399225275390389,
+      "kd_loss": 0.6969977552597697,
+      "historical_kd_loss": 0.8569463231016149,
+      "effective_confidence_fraction": 0.35323325097562186
+    },
+    {
+      "epoch": 7,
+      "accepted_fraction": 0.34449521849655007,
+      "active_fraction": 0.3644837186781261,
+      "student_correct_fraction": 0.6093088003873623,
+      "student_edit_mean": 1.2046967679457692,
+      "kd_loss": 0.6645726039076729,
+      "historical_kd_loss": 0.831456142973413,
+      "effective_confidence_fraction": 0.33790995202214036
+    },
+    {
+      "epoch": 8,
+      "accepted_fraction": 0.33646047693983777,
+      "active_fraction": 0.35667594722188595,
+      "student_correct_fraction": 0.616874470403099,
+      "student_edit_mean": 1.17830771093088,
+      "kd_loss": 0.6458966020743172,
+      "historical_kd_loss": 0.8134551105519023,
+      "effective_confidence_fraction": 0.3296741482160127
+    },
+    {
+      "epoch": 9,
+      "accepted_fraction": 0.3303625469071541,
+      "active_fraction": 0.3500181576080378,
+      "student_correct_fraction": 0.6240769882580801,
+      "student_edit_mean": 1.1381188718072872,
+      "kd_loss": 0.6207917676398691,
+      "historical_kd_loss": 0.7876875269158522,
+      "effective_confidence_fraction": 0.3231904428067105
+    },
+    {
+      "epoch": 10,
+      "accepted_fraction": 0.3262770850986563,
+      "active_fraction": 0.34656821208086186,
+      "student_correct_fraction": 0.6271637816245007,
+      "student_edit_mean": 1.1231085824960658,
+      "kd_loss": 0.6102898568438063,
+      "historical_kd_loss": 0.7791287701618926,
+      "effective_confidence_fraction": 0.3192835336307133
+    },
+    {
+      "epoch": 11,
+      "accepted_fraction": 0.3154430456361215,
+      "active_fraction": 0.33543154581769763,
+      "student_correct_fraction": 0.6370294153250212,
+      "student_edit_mean": 1.084069725214865,
+      "kd_loss": 0.5859409657397948,
+      "historical_kd_loss": 0.7551017260333034,
+      "effective_confidence_fraction": 0.3081027971012379
+    },
+    {
+      "epoch": 12,
+      "accepted_fraction": 0.3112819271274664,
+      "active_fraction": 0.330710567727878,
+      "student_correct_fraction": 0.6406004115724488,
+      "student_edit_mean": 1.0760198523181213,
+      "kd_loss": 0.5757132215705412,
+      "historical_kd_loss": 0.7523712592232991,
+      "effective_confidence_fraction": 0.3042951763624515
+    },
+    {
+      "epoch": 13,
+      "accepted_fraction": 0.3100260259048541,
+      "active_fraction": 0.3313158213291369,
+      "student_correct_fraction": 0.6424161723762256,
+      "student_edit_mean": 1.0683936569422587,
+      "kd_loss": 0.5634435555891903,
+      "historical_kd_loss": 0.7385060684334475,
+      "effective_confidence_fraction": 0.30315635775286776
+    },
+    {
+      "epoch": 14,
+      "accepted_fraction": 0.3046695315337126,
+      "active_fraction": 0.3253843360367994,
+      "student_correct_fraction": 0.6465924222249122,
+      "student_edit_mean": 1.0424888028083767,
+      "kd_loss": 0.5530613535976145,
+      "historical_kd_loss": 0.7329934853726554,
+      "effective_confidence_fraction": 0.29828851385483596
+    },
+    {
+      "epoch": 15,
+      "accepted_fraction": 0.3025360125892749,
+      "active_fraction": 0.3221764919501271,
+      "student_correct_fraction": 0.649558164871081,
+      "student_edit_mean": 1.0510834039462535,
+      "kd_loss": 0.5505832403622258,
+      "historical_kd_loss": 0.7294445948839737,
+      "effective_confidence_fraction": 0.2954981996552199
+    },
+    {
+      "epoch": 16,
+      "accepted_fraction": 0.2966347899770004,
+      "active_fraction": 0.3170318363394262,
+      "student_correct_fraction": 0.65458176976153,
+      "student_edit_mean": 1.0206996731630553,
+      "kd_loss": 0.5291545616543772,
+      "historical_kd_loss": 0.7092648194457206,
+      "effective_confidence_fraction": 0.28977581534685176
+    },
+    {
+      "epoch": 17,
+      "accepted_fraction": 0.29247367146834524,
+      "active_fraction": 0.3122503328894807,
+      "student_correct_fraction": 0.6596659000121051,
+      "student_edit_mean": 1.0014526086430213,
+      "kd_loss": 0.5182862448970648,
+      "historical_kd_loss": 0.699159322786018,
+      "effective_confidence_fraction": 0.2856860388708921
+    },
+    {
+      "epoch": 18,
+      "accepted_fraction": 0.28681455029657427,
+      "active_fraction": 0.3074688294395352,
+      "student_correct_fraction": 0.6639026752209176,
+      "student_edit_mean": 0.974639874107251,
+      "kd_loss": 0.5048783433024638,
+      "historical_kd_loss": 0.6864251893378376,
+      "effective_confidence_fraction": 0.2797393669890372
+    },
+    {
+      "epoch": 19,
+      "accepted_fraction": 0.2900526570633095,
+      "active_fraction": 0.31025299600532624,
+      "student_correct_fraction": 0.6605132550538676,
+      "student_edit_mean": 0.9856554896501634,
+      "kd_loss": 0.5071173588497386,
+      "historical_kd_loss": 0.6909425242801294,
+      "effective_confidence_fraction": 0.2835473331358178
+    },
+    {
+      "epoch": 20,
+      "accepted_fraction": 0.28773756203849415,
+      "active_fraction": 0.3087398620021789,
+      "student_correct_fraction": 0.6628737440987774,
+      "student_edit_mean": 0.9698583706573054,
+      "kd_loss": 0.49901500079524225,
+      "historical_kd_loss": 0.6863605923574897,
+      "effective_confidence_fraction": 0.28115802312476373
+    },
+    {
+      "epoch": 21,
+      "accepted_fraction": 0.27994492192228543,
+      "active_fraction": 0.3008715651858129,
+      "student_correct_fraction": 0.6700762619537586,
+      "student_edit_mean": 0.9555138603074689,
+      "kd_loss": 0.4870198295099848,
+      "historical_kd_loss": 0.6733923651519359,
+      "effective_confidence_fraction": 0.2732198904647927
+    },
+    {
+      "epoch": 22,
+      "accepted_fraction": 0.2772364120566517,
+      "active_fraction": 0.2980268732598959,
+      "student_correct_fraction": 0.6728604285195496,
+      "student_edit_mean": 0.9455877012468225,
+      "kd_loss": 0.47670481643473667,
+      "historical_kd_loss": 0.667243379367626,
+      "effective_confidence_fraction": 0.27003348609142636
+    },
+    {
+      "epoch": 23,
+      "accepted_fraction": 0.2740588306500424,
+      "active_fraction": 0.29360852197070575,
+      "student_correct_fraction": 0.6768551022878586,
+      "student_edit_mean": 0.9368115240285679,
+      "kd_loss": 0.47211435914644784,
+      "historical_kd_loss": 0.6595291209771078,
+      "effective_confidence_fraction": 0.266995053112725
+    },
+    {
+      "epoch": 24,
+      "accepted_fraction": 0.2762074809345116,
+      "active_fraction": 0.2971795182181334,
+      "student_correct_fraction": 0.6737077835613122,
+      "student_edit_mean": 0.9348747125045394,
+      "kd_loss": 0.478160496454809,
+      "historical_kd_loss": 0.66788996833381,
+      "effective_confidence_fraction": 0.2693596988378326
+    },
+    {
+      "epoch": 25,
+      "accepted_fraction": 0.2750272364120567,
+      "active_fraction": 0.2960900617358673,
+      "student_correct_fraction": 0.6747367146834524,
+      "student_edit_mean": 0.935661542186176,
+      "kd_loss": 0.46237129655067677,
+      "historical_kd_loss": 0.6539020984301195,
+      "effective_confidence_fraction": 0.26842230927999905
+    },
+    {
+      "epoch": 26,
+      "accepted_fraction": 0.2741042246701368,
+      "active_fraction": 0.29584796029536375,
+      "student_correct_fraction": 0.6752814429245854,
+      "student_edit_mean": 0.9337247306621475,
+      "kd_loss": 0.46795029942234423,
+      "historical_kd_loss": 0.6620162641919958,
+      "effective_confidence_fraction": 0.26748490971166744
+    },
+    {
+      "epoch": 27,
+      "accepted_fraction": 0.27384699188960177,
+      "active_fraction": 0.2939111487713352,
+      "student_correct_fraction": 0.6767945769277327,
+      "student_edit_mean": 0.9225275390388573,
+      "kd_loss": 0.465100091619034,
+      "historical_kd_loss": 0.6507430938254557,
+      "effective_confidence_fraction": 0.26696473041307295
+    },
+    {
+      "epoch": 28,
+      "accepted_fraction": 0.27132005810434573,
+      "active_fraction": 0.2914296090061736,
+      "student_correct_fraction": 0.6798813702941533,
+      "student_edit_mean": 0.9285195496913207,
+      "kd_loss": 0.4695028568340779,
+      "historical_kd_loss": 0.6579220259431641,
+      "effective_confidence_fraction": 0.263994983820259
+    },
+    {
+      "epoch": 29,
+      "accepted_fraction": 0.26791550659726426,
+      "active_fraction": 0.2871928337973611,
+      "student_correct_fraction": 0.6830286890206997,
+      "student_edit_mean": 0.9196828471129403,
+      "kd_loss": 0.4589486840384994,
+      "historical_kd_loss": 0.6501775500900454,
+      "effective_confidence_fraction": 0.26089724606054604
+    },
+    {
+      "epoch": 30,
+      "accepted_fraction": 0.2670530202154703,
+      "active_fraction": 0.2861639026752209,
+      "student_correct_fraction": 0.6842391962232175,
+      "student_edit_mean": 0.9158697494250091,
+      "kd_loss": 0.45840048072969,
+      "historical_kd_loss": 0.6466622521527885,
+      "effective_confidence_fraction": 0.26003317883435556
+    }
+  ],
+  "audit": {
+    "initialization_inputs_auxiliary_order_learning_rate_equal_to_history": true,
+    "teacher_frozen": true,
+    "student_updated": true
+  },
+  "limits": [
+    "One seed; image interval conditions on fitted models, no training-seed uncertainty.",
+    "No new ESTR or official test evaluation.",
+    "Gate lowers KD budget; no matched-strength random-gate ablation, no causality or novelty claim."
+  ]
+}

@@ -32,7 +32,7 @@ def catalog_for(proof=''):
     if not path.is_file():raise HTTPException(404,'归档不存在')
     return json.loads(path.read_text())
 @app.get('/focused')
-def focused(view:str='current'):return FileResponse(HERE/('static/moment_kd.html' if view in ['current','moment-kd'] else 'static/length_intervention.html' if view=='length-intervention' else 'static/base_curriculum.html' if view=='base-curriculum' else 'static/explore70.html' if view=='explore70' else 'static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html' if view=='order' else 'static/order_repeat.html' if view=='order-repeat' else 'static/endpoint.html'))
+def focused(view:str='current'):return FileResponse(HERE/('static/conditional_kd.html' if view in ['current','conditional-kd'] else 'static/moment_kd.html' if view=='moment-kd' else 'static/length_intervention.html' if view=='length-intervention' else 'static/base_curriculum.html' if view=='base-curriculum' else 'static/explore70.html' if view=='explore70' else 'static/focused.html' if view in ['archive','attribution'] else 'static/geometry.html' if view=='geometry' else 'static/alignment.html' if view=='alignment' else 'static/domain.html' if view=='domain' else 'static/staged_aux.html' if view=='staged' else 'static/staged_repeat.html' if view=='repeat' else 'static/order.html' if view=='order' else 'static/order_repeat.html' if view=='order-repeat' else 'static/endpoint.html'))
 REPEAT=Path('/home/gyf/svtrv2-distillation/reproduction/results/textzoom/staged-aux-repeat')
 repeat_dev_ids=None
 REPEAT_CODES=['Aligned-E1','Domain-H','Domain-HK','StageAux-S1','StageAux-S2']
@@ -254,6 +254,8 @@ from .length_intervention import make_router as length_intervention_router
 app.include_router(length_intervention_router(paired_error_data))
 from .moment_kd import make_router as moment_kd_router
 app.include_router(moment_kd_router(paired_error_data))
+from .conditional_kd import make_router as conditional_kd_router
+app.include_router(conditional_kd_router(paired_error_data))
 @app.get('/api/staged-repeat/export.{kind}')
 def repeat_export(kind:str):
     names={'json':'comparison.json','report':'中文总结报告.md','csv':'metrics.csv','paired':'paired-differences.csv','errors':'error-cases.jsonl.gz','protocol':'protocol.json','data':'data-and-ctc-audit.json','release':'gpu-release.json'}

@@ -19,6 +19,7 @@ LABELS.update({'AQ-Rank':'质量辅助探索·训练难度自适应','AQ-Shuffle
 LABELS.update({'KD-Reverse-Base':'反向课程+Base教师置信度KD','KD-Reverse-Tiny':'反向课程+Tiny教师置信度KD','KD-HMH-Base':'HMH+Base教师置信度KD','KD-S1-Base':'S1+Base教师置信度KD'})
 LABELS['Norm-Reverse-Base']='归一化干预·原始序列NLL×训练集固定尺度'
 LABELS['Moment-Reverse-Base']='原序列KD+CTC期望输出长度迁移'
+LABELS['Select-Reverse-Base']='条件式迁移·逐转写编辑改善筛选'
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
@@ -43,7 +44,7 @@ def discover():
             files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
             if not all(p.is_file() for p in files):continue
             cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
-            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-','Norm-','Moment-')):continue
+            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-','Norm-','Moment-','Select-')):continue
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
             relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
             items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})

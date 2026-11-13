@@ -23,7 +23,7 @@ with sync_playwright() as p:
         assert frame.locator('#summary tbody tr').count()==3
         assert frame.locator('#paired tbody tr').count()==3
         child.wait_for_function("document.querySelector('#figure').complete && document.querySelector('#figure').naturalWidth>0")
-    assert '原KD与长度约束' in page.locator('#ocr-bridge-toolbar').inner_text()
+    assert '条件式迁移' in page.locator('#ocr-bridge-toolbar').inner_text()
     page.screenshot(path=str(OUT/'swanlab-length-intervention.png'),full_page=True)
     assert not errors,errors
     result=dict(status='passed',native_swanlab_embed=True,source_provenance_visible=True,three_method_curves=True,gradient_curves=True,browser_errors=errors)

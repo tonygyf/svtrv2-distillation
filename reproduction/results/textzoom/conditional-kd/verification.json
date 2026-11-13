@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "new_formal_runs": 1,
+  "seed": 42,
+  "epochs": 30,
+  "steps": 3900,
+  "teacher_frozen": true,
+  "student_updated": true,
+  "original_initialization_data_order_augmentation_auxiliary_inputs_learning_rate_matched": true,
+  "historical_files_unchanged": true,
+  "unit_tests": 3,
+  "dashboard_api_checks": 1,
+  "real_swanlab_browser_check": true,
+  "native_history_registered": true,
+  "gpu_released": true,
+  "outcome": "failed development threshold; branch stopped without additional variants or seeds",
+  "no_new_estr_or_test_scores": true
+}

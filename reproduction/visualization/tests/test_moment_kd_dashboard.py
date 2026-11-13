@@ -7,7 +7,7 @@ class MomentDashboardTests(unittest.TestCase):
     def setUp(self):self.client=TestClient(app)
 
     def test_fixed_candidate_and_legacy_archive(self):
-        self.assertIn('原KD保留',self.client.get('/focused').text)
+        self.assertIn('原KD保留',self.client.get('/focused?view=moment-kd').text)
         self.assertIn('长度归一化干预',self.client.get('/focused?view=length-intervention').text)
         data=self.client.get('/api/moment-kd').json()
         self.assertEqual([r['seed'] for r in data['progress']['jobs']],[42,43,44])
