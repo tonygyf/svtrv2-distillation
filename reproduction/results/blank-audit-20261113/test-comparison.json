@@ -1,0 +1,3363 @@
+{
+  "status": "complete",
+  "score_exposed": true,
+  "blind_test": false,
+  "rows": [
+    {
+      "code": "DPDefault-E1",
+      "seed": 42,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3279,
+      "edits": 3228,
+      "characters": 21410,
+      "predicted_characters": 20538,
+      "deletions": 1096,
+      "substitutions": 1908,
+      "insertions": 224,
+      "accuracy": 74.9828493025383,
+      "cer": 15.077066791219057,
+      "length_ratio": 0.9592713685193834
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 42,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1412,
+      "edits": 441,
+      "characters": 6925,
+      "predicted_characters": 6924,
+      "deletions": 71,
+      "substitutions": 300,
+      "insertions": 70,
+      "accuracy": 87.2143298332304,
+      "cer": 6.368231046931408,
+      "length_ratio": 0.9998555956678701
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 42,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1070,
+      "edits": 937,
+      "characters": 7219,
+      "predicted_characters": 6943,
+      "deletions": 326,
+      "substitutions": 561,
+      "insertions": 50,
+      "accuracy": 75.83274273564848,
+      "cer": 12.9796370688461,
+      "length_ratio": 0.961767557833495
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 42,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 797,
+      "edits": 1850,
+      "characters": 7266,
+      "predicted_characters": 6671,
+      "deletions": 699,
+      "substitutions": 1047,
+      "insertions": 104,
+      "accuracy": 59.34475055845123,
+      "cer": 25.461051472612166,
+      "length_ratio": 0.918111753371869
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 43,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3277,
+      "edits": 3222,
+      "characters": 21410,
+      "predicted_characters": 20524,
+      "deletions": 1105,
+      "substitutions": 1898,
+      "insertions": 219,
+      "accuracy": 74.93711410930712,
+      "cer": 15.049042503503037,
+      "length_ratio": 0.9586174684726764
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 43,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1415,
+      "edits": 447,
+      "characters": 6925,
+      "predicted_characters": 6912,
+      "deletions": 74,
+      "substitutions": 312,
+      "insertions": 61,
+      "accuracy": 87.39962940086473,
+      "cer": 6.4548736462093865,
+      "length_ratio": 0.9981227436823105
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 43,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1066,
+      "edits": 930,
+      "characters": 7219,
+      "predicted_characters": 6938,
+      "deletions": 331,
+      "substitutions": 549,
+      "insertions": 50,
+      "accuracy": 75.54925584691708,
+      "cer": 12.882670730018008,
+      "length_ratio": 0.96107494112758
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 43,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 796,
+      "edits": 1845,
+      "characters": 7266,
+      "predicted_characters": 6674,
+      "deletions": 700,
+      "substitutions": 1037,
+      "insertions": 108,
+      "accuracy": 59.27029039463887,
+      "cer": 25.392237819983485,
+      "length_ratio": 0.9185246352876411
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 44,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3264,
+      "edits": 3221,
+      "characters": 21410,
+      "predicted_characters": 20538,
+      "deletions": 1095,
+      "substitutions": 1903,
+      "insertions": 223,
+      "accuracy": 74.63983535330436,
+      "cer": 15.0443717888837,
+      "length_ratio": 0.9592713685193834
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 44,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1413,
+      "edits": 441,
+      "characters": 6925,
+      "predicted_characters": 6920,
+      "deletions": 70,
+      "substitutions": 306,
+      "insertions": 65,
+      "accuracy": 87.27609635577517,
+      "cer": 6.368231046931408,
+      "length_ratio": 0.9992779783393502
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 44,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1057,
+      "edits": 943,
+      "characters": 7219,
+      "predicted_characters": 6944,
+      "deletions": 326,
+      "substitutions": 566,
+      "insertions": 51,
+      "accuracy": 74.91141034727144,
+      "cer": 13.062751073555894,
+      "length_ratio": 0.9619060811746779
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 44,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 794,
+      "edits": 1837,
+      "characters": 7266,
+      "predicted_characters": 6674,
+      "deletions": 699,
+      "substitutions": 1031,
+      "insertions": 107,
+      "accuracy": 59.12137006701415,
+      "cer": 25.282135975777596,
+      "length_ratio": 0.9185246352876411
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 123,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3276,
+      "edits": 3210,
+      "characters": 21410,
+      "predicted_characters": 20554,
+      "deletions": 1092,
+      "substitutions": 1882,
+      "insertions": 236,
+      "accuracy": 74.91424651269152,
+      "cer": 14.992993928070995,
+      "length_ratio": 0.9600186828584774
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 123,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1420,
+      "edits": 435,
+      "characters": 6925,
+      "predicted_characters": 6926,
+      "deletions": 65,
+      "substitutions": 304,
+      "insertions": 66,
+      "accuracy": 87.70846201358863,
+      "cer": 6.281588447653429,
+      "length_ratio": 1.00014440433213
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 123,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1066,
+      "edits": 930,
+      "characters": 7219,
+      "predicted_characters": 6938,
+      "deletions": 330,
+      "substitutions": 551,
+      "insertions": 49,
+      "accuracy": 75.54925584691708,
+      "cer": 12.882670730018008,
+      "length_ratio": 0.96107494112758
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 123,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 790,
+      "edits": 1845,
+      "characters": 7266,
+      "predicted_characters": 6690,
+      "deletions": 697,
+      "substitutions": 1027,
+      "insertions": 121,
+      "accuracy": 58.8235294117647,
+      "cer": 25.392237819983485,
+      "length_ratio": 0.9207266721717589
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 2024,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3264,
+      "edits": 3214,
+      "characters": 21410,
+      "predicted_characters": 20540,
+      "deletions": 1076,
+      "substitutions": 1932,
+      "insertions": 206,
+      "accuracy": 74.63983535330436,
+      "cer": 15.011676786548342,
+      "length_ratio": 0.9593647828117702
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 2024,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1414,
+      "edits": 441,
+      "characters": 6925,
+      "predicted_characters": 6908,
+      "deletions": 74,
+      "substitutions": 310,
+      "insertions": 57,
+      "accuracy": 87.33786287831995,
+      "cer": 6.368231046931408,
+      "length_ratio": 0.9975451263537907
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 2024,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1060,
+      "edits": 931,
+      "characters": 7219,
+      "predicted_characters": 6947,
+      "deletions": 316,
+      "substitutions": 571,
+      "insertions": 44,
+      "accuracy": 75.12402551381999,
+      "cer": 12.896523064136307,
+      "length_ratio": 0.9623216511982269
+    },
+    {
+      "code": "DPDefault-E1",
+      "seed": 2024,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 790,
+      "edits": 1842,
+      "characters": 7266,
+      "predicted_characters": 6685,
+      "deletions": 686,
+      "substitutions": 1051,
+      "insertions": 105,
+      "accuracy": 58.8235294117647,
+      "cer": 25.350949628406276,
+      "length_ratio": 0.9200385356454721
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 42,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3277,
+      "edits": 3223,
+      "characters": 21410,
+      "predicted_characters": 20567,
+      "deletions": 1071,
+      "substitutions": 1924,
+      "insertions": 228,
+      "accuracy": 74.93711410930712,
+      "cer": 15.053713218122372,
+      "length_ratio": 0.9606258757589912
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 42,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1418,
+      "edits": 448,
+      "characters": 6925,
+      "predicted_characters": 6924,
+      "deletions": 69,
+      "substitutions": 311,
+      "insertions": 68,
+      "accuracy": 87.58492896849907,
+      "cer": 6.469314079422382,
+      "length_ratio": 0.9998555956678701
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 42,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1064,
+      "edits": 940,
+      "characters": 7219,
+      "predicted_characters": 6949,
+      "deletions": 322,
+      "substitutions": 566,
+      "insertions": 52,
+      "accuracy": 75.40751240255138,
+      "cer": 13.021194071200997,
+      "length_ratio": 0.9625986978805929
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 42,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 795,
+      "edits": 1835,
+      "characters": 7266,
+      "predicted_characters": 6694,
+      "deletions": 680,
+      "substitutions": 1047,
+      "insertions": 108,
+      "accuracy": 59.19583023082651,
+      "cer": 25.25461051472612,
+      "length_ratio": 0.9212771813927884
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 43,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3264,
+      "edits": 3241,
+      "characters": 21410,
+      "predicted_characters": 20578,
+      "deletions": 1066,
+      "substitutions": 1941,
+      "insertions": 234,
+      "accuracy": 74.63983535330436,
+      "cer": 15.137786081270434,
+      "length_ratio": 0.9611396543671181
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 43,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1414,
+      "edits": 443,
+      "characters": 6925,
+      "predicted_characters": 6927,
+      "deletions": 65,
+      "substitutions": 311,
+      "insertions": 67,
+      "accuracy": 87.33786287831995,
+      "cer": 6.397111913357401,
+      "length_ratio": 1.0002888086642598
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 43,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1066,
+      "edits": 938,
+      "characters": 7219,
+      "predicted_characters": 6941,
+      "deletions": 328,
+      "substitutions": 560,
+      "insertions": 50,
+      "accuracy": 75.54925584691708,
+      "cer": 12.9934894029644,
+      "length_ratio": 0.9614905111511289
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 43,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 784,
+      "edits": 1860,
+      "characters": 7266,
+      "predicted_characters": 6710,
+      "deletions": 673,
+      "substitutions": 1070,
+      "insertions": 117,
+      "accuracy": 58.37676842889054,
+      "cer": 25.59867877786953,
+      "length_ratio": 0.9234792182769062
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 44,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3266,
+      "edits": 3212,
+      "characters": 21410,
+      "predicted_characters": 20571,
+      "deletions": 1061,
+      "substitutions": 1929,
+      "insertions": 222,
+      "accuracy": 74.68557054653556,
+      "cer": 15.002335357309668,
+      "length_ratio": 0.9608127043437646
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 44,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1418,
+      "edits": 443,
+      "characters": 6925,
+      "predicted_characters": 6923,
+      "deletions": 68,
+      "substitutions": 309,
+      "insertions": 66,
+      "accuracy": 87.58492896849907,
+      "cer": 6.397111913357401,
+      "length_ratio": 0.99971119133574
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 44,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1061,
+      "edits": 934,
+      "characters": 7219,
+      "predicted_characters": 6949,
+      "deletions": 325,
+      "substitutions": 554,
+      "insertions": 55,
+      "accuracy": 75.19489723600283,
+      "cer": 12.938080066491203,
+      "length_ratio": 0.9625986978805929
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 44,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 787,
+      "edits": 1835,
+      "characters": 7266,
+      "predicted_characters": 6699,
+      "deletions": 668,
+      "substitutions": 1066,
+      "insertions": 101,
+      "accuracy": 58.60014892032763,
+      "cer": 25.25461051472612,
+      "length_ratio": 0.9219653179190751
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 123,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3264,
+      "edits": 3233,
+      "characters": 21410,
+      "predicted_characters": 20557,
+      "deletions": 1068,
+      "substitutions": 1950,
+      "insertions": 215,
+      "accuracy": 74.63983535330436,
+      "cer": 15.10042036431574,
+      "length_ratio": 0.9601588042970575
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 123,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1407,
+      "edits": 448,
+      "characters": 6925,
+      "predicted_characters": 6921,
+      "deletions": 72,
+      "substitutions": 308,
+      "insertions": 68,
+      "accuracy": 86.90549722050649,
+      "cer": 6.469314079422382,
+      "length_ratio": 0.9994223826714801
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 123,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1065,
+      "edits": 946,
+      "characters": 7219,
+      "predicted_characters": 6952,
+      "deletions": 311,
+      "substitutions": 591,
+      "insertions": 44,
+      "accuracy": 75.47838412473423,
+      "cer": 13.10430807591079,
+      "length_ratio": 0.9630142679041418
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 123,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 792,
+      "edits": 1839,
+      "characters": 7266,
+      "predicted_characters": 6684,
+      "deletions": 685,
+      "substitutions": 1051,
+      "insertions": 103,
+      "accuracy": 58.972449739389425,
+      "cer": 25.309661436829067,
+      "length_ratio": 0.9199009083402147
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 2024,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3253,
+      "edits": 3238,
+      "characters": 21410,
+      "predicted_characters": 20547,
+      "deletions": 1074,
+      "substitutions": 1953,
+      "insertions": 211,
+      "accuracy": 74.38829179053282,
+      "cer": 15.123773937412425,
+      "length_ratio": 0.9596917328351238
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 2024,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1413,
+      "edits": 437,
+      "characters": 6925,
+      "predicted_characters": 6924,
+      "deletions": 63,
+      "substitutions": 312,
+      "insertions": 62,
+      "accuracy": 87.27609635577517,
+      "cer": 6.310469314079422,
+      "length_ratio": 0.9998555956678701
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 2024,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1055,
+      "edits": 954,
+      "characters": 7219,
+      "predicted_characters": 6944,
+      "deletions": 324,
+      "substitutions": 581,
+      "insertions": 49,
+      "accuracy": 74.76966690290574,
+      "cer": 13.215126748857182,
+      "length_ratio": 0.9619060811746779
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "seed": 2024,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 785,
+      "edits": 1847,
+      "characters": 7266,
+      "predicted_characters": 6679,
+      "deletions": 687,
+      "substitutions": 1060,
+      "insertions": 100,
+      "accuracy": 58.451228592702904,
+      "cer": 25.419763281034957,
+      "length_ratio": 0.9192127718139279
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 42,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3231,
+      "edits": 3327,
+      "characters": 21410,
+      "predicted_characters": 20536,
+      "deletions": 1094,
+      "substitutions": 2013,
+      "insertions": 220,
+      "accuracy": 73.88520466498971,
+      "cer": 15.539467538533396,
+      "length_ratio": 0.9591779542269967
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 42,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1410,
+      "edits": 449,
+      "characters": 6925,
+      "predicted_characters": 6914,
+      "deletions": 69,
+      "substitutions": 322,
+      "insertions": 58,
+      "accuracy": 87.09079678814082,
+      "cer": 6.483754512635379,
+      "length_ratio": 0.9984115523465704
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 42,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1048,
+      "edits": 985,
+      "characters": 7219,
+      "predicted_characters": 6935,
+      "deletions": 335,
+      "substitutions": 599,
+      "insertions": 51,
+      "accuracy": 74.27356484762579,
+      "cer": 13.64454910652445,
+      "length_ratio": 0.960659371104031
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 42,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 773,
+      "edits": 1893,
+      "characters": 7266,
+      "predicted_characters": 6687,
+      "deletions": 690,
+      "substitutions": 1092,
+      "insertions": 111,
+      "accuracy": 57.55770662695458,
+      "cer": 26.05284888521883,
+      "length_ratio": 0.9203137902559868
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 43,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3233,
+      "edits": 3318,
+      "characters": 21410,
+      "predicted_characters": 20577,
+      "deletions": 1086,
+      "substitutions": 1979,
+      "insertions": 253,
+      "accuracy": 73.9309398582209,
+      "cer": 15.497431106959365,
+      "length_ratio": 0.9610929472209248
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 43,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1407,
+      "edits": 466,
+      "characters": 6925,
+      "predicted_characters": 6921,
+      "deletions": 74,
+      "substitutions": 322,
+      "insertions": 70,
+      "accuracy": 86.90549722050649,
+      "cer": 6.729241877256317,
+      "length_ratio": 0.9994223826714801
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 43,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1054,
+      "edits": 964,
+      "characters": 7219,
+      "predicted_characters": 6961,
+      "deletions": 319,
+      "substitutions": 584,
+      "insertions": 61,
+      "accuracy": 74.6987951807229,
+      "cer": 13.353650090040171,
+      "length_ratio": 0.9642609779747887
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 43,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 772,
+      "edits": 1888,
+      "characters": 7266,
+      "predicted_characters": 6695,
+      "deletions": 693,
+      "substitutions": 1073,
+      "insertions": 122,
+      "accuracy": 57.483246463142216,
+      "cer": 25.984035232590145,
+      "length_ratio": 0.9214148086980457
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 44,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3229,
+      "edits": 3314,
+      "characters": 21410,
+      "predicted_characters": 20544,
+      "deletions": 1091,
+      "substitutions": 1998,
+      "insertions": 225,
+      "accuracy": 73.83946947175852,
+      "cer": 15.478748248482018,
+      "length_ratio": 0.9595516113965437
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 44,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1406,
+      "edits": 456,
+      "characters": 6925,
+      "predicted_characters": 6910,
+      "deletions": 77,
+      "substitutions": 317,
+      "insertions": 62,
+      "accuracy": 86.8437306979617,
+      "cer": 6.584837545126354,
+      "length_ratio": 0.9978339350180505
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 44,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1050,
+      "edits": 966,
+      "characters": 7219,
+      "predicted_characters": 6943,
+      "deletions": 324,
+      "substitutions": 594,
+      "insertions": 48,
+      "accuracy": 74.4153082919915,
+      "cer": 13.38135475827677,
+      "length_ratio": 0.961767557833495
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 44,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 773,
+      "edits": 1892,
+      "characters": 7266,
+      "predicted_characters": 6691,
+      "deletions": 690,
+      "substitutions": 1087,
+      "insertions": 115,
+      "accuracy": 57.55770662695458,
+      "cer": 26.03908615469309,
+      "length_ratio": 0.9208642994770162
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 123,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3238,
+      "edits": 3286,
+      "characters": 21410,
+      "predicted_characters": 20564,
+      "deletions": 1077,
+      "substitutions": 1978,
+      "insertions": 231,
+      "accuracy": 74.04527784129888,
+      "cer": 15.347968239140588,
+      "length_ratio": 0.9604857543204111
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 123,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1404,
+      "edits": 459,
+      "characters": 6925,
+      "predicted_characters": 6919,
+      "deletions": 69,
+      "substitutions": 327,
+      "insertions": 63,
+      "accuracy": 86.72019765287214,
+      "cer": 6.628158844765343,
+      "length_ratio": 0.9991335740072202
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 123,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1057,
+      "edits": 952,
+      "characters": 7219,
+      "predicted_characters": 6941,
+      "deletions": 324,
+      "substitutions": 582,
+      "insertions": 46,
+      "accuracy": 74.91141034727144,
+      "cer": 13.187422080620584,
+      "length_ratio": 0.9614905111511289
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 123,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 777,
+      "edits": 1875,
+      "characters": 7266,
+      "predicted_characters": 6704,
+      "deletions": 684,
+      "substitutions": 1069,
+      "insertions": 122,
+      "accuracy": 57.85554728220402,
+      "cer": 25.805119735755575,
+      "length_ratio": 0.922653454445362
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 2024,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3217,
+      "edits": 3341,
+      "characters": 21410,
+      "predicted_characters": 20585,
+      "deletions": 1061,
+      "substitutions": 2044,
+      "insertions": 236,
+      "accuracy": 73.56505831237136,
+      "cer": 15.60485754320411,
+      "length_ratio": 0.9614666043904717
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 2024,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1399,
+      "edits": 476,
+      "characters": 6925,
+      "predicted_characters": 6924,
+      "deletions": 66,
+      "substitutions": 345,
+      "insertions": 65,
+      "accuracy": 86.41136504014824,
+      "cer": 6.873646209386282,
+      "length_ratio": 0.9998555956678701
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 2024,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1049,
+      "edits": 977,
+      "characters": 7219,
+      "predicted_characters": 6940,
+      "deletions": 331,
+      "substitutions": 594,
+      "insertions": 52,
+      "accuracy": 74.34443656980865,
+      "cer": 13.533730433578057,
+      "length_ratio": 0.961351987809946
+    },
+    {
+      "code": "DPZero-E1",
+      "seed": 2024,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 769,
+      "edits": 1888,
+      "characters": 7266,
+      "predicted_characters": 6721,
+      "deletions": 664,
+      "substitutions": 1105,
+      "insertions": 119,
+      "accuracy": 57.25986597170514,
+      "cer": 25.984035232590145,
+      "length_ratio": 0.9249931186347371
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 42,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3230,
+      "edits": 3322,
+      "characters": 21410,
+      "predicted_characters": 20561,
+      "deletions": 1087,
+      "substitutions": 1997,
+      "insertions": 238,
+      "accuracy": 73.86233706837412,
+      "cer": 15.516113965436713,
+      "length_ratio": 0.960345632881831
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 42,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1410,
+      "edits": 459,
+      "characters": 6925,
+      "predicted_characters": 6931,
+      "deletions": 66,
+      "substitutions": 321,
+      "insertions": 72,
+      "accuracy": 87.09079678814082,
+      "cer": 6.628158844765343,
+      "length_ratio": 1.0008664259927798
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 42,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1049,
+      "edits": 989,
+      "characters": 7219,
+      "predicted_characters": 6936,
+      "deletions": 336,
+      "substitutions": 600,
+      "insertions": 53,
+      "accuracy": 74.34443656980865,
+      "cer": 13.699958442997644,
+      "length_ratio": 0.960797894445214
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 42,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 771,
+      "edits": 1874,
+      "characters": 7266,
+      "predicted_characters": 6694,
+      "deletions": 685,
+      "substitutions": 1076,
+      "insertions": 113,
+      "accuracy": 57.40878629932986,
+      "cer": 25.791357005229838,
+      "length_ratio": 0.9212771813927884
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 43,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3231,
+      "edits": 3354,
+      "characters": 21410,
+      "predicted_characters": 20586,
+      "deletions": 1085,
+      "substitutions": 2008,
+      "insertions": 261,
+      "accuracy": 73.88520466498971,
+      "cer": 15.665576833255487,
+      "length_ratio": 0.9615133115366651
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 43,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1404,
+      "edits": 462,
+      "characters": 6925,
+      "predicted_characters": 6916,
+      "deletions": 76,
+      "substitutions": 319,
+      "insertions": 67,
+      "accuracy": 86.72019765287214,
+      "cer": 6.671480144404332,
+      "length_ratio": 0.9987003610108304
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 43,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1055,
+      "edits": 985,
+      "characters": 7219,
+      "predicted_characters": 6950,
+      "deletions": 325,
+      "substitutions": 604,
+      "insertions": 56,
+      "accuracy": 74.76966690290574,
+      "cer": 13.64454910652445,
+      "length_ratio": 0.9627372212217759
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 43,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 772,
+      "edits": 1907,
+      "characters": 7266,
+      "predicted_characters": 6720,
+      "deletions": 684,
+      "substitutions": 1085,
+      "insertions": 138,
+      "accuracy": 57.483246463142216,
+      "cer": 26.245527112579136,
+      "length_ratio": 0.9248554913294798
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 44,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3229,
+      "edits": 3304,
+      "characters": 21410,
+      "predicted_characters": 20579,
+      "deletions": 1067,
+      "substitutions": 2001,
+      "insertions": 236,
+      "accuracy": 73.83946947175852,
+      "cer": 15.43204110228865,
+      "length_ratio": 0.9611863615133115
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 44,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1405,
+      "edits": 456,
+      "characters": 6925,
+      "predicted_characters": 6924,
+      "deletions": 68,
+      "substitutions": 321,
+      "insertions": 67,
+      "accuracy": 86.78196417541693,
+      "cer": 6.584837545126354,
+      "length_ratio": 0.9998555956678701
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 44,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1054,
+      "edits": 958,
+      "characters": 7219,
+      "predicted_characters": 6951,
+      "deletions": 315,
+      "substitutions": 596,
+      "insertions": 47,
+      "accuracy": 74.6987951807229,
+      "cer": 13.270536085330377,
+      "length_ratio": 0.9628757445629589
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 44,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 770,
+      "edits": 1890,
+      "characters": 7266,
+      "predicted_characters": 6704,
+      "deletions": 684,
+      "substitutions": 1084,
+      "insertions": 122,
+      "accuracy": 57.3343261355175,
+      "cer": 26.01156069364162,
+      "length_ratio": 0.922653454445362
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 123,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3232,
+      "edits": 3304,
+      "characters": 21410,
+      "predicted_characters": 20565,
+      "deletions": 1080,
+      "substitutions": 1989,
+      "insertions": 235,
+      "accuracy": 73.90807226160531,
+      "cer": 15.43204110228865,
+      "length_ratio": 0.9605324614666044
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 123,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1402,
+      "edits": 465,
+      "characters": 6925,
+      "predicted_characters": 6919,
+      "deletions": 72,
+      "substitutions": 327,
+      "insertions": 66,
+      "accuracy": 86.59666460778259,
+      "cer": 6.714801444043322,
+      "length_ratio": 0.9991335740072202
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 123,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1056,
+      "edits": 959,
+      "characters": 7219,
+      "predicted_characters": 6950,
+      "deletions": 323,
+      "substitutions": 582,
+      "insertions": 54,
+      "accuracy": 74.84053862508858,
+      "cer": 13.284388419448677,
+      "length_ratio": 0.9627372212217759
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 123,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 774,
+      "edits": 1880,
+      "characters": 7266,
+      "predicted_characters": 6696,
+      "deletions": 685,
+      "substitutions": 1080,
+      "insertions": 115,
+      "accuracy": 57.63216679076694,
+      "cer": 25.873933388384255,
+      "length_ratio": 0.921552436003303
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 2024,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3209,
+      "edits": 3354,
+      "characters": 21410,
+      "predicted_characters": 20571,
+      "deletions": 1069,
+      "substitutions": 2055,
+      "insertions": 230,
+      "accuracy": 73.38211753944661,
+      "cer": 15.665576833255487,
+      "length_ratio": 0.9608127043437646
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 2024,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1395,
+      "edits": 483,
+      "characters": 6925,
+      "predicted_characters": 6927,
+      "deletions": 66,
+      "substitutions": 349,
+      "insertions": 68,
+      "accuracy": 86.16429894996912,
+      "cer": 6.974729241877256,
+      "length_ratio": 1.0002888086642598
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 2024,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1041,
+      "edits": 981,
+      "characters": 7219,
+      "predicted_characters": 6943,
+      "deletions": 325,
+      "substitutions": 607,
+      "insertions": 49,
+      "accuracy": 73.77746279234586,
+      "cer": 13.589139770051254,
+      "length_ratio": 0.961767557833495
+    },
+    {
+      "code": "DPZero-DualLR",
+      "seed": 2024,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 773,
+      "edits": 1890,
+      "characters": 7266,
+      "predicted_characters": 6701,
+      "deletions": 678,
+      "substitutions": 1099,
+      "insertions": 113,
+      "accuracy": 57.55770662695458,
+      "cer": 26.01156069364162,
+      "length_ratio": 0.9222405725295899
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 42,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3286,
+      "edits": 3207,
+      "characters": 21410,
+      "predicted_characters": 20434,
+      "deletions": 1168,
+      "substitutions": 1847,
+      "insertions": 192,
+      "accuracy": 75.14292247884747,
+      "cer": 14.978981784212985,
+      "length_ratio": 0.9544138253152732
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 42,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1422,
+      "edits": 435,
+      "characters": 6925,
+      "predicted_characters": 6902,
+      "deletions": 80,
+      "substitutions": 298,
+      "insertions": 57,
+      "accuracy": 87.8319950586782,
+      "cer": 6.281588447653429,
+      "length_ratio": 0.9966787003610108
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 42,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1064,
+      "edits": 945,
+      "characters": 7219,
+      "predicted_characters": 6927,
+      "deletions": 339,
+      "substitutions": 559,
+      "insertions": 47,
+      "accuracy": 75.40751240255138,
+      "cer": 13.090455741792493,
+      "length_ratio": 0.9595511843745671
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 42,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 800,
+      "edits": 1827,
+      "characters": 7266,
+      "predicted_characters": 6605,
+      "deletions": 749,
+      "substitutions": 990,
+      "insertions": 88,
+      "accuracy": 59.56813104988831,
+      "cer": 25.14450867052023,
+      "length_ratio": 0.909028351224883
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 43,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3267,
+      "edits": 3241,
+      "characters": 21410,
+      "predicted_characters": 20447,
+      "deletions": 1163,
+      "substitutions": 1878,
+      "insertions": 200,
+      "accuracy": 74.70843814315116,
+      "cer": 15.137786081270434,
+      "length_ratio": 0.955021018215787
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 43,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1417,
+      "edits": 435,
+      "characters": 6925,
+      "predicted_characters": 6903,
+      "deletions": 77,
+      "substitutions": 303,
+      "insertions": 55,
+      "accuracy": 87.5231624459543,
+      "cer": 6.281588447653429,
+      "length_ratio": 0.9968231046931408
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 43,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1062,
+      "edits": 947,
+      "characters": 7219,
+      "predicted_characters": 6918,
+      "deletions": 346,
+      "substitutions": 556,
+      "insertions": 45,
+      "accuracy": 75.26576895818569,
+      "cer": 13.11816041002909,
+      "length_ratio": 0.9583044743039202
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 43,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 788,
+      "edits": 1859,
+      "characters": 7266,
+      "predicted_characters": 6626,
+      "deletions": 740,
+      "substitutions": 1019,
+      "insertions": 100,
+      "accuracy": 58.67460908413999,
+      "cer": 25.584916047343793,
+      "length_ratio": 0.9119185246352877
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 44,
+      "difficulty": "overall",
+      "samples": 4373,
+      "correct": 3283,
+      "edits": 3188,
+      "characters": 21410,
+      "predicted_characters": 20426,
+      "deletions": 1169,
+      "substitutions": 1834,
+      "insertions": 185,
+      "accuracy": 75.07431968900069,
+      "cer": 14.890238206445586,
+      "length_ratio": 0.9540401681457263
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 44,
+      "difficulty": "easy",
+      "samples": 1619,
+      "correct": 1420,
+      "edits": 436,
+      "characters": 6925,
+      "predicted_characters": 6903,
+      "deletions": 77,
+      "substitutions": 304,
+      "insertions": 55,
+      "accuracy": 87.70846201358863,
+      "cer": 6.296028880866426,
+      "length_ratio": 0.9968231046931408
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 44,
+      "difficulty": "medium",
+      "samples": 1411,
+      "correct": 1067,
+      "edits": 937,
+      "characters": 7219,
+      "predicted_characters": 6925,
+      "deletions": 342,
+      "substitutions": 547,
+      "insertions": 48,
+      "accuracy": 75.62012756909994,
+      "cer": 12.9796370688461,
+      "length_ratio": 0.9592741376922012
+    },
+    {
+      "code": "Consistency-DualLR",
+      "seed": 44,
+      "difficulty": "hard",
+      "samples": 1343,
+      "correct": 796,
+      "edits": 1815,
+      "characters": 7266,
+      "predicted_characters": 6598,
+      "deletions": 750,
+      "substitutions": 983,
+      "insertions": 82,
+      "accuracy": 59.27029039463887,
+      "cer": 24.979355904211396,
+      "length_ratio": 0.9080649600880815
+    }
+  ],
+  "summary": [
+    {
+      "code": "DPDefault-E1",
+      "difficulty": "overall",
+      "n": 5,
+      "accuracy_mean": 74.82277612622913,
+      "accuracy_std": 0.16881800892103402,
+      "cer_mean": 15.035030359645026,
+      "cer_std": 0.03302693980320186,
+      "deletions_mean": 1092.8,
+      "deletions_std": 10.56882207249228,
+      "substitutions_mean": 1904.6,
+      "substitutions_std": 18.16039647144302,
+      "insertions_mean": 221.6,
+      "insertions_std": 10.784247771634329
+    },
+    {
+      "code": "DPDefault-E1",
+      "difficulty": "easy",
+      "n": 5,
+      "accuracy_mean": 87.38727609635578,
+      "accuracy_std": 0.1923707412278837,
+      "cer_mean": 6.368231046931408,
+      "cer_std": 0.061265569489087394,
+      "deletions_mean": 70.8,
+      "deletions_std": 3.7013511046643495,
+      "substitutions_mean": 306.4,
+      "substitutions_std": 4.774934554525329,
+      "insertions_mean": 63.8,
+      "insertions_std": 4.969909455915671
+    },
+    {
+      "code": "DPDefault-E1",
+      "difficulty": "medium",
+      "n": 5,
+      "accuracy_mean": 75.39333805811481,
+      "accuracy_std": 0.3696216813722261,
+      "cer_mean": 12.940850533314864,
+      "cer_std": 0.07921306804541245,
+      "deletions_mean": 325.8,
+      "deletions_std": 5.932958789676531,
+      "substitutions_mean": 559.6,
+      "substitutions_std": 9.476286192385707,
+      "insertions_mean": 48.8,
+      "insertions_std": 2.7748873851023217
+    },
+    {
+      "code": "DPDefault-E1",
+      "difficulty": "hard",
+      "n": 5,
+      "accuracy_mean": 59.07669396872673,
+      "accuracy_std": 0.2447010681333606,
+      "cer_mean": 25.3757225433526,
+      "cer_std": 0.06557186484762711,
+      "deletions_mean": 696.2,
+      "deletions_std": 5.805170109479997,
+      "substitutions_mean": 1038.6,
+      "substitutions_std": 10.237187113655782,
+      "insertions_mean": 109,
+      "insertions_std": 6.892024376045111
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "difficulty": "overall",
+      "n": 5,
+      "accuracy_mean": 74.65812943059684,
+      "accuracy_std": 0.194978950352548,
+      "cer_mean": 15.083605791686129,
+      "cer_std": 0.05552063359969827,
+      "deletions_mean": 1068,
+      "deletions_std": 4.949747468305833,
+      "substitutions_mean": 1939.4,
+      "substitutions_std": 12.700393694685216,
+      "insertions_mean": 222,
+      "insertions_std": 9.354143466934854
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "difficulty": "easy",
+      "n": 5,
+      "accuracy_mean": 87.33786287831995,
+      "accuracy_std": 0.2796598251432158,
+      "cer_mean": 6.408664259927797,
+      "cer_std": 0.06570000384737784,
+      "deletions_mean": 67.4,
+      "deletions_std": 3.507135583350036,
+      "substitutions_mean": 310.2,
+      "substitutions_std": 1.6431676725154984,
+      "insertions_mean": 66.2,
+      "insertions_std": 2.4899799195977463
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "difficulty": "medium",
+      "n": 5,
+      "accuracy_mean": 75.27994330262226,
+      "accuracy_std": 0.314561885487911,
+      "cer_mean": 13.054439673084914,
+      "cer_std": 0.10801268147731227,
+      "deletions_mean": 322,
+      "deletions_std": 6.519202405202649,
+      "substitutions_mean": 570.4,
+      "substitutions_std": 15.274161188098022,
+      "insertions_mean": 50,
+      "insertions_std": 4.06201920231798
+    },
+    {
+      "code": "DPDefault-DualLR",
+      "difficulty": "hard",
+      "n": 5,
+      "accuracy_mean": 58.7192851824274,
+      "accuracy_std": 0.3516223068687297,
+      "cer_mean": 25.36746490503716,
+      "cer_std": 0.14578103690465632,
+      "deletions_mean": 678.6,
+      "deletions_std": 8.018728078691781,
+      "substitutions_mean": 1058.8,
+      "substitutions_std": 9.731392500562292,
+      "insertions_mean": 105.8,
+      "insertions_std": 6.97853852894716
+    },
+    {
+      "code": "DPZero-E1",
+      "difficulty": "overall",
+      "n": 5,
+      "accuracy_mean": 73.85319002972787,
+      "accuracy_std": 0.17830860909781202,
+      "cer_mean": 15.493694535263895,
+      "cer_std": 0.09477062968167575,
+      "deletions_mean": 1081.8,
+      "deletions_std": 13.292855223765885,
+      "substitutions_mean": 2002.4,
+      "substitutions_std": 27.40985224330843,
+      "insertions_mean": 233,
+      "insertions_std": 12.708265027138834
+    },
+    {
+      "code": "DPZero-E1",
+      "difficulty": "easy",
+      "n": 5,
+      "accuracy_mean": 86.79431747992588,
+      "accuracy_std": 0.25241280718594694,
+      "cer_mean": 6.659927797833935,
+      "cer_std": 0.1484628235376159,
+      "deletions_mean": 71,
+      "deletions_std": 4.415880433163924,
+      "substitutions_mean": 326.6,
+      "substitutions_std": 10.876580344942981,
+      "insertions_mean": 63.6,
+      "insertions_std": 4.39317652729776
+    },
+    {
+      "code": "DPZero-E1",
+      "difficulty": "medium",
+      "n": 5,
+      "accuracy_mean": 74.52870304748406,
+      "accuracy_std": 0.2680038327595922,
+      "cer_mean": 13.420141293808006,
+      "cer_std": 0.1756025816904916,
+      "deletions_mean": 326.6,
+      "deletions_std": 6.348228099241552,
+      "substitutions_mean": 590.6,
+      "substitutions_std": 7.26636084983398,
+      "insertions_mean": 51.6,
+      "insertions_std": 5.770615218501403
+    },
+    {
+      "code": "DPZero-E1",
+      "difficulty": "hard",
+      "n": 5,
+      "accuracy_mean": 57.54281459419211,
+      "accuracy_std": 0.21322146036152423,
+      "cer_mean": 25.973025048169557,
+      "cer_std": 0.09895776499998632,
+      "deletions_mean": 684.2,
+      "deletions_std": 11.755849607748477,
+      "substitutions_mean": 1085.2,
+      "substitutions_std": 14.601369798755185,
+      "insertions_mean": 117.8,
+      "insertions_std": 4.764451699828638
+    },
+    {
+      "code": "DPZero-DualLR",
+      "difficulty": "overall",
+      "n": 5,
+      "accuracy_mean": 73.77544020123486,
+      "accuracy_std": 0.2213555003947864,
+      "cer_mean": 15.542269967304998,
+      "cer_std": 0.11767976480727484,
+      "deletions_mean": 1077.6,
+      "deletions_std": 9.154233993076646,
+      "substitutions_mean": 2010,
+      "substitutions_std": 26.076809620810597,
+      "insertions_mean": 240,
+      "insertions_std": 12.103718436910205
+    },
+    {
+      "code": "DPZero-DualLR",
+      "difficulty": "easy",
+      "n": 5,
+      "accuracy_mean": 86.67078443483632,
+      "accuracy_std": 0.3366133809373331,
+      "cer_mean": 6.714801444043322,
+      "cer_std": 0.15316392372271767,
+      "deletions_mean": 69.6,
+      "deletions_std": 4.33589667773576,
+      "substitutions_mean": 327.4,
+      "substitutions_std": 12.441864811996632,
+      "insertions_mean": 68,
+      "insertions_std": 2.345207879911715
+    },
+    {
+      "code": "DPZero-DualLR",
+      "difficulty": "medium",
+      "n": 5,
+      "accuracy_mean": 74.48618001417435,
+      "accuracy_std": 0.43974747150924115,
+      "cer_mean": 13.49771436487048,
+      "cer_std": 0.20490219794542866,
+      "deletions_mean": 324.8,
+      "deletions_std": 7.496665925596525,
+      "substitutions_mean": 597.8,
+      "substitutions_std": 9.757048734120374,
+      "insertions_mean": 51.8,
+      "insertions_std": 3.7013511046643495
+    },
+    {
+      "code": "DPZero-DualLR",
+      "difficulty": "hard",
+      "n": 5,
+      "accuracy_mean": 57.483246463142216,
+      "accuracy_std": 0.11773185629815054,
+      "cer_mean": 25.986787778695295,
+      "cer_std": 0.17255632280382613,
+      "deletions_mean": 683.2,
+      "deletions_std": 2.9495762407505253,
+      "substitutions_mean": 1084.8,
+      "substitutions_std": 8.700574693662482,
+      "insertions_mean": 120.2,
+      "insertions_std": 10.61602562167217
+    },
+    {
+      "code": "Consistency-DualLR",
+      "difficulty": "overall",
+      "n": 3,
+      "accuracy_mean": 74.97522677033311,
+      "accuracy_std": 0.2335780691522892,
+      "cer_mean": 15.002335357309668,
+      "cer_std": 0.125415428137296,
+      "deletions_mean": 1166.6666666666667,
+      "deletions_std": 3.2145502536643185,
+      "substitutions_mean": 1853,
+      "substitutions_std": 22.60530911091463,
+      "insertions_mean": 192.33333333333334,
+      "insertions_std": 7.505553499465135
+    },
+    {
+      "code": "Consistency-DualLR",
+      "difficulty": "easy",
+      "n": 3,
+      "accuracy_mean": 87.68787317274038,
+      "accuracy_std": 0.1554423396185038,
+      "cer_mean": 6.286401925391095,
+      "cer_std": 0.008337188002738397,
+      "deletions_mean": 78,
+      "deletions_std": 1.7320508075688772,
+      "substitutions_mean": 301.6666666666667,
+      "substitutions_std": 3.2145502536643185,
+      "insertions_mean": 55.666666666666664,
+      "insertions_std": 1.1547005383792515
+    },
+    {
+      "code": "Consistency-DualLR",
+      "difficulty": "medium",
+      "n": 3,
+      "accuracy_mean": 75.43113630994567,
+      "accuracy_std": 0.1783565895410067,
+      "cer_mean": 13.062751073555894,
+      "cer_std": 0.07329966230958819,
+      "deletions_mean": 342.3333333333333,
+      "deletions_std": 3.511884584284246,
+      "substitutions_mean": 554,
+      "substitutions_std": 6.244997998398398,
+      "insertions_mean": 46.666666666666664,
+      "insertions_std": 1.5275252316519468
+    },
+    {
+      "code": "Consistency-DualLR",
+      "difficulty": "hard",
+      "n": 3,
+      "accuracy_mean": 59.17101017622239,
+      "accuracy_std": 0.4549591159052688,
+      "cer_mean": 25.236260207358473,
+      "cer_std": 0.3130327940037062,
+      "deletions_mean": 746.3333333333334,
+      "deletions_std": 5.507570547286102,
+      "substitutions_mean": 997.3333333333334,
+      "substitutions_std": 19.087517736293876,
+      "insertions_mean": 90,
+      "insertions_std": 9.16515138991168
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "DPDefault-DualLR",
+      "control": "DPDefault-E1",
+      "dataset": "test",
+      "difficulty": null,
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.0457351932311914,
+          "cer_improvement_pp": 0.023353573096683792,
+          "deletions_change": -25,
+          "substitutions_change": 16,
+          "insertions_change": 4,
+          "predicted_characters_change": 29
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.2972787560027441,
+          "cer_improvement_pp": -0.08874357776739841,
+          "deletions_change": -39,
+          "substitutions_change": 43,
+          "insertions_change": 15,
+          "predicted_characters_change": 54
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.0457351932311914,
+          "cer_improvement_pp": 0.04203643157403083,
+          "deletions_change": -34,
+          "substitutions_change": 26,
+          "insertions_change": -1,
+          "predicted_characters_change": 33
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.27441115938714844,
+          "cer_improvement_pp": -0.10742643624474545,
+          "deletions_change": -24,
+          "substitutions_change": 68,
+          "insertions_change": -21,
+          "predicted_characters_change": 3
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.2515435627715527,
+          "cer_improvement_pp": -0.1120971508640822,
+          "deletions_change": -2,
+          "substitutions_change": 21,
+          "insertions_change": 5,
+          "predicted_characters_change": 7
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 4373,
+        "characters_per_seed": 21410,
+        "cer_improvement_pp": -0.04857543204110229,
+        "word_improvement_pp": -0.16464669563228904,
+        "cer_per_seed_pp": [
+          0.023353573096683792,
+          -0.08874357776739841,
+          0.04203643157403083,
+          -0.10742643624474545,
+          -0.1120971508640822
+        ],
+        "word_per_seed_pp": [
+          -0.0457351932311914,
+          -0.2972787560027441,
+          0.0457351932311914,
+          -0.27441115938714844,
+          -0.2515435627715527
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.128229765454873,
+            0.02917650491511019
+          ],
+          "word": [
+            -0.3475874685570547,
+            0.01372055796935743
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.17081623855432354,
+            0.07146529722184497
+          ],
+          "word": [
+            -0.44363137434255656,
+            0.10061742510862112
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.14169241115805206,
+            0.04454154707584748
+          ],
+          "word": [
+            -0.3565943068532139,
+            0.027300915588635816
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPZero-DualLR",
+      "control": "DPZero-E1",
+      "dataset": "test",
+      "difficulty": null,
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.0228675966155957,
+          "cer_improvement_pp": 0.023353573096683792,
+          "deletions_change": -7,
+          "substitutions_change": -16,
+          "insertions_change": 18,
+          "predicted_characters_change": 25
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.0457351932311914,
+          "cer_improvement_pp": -0.16814572629612332,
+          "deletions_change": -1,
+          "substitutions_change": 29,
+          "insertions_change": 8,
+          "predicted_characters_change": 9
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": 0.046707146193367584,
+          "deletions_change": -24,
+          "substitutions_change": 3,
+          "insertions_change": 11,
+          "predicted_characters_change": 35
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.13720557969357422,
+          "cer_improvement_pp": -0.08407286314806166,
+          "deletions_change": 3,
+          "substitutions_change": 11,
+          "insertions_change": 4,
+          "predicted_characters_change": 1
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.1829407729247656,
+          "cer_improvement_pp": -0.06071929005137786,
+          "deletions_change": 8,
+          "substitutions_change": 11,
+          "insertions_change": -6,
+          "predicted_characters_change": -14
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 4373,
+        "characters_per_seed": 21410,
+        "cer_improvement_pp": -0.04857543204110229,
+        "word_improvement_pp": -0.07774982849302539,
+        "cer_per_seed_pp": [
+          0.023353573096683792,
+          -0.16814572629612332,
+          0.046707146193367584,
+          -0.08407286314806166,
+          -0.06071929005137786
+        ],
+        "word_per_seed_pp": [
+          -0.0228675966155957,
+          -0.0457351932311914,
+          0.0,
+          -0.13720557969357422,
+          -0.1829407729247656
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.11763626399176272,
+            0.01959704977937945
+          ],
+          "word": [
+            -0.23324948547907612,
+            0.07774982849302539
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.16582933987392232,
+            0.06852835366361436
+          ],
+          "word": [
+            -0.2972787560027441,
+            0.1463526183398125
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.15602986171495425,
+            0.05887899763274966
+          ],
+          "word": [
+            -0.17528597994045592,
+            0.01978632295440512
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPDefault-DualLR",
+      "control": "DPDefault-E1",
+      "dataset": "test",
+      "difficulty": "easy",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.3705991352686844,
+          "cer_improvement_pp": -0.10108303249097472,
+          "deletions_change": -2,
+          "substitutions_change": 11,
+          "insertions_change": -2,
+          "predicted_characters_change": 0
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.06176652254478073,
+          "cer_improvement_pp": 0.05776173285198556,
+          "deletions_change": -9,
+          "substitutions_change": -1,
+          "insertions_change": 6,
+          "predicted_characters_change": 15
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.3088326127239036,
+          "cer_improvement_pp": -0.02888086642599278,
+          "deletions_change": -2,
+          "substitutions_change": 3,
+          "insertions_change": 1,
+          "predicted_characters_change": 3
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.8029647930821495,
+          "cer_improvement_pp": -0.18772563176895307,
+          "deletions_change": 7,
+          "substitutions_change": 4,
+          "insertions_change": 2,
+          "predicted_characters_change": -5
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.06176652254478073,
+          "cer_improvement_pp": 0.05776173285198556,
+          "deletions_change": -11,
+          "substitutions_change": 2,
+          "insertions_change": 5,
+          "predicted_characters_change": 16
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1619,
+        "characters_per_seed": 6925,
+        "cer_improvement_pp": -0.0404332129963899,
+        "word_improvement_pp": -0.04941321803582461,
+        "cer_per_seed_pp": [
+          -0.10108303249097472,
+          0.05776173285198556,
+          -0.02888086642599278,
+          -0.18772563176895307,
+          0.05776173285198556
+        ],
+        "word_per_seed_pp": [
+          0.3705991352686844,
+          -0.06176652254478073,
+          0.3088326127239036,
+          -0.8029647930821495,
+          -0.06176652254478073
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.1417849733261747,
+            0.0614531616455556
+          ],
+          "word": [
+            -0.33353922174181594,
+            0.23471278567016676
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.20291695166358295,
+            0.11901435847138853
+          ],
+          "word": [
+            -0.592958616429895,
+            0.44471896232242136
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.17182597866435934,
+            0.09095955267157955
+          ],
+          "word": [
+            -0.6294496263634193,
+            0.53062319029177
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPZero-DualLR",
+      "control": "DPZero-E1",
+      "dataset": "test",
+      "difficulty": "easy",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": -0.1444043321299639,
+          "deletions_change": -3,
+          "substitutions_change": -1,
+          "insertions_change": 14,
+          "predicted_characters_change": 17
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.1852995676343422,
+          "cer_improvement_pp": 0.05776173285198556,
+          "deletions_change": 2,
+          "substitutions_change": -3,
+          "insertions_change": -3,
+          "predicted_characters_change": -5
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.06176652254478073,
+          "cer_improvement_pp": 0.0,
+          "deletions_change": -9,
+          "substitutions_change": 4,
+          "insertions_change": 5,
+          "predicted_characters_change": 14
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.12353304508956146,
+          "cer_improvement_pp": -0.08664259927797834,
+          "deletions_change": 3,
+          "substitutions_change": 0,
+          "insertions_change": 3,
+          "predicted_characters_change": 0
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.24706609017912293,
+          "cer_improvement_pp": -0.10108303249097472,
+          "deletions_change": 0,
+          "substitutions_change": 4,
+          "insertions_change": 3,
+          "predicted_characters_change": 3
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1619,
+        "characters_per_seed": 6925,
+        "cer_improvement_pp": -0.054873646209386284,
+        "word_improvement_pp": -0.12353304508956146,
+        "cer_per_seed_pp": [
+          -0.1444043321299639,
+          0.05776173285198556,
+          0.0,
+          -0.08664259927797834,
+          -0.10108303249097472
+        ],
+        "word_per_seed_pp": [
+          0.0,
+          -0.1852995676343422,
+          -0.06176652254478073,
+          -0.12353304508956146,
+          -0.24706609017912293
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.1470837440535757,
+            0.04062091977368343
+          ],
+          "word": [
+            -0.35824583075972827,
+            0.11117974058060531
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.2006054009461709,
+            0.08801540182334294
+          ],
+          "word": [
+            -0.4323656578134651,
+            0.19765287214329835
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.15661845199741167,
+            0.046871159578639104
+          ],
+          "word": [
+            -0.2447957480838518,
+            -0.002270342095271119
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPDefault-DualLR",
+      "control": "DPDefault-E1",
+      "dataset": "test",
+      "difficulty": "medium",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.42523033309709424,
+          "cer_improvement_pp": -0.0415570023548968,
+          "deletions_change": -4,
+          "substitutions_change": 5,
+          "insertions_change": 2,
+          "predicted_characters_change": 6
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": -0.11081867294639147,
+          "deletions_change": -3,
+          "substitutions_change": 11,
+          "insertions_change": 0,
+          "predicted_characters_change": 3
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.28348688873139616,
+          "cer_improvement_pp": 0.1246710070646904,
+          "deletions_change": -1,
+          "substitutions_change": -12,
+          "insertions_change": 4,
+          "predicted_characters_change": 5
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.07087172218284904,
+          "cer_improvement_pp": -0.22163734589278294,
+          "deletions_change": -19,
+          "substitutions_change": 40,
+          "insertions_change": -5,
+          "predicted_characters_change": 14
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.3543586109142452,
+          "cer_improvement_pp": -0.31860368472087547,
+          "deletions_change": 8,
+          "substitutions_change": 10,
+          "insertions_change": 5,
+          "predicted_characters_change": -3
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1411,
+        "characters_per_seed": 7219,
+        "cer_improvement_pp": -0.11358913977005125,
+        "word_improvement_pp": -0.11339475549255847,
+        "cer_per_seed_pp": [
+          -0.0415570023548968,
+          -0.11081867294639147,
+          0.1246710070646904,
+          -0.22163734589278294,
+          -0.31860368472087547
+        ],
+        "word_per_seed_pp": [
+          -0.42523033309709424,
+          0.0,
+          0.28348688873139616,
+          -0.07087172218284904,
+          -0.3543586109142452
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.24066465526952371,
+            0.010934869617963921
+          ],
+          "word": [
+            -0.4252303330970943,
+            0.1984408221119773
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.3317644513982181,
+            0.0992425862802749
+          ],
+          "word": [
+            -0.6094968107725017,
+            0.3827072997873849
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.3247355359624553,
+            0.09755725642235283
+          ],
+          "word": [
+            -0.4686748514549045,
+            0.2418853404697876
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPZero-DualLR",
+      "control": "DPZero-E1",
+      "dataset": "test",
+      "difficulty": "medium",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.07087172218284904,
+          "cer_improvement_pp": -0.055409336473195736,
+          "deletions_change": 1,
+          "substitutions_change": 1,
+          "insertions_change": 2,
+          "predicted_characters_change": 1
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.07087172218284904,
+          "cer_improvement_pp": -0.29089901648427763,
+          "deletions_change": 6,
+          "substitutions_change": 20,
+          "insertions_change": -5,
+          "predicted_characters_change": -11
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.28348688873139616,
+          "cer_improvement_pp": 0.11081867294639147,
+          "deletions_change": -9,
+          "substitutions_change": 2,
+          "insertions_change": -1,
+          "predicted_characters_change": 8
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.07087172218284904,
+          "cer_improvement_pp": -0.09696633882809254,
+          "deletions_change": -1,
+          "substitutions_change": 0,
+          "insertions_change": 8,
+          "predicted_characters_change": 9
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.5669737774627923,
+          "cer_improvement_pp": -0.055409336473195736,
+          "deletions_change": -6,
+          "substitutions_change": 13,
+          "insertions_change": -3,
+          "predicted_characters_change": 3
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1411,
+        "characters_per_seed": 7219,
+        "cer_improvement_pp": -0.07757307106247403,
+        "word_improvement_pp": -0.042523033309709427,
+        "cer_per_seed_pp": [
+          -0.055409336473195736,
+          -0.29089901648427763,
+          0.11081867294639147,
+          -0.09696633882809254,
+          -0.055409336473195736
+        ],
+        "word_per_seed_pp": [
+          0.07087172218284904,
+          0.07087172218284904,
+          0.28348688873139616,
+          -0.07087172218284904,
+          -0.5669737774627923
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.185744647891978,
+            0.02802769221864887
+          ],
+          "word": [
+            -0.3118355776045359,
+            0.22678951098511696
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.2716796187253972,
+            0.11095087883161342
+          ],
+          "word": [
+            -0.5102763997165132,
+            0.42523033309709424
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.2557399237202486,
+            0.10059378159530054
+          ],
+          "word": [
+            -0.43900651115394307,
+            0.35396044453452424
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPDefault-DualLR",
+      "control": "DPDefault-E1",
+      "dataset": "test",
+      "difficulty": "hard",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.14892032762472077,
+          "cer_improvement_pp": 0.20644095788604458,
+          "deletions_change": -19,
+          "substitutions_change": 0,
+          "insertions_change": 4,
+          "predicted_characters_change": 23
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.8935219657483247,
+          "cer_improvement_pp": -0.20644095788604458,
+          "deletions_change": -27,
+          "substitutions_change": 33,
+          "insertions_change": 9,
+          "predicted_characters_change": 36
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.5212211466865228,
+          "cer_improvement_pp": 0.027525461051472612,
+          "deletions_change": -31,
+          "substitutions_change": 35,
+          "insertions_change": -6,
+          "predicted_characters_change": 25
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": 0.14892032762472077,
+          "cer_improvement_pp": 0.08257638315441784,
+          "deletions_change": -12,
+          "substitutions_change": 24,
+          "insertions_change": -18,
+          "predicted_characters_change": -6
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": -0.37230081906180196,
+          "cer_improvement_pp": -0.06881365262868153,
+          "deletions_change": 1,
+          "substitutions_change": 9,
+          "insertions_change": -5,
+          "predicted_characters_change": -6
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1343,
+        "characters_per_seed": 7266,
+        "cer_improvement_pp": 0.008257638315441785,
+        "word_improvement_pp": -0.35740878629932993,
+        "cer_per_seed_pp": [
+          0.20644095788604458,
+          -0.20644095788604458,
+          0.027525461051472612,
+          0.08257638315441784,
+          -0.06881365262868153
+        ],
+        "word_per_seed_pp": [
+          -0.14892032762472077,
+          -0.8935219657483247,
+          -0.5212211466865228,
+          0.14892032762472077,
+          -0.37230081906180196
+        ],
+        "cer_improved_seeds": 3,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.15871486505309118,
+            0.17959283586960945
+          ],
+          "word": [
+            -0.7148175725986596,
+            -0.014892032762472095
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.2475342195273307,
+            0.26475546328965566
+          ],
+          "word": [
+            -0.923306031273269,
+            0.1787043931496649
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.18530521867799776,
+            0.20182049530888135
+          ],
+          "word": [
+            -0.8440041435529664,
+            0.12918657095430658
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "DPZero-DualLR",
+      "control": "DPZero-E1",
+      "dataset": "test",
+      "difficulty": "hard",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": -0.14892032762472077,
+          "cer_improvement_pp": 0.2614918799889898,
+          "deletions_change": -5,
+          "substitutions_change": -16,
+          "insertions_change": 2,
+          "predicted_characters_change": 7
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": -0.2614918799889898,
+          "deletions_change": -9,
+          "substitutions_change": 12,
+          "insertions_change": 16,
+          "predicted_characters_change": 25
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": -0.22338049143708116,
+          "cer_improvement_pp": 0.027525461051472612,
+          "deletions_change": -6,
+          "substitutions_change": -3,
+          "insertions_change": 7,
+          "predicted_characters_change": 13
+        },
+        {
+          "seed": 123,
+          "word_gain_pp": -0.22338049143708116,
+          "cer_improvement_pp": -0.06881365262868153,
+          "deletions_change": 1,
+          "substitutions_change": 11,
+          "insertions_change": -7,
+          "predicted_characters_change": -8
+        },
+        {
+          "seed": 2024,
+          "word_gain_pp": 0.29784065524944153,
+          "cer_improvement_pp": -0.027525461051472612,
+          "deletions_change": 14,
+          "substitutions_change": -6,
+          "insertions_change": -6,
+          "predicted_characters_change": -20
+        }
+      ],
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1343,
+        "characters_per_seed": 7266,
+        "cer_improvement_pp": -0.013762730525736306,
+        "word_improvement_pp": -0.059568131049888305,
+        "cer_per_seed_pp": [
+          0.2614918799889898,
+          -0.2614918799889898,
+          0.027525461051472612,
+          -0.06881365262868153,
+          -0.027525461051472612
+        ],
+        "word_per_seed_pp": [
+          -0.14892032762472077,
+          0.0,
+          -0.22338049143708116,
+          -0.22338049143708116,
+          0.29784065524944153
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.16174112182221306,
+            0.1334640171014083
+          ],
+          "word": [
+            -0.35740878629932993,
+            0.25316455696202533
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.2573620932200833,
+            0.22847891119615918
+          ],
+          "word": [
+            -0.5063291139240508,
+            0.387192851824274
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.24775921437457232,
+            0.2202337533230997
+          ],
+          "word": [
+            -0.33226974148154365,
+            0.21313347938176705
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "Consistency-DualLR",
+      "control": "DPDefault-DualLR",
+      "dataset": "test",
+      "difficulty": null,
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.20580836954036133,
+          "cer_improvement_pp": 0.07473143390938813,
+          "deletions_change": 97,
+          "substitutions_change": -77,
+          "insertions_change": -36,
+          "predicted_characters_change": -133
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.06860278984678711,
+          "cer_improvement_pp": 0.0,
+          "deletions_change": 97,
+          "substitutions_change": -63,
+          "insertions_change": -34,
+          "predicted_characters_change": -131
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.38874914246512693,
+          "cer_improvement_pp": 0.1120971508640822,
+          "deletions_change": 108,
+          "substitutions_change": -95,
+          "insertions_change": -37,
+          "predicted_characters_change": -145
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 4373,
+        "characters_per_seed": 21410,
+        "cer_improvement_pp": 0.06227619492449011,
+        "word_improvement_pp": 0.22105343395075847,
+        "cer_per_seed_pp": [
+          0.07473143390938813,
+          0.0,
+          0.1120971508640822
+        ],
+        "word_per_seed_pp": [
+          0.20580836954036133,
+          0.06860278984678711,
+          0.38874914246512693
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.031063341464018703,
+            0.15420938524912375
+          ],
+          "word": [
+            0.007622532205198561,
+            0.4421068679015169
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.06314605877700034,
+            0.1878751637479956
+          ],
+          "word": [
+            -0.08384785425718422,
+            0.5335772543638997
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.0795111206682137,
+            0.2040635105171939
+          ],
+          "word": [
+            -0.17794061750256954,
+            0.6200474854040865
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "Consistency-DualLR",
+      "control": "DPDefault-DualLR",
+      "dataset": "test",
+      "difficulty": "easy",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.24706609017912293,
+          "cer_improvement_pp": 0.18772563176895307,
+          "deletions_change": 11,
+          "substitutions_change": -13,
+          "insertions_change": -11,
+          "predicted_characters_change": -22
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.1852995676343422,
+          "cer_improvement_pp": 0.11552346570397112,
+          "deletions_change": 12,
+          "substitutions_change": -8,
+          "insertions_change": -12,
+          "predicted_characters_change": -24
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.12353304508956146,
+          "cer_improvement_pp": 0.10108303249097472,
+          "deletions_change": 9,
+          "substitutions_change": -5,
+          "insertions_change": -11,
+          "predicted_characters_change": -20
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 1619,
+        "characters_per_seed": 6925,
+        "cer_improvement_pp": 0.13477737665463296,
+        "word_improvement_pp": 0.1852995676343422,
+        "cer_per_seed_pp": [
+          0.18772563176895307,
+          0.11552346570397112,
+          0.10108303249097472
+        ],
+        "word_per_seed_pp": [
+          0.24706609017912293,
+          0.1852995676343422,
+          0.12353304508956146
+        ],
+        "cer_improved_seeds": 3,
+        "conditional_image_ci95": {
+          "cer": [
+            0.00951674024776867,
+            0.26398078273283
+          ],
+          "word": [
+            -0.08235536339304096,
+            0.4529544986617253
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.02794455607857663,
+            0.2918887771464457
+          ],
+          "word": [
+            -0.1441218859378217,
+            0.514721021206506
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            0.019464950498024075,
+            0.2500898028112418
+          ],
+          "word": [
+            0.03186301965907684,
+            0.33873611560960754
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "Consistency-DualLR",
+      "control": "DPDefault-DualLR",
+      "dataset": "test",
+      "difficulty": "medium",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.0,
+          "cer_improvement_pp": -0.06926167059149467,
+          "deletions_change": 17,
+          "substitutions_change": -7,
+          "insertions_change": -5,
+          "predicted_characters_change": -22
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": -0.28348688873139616,
+          "cer_improvement_pp": -0.1246710070646904,
+          "deletions_change": 18,
+          "substitutions_change": -4,
+          "insertions_change": -5,
+          "predicted_characters_change": -23
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.42523033309709424,
+          "cer_improvement_pp": -0.0415570023548968,
+          "deletions_change": 17,
+          "substitutions_change": -7,
+          "insertions_change": -7,
+          "predicted_characters_change": -24
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 1411,
+        "characters_per_seed": 7219,
+        "cer_improvement_pp": -0.07849656000369397,
+        "word_improvement_pp": 0.047247814788566024,
+        "cer_per_seed_pp": [
+          -0.06926167059149467,
+          -0.1246710070646904,
+          -0.0415570023548968
+        ],
+        "word_per_seed_pp": [
+          0.0,
+          -0.28348688873139616,
+          0.42523033309709424
+        ],
+        "cer_improved_seeds": 0,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.22216359738916644,
+            0.06163247869336329
+          ],
+          "word": [
+            -0.33073470351996215,
+            0.44885424049137723
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.26120860077636937,
+            0.09762153639196716
+          ],
+          "word": [
+            -0.4961020552799433,
+            0.6378454996456413
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.18362422404441253,
+            0.02663110403702458
+          ],
+          "word": [
+            -0.8388768456364238,
+            0.9333724752135558
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    },
+    {
+      "candidate": "Consistency-DualLR",
+      "control": "DPDefault-DualLR",
+      "dataset": "test",
+      "difficulty": "hard",
+      "candidate_variant": null,
+      "control_variant": null,
+      "per_seed": [
+        {
+          "seed": 42,
+          "word_gain_pp": 0.37230081906180196,
+          "cer_improvement_pp": 0.11010184420589045,
+          "deletions_change": 69,
+          "substitutions_change": -57,
+          "insertions_change": -20,
+          "predicted_characters_change": -89
+        },
+        {
+          "seed": 43,
+          "word_gain_pp": 0.29784065524944153,
+          "cer_improvement_pp": 0.013762730525736306,
+          "deletions_change": 67,
+          "substitutions_change": -51,
+          "insertions_change": -17,
+          "predicted_characters_change": -84
+        },
+        {
+          "seed": 44,
+          "word_gain_pp": 0.6701414743112435,
+          "cer_improvement_pp": 0.2752546105147261,
+          "deletions_change": 82,
+          "substitutions_change": -83,
+          "insertions_change": -19,
+          "predicted_characters_change": -101
+        }
+      ],
+      "statistics": {
+        "n_seeds": 3,
+        "n_images": 1343,
+        "characters_per_seed": 7266,
+        "cer_improvement_pp": 0.13303972841545095,
+        "word_improvement_pp": 0.4467609828741623,
+        "cer_per_seed_pp": [
+          0.11010184420589045,
+          0.013762730525736306,
+          0.2752546105147261
+        ],
+        "word_per_seed_pp": [
+          0.37230081906180196,
+          0.29784065524944153,
+          0.6701414743112435
+        ],
+        "cer_improved_seeds": 3,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.06882668438664358,
+            0.3348475533733547
+          ],
+          "word": [
+            -0.02482005460412014,
+            0.9431620749565649
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.13218740744590268,
+            0.41411463052969755
+          ],
+          "word": [
+            -0.17374038222884086,
+            1.0672623479771655
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.1954785449247103,
+            0.46155800175561223
+          ],
+          "word": [
+            -0.04262178761332691,
+            0.9361437533616516
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "difficulty": null,
+      "interpretation": "Default Dual-E1 improvement minus zero Dual-E1 improvement; positive favors a DropPath-related pattern.",
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 4373,
+        "characters_per_seed": 21410,
+        "cer_improvement_pp": 0.0,
+        "word_improvement_pp": -0.08689686713926366,
+        "cer_per_seed_pp": [
+          0.0,
+          0.07940214852872489,
+          -0.004670714619336758,
+          -0.023353573096683792,
+          -0.051377860812704346
+        ],
+        "word_per_seed_pp": [
+          -0.0228675966155957,
+          -0.2515435627715527,
+          0.0457351932311914,
+          -0.13720557969357422,
+          -0.06860278984678711
+        ],
+        "cer_improved_seeds": 1,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.10482774397994958,
+            0.10270310790535074
+          ],
+          "word": [
+            -0.3155728332952207,
+            0.13263206037045508
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.1499940443195862,
+            0.1445989149898324
+          ],
+          "word": [
+            -0.4161902584038418,
+            0.23324948547907612
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.06054812107579019,
+            0.06054812107579019
+          ],
+          "word": [
+            -0.22801183731403973,
+            0.0542181030355124
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "cer_interaction_pp": 0.0,
+          "word_interaction_pp": -0.0228675966155957
+        },
+        {
+          "seed": 43,
+          "cer_interaction_pp": 0.07940214852872489,
+          "word_interaction_pp": -0.2515435627715527
+        },
+        {
+          "seed": 44,
+          "cer_interaction_pp": -0.004670714619336758,
+          "word_interaction_pp": 0.0457351932311914
+        },
+        {
+          "seed": 123,
+          "cer_interaction_pp": -0.023353573096683792,
+          "word_interaction_pp": -0.13720557969357422
+        },
+        {
+          "seed": 2024,
+          "cer_interaction_pp": -0.051377860812704346,
+          "word_interaction_pp": -0.06860278984678711
+        }
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "interpretation": "Default Dual-E1 improvement minus zero Dual-E1 improvement; positive favors a DropPath-related pattern.",
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1619,
+        "characters_per_seed": 6925,
+        "cer_improvement_pp": 0.014440433212996392,
+        "word_improvement_pp": 0.07411982705373688,
+        "cer_per_seed_pp": [
+          0.04332129963898917,
+          0.0,
+          -0.02888086642599278,
+          -0.10108303249097472,
+          0.1588447653429603
+        ],
+        "word_per_seed_pp": [
+          0.3705991352686844,
+          0.12353304508956146,
+          0.3705991352686844,
+          -0.6794317479925881,
+          0.1852995676343422
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.12207290755442586,
+            0.14919309347969206
+          ],
+          "word": [
+            -0.28412600370599134,
+            0.420012353304509
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.1790213630797083,
+            0.22028400913580076
+          ],
+          "word": [
+            -0.5311920938851143,
+            0.6300185299567633
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.10516869274046654,
+            0.13404955916645933
+          ],
+          "word": [
+            -0.46655410941179287,
+            0.6147937635192666
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "cer_interaction_pp": 0.04332129963898917,
+          "word_interaction_pp": 0.3705991352686844
+        },
+        {
+          "seed": 43,
+          "cer_interaction_pp": 0.0,
+          "word_interaction_pp": 0.12353304508956146
+        },
+        {
+          "seed": 44,
+          "cer_interaction_pp": -0.02888086642599278,
+          "word_interaction_pp": 0.3705991352686844
+        },
+        {
+          "seed": 123,
+          "cer_interaction_pp": -0.10108303249097472,
+          "word_interaction_pp": -0.6794317479925881
+        },
+        {
+          "seed": 2024,
+          "cer_interaction_pp": 0.1588447653429603,
+          "word_interaction_pp": 0.1852995676343422
+        }
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "interpretation": "Default Dual-E1 improvement minus zero Dual-E1 improvement; positive favors a DropPath-related pattern.",
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1411,
+        "characters_per_seed": 7219,
+        "cer_improvement_pp": -0.03601606870757723,
+        "word_improvement_pp": -0.07087172218284904,
+        "cer_per_seed_pp": [
+          0.013852334118298934,
+          0.18008034353788613,
+          0.013852334118298934,
+          -0.1246710070646904,
+          -0.26319434824767973
+        ],
+        "word_per_seed_pp": [
+          -0.4961020552799433,
+          -0.07087172218284904,
+          0.0,
+          0.0,
+          0.21261516654854712
+        ],
+        "cer_improved_seeds": 3,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.1982468135183559,
+            0.12907799679644325
+          ],
+          "word": [
+            -0.4677533664068037,
+            0.3260099220411056
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.29973398840415166,
+            0.22008262675045834
+          ],
+          "word": [
+            -0.6803685329553508,
+            0.5244507441530829
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.24298794089302786,
+            0.1709558034778734
+          ],
+          "word": [
+            -0.39420020137313355,
+            0.2524567570074355
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "cer_interaction_pp": 0.013852334118298934,
+          "word_interaction_pp": -0.4961020552799433
+        },
+        {
+          "seed": 43,
+          "cer_interaction_pp": 0.18008034353788613,
+          "word_interaction_pp": -0.07087172218284904
+        },
+        {
+          "seed": 44,
+          "cer_interaction_pp": 0.013852334118298934,
+          "word_interaction_pp": 0.0
+        },
+        {
+          "seed": 123,
+          "cer_interaction_pp": -0.1246710070646904,
+          "word_interaction_pp": 0.0
+        },
+        {
+          "seed": 2024,
+          "cer_interaction_pp": -0.26319434824767973,
+          "word_interaction_pp": 0.21261516654854712
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "interpretation": "Default Dual-E1 improvement minus zero Dual-E1 improvement; positive favors a DropPath-related pattern.",
+      "statistics": {
+        "n_seeds": 5,
+        "n_images": 1343,
+        "characters_per_seed": 7266,
+        "cer_improvement_pp": 0.02202036884117809,
+        "word_improvement_pp": -0.29784065524944153,
+        "cer_per_seed_pp": [
+          -0.055050922102945224,
+          0.055050922102945224,
+          0.0,
+          0.15139003578309937,
+          -0.04128819157720892
+        ],
+        "word_per_seed_pp": [
+          0.0,
+          -0.8935219657483247,
+          -0.29784065524944153,
+          0.37230081906180196,
+          -0.6701414743112435
+        ],
+        "cer_improved_seeds": 2,
+        "conditional_image_ci95": {
+          "cer": [
+            -0.20715403668267654,
+            0.2515549506043396
+          ],
+          "word": [
+            -0.7446016381236039,
+            0.13402829486224868
+          ]
+        },
+        "crossed_seed_image_ci95": {
+          "cer": [
+            -0.29170170086299946,
+            0.32364695747548594
+          ],
+          "word": [
+            -1.0275502606105733,
+            0.41697691734921816
+          ]
+        },
+        "paired_seed_t_ci95": {
+          "cer": [
+            -0.0823466098732275,
+            0.12638734755558367
+          ],
+          "word": [
+            -0.9282963221931826,
+            0.3326150116942996
+          ]
+        },
+        "resamples": 10000,
+        "bootstrap_seed": 20261105,
+        "interpretation": "95% percentile intervals; image CI conditions on fitted models, crossed CI resamples both axes; small seed count limits generalization; unadjusted exploratory intervals"
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "cer_interaction_pp": -0.055050922102945224,
+          "word_interaction_pp": 0.0
+        },
+        {
+          "seed": 43,
+          "cer_interaction_pp": 0.055050922102945224,
+          "word_interaction_pp": -0.8935219657483247
+        },
+        {
+          "seed": 44,
+          "cer_interaction_pp": 0.0,
+          "word_interaction_pp": -0.29784065524944153
+        },
+        {
+          "seed": 123,
+          "cer_interaction_pp": 0.15139003578309937,
+          "word_interaction_pp": 0.37230081906180196
+        },
+        {
+          "seed": 2024,
+          "cer_interaction_pp": -0.04128819157720892,
+          "word_interaction_pp": -0.6701414743112435
+        }
+      ]
+    }
+  ],
+  "passes_fixed_test_review_rule": false,
+  "primary_ci": "paired-image conditional on these fitted checkpoints; does not cover training seed uncertainty"
+}

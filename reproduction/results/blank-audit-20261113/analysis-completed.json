@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "test_checkpoints": 23,
+  "calibrated_models": 15,
+  "fixed_train_subset": 1024,
+  "no_training": true,
+  "all_original_artifacts_preserved": true,
+  "historical_dev_exact": true
+}

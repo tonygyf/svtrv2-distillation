@@ -5,6 +5,7 @@ from .length_intervention import ROOT,read
 from .base_curriculum import events
 
 OUT=ROOT/'reproduction/results/textzoom/drop-path-factorial'
+AUDIT=ROOT/'reproduction/results/blank-audit-20261113'
 
 
 def folder(branch,mode,seed):
@@ -18,6 +19,24 @@ def folder(branch,mode,seed):
 
 def make_router():
     router=APIRouter()
+    @router.get('/api/blank-audit')
+    def blank_audit():
+        test=read(AUDIT/'test-comparison.json',{})
+        blank=read(AUDIT/'blank-comparison.json',{})
+        return dict(progress=read(AUDIT/'progress.json',{}),task_a=read(AUDIT/'progress-a.json',{}),
+            task_b=read(AUDIT/'progress-b.json',{}),
+            test={k:test.get(k) for k in ['status','summary','comparisons','interactions','passes_fixed_test_review_rule']},
+            blank={k:blank.get(k) for k in ['status','summary','conclusions','fits']})
+
+    @router.get('/api/blank-audit/export.{kind}')
+    def blank_export(kind:str):
+        files={'protocol':'protocol.json','report':'中文综合总结.md','test-report':'步骤A-测试集统一复核.md',
+            'blank-report':'步骤B-blank校准报告.md','test-csv':'test-metrics.csv','test-paired':'test-paired.csv',
+            'blank-csv':'blank-metrics.csv','blank-paired':'blank-paired.csv','calibration':'blank-calibration.csv',
+            'test-json':'test-comparison.json','blank-json':'blank-comparison.json'}
+        if kind not in files or not (AUDIT/files[kind]).is_file():raise HTTPException(404,'尚未生成')
+        return FileResponse(AUDIT/files[kind],filename=files[kind])
+
     @router.get('/api/drop-path-factorial')
     def data():
         result=read(OUT/'comparison.json',dict(status='pending',summary=[],comparisons=[]))
@@ -31,7 +50,7 @@ def make_router():
     @router.get('/api/drop-path-factorial/export.{kind}')
     def export(kind:str):
         names={'report':'中文五种子报告.md','protocol':'protocol.json','diagnostic':'three-step-diagnostic.json','json':'comparison.json',
-            'csv':'metrics.csv','paired':'paired.csv','buffers':'dp-zero-state-comparison.json','consistency':'consistency-report.md'}
+            'csv':'metrics.csv','paired':'paired.csv','buffers':'dp-zero-state-comparison.json','consistency-protocol':'consistency-protocol.json','consistency':'consistency-report.md'}
         if kind not in names or not (OUT/names[kind]).is_file():raise HTTPException(404,'未知或尚未生成')
         return FileResponse(OUT/names[kind],filename=names[kind])
     return router
