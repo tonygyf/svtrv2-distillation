@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "seed": 42,
+      "status": "passed",
+      "teacher_frozen": true,
+      "student_updated": true,
+      "shared_input_order_augmentation_auxiliary_lr_exact": true,
+      "gradient_snapshots": 30,
+      "infeasible_ids_equal_to_B": true,
+      "exposures": 495660
+    },
+    {
+      "seed": 43,
+      "status": "passed",
+      "teacher_frozen": true,
+      "student_updated": true,
+      "shared_input_order_augmentation_auxiliary_lr_exact": true,
+      "gradient_snapshots": 30,
+      "infeasible_ids_equal_to_B": true,
+      "exposures": 495660
+    },
+    {
+      "seed": 44,
+      "status": "passed",
+      "teacher_frozen": true,
+      "student_updated": true,
+      "shared_input_order_augmentation_auxiliary_lr_exact": true,
+      "gradient_snapshots": 30,
+      "infeasible_ids_equal_to_B": true,
+      "exposures": 495660
+    }
+  ],
+  "historical_inputs_unchanged": true
+}

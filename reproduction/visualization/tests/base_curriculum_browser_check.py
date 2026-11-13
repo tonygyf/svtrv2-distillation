@@ -10,6 +10,8 @@ with sync_playwright() as p:
     page=browser.new_page(viewport={'width':1560,'height':1080});errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
+    child=next(f for f in page.frames if 'focused' in f.url)
+    child.goto('http://100.88.81.10:5094/research/focused?view=base-curriculum&embed=1',wait_until='networkidle')
     frame=page.frame_locator('#ocr-native-research iframe')
     frame.locator('#summary tbody tr').first.wait_for()
     child=next(f for f in page.frames if 'focused' in f.url)
@@ -34,7 +36,7 @@ with sync_playwright() as p:
     if child.evaluate("data.progress.status === 'complete'"):
         assert frame.locator('#paired tbody tr').count()==3
         assert '未达到预设门槛' in frame.locator('#conclusion').inner_text()
-    assert '当前任务 · Base→Tiny蒸馏' in page.locator('#ocr-bridge-toolbar').inner_text()
+    assert '当前任务 · 原KD与长度约束' in page.locator('#ocr-bridge-toolbar').inner_text()
     page.screenshot(path=str(DEST/'swanlab-base-curriculum.png'),full_page=True)
     frame.locator('#attributionDetails > summary').click()
     assert frame.locator('#attributionPairs tbody tr').count()==4

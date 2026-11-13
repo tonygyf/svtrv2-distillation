@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "code": "Norm-Reverse-Base",
+      "seed": 42,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "gpu": null
+    },
+    {
+      "code": "Norm-Reverse-Base",
+      "seed": 43,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "gpu": null
+    },
+    {
+      "code": "Norm-Reverse-Base",
+      "seed": 44,
+      "status": "complete",
+      "epoch": 30,
+      "step": 3900,
+      "gpu": null
+    }
+  ],
+  "error": null,
+  "updated": 1794556185.5797014
+}

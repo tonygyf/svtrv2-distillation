@@ -17,6 +17,8 @@ LABELS.update({'Order-Reverse':'S1机制·反向LR→MR→HR','Order-MR':'S1机�
 LABELS.update({'End-HLM':'终点机制·HR→LR→MR','End-MLH':'终点机制·MR→LR→HR','End-HMH':'终点机制·HR→MR→HR'})
 LABELS.update({'AQ-Rank':'质量辅助探索·训练难度自适应','AQ-Shuffle':'质量辅助探索·等曝光打乱对照'})
 LABELS.update({'KD-Reverse-Base':'反向课程+Base教师置信度KD','KD-Reverse-Tiny':'反向课程+Tiny教师置信度KD','KD-HMH-Base':'HMH+Base教师置信度KD','KD-S1-Base':'S1+Base教师置信度KD'})
+LABELS['Norm-Reverse-Base']='归一化干预·原始序列NLL×训练集固定尺度'
+LABELS['Moment-Reverse-Base']='原序列KD+CTC期望输出长度迁移'
 SETTINGS=swanlab.Settings(interactive=False,probe={k:False for k in ['hardware','runtime','requirements','git','monitor','swanlab']},terminal={'proxy_type':'none'})
 
 def identify(folder,cfg):
@@ -41,7 +43,7 @@ def discover():
             files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
             if not all(p.is_file() for p in files):continue
             cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
-            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-')):continue
+            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-','Norm-','Moment-')):continue
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
             relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
             items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})
@@ -64,6 +66,8 @@ def import_one(item):
             values={'TextZoom/每轮迁移/'+k:float(v) for k,v in r.items() if k not in ['event','epoch','step'] and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)}
             for label,value in zip(['min','p10','median','p90','max'],r.get('teacher_weight_quantiles',[])):
                 values['TextZoom/教师权重/'+label]=value
+        elif r['event']=='gradient_diagnostic':
+            values={'TextZoom/归一化梯度/'+k:float(v) for k,v in r.items() if k not in ['event','epoch','step'] and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v)}
         else:continue
         rows.setdefault(r['step'],{}).update(values)
     run=swanlab.init(project='svtrv2-distillation',name=item['name'],group='TextZoom/'+item['code'],tags=['TextZoom','正式训练',item['code']],id=item['run_id'],mode='local',log_dir=str(DEST),settings=SETTINGS,

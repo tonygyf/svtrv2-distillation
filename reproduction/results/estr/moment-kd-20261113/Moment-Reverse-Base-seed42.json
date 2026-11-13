@@ -1,0 +1,28 @@
+{
+  "experiment": "Moment-Reverse-Base-seed42",
+  "code": "Moment-Reverse-Base",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42/last.pth",
+  "checkpoint_sha256": "f79c63bb59b825de102840c846f32d90d4a2ef83d3c5b878c3832be923d6b5fe",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/moment-kd-20261113/Moment-Reverse-Base-seed42-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 56,
+      "edits": 4,
+      "characters": 380,
+      "strict_correct": 53,
+      "lowercase_correct": 53,
+      "accuracy": 0.9333333333333333,
+      "cer": 0.010526315789473684,
+      "strict_accuracy": 0.8833333333333333,
+      "lowercase_accuracy": 0.8833333333333333
+    }
+  ]
+}

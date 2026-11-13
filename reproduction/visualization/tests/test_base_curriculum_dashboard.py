@@ -7,7 +7,8 @@ class BaseCurriculumDashboardTests(unittest.TestCase):
     def setUp(self):self.client=TestClient(app)
 
     def test_current_page_and_old_archive(self):
-        self.assertIn('Base→Tiny',self.client.get('/focused').text)
+        self.assertIn('序列KD · 长度归一化干预',self.client.get('/focused?view=length-intervention').text)
+        self.assertIn('Base→Tiny',self.client.get('/focused?view=base-curriculum').text)
         self.assertIn('Dev837 · 机制诊断',self.client.get('/focused?view=explore70').text)
 
     def test_datasets_remain_separate(self):

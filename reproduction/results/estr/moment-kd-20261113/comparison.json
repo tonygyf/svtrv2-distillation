@@ -1,0 +1,150 @@
+{
+  "status": "complete",
+  "dataset": "ESTR/test_real exposed60",
+  "rows": [
+    {
+      "code": "Moment-Reverse-Base",
+      "seed": 42,
+      "accuracy": 93.33333333333333,
+      "cer": 1.0526315789473684
+    },
+    {
+      "code": "Moment-Reverse-Base",
+      "seed": 43,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    },
+    {
+      "code": "Moment-Reverse-Base",
+      "seed": 44,
+      "accuracy": 98.33333333333333,
+      "cer": 0.2631578947368421
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "seed": 42,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "seed": 43,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "seed": 44,
+      "accuracy": 98.33333333333333,
+      "cer": 0.2631578947368421
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 42,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 43,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    },
+    {
+      "code": "Order-Reverse",
+      "seed": 44,
+      "accuracy": 96.66666666666667,
+      "cer": 0.5263157894736842
+    }
+  ],
+  "summary": [
+    {
+      "code": "Moment-Reverse-Base",
+      "accuracy_mean": 96.11111111111111,
+      "accuracy_std": 2.545875386086579,
+      "cer_mean": 0.6140350877192982,
+      "cer_std": 0.4019803241189333
+    },
+    {
+      "code": "KD-Reverse-Base",
+      "accuracy_mean": 97.22222222222223,
+      "accuracy_std": 0.9622504486493708,
+      "cer_mean": 0.43859649122807015,
+      "cer_std": 0.15193428136569098
+    },
+    {
+      "code": "Order-Reverse",
+      "accuracy_mean": 96.66666666666667,
+      "accuracy_std": 0.0,
+      "cer_mean": 0.5263157894736842,
+      "cer_std": 0.0
+    }
+  ],
+  "pairs": [
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "KD-Reverse-Base",
+      "seed": 42,
+      "word_gain_pp": -3.3333333333333335,
+      "cer_improvement_pp": -0.5263157894736842,
+      "new_correct": 0,
+      "lost_correct": 2,
+      "edit_reduction": -2
+    },
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "KD-Reverse-Base",
+      "seed": 43,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.0,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "edit_reduction": 0
+    },
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "KD-Reverse-Base",
+      "seed": 44,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.0,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "edit_reduction": 0
+    },
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 42,
+      "word_gain_pp": -3.3333333333333335,
+      "cer_improvement_pp": -0.5263157894736842,
+      "new_correct": 0,
+      "lost_correct": 2,
+      "edit_reduction": -2
+    },
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 43,
+      "word_gain_pp": 0.0,
+      "cer_improvement_pp": 0.0,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "edit_reduction": 0
+    },
+    {
+      "candidate": "Moment-Reverse-Base",
+      "control": "Order-Reverse",
+      "seed": 44,
+      "word_gain_pp": 1.6666666666666667,
+      "cer_improvement_pp": 0.2631578947368421,
+      "new_correct": 1,
+      "lost_correct": 0,
+      "edit_reduction": 1
+    }
+  ],
+  "new_evaluations": 3,
+  "reused_evaluations": 6,
+  "unique_images": 60,
+  "algorithm_selection_allowed": false,
+  "fresh_blind_test_eligible": false
+}

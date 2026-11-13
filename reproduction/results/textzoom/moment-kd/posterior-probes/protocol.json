@@ -1,0 +1,67 @@
+{
+  "posthoc": true,
+  "no_training": true,
+  "no_selection": true,
+  "jobs": [
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 42,
+      "size": "tiny",
+      "view": "lr",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42/last.pth",
+      "expected": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42/last-dev-predictions.jsonl"
+    },
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 43,
+      "size": "tiny",
+      "view": "lr",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed43/last.pth",
+      "expected": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed43/last-dev-predictions.jsonl"
+    },
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 44,
+      "size": "tiny",
+      "view": "lr",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed44/last.pth",
+      "expected": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed44/last-dev-predictions.jsonl"
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 42,
+      "size": "tiny",
+      "view": "native",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42/last.pth",
+      "expected": "reproduction/results/estr/moment-kd-20261113/Moment-Reverse-Base-seed42-predictions.jsonl"
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 43,
+      "size": "tiny",
+      "view": "native",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed43/last.pth",
+      "expected": "reproduction/results/estr/moment-kd-20261113/Moment-Reverse-Base-seed43-predictions.jsonl"
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 44,
+      "size": "tiny",
+      "view": "native",
+      "checkpoint": "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed44/last.pth",
+      "expected": "reproduction/results/estr/moment-kd-20261113/Moment-Reverse-Base-seed44-predictions.jsonl"
+    }
+  ],
+  "protected_checkpoints": {
+    "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42/last.pth": "f79c63bb59b825de102840c846f32d90d4a2ef83d3c5b878c3832be923d6b5fe",
+    "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed43/last.pth": "ee76dad8eea22c53d7076b43915211d681a9867de94998378630a4b19bcad67e",
+    "reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed44/last.pth": "e6ba24d0cf030c6d4c96a31fcf0abf517403e30619433249058fd1395cf239fc"
+  },
+  "created_at": 1794566160.7225478
+}

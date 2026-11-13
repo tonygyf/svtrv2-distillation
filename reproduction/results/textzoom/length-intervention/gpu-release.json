@@ -1,0 +1,19 @@
+{
+  "released": true,
+  "states": [
+    {
+      "uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+      "processes": "",
+      "memory_mib": 14,
+      "utilization_percent": 0,
+      "time": 1794556182.8247964
+    },
+    {
+      "uuid": "GPU-5900f330-83ab-510f-8948-89a73d5ec1a9",
+      "processes": "",
+      "memory_mib": 14,
+      "utilization_percent": 0,
+      "time": 1794556182.930376
+    }
+  ]
+}

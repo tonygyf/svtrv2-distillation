@@ -1,0 +1,7 @@
+candidate,control,seed,word_gain_pp,cer_improvement_pp,new_correct,lost_correct,edit_reduction
+Moment-Reverse-Base,KD-Reverse-Base,42,-3.3333333333333335,-0.5263157894736842,0,2,-2
+Moment-Reverse-Base,KD-Reverse-Base,43,0.0,0.0,0,0,0
+Moment-Reverse-Base,KD-Reverse-Base,44,0.0,0.0,0,0,0
+Moment-Reverse-Base,Order-Reverse,42,-3.3333333333333335,-0.5263157894736842,0,2,-2
+Moment-Reverse-Base,Order-Reverse,43,0.0,0.0,0,0,0
+Moment-Reverse-Base,Order-Reverse,44,1.6666666666666667,0.2631578947368421,1,0,1

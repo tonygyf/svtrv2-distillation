@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "historical_three_step_exact": {
+    "state_dict": true,
+    "optimizer": true,
+    "scheduler": true,
+    "rng_torch": true,
+    "rng_cuda": true
+  },
+  "calibration_train_only": true,
+  "calibrated_constant": 0.19906984655191903,
+  "raw_scaled_kd_gradient_positive": true,
+  "tests": 2
+}

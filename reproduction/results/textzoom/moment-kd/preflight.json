@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "historical_three_step_exact": {
+    "state_dict": true,
+    "optimizer": true,
+    "scheduler": true,
+    "rng_torch": true,
+    "rng_cuda": true
+  },
+  "calibration_train_only": true,
+  "calibrated_constants": {
+    "beta": 0.5790972542405137,
+    "gamma": 1.1342331899493856
+  },
+  "moment_kd_gradient_positive": true,
+  "tests": 3
+}

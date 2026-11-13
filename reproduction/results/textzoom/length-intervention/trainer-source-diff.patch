@@ -1,0 +1,110 @@
+--- frozen-base-curriculum/train.py
++++ length-intervention/train.py
+@@ -1,10 +1,12 @@
+-"""Frozen Base/Tiny HR teacher on matched, historical quality curricula."""
++"""Frozen Reverse/Base protocol, changing only sampled-transcript normalization."""
+ import argparse,hashlib,json,random,time
+ import numpy as np
+ import torch
+ from torch.utils.data import DataLoader
+ from reproduction.common import ROOT,ctc_model,seed_everything
+-from reproduction.textzoom.train import digest,sequence_kd
++from reproduction.textzoom.train import digest
++from reproduction.textzoom.length_intervention.loss import sequence_terms,gradient_metrics
++from reproduction.textzoom.aligned.components import flat_grad
+ from reproduction.textzoom.reliability import reliability
+ from reproduction.textzoom.transfer_control import kd_schedule
+ from reproduction.textzoom.e3_pilot import save,read,sha
+@@ -18,7 +20,7 @@
+ from reproduction.textzoom.domain_transfer.train import supervised_loss
+ 
+ def code_for(course,teacher):
+-    return 'KD-'+{'reverse':'Reverse','forward':'S1','hr-mr-hr':'HMH'}[course]+'-'+teacher.title()
++    return 'Norm-Reverse-Base'
+ 
+ def course_input(hr,lr,epoch,fraction,course,ids):
+     fn=endpoint_input if course=='hr-mr-hr' else auxiliary_input
+@@ -30,11 +32,16 @@
+     p.add_argument('--teacher',choices=['none','tiny','base'],default='base')
+     p.add_argument('--stage-epoch',type=int,choices=[1,11,21],default=None)
+     p.add_argument('--seed',type=int,default=42);p.add_argument('--output',required=True);p.add_argument('--smoke-steps',type=int,default=0)
++    p.add_argument('--normalization',choices=['historical','raw-scaled'],default='raw-scaled')
++    p.add_argument('--scale-file',default='reproduction/results/textzoom/length-intervention/calibration.json')
+     a=p.parse_args()
++    assert a.course=='reverse' and a.teacher=='base','Only the registered Reverse/Base intervention is authorized'
++    scale=read(ROOT/a.scale_file)['scale'] if a.normalization=='raw-scaled' else 1.
+     if a.stage_epoch and not a.smoke_steps:raise ValueError('Phase override is diagnostic only')
+     calibration=read(ROOT/'reproduction/results/textzoom/staged-aux/mr-calibration.json');fraction=calibration['selected_fraction']
+     seed_everything(a.seed);out=ROOT/a.output;out.mkdir(parents=True,exist_ok=True)
+     model,objective,decoder,cfg=official_components();model=model.cuda();initial=digest(model);parameters=tuple(model.parameters())
++    shared_parameters=tuple(v for n,v in model.named_parameters() if not n.startswith('decoder.gtc_decoder.'))
+     teacher=None;thash=None;cache={};cpu=torch.get_rng_state();cuda=torch.cuda.get_rng_state_all()
+     if a.teacher!='none':
+         teacher,_,tdecoder=ctc_model(a.teacher,ROOT/f'weights/{a.teacher}/best.pth')
+@@ -48,8 +55,8 @@
+     dev=DataLoader(OfficialPairs('dev',seed=a.seed),batch_size=128,num_workers=4,collate_fn=collate,generator=torch.Generator().manual_seed(0))
+     batches=len(sampler);assert batches==130
+     opt,scheduler=optimizer_for(model,cfg,30,batches);code=code_for(a.course,a.teacher)
+-    files=[ROOT/'reproduction/textzoom/base_curriculum/train.py',ROOT/'reproduction/textzoom/train.py',ROOT/'reproduction/textzoom/reliability.py',ROOT/'reproduction/common.py']+list((ROOT/'reproduction/textzoom/endpoint_controls').glob('*.py'))+list((ROOT/'reproduction/textzoom/order_controls').glob('*.py'))+list((ROOT/'reproduction/textzoom/staged_aux').glob('*.py'))+list((ROOT/'reproduction/textzoom/domain_transfer').glob('*.py'))+[ROOT/'reproduction/textzoom/geometry/model.py']+list((ROOT/'reproduction/textzoom/aligned').glob('*.py'))
+-    config=vars(a)|dict(method=code,epochs=30,batch_size=128,train_samples=16522,dev_samples=837,student_initial_sha256=initial,teacher_initial_sha256=thash,
++    files=[ROOT/'reproduction/textzoom/length_intervention/train.py',ROOT/'reproduction/textzoom/length_intervention/loss.py',ROOT/'reproduction/textzoom/length_intervention/calibrate.py',ROOT/'reproduction/textzoom/base_curriculum/train.py',ROOT/'reproduction/textzoom/train.py',ROOT/'reproduction/textzoom/reliability.py',ROOT/'reproduction/common.py']+list((ROOT/'reproduction/textzoom/endpoint_controls').glob('*.py'))+list((ROOT/'reproduction/textzoom/order_controls').glob('*.py'))+list((ROOT/'reproduction/textzoom/staged_aux').glob('*.py'))+list((ROOT/'reproduction/textzoom/domain_transfer').glob('*.py'))+[ROOT/'reproduction/textzoom/geometry/model.py']+list((ROOT/'reproduction/textzoom/aligned').glob('*.py'))
++    config=vars(a)|dict(kd_constant_scale=scale,calibration_sha256=sha(ROOT/a.scale_file) if a.normalization=='raw-scaled' else None,gradient_observation='first logical batch of each epoch; old/new KD gradients evaluated at the same current C student state; not a replay of B gradient history',method=code,epochs=30,batch_size=128,train_samples=16522,dev_samples=837,student_initial_sha256=initial,teacher_initial_sha256=thash,
+         official_loss=cfg['Loss'],official_optimizer=cfg['Optimizer'],official_scheduler=cfg['LRScheduler'],effective_peak_lr=cfg['Optimizer']['lr']*128/1024,
+         geometry='official MSR from native LR ratio; no minimum-width override',inference='unmodified official Tiny encoder+RCTC, LR only; no extra parameters',
+         augmentation='unchanged official PARSeq on real LR primary input; no synthetic replacement',
+@@ -61,7 +68,7 @@
+         primary_supervised_weight=.5,auxiliary_supervised_weight=.5,auxiliary_weighted_steps=1950.,
+         branch='single shared recognizer; real LR primary every step; constant .5 supervised weight for each view; only main LR branch distilled',
+         budget='3900 optimizer steps; auxiliary doubles supervised views, LR duplicate controls extra forwards/labels; no claim equal FLOPs to single-view',
+-        KD='frozen official HR teacher; unchanged E3-B confidence-normalized K4 MC CTC transcript cross entropy; first epoch linear warmup to1; LR main only; no frame KL or new controller',
++        KD='same K4 samples and confidence weighting; raw CTC transcript NLL times a train-only calibrated constant; same warmup; no change to confidence length normalization',
+         teacher_checkpoint_sha256=sha(ROOT/f'weights/{a.teacher}/best.pth') if teacher is not None else None,
+         selection='fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference',
+         source_sha256={str(f.relative_to(ROOT)):sha(f) for f in sorted(files)},data_audit_sha256=sha(ROOT/'reproduction/results/textzoom/data-audit.json'))
+@@ -81,7 +88,7 @@
+             loader=DataLoader(data,batch_sampler=sampler,num_workers=4,collate_fn=collate,generator=torch.Generator().manual_seed(a.seed+epoch))
+             rng=torch.Generator(device='cuda').manual_seed(a.seed+epoch)
+             model.train();begin=time.monotonic();seen=synthetic_count=0;domain_counts={'HR':0,'MR':0,'LR':0};order=hashlib.sha256();input_hash=hashlib.sha256();aux_hash=hashlib.sha256();invalid=[];fallback=0
+-            totals={k:0. for k in ['ctc_loss','sgm_loss','supervised_loss','auxiliary_supervised_loss','kd_loss','kd_coefficient','teacher_correct_fraction','teacher_weight_mean']}
++            totals={k:0. for k in ['ctc_loss','sgm_loss','supervised_loss','auxiliary_supervised_loss','kd_loss','kd_coefficient','teacher_correct_fraction','teacher_weight_mean','historical_kd_loss','raw_kd_loss']}
+             for bi,groups in enumerate(loader):
+                 n=sum(len(g['id']) for g in groups);token_count=sum(int((g['labels'][3]+g['labels'][6]).sum()) for g in groups)
+                 opt.zero_grad(set_to_none=True);prepared=[];denominator=0.;teacher_correct=0.
+@@ -96,13 +103,22 @@
+                     prepared.append((g,x,hr,raw,w))
+                 coefficient,_=kd_schedule('e3b' if teacher is not None else 'supervised',step,batches)
+                 values={k:0. for k in totals};share=.5
++                observe=step%batches==0;observed=[None]*4
+                 for g,x,hr,raw,w in prepared:
+                     labels=[v.cuda() for v in g['labels']]
+                     pred,sup,ctc,sgm=supervised_loss(model,objective,cfg,x,labels,n,token_count)
+                     logits=pred['ctc_pred'];target=labels[-2];lengths=labels[-1]
+                     repeats=((target[:,1:]==target[:,:-1])&(torch.arange(target.shape[1]-1,device='cuda')[None,:]<lengths[:,None]-1)).sum(1)
+                     invalid.extend(key for key,bad in zip(g['id'],((lengths+repeats)>logits.shape[1]).tolist()) if bad)
+-                    kd=(sequence_kd(logits,raw,4,rng,reduction='none')*w).sum()/max(denominator,1e-12) if raw is not None else sup.new_zeros(())
++                    old_terms,raw_terms,sampling=sequence_terms(logits,raw,4,rng)
++                    kd_old=(old_terms*w).sum()/max(denominator,1e-12)
++                    kd_raw=(raw_terms*w).sum()/max(denominator,1e-12)
++                    kd=kd_old if a.normalization=='historical' else scale*kd_raw
++                    if observe:
++                        for gi,loss_part in enumerate([share*cfg['Loss']['ctc_weight']*ctc,share*sup,kd_old,kd_raw]):
++                            vector=flat_grad(loss_part,shared_parameters,retain_graph=True)
++                            observed[gi]=vector if observed[gi] is None else observed[gi]+vector
++                    values['historical_kd_loss']+=float(kd_old.detach());values['raw_kd_loss']+=float(kd_raw.detach())
+                     if a.smoke_steps and raw is not None:
+                         gradients=torch.autograd.grad(kd,tuple(model.encoder.parameters()),retain_graph=True,allow_unused=True)
+                         kd_norm=sum(float(v.detach().float().square().sum()) for v in gradients if v is not None)**.5
+@@ -117,7 +133,13 @@
+                     aux_hash.update(aux_input.detach().cpu().numpy().tobytes())
+                     _,aux,_,_=supervised_loss(model,objective,cfg,aux_input,labels,n,token_count)
+                     if not torch.isfinite(aux):raise FloatingPointError('Nonfinite auxiliary loss')
++                    if observe:observed[1]+=flat_grad(share*aux,shared_parameters,retain_graph=True)
+                     (share*aux).backward();values['auxiliary_supervised_loss']+=float(aux.detach())
++                if observe:
++                    emit(dict(event='gradient_diagnostic',epoch=epoch,step=step+1,normalization=a.normalization,constant_scale=scale,kd_coefficient=coefficient,
++                        sample_ids=[key for g in groups for key in g['id']],
++                        **gradient_metrics(*observed,scale=scale,coefficient=coefficient)))
++                    del observed
+                 norm=torch.nn.utils.clip_grad_norm_(parameters,5,error_if_nonfinite=True);opt.step();scheduler.step();step+=1;seen+=n;exposures+=n
+                 values['kd_coefficient']=coefficient
+                 values['teacher_correct_fraction']=teacher_correct/n

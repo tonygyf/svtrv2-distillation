@@ -1,0 +1,760 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "dataset": "dev",
+      "code": "KD-Reverse-Base",
+      "seed": 42,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.307006363942774,
+      "teacher_student_expected_length_mae": 0.27952081912164906,
+      "blank_mean": 0.7759546228776838,
+      "blank_argmax_fraction": 0.7899533283397145
+    },
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 42,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.302926449863999,
+      "teacher_student_expected_length_mae": 0.2731033927508437,
+      "blank_mean": 0.7755013265988591,
+      "blank_argmax_fraction": 0.790947347060469
+    },
+    {
+      "dataset": "dev",
+      "code": "KD-Reverse-Base",
+      "seed": 43,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.299759975613374,
+      "teacher_student_expected_length_mae": 0.28504113527181757,
+      "blank_mean": 0.7762544924213041,
+      "blank_argmax_fraction": 0.7901939361611006
+    },
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 43,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.313445880564025,
+      "teacher_student_expected_length_mae": 0.27248952878703636,
+      "blank_mean": 0.7752917693080014,
+      "blank_argmax_fraction": 0.7902246930479576
+    },
+    {
+      "dataset": "dev",
+      "code": "KD-Reverse-Base",
+      "seed": 44,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.308002059747384,
+      "teacher_student_expected_length_mae": 0.29292753449192754,
+      "blank_mean": 0.7762591976276293,
+      "blank_argmax_fraction": 0.7908886769339175
+    },
+    {
+      "dataset": "dev",
+      "code": "Moment-Reverse-Base",
+      "seed": 44,
+      "teacher_expected_length": 5.329702622716715,
+      "student_expected_length": 5.313908915935594,
+      "teacher_student_expected_length_mae": 0.277420050924112,
+      "blank_mean": 0.7762043532362406,
+      "blank_argmax_fraction": 0.7917663623782469
+    },
+    {
+      "dataset": "estr",
+      "code": "KD-Reverse-Base",
+      "seed": 42,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.54773451089859,
+      "teacher_student_expected_length_mae": 0.048253496487935386,
+      "blank_mean": 0.7617157513896624,
+      "blank_argmax_fraction": 0.7642460465431213
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 42,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.5586700439453125,
+      "teacher_student_expected_length_mae": 0.058619407812754314,
+      "blank_mean": 0.7593106920520465,
+      "blank_argmax_fraction": 0.7632738252480825
+    },
+    {
+      "dataset": "estr",
+      "code": "KD-Reverse-Base",
+      "seed": 43,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.537830237547556,
+      "teacher_student_expected_length_mae": 0.040473556518554686,
+      "blank_mean": 0.7591487308343251,
+      "blank_argmax_fraction": 0.7607539842526118
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 43,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.5404984712600704,
+      "teacher_student_expected_length_mae": 0.040257275104522705,
+      "blank_mean": 0.7611249089241028,
+      "blank_argmax_fraction": 0.7655307720104854
+    },
+    {
+      "dataset": "estr",
+      "code": "KD-Reverse-Base",
+      "seed": 44,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.545779705047607,
+      "teacher_student_expected_length_mae": 0.04512968460718791,
+      "blank_mean": 0.7619604309399922,
+      "blank_argmax_fraction": 0.7644147008657456
+    },
+    {
+      "dataset": "estr",
+      "code": "Moment-Reverse-Base",
+      "seed": 44,
+      "teacher_expected_length": 6.50738323132197,
+      "student_expected_length": 6.557377072175344,
+      "teacher_student_expected_length_mae": 0.05659779707590739,
+      "blank_mean": 0.7584815010428428,
+      "blank_argmax_fraction": 0.7608482311169307
+    }
+  ],
+  "training_moments": [
+    {
+      "seed": 42,
+      "epoch": 1,
+      "moment_loss": 0.24853715989765318,
+      "student_expected_length": 5.006623595422671,
+      "teacher_expected_length": 5.112227043045186
+    },
+    {
+      "seed": 42,
+      "epoch": 2,
+      "moment_loss": 0.20672437691858203,
+      "student_expected_length": 5.068657165967066,
+      "teacher_expected_length": 5.11223067610738
+    },
+    {
+      "seed": 42,
+      "epoch": 3,
+      "moment_loss": 0.1777653887491245,
+      "student_expected_length": 5.067786423667351,
+      "teacher_expected_length": 5.112231494525835
+    },
+    {
+      "seed": 42,
+      "epoch": 4,
+      "moment_loss": 0.16590702293090345,
+      "student_expected_length": 5.085546548683149,
+      "teacher_expected_length": 5.112231620127779
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "moment_loss": 0.16129830364734982,
+      "student_expected_length": 5.077154033828512,
+      "teacher_expected_length": 5.1122335756449875
+    },
+    {
+      "seed": 42,
+      "epoch": 6,
+      "moment_loss": 0.1511527557444869,
+      "student_expected_length": 5.0932399163940545,
+      "teacher_expected_length": 5.112235716606887
+    },
+    {
+      "seed": 42,
+      "epoch": 7,
+      "moment_loss": 0.1400507735211123,
+      "student_expected_length": 5.090578743482442,
+      "teacher_expected_length": 5.112235043199223
+    },
+    {
+      "seed": 42,
+      "epoch": 8,
+      "moment_loss": 0.13949411335843614,
+      "student_expected_length": 5.09455756670106,
+      "teacher_expected_length": 5.112233516278444
+    },
+    {
+      "seed": 42,
+      "epoch": 9,
+      "moment_loss": 0.13223562811269113,
+      "student_expected_length": 5.0903820217471045,
+      "teacher_expected_length": 5.112240667681387
+    },
+    {
+      "seed": 42,
+      "epoch": 10,
+      "moment_loss": 0.12740282457460433,
+      "student_expected_length": 5.098044196307666,
+      "teacher_expected_length": 5.1122336451127905
+    },
+    {
+      "seed": 42,
+      "epoch": 11,
+      "moment_loss": 0.12093725231470835,
+      "student_expected_length": 5.099416015945008,
+      "teacher_expected_length": 5.112238807635509
+    },
+    {
+      "seed": 42,
+      "epoch": 12,
+      "moment_loss": 0.12240169919722257,
+      "student_expected_length": 5.091517833369853,
+      "teacher_expected_length": 5.112236440160086
+    },
+    {
+      "seed": 42,
+      "epoch": 13,
+      "moment_loss": 0.1211888576705171,
+      "student_expected_length": 5.099553942247447,
+      "teacher_expected_length": 5.112219190181939
+    },
+    {
+      "seed": 42,
+      "epoch": 14,
+      "moment_loss": 0.11421253418547936,
+      "student_expected_length": 5.0952631486644036,
+      "teacher_expected_length": 5.112229897430165
+    },
+    {
+      "seed": 42,
+      "epoch": 15,
+      "moment_loss": 0.1139511394767471,
+      "student_expected_length": 5.094712610611859,
+      "teacher_expected_length": 5.112217311261136
+    },
+    {
+      "seed": 42,
+      "epoch": 16,
+      "moment_loss": 0.10756903968510134,
+      "student_expected_length": 5.097723607620998,
+      "teacher_expected_length": 5.112231091283566
+    },
+    {
+      "seed": 42,
+      "epoch": 17,
+      "moment_loss": 0.10429043744267352,
+      "student_expected_length": 5.096692494222809,
+      "teacher_expected_length": 5.112234867105413
+    },
+    {
+      "seed": 42,
+      "epoch": 18,
+      "moment_loss": 0.09978548597801999,
+      "student_expected_length": 5.099848769649353,
+      "teacher_expected_length": 5.1122285526928115
+    },
+    {
+      "seed": 42,
+      "epoch": 19,
+      "moment_loss": 0.10217633060547392,
+      "student_expected_length": 5.103422543093708,
+      "teacher_expected_length": 5.112221809236439
+    },
+    {
+      "seed": 42,
+      "epoch": 20,
+      "moment_loss": 0.10218999750113368,
+      "student_expected_length": 5.099931779344727,
+      "teacher_expected_length": 5.11223682288237
+    },
+    {
+      "seed": 42,
+      "epoch": 21,
+      "moment_loss": 0.09733142178222466,
+      "student_expected_length": 5.102133875478485,
+      "teacher_expected_length": 5.112235220418602
+    },
+    {
+      "seed": 42,
+      "epoch": 22,
+      "moment_loss": 0.09407607952384021,
+      "student_expected_length": 5.1022072009956005,
+      "teacher_expected_length": 5.112226479553654
+    },
+    {
+      "seed": 42,
+      "epoch": 23,
+      "moment_loss": 0.09307546453843346,
+      "student_expected_length": 5.101537966234692,
+      "teacher_expected_length": 5.112236513062317
+    },
+    {
+      "seed": 42,
+      "epoch": 24,
+      "moment_loss": 0.09463538706249756,
+      "student_expected_length": 5.103076412449476,
+      "teacher_expected_length": 5.112228297073231
+    },
+    {
+      "seed": 42,
+      "epoch": 25,
+      "moment_loss": 0.09098233757263093,
+      "student_expected_length": 5.100229612751512,
+      "teacher_expected_length": 5.112234894941598
+    },
+    {
+      "seed": 42,
+      "epoch": 26,
+      "moment_loss": 0.09237806548412529,
+      "student_expected_length": 5.098851946332151,
+      "teacher_expected_length": 5.112227317453109
+    },
+    {
+      "seed": 42,
+      "epoch": 27,
+      "moment_loss": 0.0900347688756449,
+      "student_expected_length": 5.10942695752975,
+      "teacher_expected_length": 5.112229766546706
+    },
+    {
+      "seed": 42,
+      "epoch": 28,
+      "moment_loss": 0.0918487455061064,
+      "student_expected_length": 5.096076314493467,
+      "teacher_expected_length": 5.112232262221538
+    },
+    {
+      "seed": 42,
+      "epoch": 29,
+      "moment_loss": 0.0875026857007301,
+      "student_expected_length": 5.103197346644488,
+      "teacher_expected_length": 5.11223310117441
+    },
+    {
+      "seed": 42,
+      "epoch": 30,
+      "moment_loss": 0.09147547511551081,
+      "student_expected_length": 5.09373431271552,
+      "teacher_expected_length": 5.112227977411667
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "moment_loss": 0.24764414879532798,
+      "student_expected_length": 5.009173857589969,
+      "teacher_expected_length": 5.11223067610738
+    },
+    {
+      "seed": 43,
+      "epoch": 2,
+      "moment_loss": 0.19349379670352468,
+      "student_expected_length": 5.072279131711214,
+      "teacher_expected_length": 5.112231494525835
+    },
+    {
+      "seed": 43,
+      "epoch": 3,
+      "moment_loss": 0.18777929231759358,
+      "student_expected_length": 5.064661256482852,
+      "teacher_expected_length": 5.112231620127779
+    },
+    {
+      "seed": 43,
+      "epoch": 4,
+      "moment_loss": 0.16734500012444417,
+      "student_expected_length": 5.075795088015202,
+      "teacher_expected_length": 5.1122335756449875
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "moment_loss": 0.16292496706994292,
+      "student_expected_length": 5.085136169296909,
+      "teacher_expected_length": 5.112235716606887
+    },
+    {
+      "seed": 43,
+      "epoch": 6,
+      "moment_loss": 0.153259860740999,
+      "student_expected_length": 5.09194973894361,
+      "teacher_expected_length": 5.112235043199223
+    },
+    {
+      "seed": 43,
+      "epoch": 7,
+      "moment_loss": 0.14757501482400123,
+      "student_expected_length": 5.084595750426137,
+      "teacher_expected_length": 5.112233516278444
+    },
+    {
+      "seed": 43,
+      "epoch": 8,
+      "moment_loss": 0.14240232574907163,
+      "student_expected_length": 5.087993284761581,
+      "teacher_expected_length": 5.112240667681387
+    },
+    {
+      "seed": 43,
+      "epoch": 9,
+      "moment_loss": 0.13880986556847585,
+      "student_expected_length": 5.094902169876159,
+      "teacher_expected_length": 5.1122336451127905
+    },
+    {
+      "seed": 43,
+      "epoch": 10,
+      "moment_loss": 0.1288476192161407,
+      "student_expected_length": 5.095812682969246,
+      "teacher_expected_length": 5.112238807635509
+    },
+    {
+      "seed": 43,
+      "epoch": 11,
+      "moment_loss": 0.12398756248113764,
+      "student_expected_length": 5.092590080452173,
+      "teacher_expected_length": 5.112236440160086
+    },
+    {
+      "seed": 43,
+      "epoch": 12,
+      "moment_loss": 0.11943770835458356,
+      "student_expected_length": 5.093927431923326,
+      "teacher_expected_length": 5.112219190181939
+    },
+    {
+      "seed": 43,
+      "epoch": 13,
+      "moment_loss": 0.117292020201628,
+      "student_expected_length": 5.0885469326166595,
+      "teacher_expected_length": 5.112229897430165
+    },
+    {
+      "seed": 43,
+      "epoch": 14,
+      "moment_loss": 0.12115482578327062,
+      "student_expected_length": 5.096775133461716,
+      "teacher_expected_length": 5.112217311261136
+    },
+    {
+      "seed": 43,
+      "epoch": 15,
+      "moment_loss": 0.1088949226141007,
+      "student_expected_length": 5.101698640327652,
+      "teacher_expected_length": 5.112231091283566
+    },
+    {
+      "seed": 43,
+      "epoch": 16,
+      "moment_loss": 0.11057714932344827,
+      "student_expected_length": 5.096942097608813,
+      "teacher_expected_length": 5.112234867105413
+    },
+    {
+      "seed": 43,
+      "epoch": 17,
+      "moment_loss": 0.10383078790787109,
+      "student_expected_length": 5.0965621817733915,
+      "teacher_expected_length": 5.1122285526928115
+    },
+    {
+      "seed": 43,
+      "epoch": 18,
+      "moment_loss": 0.10126440031665564,
+      "student_expected_length": 5.0996858179749625,
+      "teacher_expected_length": 5.112221809236439
+    },
+    {
+      "seed": 43,
+      "epoch": 19,
+      "moment_loss": 0.09971876240205402,
+      "student_expected_length": 5.101710398741776,
+      "teacher_expected_length": 5.11223682288237
+    },
+    {
+      "seed": 43,
+      "epoch": 20,
+      "moment_loss": 0.09695431934764975,
+      "student_expected_length": 5.100792239529358,
+      "teacher_expected_length": 5.112235220418602
+    },
+    {
+      "seed": 43,
+      "epoch": 21,
+      "moment_loss": 0.09789061670229175,
+      "student_expected_length": 5.101947762547387,
+      "teacher_expected_length": 5.112226479553654
+    },
+    {
+      "seed": 43,
+      "epoch": 22,
+      "moment_loss": 0.09313197664471645,
+      "student_expected_length": 5.104351017437898,
+      "teacher_expected_length": 5.112236513062317
+    },
+    {
+      "seed": 43,
+      "epoch": 23,
+      "moment_loss": 0.09084071496741639,
+      "student_expected_length": 5.096557374122342,
+      "teacher_expected_length": 5.112228297073231
+    },
+    {
+      "seed": 43,
+      "epoch": 24,
+      "moment_loss": 0.0927537084306119,
+      "student_expected_length": 5.103145434079773,
+      "teacher_expected_length": 5.112234894941598
+    },
+    {
+      "seed": 43,
+      "epoch": 25,
+      "moment_loss": 0.09198697776012049,
+      "student_expected_length": 5.101473143106222,
+      "teacher_expected_length": 5.112227317453109
+    },
+    {
+      "seed": 43,
+      "epoch": 26,
+      "moment_loss": 0.09716578069189273,
+      "student_expected_length": 5.103378097827174,
+      "teacher_expected_length": 5.112229766546706
+    },
+    {
+      "seed": 43,
+      "epoch": 27,
+      "moment_loss": 0.09502444411209336,
+      "student_expected_length": 5.099250067869149,
+      "teacher_expected_length": 5.112232262221538
+    },
+    {
+      "seed": 43,
+      "epoch": 28,
+      "moment_loss": 0.09210366171443797,
+      "student_expected_length": 5.103199081896523,
+      "teacher_expected_length": 5.11223310117441
+    },
+    {
+      "seed": 43,
+      "epoch": 29,
+      "moment_loss": 0.08810546414284919,
+      "student_expected_length": 5.100290942460482,
+      "teacher_expected_length": 5.112227977411667
+    },
+    {
+      "seed": 43,
+      "epoch": 30,
+      "moment_loss": 0.08843388302856217,
+      "student_expected_length": 5.10515799823706,
+      "teacher_expected_length": 5.112238314694057
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "moment_loss": 0.2458532485789914,
+      "student_expected_length": 5.00947564907418,
+      "teacher_expected_length": 5.112231494525835
+    },
+    {
+      "seed": 44,
+      "epoch": 2,
+      "moment_loss": 0.20362950220816595,
+      "student_expected_length": 5.057495359386836,
+      "teacher_expected_length": 5.112231620127779
+    },
+    {
+      "seed": 44,
+      "epoch": 3,
+      "moment_loss": 0.1851189813083084,
+      "student_expected_length": 5.066425995508676,
+      "teacher_expected_length": 5.1122335756449875
+    },
+    {
+      "seed": 44,
+      "epoch": 4,
+      "moment_loss": 0.16711288382690767,
+      "student_expected_length": 5.083926317810421,
+      "teacher_expected_length": 5.112235716606887
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "moment_loss": 0.1541001162188248,
+      "student_expected_length": 5.087658151560323,
+      "teacher_expected_length": 5.112235043199223
+    },
+    {
+      "seed": 44,
+      "epoch": 6,
+      "moment_loss": 0.15038891219219172,
+      "student_expected_length": 5.090480060601059,
+      "teacher_expected_length": 5.112233516278444
+    },
+    {
+      "seed": 44,
+      "epoch": 7,
+      "moment_loss": 0.1471751266267102,
+      "student_expected_length": 5.089542692963919,
+      "teacher_expected_length": 5.112240667681387
+    },
+    {
+      "seed": 44,
+      "epoch": 8,
+      "moment_loss": 0.13777581579216597,
+      "student_expected_length": 5.09775484316777,
+      "teacher_expected_length": 5.1122336451127905
+    },
+    {
+      "seed": 44,
+      "epoch": 9,
+      "moment_loss": 0.13370212920339097,
+      "student_expected_length": 5.097383050851622,
+      "teacher_expected_length": 5.112238807635509
+    },
+    {
+      "seed": 44,
+      "epoch": 10,
+      "moment_loss": 0.12814169223928987,
+      "student_expected_length": 5.093887867758427,
+      "teacher_expected_length": 5.112236440160086
+    },
+    {
+      "seed": 44,
+      "epoch": 11,
+      "moment_loss": 0.12417071971550213,
+      "student_expected_length": 5.092929791284378,
+      "teacher_expected_length": 5.112219190181939
+    },
+    {
+      "seed": 44,
+      "epoch": 12,
+      "moment_loss": 0.1190629228762348,
+      "student_expected_length": 5.094240139939424,
+      "teacher_expected_length": 5.112229897430165
+    },
+    {
+      "seed": 44,
+      "epoch": 13,
+      "moment_loss": 0.11868443487923012,
+      "student_expected_length": 5.09265715203437,
+      "teacher_expected_length": 5.112217311261136
+    },
+    {
+      "seed": 44,
+      "epoch": 14,
+      "moment_loss": 0.11160869136225006,
+      "student_expected_length": 5.09909233009681,
+      "teacher_expected_length": 5.112231091283566
+    },
+    {
+      "seed": 44,
+      "epoch": 15,
+      "moment_loss": 0.11452999185704472,
+      "student_expected_length": 5.0992656650215356,
+      "teacher_expected_length": 5.112234867105413
+    },
+    {
+      "seed": 44,
+      "epoch": 16,
+      "moment_loss": 0.10927870780225192,
+      "student_expected_length": 5.094067410282153,
+      "teacher_expected_length": 5.1122285526928115
+    },
+    {
+      "seed": 44,
+      "epoch": 17,
+      "moment_loss": 0.10527726334724256,
+      "student_expected_length": 5.098069942887882,
+      "teacher_expected_length": 5.112221809236439
+    },
+    {
+      "seed": 44,
+      "epoch": 18,
+      "moment_loss": 0.10128293122185286,
+      "student_expected_length": 5.104316868731249,
+      "teacher_expected_length": 5.11223682288237
+    },
+    {
+      "seed": 44,
+      "epoch": 19,
+      "moment_loss": 0.10104839859236288,
+      "student_expected_length": 5.094404536635026,
+      "teacher_expected_length": 5.112235220418602
+    },
+    {
+      "seed": 44,
+      "epoch": 20,
+      "moment_loss": 0.09904201773459417,
+      "student_expected_length": 5.102709223089575,
+      "teacher_expected_length": 5.112226479553654
+    },
+    {
+      "seed": 44,
+      "epoch": 21,
+      "moment_loss": 0.09767444901701432,
+      "student_expected_length": 5.101768017854172,
+      "teacher_expected_length": 5.112236513062317
+    },
+    {
+      "seed": 44,
+      "epoch": 22,
+      "moment_loss": 0.09440403510169275,
+      "student_expected_length": 5.098489085751459,
+      "teacher_expected_length": 5.112228297073231
+    },
+    {
+      "seed": 44,
+      "epoch": 23,
+      "moment_loss": 0.09577009745038159,
+      "student_expected_length": 5.104889717738142,
+      "teacher_expected_length": 5.112234894941598
+    },
+    {
+      "seed": 44,
+      "epoch": 24,
+      "moment_loss": 0.09401134008903499,
+      "student_expected_length": 5.0999732556058515,
+      "teacher_expected_length": 5.112227317453109
+    },
+    {
+      "seed": 44,
+      "epoch": 25,
+      "moment_loss": 0.09143229782860163,
+      "student_expected_length": 5.103230614723355,
+      "teacher_expected_length": 5.112229766546706
+    },
+    {
+      "seed": 44,
+      "epoch": 26,
+      "moment_loss": 0.09365328972389414,
+      "student_expected_length": 5.096530112151213,
+      "teacher_expected_length": 5.112232262221538
+    },
+    {
+      "seed": 44,
+      "epoch": 27,
+      "moment_loss": 0.09157169012518458,
+      "student_expected_length": 5.100805297369472,
+      "teacher_expected_length": 5.11223310117441
+    },
+    {
+      "seed": 44,
+      "epoch": 28,
+      "moment_loss": 0.09150543790213174,
+      "student_expected_length": 5.104713355047537,
+      "teacher_expected_length": 5.112227977411667
+    },
+    {
+      "seed": 44,
+      "epoch": 29,
+      "moment_loss": 0.0891933477159564,
+      "student_expected_length": 5.1026223997647815,
+      "teacher_expected_length": 5.112238314694057
+    },
+    {
+      "seed": 44,
+      "epoch": 30,
+      "moment_loss": 0.09102061584260682,
+      "student_expected_length": 5.103419202217653,
+      "teacher_expected_length": 5.112228605277082
+    }
+  ],
+  "no_training": true,
+  "no_selection": true,
+  "historical_predictions_exact": true
+}

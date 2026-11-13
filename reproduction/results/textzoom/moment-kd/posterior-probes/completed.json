@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "no_training": true,
+  "probes": 6,
+  "gpu_released": false
+}

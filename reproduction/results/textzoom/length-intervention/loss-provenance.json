@@ -1,0 +1,38 @@
+{
+  "conclusion": "The Codex assistant authored this project-specific implementation through an executed file-writing tool call; it was not a mandated CTC or official SVTRv2 loss.",
+  "code": "reproduction/textzoom/train.py:22-34",
+  "introduced_by": "Codex assistant",
+  "assistant_tool_call": "call_b9be0b4b0d774707ad6a632085cba409",
+  "created_beijing": "2026-11-05 15:45:20 Asia/Shanghai",
+  "committed_beijing": "2026-11-05 16:25:49 Asia/Shanghai",
+  "first_commit": "061bacae1210ac362d13dc0a6fa1240e8ce56d7f",
+  "git_identity": "tonygyf; commit identity does not identify the human author of the code",
+  "transcript_file": "/home/gyf/.codex/sessions/2026/10/30/rollout-2026-10-30T17-04-34-01a18c0d-c24c-75d0-8e83-c9f34d6caaec.jsonl",
+  "evidence_records": [
+    {
+      "line": 2328,
+      "timestamp_utc": "2026-11-05T07:45:20.362Z",
+      "type": "custom_tool_call",
+      "sha256": "e484cecbb924fd6b7a78260b18f72c9813ba977f20ba23d4cbde17cbb725ddcc"
+    },
+    {
+      "line": 2331,
+      "timestamp_utc": "2026-11-05T07:45:22.588Z",
+      "type": "custom_tool_call_output",
+      "sha256": "85d1e8207ef6b328c16e8f3ea3798e68ccf24d4bb278142938ae4d3af947e41b"
+    }
+  ],
+  "command_prefix": "cat > reproduction/textzoom/train.py <<'PY'",
+  "code_excerpt": "return F.ctc_loss(..., reduction='none', zero_infinity=True) / lengths.clamp_min(1)",
+  "denominator": "Length of each randomly sampled teacher CTC transcript in sequence_kd; greedy transcript length belongs to the separate sequence_confidence calculation.",
+  "limits": "AI-authored implementation is not proof that its design is wrong. Its training effect requires the registered normalization intervention.",
+  "before_e3b": true,
+  "separate_confidence_component": {
+    "file": "reproduction/textzoom/reliability.py",
+    "written_by": "Codex assistant",
+    "created_beijing": "2026-11-05 19:20:49 Asia/Shanghai",
+    "tool_call": "call_0e37a3eb13a84c5795a4c7c87938a120",
+    "first_commit": "f80ce30",
+    "denominator": "greedy transcript length inside exp(-CTC_NLL/length)"
+  }
+}
