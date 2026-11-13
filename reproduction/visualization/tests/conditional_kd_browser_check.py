@@ -12,6 +12,7 @@ with sync_playwright() as p:
     page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
     frame=page.frame_locator('#ocr-native-research iframe');frame.locator('h1').wait_for()
     child=next(f for f in page.frames if 'focused' in f.url)
+    child.goto('http://100.88.81.10:5094/research/focused?view=conditional-kd&embed=1',wait_until='networkidle')
     child.wait_for_function('data && charts.validation && charts.selection && charts.words')
     assert '条件式知识迁移' in frame.locator('h1').inner_text()
     assert child.evaluate('charts.validation.getOption().series.length')==3

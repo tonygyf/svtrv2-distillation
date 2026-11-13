@@ -1,0 +1,26 @@
+{
+  "registered_at": 1794574451.130676,
+  "launch_condition": "only if the factorial default benefit and zero-column word gap pass the pre-registered gates",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 30,
+  "steps": 3900,
+  "max_gpus": 2,
+  "batch_count": 1,
+  "calibration_seed": 20261113,
+  "calibration": "E1 seed42 fixed Last; first logical training batch; fixed lambda makes symmetric KL equal 10% of actual ctc_weight=0.1 CTC loss averaged across two forwards",
+  "loss": "0.5*(official CTC+SGM view1 + view2)+lambda*mean symmetric framewise KL of the two raw CTC distributions; blank included; no HR teacher",
+  "pass_rule": "CER improves >=0.15pp mean and >=2/3 seeds relative to matching Dual LR and word accuracy mean does not decline",
+  "no_test_estr_no_dev_tuning": true,
+  "no_additional_variants": true,
+  "sources": {
+    "reproduction/textzoom/drop_path/consistency_loss.py": "8c4549dac33f34a8c0655bb07591e8d47313e38c8cc43eda376cd0bf7d377775",
+    "reproduction/textzoom/drop_path/consistency_calibrate.py": "d39fa60e6ffe877cce7dfd9441b33878314c2184cdbf1d05adf346f910c2c39f",
+    "reproduction/textzoom/drop_path/consistency_train.py": "e0fac9107ab33d3b230c2bc73e25c06c2615d78f88e2d9f1543608728e1c1f4b",
+    "reproduction/textzoom/drop_path/consistency_run.py": "e7a829c56eb4f9c4f90e485f1bb51efa438a23574419ee19869045aba2199737",
+    "reproduction/textzoom/drop_path/consistency_analyze.py": "f9d3f4a2a2e8022691a21e34616bc70ed45c40a290bef92046d1616205766843"
+  }
+}

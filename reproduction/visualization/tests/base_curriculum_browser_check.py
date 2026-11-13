@@ -36,7 +36,7 @@ with sync_playwright() as p:
     if child.evaluate("data.progress.status === 'complete'"):
         assert frame.locator('#paired tbody tr').count()==3
         assert '未达到预设门槛' in frame.locator('#conclusion').inner_text()
-    assert '当前开发 · 条件式迁移' in page.locator('#ocr-bridge-toolbar').inner_text()
+    assert '当前实验 · DropPath 2×2' in page.locator('#ocr-bridge-toolbar').inner_text()
     page.screenshot(path=str(DEST/'swanlab-base-curriculum.png'),full_page=True)
     frame.locator('#attributionDetails > summary').click()
     assert frame.locator('#attributionPairs tbody tr').count()==4

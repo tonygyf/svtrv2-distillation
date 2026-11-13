@@ -15,7 +15,7 @@ with sync_playwright() as p:
     child.goto('http://100.88.81.10:5094/research/focused?view=moment-kd&embed=1',wait_until='networkidle')
     child.wait_for_function('data && charts.validation && charts.gradient && charts.wordbar')
     assert '原KD保留' in frame.locator('h1').inner_text()
-    assert '条件式迁移' in page.locator('#ocr-bridge-toolbar').inner_text()
+    assert 'DropPath 2×2' in page.locator('#ocr-bridge-toolbar').inner_text()
     assert child.evaluate('charts.validation.getOption().series.length')==4
     assert child.evaluate("charts.wordbar.getOption().series[0].type")=='bar'
     assert child.evaluate("charts.cerbar.getOption().series[0].type")=='bar'

@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    123,
+    2024
+  ],
+  "new_runs": 14,
+  "epochs": 30,
+  "steps": 3900,
+  "max_gpus": 2,
+  "reused": {
+    "e1": "Aligned-E1 seed42/43/44",
+    "dual": "Domain-L seed42/43/44"
+  },
+  "default": "exact historical entry and default model; only method name/output location differ",
+  "zero": "set every instantiated DropPath.drop_prob to 0 after loading initial weights; all other architecture and training settings unchanged",
+  "selection": "fixed Last primary, Best by Dev word accuracy stored for reference",
+  "no_test_or_estr": true,
+  "criterion": "default Dual-E1 word >= +0.3pp OR CER improvement >=0.15pp; zero-column absolute word gap <=0.15pp; otherwise no mechanism confirmation",
+  "caution": "BN is updated once vs twice in both columns; the 2x2 cannot isolate DropPath sampling from changed BN buffers or their interaction. Five seeds on reused Dev837 remain exploratory.",
+  "continuation": "run exactly 3 consistency seeds only if default benefit and zero-column gate both pass; otherwise stop without new variants",
+  "source_sha256": {
+    "reproduction/textzoom/drop_path/train.py": "d6f1b846e7cd3782ce9bcf253c93f3e92eb6d3d7aca0bac62abfe650a9d16440",
+    "reproduction/textzoom/aligned/train.py": "fbe52f0f18371ec9b83dfb5b7ae55f755dd69df7f63625a09db9dbb2e90959e0",
+    "reproduction/textzoom/domain_transfer/train.py": "a7f0f07746953c513d972358f727a6f00d3dee096ab11ebb76e4ffc0b465af30",
+    "reproduction/textzoom/aligned/components.py": "f8d61ce6aa2d100fd57bc03978cf33f354c4605561710c6e7a899014d84f9ef2",
+    "reproduction/textzoom/geometry/data.py": "31fead214d9c3fba0450f1dcfc3531de01ac54ef5397c1304462b43e2ea76733"
+  },
+  "three_step_sha256": "70346a2d6b526e6e4b6b5d6495ccd6f0ce351bf5b3fc3f9024070e75408a3143",
+  "registered_at": 1794574069.461215
+}
