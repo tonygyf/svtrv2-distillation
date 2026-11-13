@@ -30,6 +30,14 @@ def make_router():
 
     @router.get('/api/blank-audit/export.{kind}')
     def blank_export(kind:str):
+        paper=ROOT/'reproduction/results/paper-evidence-20261114'
+        papers={'evidence-map':paper/'论文证据地图.md','methods':ROOT/'reproduction/docs/paper-evidence-methods-20261114.md',
+            'paper-table':paper/'paper-main-dev-summary.csv','calibration-figure':paper/'figures/blank-calibration.pdf',
+            'teacher-figure':paper/'figures/teacher-correctness.pdf','test-figure':paper/'figures/test-paired-review.pdf',
+            'blank-figure':paper/'figures/blank-counterexample.pdf'}
+        if kind in papers:
+            if not papers[kind].is_file():raise HTTPException(404,'尚未生成')
+            return FileResponse(papers[kind],filename=papers[kind].name)
         files={'protocol':'protocol.json','report':'中文综合总结.md','test-report':'步骤A-测试集统一复核.md',
             'blank-report':'步骤B-blank校准报告.md','test-csv':'test-metrics.csv','test-paired':'test-paired.csv',
             'blank-csv':'blank-metrics.csv','blank-paired':'blank-paired.csv','calibration':'blank-calibration.csv',

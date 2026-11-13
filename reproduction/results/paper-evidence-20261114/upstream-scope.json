@@ -1,0 +1,5 @@
+{
+  "upstream_commit": "1ccfc6ee6161f7133b192e16af3a9265273997ba",
+  "tracked_official_component_differences": [],
+  "limit": "Tracked official source parity does not imply identical paired adapter, sampler, fine-tuning data or original pretraining trajectory."
+}

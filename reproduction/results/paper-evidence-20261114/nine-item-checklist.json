@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "item": "正式实验与Git版本",
+    "status": "部分可追溯",
+    "evidence": "source-commit-links.json; runs.csv",
+    "limit": "119次正式TextZoom运行有源码SHA，均找到兼容提交；53次缺运行时源码SHA，210份配置均未记录执行commit。不能将兼容提交当执行提交。"
+  },
+  {
+    "id": 2,
+    "item": "损失公式与实现",
+    "status": "实现核对完成",
+    "evidence": "reproduction/docs/paper-evidence-methods-20261114.md",
+    "limit": "分别注明采样转写CE、置信度、帧KL、长度矩、条件门控及U协议RLD/SKD；文献新颖性和原论文逐公式等价性另行核查。"
+  },
+  {
+    "id": 3,
+    "item": "教师学生权重来源",
+    "status": "当前文件核验完成",
+    "evidence": "weight-provenance.json",
+    "limit": "官方Tiny/Base检查点和配置SHA与历史manifest一致；记录下载脚本。不能从文件SHA推断训练语料独立。"
+  },
+  {
+    "id": 4,
+    "item": "旧协议和官方组件协议",
+    "status": "核对完成",
+    "evidence": "runs.csv; upstream-scope.json; methods文档",
+    "limit": "P0/PG/P1/U分别建账；官方组件不等于完整官方预训练。主表仅P1且同种子/预算。"
+  },
+  {
+    "id": 5,
+    "item": "Train/Dev/Test及选择暴露",
+    "status": "使用记录核对完成，独立性未解决",
+    "evidence": "data-exposure.json",
+    "limit": "当前编码哈希交集0；既有RGB/MSR审计与有限预训练扫描有范围限制。Dev/Test/ESTR均有分数暴露。"
+  },
+  {
+    "id": 6,
+    "item": "种子、Last和Best",
+    "status": "核验完成",
+    "evidence": "checkpoints.csv; legacy-union14m-stages.csv",
+    "limit": "344个TextZoom Last/Best均存在，配置及日志轮次一致；另核验U协议10个latest。不把五种子和三种子均值混作同一表格行。"
+  },
+  {
+    "id": 7,
+    "item": "逐样本S/D/I重算",
+    "status": "现存预测核验完成",
+    "evidence": "prediction-recounts.csv",
+    "limit": "713文件/670388条记录重算，无已有字段不一致。含重复评估，不代表同等数量独立实验。最小编辑路径可多解。"
+  },
+  {
+    "id": 8,
+    "item": "ESTR来源及重叠风险",
+    "status": "来源核验完成，泛化资格有限",
+    "evidence": "data-exposure.json",
+    "limit": "固定HF revision，60张原图及归档SHA复核；分数已暴露、场景ID不足、完整预训练源重叠未排除。"
+  },
+  {
+    "id": 9,
+    "item": "正文/附录表格",
+    "status": "已建立可复算表",
+    "evidence": "paper-main-dev-summary.csv; paper-test-metrics.csv; paper-calibration-metrics.csv",
+    "limit": "正文P1三种子表、五种子机制表单列；P0/PG/U及未通过候选放附录。"
+  }
+]

@@ -1,0 +1,173 @@
+folder,events,validation_events,selection,teacher_unchanged,student_updated,optimizer_steps,exposures,supervised_views,source_map,primary_supervised_weight,auxiliary_supervised_weight
+reproduction/runs/textzoom/E1-lrft,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom/E2-adaptedKD,420,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom/E2-rawKD,420,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom/T-hrft,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom-agrd/AGRD-v1-seed42,420,30,fixed Last CER primary; Best earliest dev word accuracy maximum,True,True,3900,,,False,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-BaseT-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-BaseT-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-BaseT-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Cap-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E1-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E1-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E1-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-BaseT-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-BaseT-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-BaseT-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-E3B-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Full-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Full-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-aligned/Aligned-Full-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Cap-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Cap-seed43,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Cap-seed44,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E1-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E1-seed43,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E1-seed44,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E3B-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E3B-seed43,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-E3B-seed44,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Full-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Full-seed43,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Full-seed44,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Schedule-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Schedule-seed43,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-attribution/APCRD-Schedule-seed44,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-base-curriculum/KD-HMH-Base-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-HMH-Base-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-HMH-Base-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Base-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Base-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Base-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Tiny-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Tiny-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-Reverse-Tiny-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-S1-Base-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-S1-Base-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-base-curriculum/KD-S1-Base-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-ccsd/CCSD-v1-seed42,420,30,Last fixed3900 primary; Best earliest maximum dev word accuracy,,True,3900,,,False,,
+reproduction/runs/textzoom-conditional/Select-Reverse-Base-seed42,453,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-dlrg/DLRG-v1-seed42,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-domain/Domain-A-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,495660,True,,
+reproduction/runs/textzoom-domain/Domain-AHK-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-AK-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,495660,True,,
+reproduction/runs/textzoom-domain/Domain-ALK-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-H-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-H-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-H-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-HK-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-HK-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-HK-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-L-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-L-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-L-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-LK-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-LK-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-domain/Domain-LK-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/Consistency-DualLR-seed42,453,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/Consistency-DualLR-seed43,453,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/Consistency-DualLR-seed44,453,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPDefault-DualLR-seed123,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPDefault-DualLR-seed2024,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPDefault-E1-seed123,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPDefault-E1-seed2024,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPZero-DualLR-seed123,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPZero-DualLR-seed2024,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPZero-DualLR-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPZero-DualLR-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPZero-DualLR-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,,
+reproduction/runs/textzoom-drop-path/DPZero-E1-seed123,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPZero-E1-seed2024,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPZero-E1-seed42,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPZero-E1-seed43,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-drop-path/DPZero-E1-seed44,450,30,fixedLast primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,,True,,
+reproduction/runs/textzoom-e3/E3-A,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-e3/E3-B,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-e3-repeat/E3-A-seed43,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-e3-repeat/E3-A-seed44,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-e3-repeat/E3-B-seed43,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-e3-repeat/E3-B-seed44,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-endpoint/End-HLM-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-endpoint/End-HMH-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-endpoint/End-HMH-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-endpoint/End-HMH-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-endpoint/End-MLH-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Rank-seed42,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Rank-seed43,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Rank-seed44,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Shuffle-seed43,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-explore70/AQ-Shuffle-seed44,450,30,fixed Last primary; earliest strictly maximal dev word accuracy Best auxiliary; no test access or controller feedback,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-fd-five/E1-seed123,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E1-seed2024,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E3-B-seed123,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E3-B-seed2024,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E5-FD-seed123,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E5-FD-seed2024,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E5-FD-seed42,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E5-FD-seed43,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-fd-five/E5-FD-seed44,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-followup/E1-seed43,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom-followup/E1-seed44,420,30,best on training-only dev; last at fixed budget,False,,3900,,,False,,
+reproduction/runs/textzoom-followup/E2-seed43,420,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-followup/E2-seed44,420,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-geometry/GR-A-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-AK-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-Fixed-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-Geometry-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-K-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-R-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-RA-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-RAK-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-geometry/GR-RK-seed42,450,30,fixed Last primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,
+reproduction/runs/textzoom-length-intervention/Norm-Reverse-Base-seed42,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-length-intervention/Norm-Reverse-Base-seed43,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-length-intervention/Norm-Reverse-Base-seed44,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed42,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed43,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-moment-kd/Moment-Reverse-Base-seed44,480,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-MR-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Mixed-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Mixed-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Mixed-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Reverse-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Reverse-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-order/Order-Reverse-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S1-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S1-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S1-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S2-seed42,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S2-seed43,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-aux/StageAux-S2-seed44,450,30,fixed Last primary; earliest strict maximum dev word accuracy Best auxiliary; no test inference,True,True,3900,495660,991320,True,0.5,0.5
+reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed123,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed2024,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed42,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed43,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-FixedKD-seed44,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed123,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed2024,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed42,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed43,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-RelayKD-seed44,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-Sup-seed123,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-Sup-seed2024,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-Sup-seed42,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-Sup-seed43,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-staged-transfer/C-Sup-seed44,423,30,fixedLast3900 primary; Best earliest maximum dev word accuracy,,True,3900,495660,,False,,
+reproduction/runs/textzoom-stagewise-e3b/E6-Stagewise-seed42,450,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-C-seed123,450,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-C-seed2024,450,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-C-seed42,450,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-C-seed43,450,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-C-seed44,450,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-SW-seed123,451,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-SW-seed2024,451,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-SW-seed42,451,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-SW-seed43,451,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-supervised-schedules/E1-SW-seed44,451,30,fixed Last primary; Best earliest maximum dev word accuracy,,,3900,495660,,False,,
+reproduction/runs/textzoom-tag/TAG-v1-seed42,480,30,best on training-only dev; last at fixed budget,True,,3900,,,False,,
+reproduction/runs/textzoom-transfer/APCRD-v1-seed42,480,30,fixedLast primary; earliest maximum dev word accuracy Best supplemental,True,True,3900,495660,,True,,

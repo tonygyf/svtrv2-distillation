@@ -1,0 +1,28 @@
+{
+  "configured_runs": 210,
+  "formal_runs": 172,
+  "diagnostic_runs": 38,
+  "formal_protocol_counts": {
+    "legacy-CTC-only": 68,
+    "legacy-CTC-plus-residual": 1,
+    "official-components": 94,
+    "geometry-CTC-only": 9
+  },
+  "no_recorded_execution_commit": true,
+  "formal_without_source_map": 53,
+  "checkpoint_count": 344,
+  "missing_checkpoints": [],
+  "embedded_config_mismatches": [],
+  "event_checkpoint_disagreements": [],
+  "source_mismatches": [
+    {
+      "folder": "reproduction/runs/textzoom-aligned/diagnostics/cap-active",
+      "compatible_commits": [],
+      "mismatched_current_files": [
+        "reproduction/textzoom/aligned/components.py",
+        "reproduction/textzoom/aligned/train.py"
+      ],
+      "interpretation": "These commits reproduce only the recorded source-file set; no runtime Git commit was saved."
+    }
+  ]
+}

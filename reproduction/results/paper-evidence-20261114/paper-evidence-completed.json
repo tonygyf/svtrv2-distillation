@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "no_training": true,
+  "no_model_inference": true,
+  "textzoom_formal_runs": 172,
+  "textzoom_checkpoint_files": 344,
+  "legacy_stage_checkpoints": 10,
+  "prediction_files": 713,
+  "prediction_rows": 670388,
+  "missing_runtime_commits_disclosed": true,
+  "methods_documented": true,
+  "figures": 4,
+  "nine_evidence_items_reviewed": true,
+  "unresolved_qualification_limits_disclosed": true
+}

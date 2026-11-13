@@ -1,0 +1,38 @@
+[
+  {
+    "claim": "所考察的12个教师KD与3个同图一致性Dev配对均增加删除",
+    "grade": "已验证观察",
+    "evidence": "blank-audit-20261113/blank-comparison.json，raw vs matched noKD",
+    "boundary": "15组共享框架、数据、课程和种子，不是15次独立研究，更不是所有CTC分布匹配规律"
+  },
+  {
+    "claim": "教师KD增加删除是因为平均blank必然升高",
+    "grade": "不支持统一解释",
+    "evidence": "一致性mean blank73.354% < Dual76.495%，三个种子均下降且删除增加",
+    "boundary": "不能排除局部峰值、重复折叠或训练梯度的其他机制"
+  },
+  {
+    "claim": "blank单常数校准能降低删除",
+    "grade": "已验证解码干预",
+    "evidence": "train1024拟合b后Dev15/15删除下降，同时替换和插入均上升",
+    "boundary": "没有一组达到相对对应无KD的Dev CER改善0.15pp，不构成已证实新方法"
+  },
+  {
+    "claim": "辅助分支收益已证明来自DropPath",
+    "grade": "证据不足",
+    "evidence": "Dev点估计符合模式；Test双前向CER反而恶化0.049pp，交互接近0",
+    "boundary": "只写开发集关联及未复现结果，不把统计不确定称为效果不存在"
+  },
+  {
+    "claim": "所有知识蒸馏在低分辨率OCR上无效",
+    "grade": "不可支持",
+    "evidence": "主线仅一个识别器族、一套TextZoom微调预算与有限定制目标",
+    "boundary": "U协议RLD/SKD、P0与P1不同；ESTR原Tiny KD积极信号仍保留"
+  },
+  {
+    "claim": "当前已定位CTC蒸馏失效因果根因",
+    "grade": "不可支持",
+    "evidence": "去长度除法和blank解码干预仅部分改变错误，长度矩未恢复净收益",
+    "boundary": "论文采用行为分析与受控干预边界，不在标题中宣称找到全部失败机制"
+  }
+]
