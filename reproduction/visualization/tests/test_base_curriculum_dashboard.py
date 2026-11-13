@@ -35,5 +35,16 @@ class BaseCurriculumDashboardTests(unittest.TestCase):
         for kind in ['estr','estr-paired','estr-per-seed','estr-errors','estr-figure','estr-original']:
             self.assertEqual(self.client.get('/api/base-curriculum/export.'+kind).status_code,200)
 
+    def test_fixed_last_attribution_and_exports(self):
+        a=self.client.get('/api/base-curriculum').json()['attribution']
+        self.assertEqual(a['all_optimal_paths_positive_pairs'],12)
+        self.assertEqual(len(a['mean_pairs']),4)
+        self.assertEqual(len(a['teacher_summary']),6)
+        self.assertTrue(all(r['predicted_characters_delta']<0 for r in a['mean_pairs']))
+        self.assertEqual(self.client.get('/api/base-curriculum/attribution-figure?kind=../config').status_code,400)
+        self.assertEqual(self.client.get('/api/base-curriculum/attribution-figure?kind=summary').headers['content-type'],'image/png')
+        for kind in ['attribution-report','attribution-paired','attribution-dev-matrix','attribution-estr-matrix']:
+            self.assertEqual(self.client.get('/api/base-curriculum/export.'+kind).status_code,200)
+
 
 if __name__=='__main__':unittest.main()

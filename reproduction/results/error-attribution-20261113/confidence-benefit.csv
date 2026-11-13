@@ -1,0 +1,25 @@
+dataset,candidate,control,seed,confidence_benefit_rho,within_stratum_rho,eligible_samples,scope
+dev,KD-Reverse-Base,Order-Reverse,42,0.011929232334472881,0.10667523981134595,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-Reverse-Base,Order-Reverse,43,0.05026940020222325,0.09809621956822667,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-Reverse-Base,Order-Reverse,44,0.07835760081584911,0.11211604843297317,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-Reverse-Tiny,Order-Reverse,42,0.04487870902123575,0.1213427092566607,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-Reverse-Tiny,Order-Reverse,43,0.006461580528018399,0.0993156857127325,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-Reverse-Tiny,Order-Reverse,44,0.09739069508092399,0.1033710633542553,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-HMH-Base,End-HMH,42,0.03111071526072209,0.07058042935648168,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-HMH-Base,End-HMH,43,0.04431489351871923,0.1703462282714743,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-HMH-Base,End-HMH,44,0.04941989383084695,0.11549041444193822,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-S1-Base,StageAux-S1,42,0.010356152911615797,0.08418415563686933,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-S1-Base,StageAux-S1,43,0.04207504061714586,0.150970402548987,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+dev,KD-S1-Base,StageAux-S1,44,0.09686600529415566,0.14835590497778336,837,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Base,Order-Reverse,42,,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Base,Order-Reverse,43,,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Base,Order-Reverse,44,-0.2142488768359864,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Tiny,Order-Reverse,42,-0.2142488768359864,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Tiny,Order-Reverse,43,-0.2142488768359864,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-Reverse-Tiny,Order-Reverse,44,-0.2142488768359864,,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-HMH-Base,End-HMH,42,0.22176638128637186,0.221236776524815,59,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-HMH-Base,End-HMH,43,,,59,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-HMH-Base,End-HMH,44,,,59,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-S1-Base,StageAux-S1,42,0.22176638128637186,0.221236776524815,59,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-S1-Base,StageAux-S1,43,0.10395984094929388,0.2767794018319418,58,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim
+estr,KD-S1-Base,StageAux-S1,44,,,59,Raw and fixed-stratum descriptive ranks; no confidence interval or causal claim

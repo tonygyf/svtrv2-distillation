@@ -36,7 +36,13 @@ with sync_playwright() as p:
         assert '未达到预设门槛' in frame.locator('#conclusion').inner_text()
     assert '当前任务 · Base→Tiny蒸馏' in page.locator('#ocr-bridge-toolbar').inner_text()
     page.screenshot(path=str(DEST/'swanlab-base-curriculum.png'),full_page=True)
+    frame.locator('#attributionDetails > summary').click()
+    assert frame.locator('#attributionPairs tbody tr').count()==4
+    assert frame.locator('#attributionTeachers tbody tr').count()==2
+    child.wait_for_function("(()=>{const i=document.querySelector('#attributionPanel img');return i.complete && i.naturalWidth>0})()")
+    frame.locator('#attributionFinding').scroll_into_view_if_needed()
+    page.screenshot(path=str(DEST/'swanlab-error-attribution.png'),full_page=True)
     assert not errors,errors
-    result=dict(status='passed',swanlab_embed=True,separate_dev_and_estr=True,final_metric_bars=True,real_estr_error_images=True,browser_errors=errors)
+    result=dict(status='passed',swanlab_embed=True,separate_dev_and_estr=True,final_metric_bars=True,real_estr_error_images=True,error_attribution_visible=True,browser_errors=errors)
     (DEST/'browser-check.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False));browser.close()

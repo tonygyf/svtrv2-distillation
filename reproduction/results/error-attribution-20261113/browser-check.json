@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "swanlab_embed": true,
+  "separate_dev_and_estr": true,
+  "final_metric_bars": true,
+  "real_estr_error_images": true,
+  "error_attribution_visible": true,
+  "browser_errors": []
+}

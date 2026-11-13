@@ -9,6 +9,7 @@ ROOT=Path('/home/gyf/svtrv2-distillation')
 OUT=ROOT/'reproduction/results/textzoom/base-curriculum'
 ESTR=ROOT/'reproduction/results/estr/fixed-20261113'
 ESTR_CURRENT=ROOT/'reproduction/results/estr/base-curriculum-20261113'
+ATTRIBUTION=ROOT/'reproduction/results/error-attribution-20261113'
 PARENTS={'Aligned-E1':'textzoom-aligned','Domain-L':'textzoom-domain','Order-Reverse':'textzoom-order',
          'End-HMH':'textzoom-endpoint','StageAux-S1':'textzoom-staged-aux',
          **{c:'textzoom-base-curriculum' for c in ['KD-Reverse-Base','KD-Reverse-Tiny','KD-HMH-Base','KD-S1-Base']}}
@@ -64,6 +65,9 @@ def make_router(error_loader):
         result['preflight']=load(OUT/'preflight.json')
         result['length_diagnosis']=load(OUT/'output-length-diagnosis.json')
         result['estr']=load(estr_root()/'comparison.json')
+        result['attribution']=load(ATTRIBUTION/'findings.json')
+        if result['attribution'] is not None:
+            result['attribution']['teacher_summary']=load(ATTRIBUTION/'attribution.json',{}).get('teacher_summary',[])
         return result
 
     @router.get('/api/base-curriculum/curves')
@@ -108,6 +112,22 @@ def make_router(error_loader):
                  'estr-original':ESTR/'中文测试报告.md',
                  'diagnosis':OUT/'输出长度事后诊断.md','diagnosis-csv':OUT/'output-length-diagnosis.csv'}
         mapping.update({'figure':OUT/'model-comparison.pdf','estr-figure':estr/'model-comparison.pdf'})
+        mapping.update({'attribution-report':ATTRIBUTION/'中文错误归因与经验论文评估.md',
+            'attribution-paired':ATTRIBUTION/'paired-attribution.csv','attribution-models':ATTRIBUTION/'model-metrics.csv',
+            'attribution-dev-matrix':ATTRIBUTION/'dev-cross-method-matrix.csv',
+            'attribution-estr-matrix':ATTRIBUTION/'estr-cross-method-matrix.csv',
+            'attribution-characters':ATTRIBUTION/'deletion-character-contrasts.csv',
+            'attribution-teachers':ATTRIBUTION/'teacher-disagreements.csv',
+            'attribution-protocol':ATTRIBUTION/'probe-protocol.json',
+            'attribution-figure':ATTRIBUTION/'diagnostic-summary.pdf'})
         if kind not in mapping or not mapping[kind].exists():raise HTTPException(404,'尚未生成')
         return FileResponse(mapping[kind],filename=mapping[kind].name)
+
+    @router.get('/api/base-curriculum/attribution-figure')
+    def attribution_figure(kind:str='summary'):
+        names={'summary':'diagnostic-summary','dev':'dev-cross-method-matrix','estr':'estr-cross-method-matrix'}
+        if kind not in names:raise HTTPException(400,'未知归因图')
+        path=ATTRIBUTION/(names[kind]+'.png')
+        if not path.exists():raise HTTPException(404,'归因分析尚未生成')
+        return FileResponse(path)
     return router

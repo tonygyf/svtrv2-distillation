@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "no_training": true,
+  "no_model_selection": true,
+  "student_evaluation_sets_reproduced": 48,
+  "additional_published_estr_models_reproduced": 2,
+  "posterior_jobs": 54,
+  "unique_student_checkpoints": 27,
+  "unique_teacher_checkpoints": 2,
+  "protected_inputs_unchanged": 170,
+  "historical_suite_guard_passed": true,
+  "original_metrics_reproduced": true,
+  "teacher_student_valid_time_steps_match": true,
+  "dev_gt_ctc_infeasible": 0,
+  "all_optimal_edit_path_direction_checks": 12,
+  "normalized_empty_dev_labels": 11,
+  "unit_tests_passed": 4,
+  "dashboard_api_tests_passed": 4,
+  "browser_check": "passed",
+  "gpu_released": true,
+  "analysis_sources": {
+    "reproduction/analysis/report_error_attribution.py": "6f28c855cadecd429b6c8ac664ba050469d16aba32fd5981cdb7ccbf1765549e",
+    "reproduction/analysis/error_attribution.py": "759c41b7eb9ced9a9caf9875ef6b684ccd62a9bca6e3936da0773ee31948ee70",
+    "reproduction/analysis/error_attribution_probe.py": "d8b1082a5d0ed0b82bbef1c281f4d59a0ca852250bec85d8170864ce19de2fd2"
+  },
+  "verified_at": 1794553894.3584337
+}

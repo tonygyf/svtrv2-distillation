@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "dev_base_deletion_increase_pairs": 9,
+  "dev_all_kd_pairs": 12,
+  "all_optimal_paths_positive_pairs": 12,
+  "blank_increase_pairs": 12,
+  "mean_pairs": [
+    {
+      "candidate": "KD-Reverse-Base",
+      "control": "Order-Reverse",
+      "word_gain_pp": -0.7964954201513341,
+      "cer_improvement_pp": -0.2246494693624603,
+      "deletions_increase": 30.666666666666668,
+      "predicted_characters_delta": -33.666666666666664,
+      "blank_mean_delta": 0.008223920734172701
+    },
+    {
+      "candidate": "KD-Reverse-Tiny",
+      "control": "Order-Reverse",
+      "word_gain_pp": -0.955794504181601,
+      "cer_improvement_pp": -0.17042373537841815,
+      "deletions_increase": 37,
+      "predicted_characters_delta": -42.666666666666664,
+      "blank_mean_delta": 0.007833341241167722
+    },
+    {
+      "candidate": "KD-HMH-Base",
+      "control": "End-HMH",
+      "word_gain_pp": -0.39824771007566706,
+      "cer_improvement_pp": -0.10845146796808428,
+      "deletions_increase": 31,
+      "predicted_characters_delta": -40.333333333333336,
+      "blank_mean_delta": 0.008896101214220114
+    },
+    {
+      "candidate": "KD-S1-Base",
+      "control": "StageAux-S1",
+      "word_gain_pp": 0.11947431302270012,
+      "cer_improvement_pp": 0.08521186768920909,
+      "deletions_increase": 27.666666666666668,
+      "predicted_characters_delta": -35.666666666666664,
+      "blank_mean_delta": 0.009430232571682006
+    }
+  ],
+  "limits": [
+    "Same images across seeds are not independent observations.",
+    "All results are post-hoc on exposed data; no algorithm selection or independent-generalization claim.",
+    "Deletion character/position tables use one optimal path; deletion ranges enumerate all optimal paths.",
+    "Endpoint blank associations cannot establish why training changed predictions."
+  ],
+  "claim": "Observed shared KD length behavior; objective tilt established analytically; causal training explanation unproven."
+}
