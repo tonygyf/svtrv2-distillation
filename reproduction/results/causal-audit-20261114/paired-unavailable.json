@@ -1,0 +1,8 @@
+[
+  {
+    "label": "legacy:E2T HR微调教师→LR蒸馏/E1 LR有监督微调",
+    "candidate": "reproduction/runs/textzoom/E2-adaptedKD",
+    "control": "reproduction/runs/textzoom/E1-lrft",
+    "reason": "No complete compatible837LR Last prediction set located"
+  }
+]

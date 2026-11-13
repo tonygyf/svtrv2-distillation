@@ -1,0 +1,65 @@
+[
+  {
+    "id": "C1",
+    "level": "已验证（限定已运行设置与Dev）",
+    "claim": "12个教师KD及3个一致性配对的删除增加/预测缩短复现",
+    "evidence": "paired-database.json；既有error-attribution与blank-audit原始逐图文件",
+    "limit": "同数据/共享对照的相关设置，不是15项独立研究；不能推广所有CTC KD"
+  },
+  {
+    "id": "C2",
+    "level": "已验证反例",
+    "claim": "一致性模型平均blank更低且删除更多，排除统一的blank均值升高解释",
+    "evidence": "blank-summary.csv；ctc-collapse-accounting.csv",
+    "limit": "均值不足以解释，不代表blank时间拓扑无作用"
+  },
+  {
+    "id": "C3",
+    "level": "已验证路径记账",
+    "claim": "一致性模型更多非blank帧被合并为重复，三个种子都输出更短",
+    "evidence": "ctc-collapse-accounting.csv，逐图路径见blank-topology.json",
+    "limit": "CTC折叠的确定性记账，不是训练形成机制的因果证明"
+  },
+  {
+    "id": "C4",
+    "level": "已验证（解码干预）",
+    "claim": "固定模型降低blank logit改变D/S/I；原训练集校准未达到净收益门槛",
+    "evidence": "blank-counterfactual.csv；既有blank-comparison.json",
+    "limit": "改变解码器，不改变视觉表征；不能推断训练期blank是KD负迁移的主要中介"
+  },
+  {
+    "id": "C5",
+    "level": "不支持通用冲突解释",
+    "claim": "终点固定训练批次中Tiny KD全参数CTC余弦6/6正，Base5/6正",
+    "evidence": "gradient-parameters.csv；gradient-jobs/*.json",
+    "limit": "只128训练图、两个随机前向/种子；不是完整训练轨迹或全体样本"
+  },
+  {
+    "id": "C6",
+    "level": "初步信号",
+    "claim": "教师错误但当前学生正确的训练观察更易出现输出梯度冲突",
+    "evidence": "gradient-strata.csv",
+    "limit": "该组Base14、Tiny15次重复观察，非14/15张独立样本；不是门控一定有效的证据"
+  },
+  {
+    "id": "C7",
+    "level": "证据不足",
+    "claim": "DropPath多采样是辅助收益唯一机制",
+    "evidence": "配对2×2及已暴露Test统一复核；dp-zero-state-comparison.json",
+    "limit": "Test未复现Dev净收益；30轮dp=0可训练参数并非数值完全相同"
+  },
+  {
+    "id": "C8",
+    "level": "已核实实现差异",
+    "claim": "TextZoom K4采样转写长度加权CTC-NLL不是Hinton逐帧KL，也非原论文规定的greedy长度除法",
+    "evidence": "reproduction/textzoom/train.py、reliability.py；paper-evidence-methods-20261114.md",
+    "limit": "不说明该自定义目标无效；ESTR正向小样本结果保留"
+  },
+  {
+    "id": "C9",
+    "level": "已核实未实现",
+    "claim": "DCTC、对称blank选择、CanKD、EKD等尚未完整实现；Bright-to-Dark只是思想借鉴",
+    "evidence": "literature/method-audit.json；原论文方法段落/作者代码",
+    "limit": "历史负结果不能视为这些方法已经被证伪"
+  }
+]

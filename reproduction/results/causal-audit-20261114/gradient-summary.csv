@@ -1,0 +1,6 @@
+code,endpoint_draws,ctc_conflicts,supervised_conflicts,ctc_cosine_mean,ctc_cosine_min,ctc_cosine_max,kd_over_ctc_grad_norm_mean,note
+Consistency-DualLR,6,2,2,-0.018229419986406963,-0.7831013798713684,0.6129409074783325,0.1822412457912055,Three fitted seeds times two stochastic draws; six draws are not six independent training runs.
+Domain-L,6,4,4,0.06781130035718282,-0.21396537125110626,0.5789827108383179,0.4900008803308045,Three fitted seeds times two stochastic draws; six draws are not six independent training runs.
+KD-Reverse-Base,6,1,1,0.6173970301946005,-0.154721200466156,0.9072335362434387,1.9854428413273506,Three fitted seeds times two stochastic draws; six draws are not six independent training runs.
+KD-Reverse-Tiny,6,0,0,0.6728830436865488,0.40289732813835144,0.9567552804946899,1.9687906573456717,Three fitted seeds times two stochastic draws; six draws are not six independent training runs.
+Order-Reverse,6,0,0,0.5362402920921644,0.21692170202732086,0.9171124696731567,3.316805909673322,Three fitted seeds times two stochastic draws; six draws are not six independent training runs.

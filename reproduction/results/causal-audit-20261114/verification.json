@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "no_training": true,
+  "cache_hashes_checked": 54,
+  "checkpoint_hashes_checked": 15,
+  "gradient_updates": 0,
+  "fulltext_publication": false,
+  "invariants": [
+    "paired prediction length identity",
+    "CTC collapse identity",
+    "all-grid CER S/D/I and length accounting",
+    "checkpoint/cache SHA preservation",
+    "gradient state/buffer restoration",
+    "literature48 schema",
+    "diagnostic GPU released"
+  ],
+  "verifier_sha256": "f63980c2c7fb588d4c3f1d6fb4ef0f9dc487c7e5a6239ff9d16742d99b4ad168"
+}

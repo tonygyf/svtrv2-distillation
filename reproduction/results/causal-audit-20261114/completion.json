@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "no_training": true,
+  "no_optimizer_update": true,
+  "pairs": 157,
+  "statistical_groups": 84,
+  "gradient_models": 15,
+  "gradient_draws": 30,
+  "gradient_image_observations": 3840,
+  "blank_image_endpoints": 24219,
+  "blank_fixed_grid_rows": 594,
+  "literature_entries": 48,
+  "preserved": "Historical source/checkpoints/logs/predictions unchanged; gradient jobs verified checkpoint and model digests.",
+  "source_sha256": {
+    "gradients.py": "0ac4b165c6c8b9f6ea25828069ca86fcd4136a397163ae30d0982fda16cb38d7",
+    "pairs.py": "f2566c96ed9a95b7ab1051f88763792dc886268bea0d3ed01042f84ffd4e53ee",
+    "common.py": "d834a270f11dd466eb1ab92146a70076b2dc204491db2fe4c4cbc2d270c0c9d1",
+    "__init__.py": "157bf586fbffed063ef61647a3fcfa2b2be024c44a41a0581a4e8eb8180f5dfd",
+    "report.py": "6f0a5e5a1b49fe3cf83b868021c179f761549158f762c85618fe004b27311883",
+    "summarize.py": "c1bf055a12af059dae7e0aec0f1f58263e263dece02da4604ca3ae11355e9bc7",
+    "blank.py": "b13866204e64f369c87095f8cf7eb4499ac180cc7a8cd81cfbed6a24a695519e",
+    "verify.py": "f63980c2c7fb588d4c3f1d6fb4ef0f9dc487c7e5a6239ff9d16742d99b4ad168",
+    "literature.py": "3404aebbd9828ab56709d5fe6081d3f15a3ca77c7d074c476af42acdacd54412"
+  }
+}
