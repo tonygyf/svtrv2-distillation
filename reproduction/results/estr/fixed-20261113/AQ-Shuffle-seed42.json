@@ -1,0 +1,28 @@
+{
+  "experiment": "AQ-Shuffle-seed42",
+  "code": "AQ-Shuffle",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-explore70/AQ-Shuffle-seed42/last.pth",
+  "checkpoint_sha256": "3c6584b84e844163a16820a46fa1f883d80c447d429a293119dd1ba76467b27c",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/AQ-Shuffle-seed42-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 59,
+      "edits": 1,
+      "characters": 380,
+      "strict_correct": 54,
+      "lowercase_correct": 56,
+      "accuracy": 0.9833333333333333,
+      "cer": 0.002631578947368421,
+      "strict_accuracy": 0.9,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "experiment": "Aligned-E1-seed42",
+  "code": "Aligned-E1",
+  "seed": 42,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-aligned/Aligned-E1-seed42/last.pth",
+  "checkpoint_sha256": "5fd900c178b26e2ca064077e76b08c7fd10feda877e1fb9f8e09499eff038f22",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/Aligned-E1-seed42-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 57,
+      "edits": 3,
+      "characters": 380,
+      "strict_correct": 52,
+      "lowercase_correct": 54,
+      "accuracy": 0.95,
+      "cer": 0.007894736842105263,
+      "strict_accuracy": 0.8666666666666667,
+      "lowercase_accuracy": 0.9
+    }
+  ]
+}

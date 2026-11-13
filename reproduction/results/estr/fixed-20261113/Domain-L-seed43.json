@@ -1,0 +1,28 @@
+{
+  "experiment": "Domain-L-seed43",
+  "code": "Domain-L",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-domain/Domain-L-seed43/last.pth",
+  "checkpoint_sha256": "2f2a84f2c8e1309c7a083a1c7c9b9db3a421564a2df0f267132d3515e57c9457",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/Domain-L-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 57,
+      "edits": 3,
+      "characters": 380,
+      "strict_correct": 52,
+      "lowercase_correct": 53,
+      "accuracy": 0.95,
+      "cer": 0.007894736842105263,
+      "strict_accuracy": 0.8666666666666667,
+      "lowercase_accuracy": 0.8833333333333333
+    }
+  ]
+}

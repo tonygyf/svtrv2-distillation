@@ -1,0 +1,28 @@
+{
+  "experiment": "Order-Reverse-seed43",
+  "code": "Order-Reverse",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-order/Order-Reverse-seed43/last.pth",
+  "checkpoint_sha256": "65b8e0f23540450529c16e143f3847ed6c2ed22ec41508ffa5586f1b68633d66",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/Order-Reverse-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 58,
+      "edits": 2,
+      "characters": 380,
+      "strict_correct": 53,
+      "lowercase_correct": 54,
+      "accuracy": 0.9666666666666667,
+      "cer": 0.005263157894736842,
+      "strict_accuracy": 0.8833333333333333,
+      "lowercase_accuracy": 0.9
+    }
+  ]
+}

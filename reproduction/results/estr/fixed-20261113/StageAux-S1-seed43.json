@@ -1,0 +1,28 @@
+{
+  "experiment": "StageAux-S1-seed43",
+  "code": "StageAux-S1",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-staged-aux/StageAux-S1-seed43/last.pth",
+  "checkpoint_sha256": "430a858009f91d5802db00f1275b7f899a03d186df0760287d84d21487e2e76c",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/StageAux-S1-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 58,
+      "edits": 2,
+      "characters": 380,
+      "strict_correct": 52,
+      "lowercase_correct": 54,
+      "accuracy": 0.9666666666666667,
+      "cer": 0.005263157894736842,
+      "strict_accuracy": 0.8666666666666667,
+      "lowercase_accuracy": 0.9
+    }
+  ]
+}

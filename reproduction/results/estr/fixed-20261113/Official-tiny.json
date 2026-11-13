@@ -1,0 +1,28 @@
+{
+  "experiment": "Official-tiny",
+  "code": "Official-tiny",
+  "seed": null,
+  "checkpoint_kind": "published",
+  "checkpoint": "weights/tiny/best.pth",
+  "checkpoint_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/Official-tiny-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 58,
+      "edits": 2,
+      "characters": 380,
+      "strict_correct": 55,
+      "lowercase_correct": 56,
+      "accuracy": 0.9666666666666667,
+      "cer": 0.005263157894736842,
+      "strict_accuracy": 0.9166666666666666,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}

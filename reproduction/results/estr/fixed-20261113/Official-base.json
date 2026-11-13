@@ -1,0 +1,28 @@
+{
+  "experiment": "Official-base",
+  "code": "Official-base",
+  "seed": null,
+  "checkpoint_kind": "published",
+  "checkpoint": "weights/base/best.pth",
+  "checkpoint_sha256": "b65dd4675ef061a116390ba1590f538b69ab18795a55fd30a14bd98af1338f49",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/Official-base-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 60,
+      "edits": 0,
+      "characters": 380,
+      "strict_correct": 57,
+      "lowercase_correct": 58,
+      "accuracy": 1.0,
+      "cer": 0.0,
+      "strict_accuracy": 0.95,
+      "lowercase_accuracy": 0.9666666666666667
+    }
+  ]
+}

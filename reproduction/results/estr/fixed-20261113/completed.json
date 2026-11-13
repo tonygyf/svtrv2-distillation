@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "evaluations": 23,
+  "unique_images": 60,
+  "no_training": true,
+  "model_selection_allowed": false,
+  "inputs_unchanged": true,
+  "historical_register_unchanged": true,
+  "exposure": "ESTR scores now exposed on explicit user request",
+  "completed_at": 1794545413.8290672
+}

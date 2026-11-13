@@ -1,0 +1,28 @@
+{
+  "experiment": "AQ-Rank-seed43",
+  "code": "AQ-Rank",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-explore70/AQ-Rank-seed43/last.pth",
+  "checkpoint_sha256": "6b2fe2206bc7ae492919cb0988463106409f2d062fca80913d683528729e43f4",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/AQ-Rank-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 59,
+      "edits": 1,
+      "characters": 380,
+      "strict_correct": 55,
+      "lowercase_correct": 56,
+      "accuracy": 0.9833333333333333,
+      "cer": 0.002631578947368421,
+      "strict_accuracy": 0.9166666666666666,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}

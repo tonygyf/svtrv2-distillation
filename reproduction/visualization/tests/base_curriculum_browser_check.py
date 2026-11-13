@@ -1,0 +1,34 @@
+"""Check actual SwanLab embedding, separate datasets, bars and real error images."""
+import json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+DEST=Path('/home/gyf/experiment_hub/reports/research-dashboard/base-curriculum')
+DEST.mkdir(parents=True,exist_ok=True)
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
+    page=browser.new_page(viewport={'width':1560,'height':1080});errors=[]
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.goto('http://100.88.81.10:5094/charts',wait_until='networkidle')
+    frame=page.frame_locator('#ocr-native-research iframe')
+    frame.locator('#summary tbody tr').first.wait_for()
+    child=next(f for f in page.frames if 'focused' in f.url)
+    assert 'Base→Tiny' in frame.locator('h1').inner_text()
+    assert child.evaluate("charts.words.getOption().series[0].type")=='bar'
+    assert frame.locator('#summary tbody tr').count()>=5
+    frame.locator('#dataset').select_option('estr')
+    child.wait_for_function("document.querySelector('#summary tbody').textContent.includes('官方 Base')")
+    assert frame.locator('#summary tbody tr').count()==9
+    assert '60张' in frame.locator('#scope').inner_text()
+    frame.locator('#errors img').first.wait_for()
+    child.wait_for_function("document.querySelector('#errors img').complete && document.querySelector('#errors img').naturalWidth>0")
+    assert child.evaluate("charts.cer.getOption().series[0].type")=='bar'
+    page.screenshot(path=str(DEST/'swanlab-estr.png'),full_page=True)
+    frame.locator('#dataset').select_option('dev')
+    child.wait_for_function("!document.querySelector('#summary tbody').textContent.includes('官方 Base')")
+    assert '当前任务 · Base→Tiny蒸馏' in page.locator('#ocr-bridge-toolbar').inner_text()
+    page.screenshot(path=str(DEST/'swanlab-base-curriculum.png'),full_page=True)
+    assert not errors,errors
+    result=dict(status='passed',swanlab_embed=True,separate_dev_and_estr=True,final_metric_bars=True,real_estr_error_images=True,browser_errors=errors)
+    (DEST/'browser-check.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps(result,ensure_ascii=False));browser.close()

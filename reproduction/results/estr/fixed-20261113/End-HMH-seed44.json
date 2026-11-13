@@ -1,0 +1,28 @@
+{
+  "experiment": "End-HMH-seed44",
+  "code": "End-HMH",
+  "seed": 44,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-endpoint/End-HMH-seed44/last.pth",
+  "checkpoint_sha256": "517c94213026d9f63087873cdf310d0aae14468091926329fa0dd58362378d6a",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/fixed-20261113/End-HMH-seed44-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 59,
+      "edits": 1,
+      "characters": 380,
+      "strict_correct": 55,
+      "lowercase_correct": 56,
+      "accuracy": 0.9833333333333333,
+      "cer": 0.002631578947368421,
+      "strict_accuracy": 0.9166666666666666,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}
