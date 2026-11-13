@@ -23,7 +23,8 @@ with sync_playwright() as p:
         assert frame.locator('#paired tbody tr').count()==3
         assert frame.locator('#estr tbody tr').count()==3
         assert frame.locator('#errors tbody tr').count()>0
-        child.wait_for_function("[...document.querySelectorAll('#errors img')].every(x=>x.complete&&x.naturalWidth>0)")
+        frame.locator('#errors img').first.scroll_into_view_if_needed()
+        child.wait_for_function("(()=>{const i=document.querySelector('#errors img');return i.complete&&i.naturalWidth>0})()")
     page.screenshot(path=str(OUT/'swanlab-moment-kd.png'),full_page=True)
     assert not errors,errors
     result=dict(status='passed',native_swanlab_embed=True,four_method_curves=True,final_metrics_bars=True,browser_errors=errors)

@@ -56,7 +56,7 @@ def main():
         new_evaluations=3,reused_evaluations=6,unique_images=60,algorithm_selection_allowed=False,fresh_blind_test_eligible=False))
     for name,values in [('metrics.csv',rows),('paired-differences.csv',pairs)]:
         with (OUT/name).open('w',newline='') as f:
-            writer=csv.DictWriter(f,fieldnames=list(values[0]));writer.writeheader();writer.writerows(values)
+            writer=csv.DictWriter(f,fieldnames=list(values[0]),lineterminator="\n");writer.writeheader();writer.writerows(values)
     lines=['# 新长度矩蒸馏：ESTR60固定Last补测','',
         '只补测新候选三个固定第30轮Last；无KD与原Base KD复用已有预测。ESTR分数早已暴露，仅60张380字符，来源与预训练重叠未排除，不能称为独立盲测或据此再调损失。','',
         '| 方法 | 词准% ± SD | CER% ± SD |','|---|---:|---:|']

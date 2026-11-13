@@ -113,7 +113,7 @@ def main():
     save(OUT/'comparison.json',result);save(OUT/'audit.json',dict(status='passed',runs=audits,historical_inputs_unchanged=True))
     for name,data in [('metrics.csv',rows),('paired-differences.csv',[dict(candidate=c['candidate'],control=c['control'],**r) for c in comparisons for r in c['per_seed']]),('gradient-snapshots.csv',gradient_rows)]:
         with (OUT/name).open('w',newline='') as f:
-            w=csv.DictWriter(f,fieldnames=list(data[0]));w.writeheader();w.writerows(data)
+            w=csv.DictWriter(f,fieldnames=list(data[0]),lineterminator="\n");w.writeheader();w.writerows(data)
     with gzip.open(OUT/'paired-error-cases.jsonl.gz','wt') as f:
         for r in error_rows:f.write(json.dumps(r,ensure_ascii=False)+'\n')
     fig,axes=plt.subplots(1,3,figsize=(16,5),layout='constrained');x=np.arange(len(summary))
