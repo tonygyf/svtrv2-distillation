@@ -1,0 +1,28 @@
+{
+  "experiment": "KD-Reverse-Tiny-seed43",
+  "code": "KD-Reverse-Tiny",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-base-curriculum/KD-Reverse-Tiny-seed43/last.pth",
+  "checkpoint_sha256": "3d16edc53b3999b41d593f6b7055343a57e752d96353ef2f44fea357c2e6734b",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/base-curriculum-20261113/KD-Reverse-Tiny-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 59,
+      "edits": 1,
+      "characters": 380,
+      "strict_correct": 54,
+      "lowercase_correct": 56,
+      "accuracy": 0.9833333333333333,
+      "cer": 0.002631578947368421,
+      "strict_accuracy": 0.9,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}

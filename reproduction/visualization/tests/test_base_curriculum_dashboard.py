@@ -13,6 +13,11 @@ class BaseCurriculumDashboardTests(unittest.TestCase):
     def test_datasets_remain_separate(self):
         r=self.client.get('/api/base-curriculum').json()
         self.assertEqual(r['estr']['samples'],60)
+        self.assertTrue(r['estr']['new_models_included'])
+        self.assertEqual(r['estr']['new_evaluations'],12)
+        self.assertEqual(r['estr']['reused_evaluations'],9)
+        self.assertEqual(len(r['estr']['summary']),7)
+        self.assertTrue(all(len(x['per_seed'])==3 for x in r['estr']['comparisons']))
         old=self.client.get('/api/explore70').json()['independent_validation']
         self.assertFalse(old['model_scores_generated'])
         self.assertTrue(old['latest_evaluation']['score_exposed'])
@@ -22,10 +27,13 @@ class BaseCurriculumDashboardTests(unittest.TestCase):
 
     def test_error_image_allowlist(self):
         self.assertEqual(self.client.get('/api/base-curriculum/estr-image?sample_id=../config').status_code,404)
-        r=self.client.get('/api/base-curriculum/estr-errors?candidate=Order-Reverse&control=Domain-L&seed=42')
+        r=self.client.get('/api/base-curriculum/estr-errors?candidate=KD-Reverse-Base&control=Order-Reverse&seed=42')
         self.assertEqual(r.status_code,200);rows=r.json()['rows'];self.assertGreater(len(rows),0)
         image=self.client.get('/api/base-curriculum/estr-image',params={'sample_id':rows[0]['sample_id']})
         self.assertEqual(image.status_code,200);self.assertTrue(image.headers['content-type'].startswith('image/'))
+        self.assertEqual(self.client.get('/api/base-curriculum/estr-errors?candidate=../config').status_code,400)
+        for kind in ['estr','estr-paired','estr-per-seed','estr-errors','estr-figure','estr-original']:
+            self.assertEqual(self.client.get('/api/base-curriculum/export.'+kind).status_code,200)
 
 
 if __name__=='__main__':unittest.main()

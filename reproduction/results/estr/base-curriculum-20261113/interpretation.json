@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "scope": "descriptive already-exposed ESTR only",
+  "new_evaluations": 12,
+  "reused_evaluations": 9,
+  "base_reverse_word_gain_pp": 0.5555555555555556,
+  "base_reverse_cer_improvement_pp": 0.08771929824561403,
+  "base_reverse_improved_seeds": [
+    44
+  ],
+  "tiny_reverse_corrected_sample": "l029",
+  "all_compared_bootstrap_intervals_include_zero": true,
+  "algorithm_selection_allowed": false,
+  "independent_generalization_proven": false
+}

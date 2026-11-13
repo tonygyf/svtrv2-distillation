@@ -8,6 +8,7 @@ from fastapi.responses import FileResponse
 ROOT=Path('/home/gyf/svtrv2-distillation')
 OUT=ROOT/'reproduction/results/textzoom/base-curriculum'
 ESTR=ROOT/'reproduction/results/estr/fixed-20261113'
+ESTR_CURRENT=ROOT/'reproduction/results/estr/base-curriculum-20261113'
 PARENTS={'Aligned-E1':'textzoom-aligned','Domain-L':'textzoom-domain','Order-Reverse':'textzoom-order',
          'End-HMH':'textzoom-endpoint','StageAux-S1':'textzoom-staged-aux',
          **{c:'textzoom-base-curriculum' for c in ['KD-Reverse-Base','KD-Reverse-Tiny','KD-HMH-Base','KD-S1-Base']}}
@@ -29,6 +30,10 @@ def events(path):
         try:result.append(json.loads(line))
         except json.JSONDecodeError:pass
     return result
+
+
+def estr_root():
+    return ESTR_CURRENT if (ESTR_CURRENT/'completed.json').exists() else ESTR
 
 
 def make_router(error_loader):
@@ -58,7 +63,7 @@ def make_router(error_loader):
         result['progress']=load(OUT/'progress.json',dict(status='checking',jobs=[]))
         result['preflight']=load(OUT/'preflight.json')
         result['length_diagnosis']=load(OUT/'output-length-diagnosis.json')
-        result['estr']=load(ESTR/'comparison.json')
+        result['estr']=load(estr_root()/'comparison.json')
         return result
 
     @router.get('/api/base-curriculum/curves')
@@ -72,16 +77,17 @@ def make_router(error_loader):
 
     @router.get('/api/base-curriculum/estr-image')
     def estr_image(sample_id:str):
-        protocol=load(ESTR/'protocol.json',{})
+        protocol=load(estr_root()/'protocol.json',{})
         rows={r['sample_id']:r for r in protocol.get('images',[])}
         if sample_id not in rows:raise HTTPException(404,'未知ESTR样本')
         return FileResponse(ROOT/rows[sample_id]['image_path'])
 
     @router.get('/api/base-curriculum/estr-errors')
-    def estr_errors(candidate:str='Order-Reverse',control:str='Domain-L',seed:int=42):
-        allowed={'Order-Reverse','Domain-L','StageAux-S1','End-HMH','AQ-Rank','AQ-Shuffle','Aligned-E1'}
+    def estr_errors(candidate:str='KD-Reverse-Base',control:str='Order-Reverse',seed:int=42):
+        root=estr_root()
+        allowed={r['code'] for r in load(root/'comparison.json',{}).get('summary',[]) if r.get('n')==3}
         if candidate not in allowed or control not in allowed or seed not in [42,43,44]:raise HTTPException(400,'无效ESTR对照')
-        def cases(code):return {r['sample_id']:r for r in events(ESTR/f'{code}-seed{seed}-predictions.jsonl')}
+        def cases(code):return {r['sample_id']:r for r in events(root/f'{code}-seed{seed}-predictions.jsonl')}
         left,right=cases(candidate),cases(control)
         assert left.keys()==right.keys()
         rows=[]
@@ -93,11 +99,15 @@ def make_router(error_loader):
 
     @router.get('/api/base-curriculum/export.{kind}')
     def export(kind:str):
+        estr=estr_root()
         mapping={'json':OUT/'comparison.json','report':OUT/'中文三种子总结.md','csv':OUT/'metrics.csv',
-                 'paired':OUT/'paired-differences.csv','protocol':OUT/'protocol.json','estr':ESTR/'中文测试报告.md',
-                 'estr-csv':ESTR/'metrics.csv','estr-json':ESTR/'comparison.json',
+                 'paired':OUT/'paired-differences.csv','protocol':OUT/'protocol.json','estr':estr/'中文测试报告.md',
+                 'estr-csv':estr/'metrics.csv','estr-json':estr/'comparison.json',
+                 'estr-paired':estr/'paired-differences.csv','estr-per-seed':estr/'metrics-per-seed.csv',
+                 'estr-errors':estr/'error-cases.csv',
+                 'estr-original':ESTR/'中文测试报告.md',
                  'diagnosis':OUT/'输出长度事后诊断.md','diagnosis-csv':OUT/'output-length-diagnosis.csv'}
-        mapping.update({'figure':OUT/'model-comparison.pdf','estr-figure':ESTR/'model-comparison.pdf'})
+        mapping.update({'figure':OUT/'model-comparison.pdf','estr-figure':estr/'model-comparison.pdf'})
         if kind not in mapping or not mapping[kind].exists():raise HTTPException(404,'尚未生成')
         return FileResponse(mapping[kind],filename=mapping[kind].name)
     return router

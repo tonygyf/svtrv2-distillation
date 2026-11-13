@@ -1,0 +1,28 @@
+{
+  "experiment": "KD-Reverse-Base-seed43",
+  "code": "KD-Reverse-Base",
+  "seed": 43,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-base-curriculum/KD-Reverse-Base-seed43/last.pth",
+  "checkpoint_sha256": "bd7c565ed26c8337d2f97b54373d4269b11d697bbc9421899b6de4a260074b74",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/base-curriculum-20261113/KD-Reverse-Base-seed43-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 58,
+      "edits": 2,
+      "characters": 380,
+      "strict_correct": 54,
+      "lowercase_correct": 55,
+      "accuracy": 0.9666666666666667,
+      "cer": 0.005263157894736842,
+      "strict_accuracy": 0.9,
+      "lowercase_accuracy": 0.9166666666666666
+    }
+  ]
+}

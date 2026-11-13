@@ -1,0 +1,28 @@
+{
+  "experiment": "KD-S1-Base-seed44",
+  "code": "KD-S1-Base",
+  "seed": 44,
+  "checkpoint_kind": "last",
+  "checkpoint": "reproduction/runs/textzoom-base-curriculum/KD-S1-Base-seed44/last.pth",
+  "checkpoint_sha256": "cc1a201ce4d1c546483b1477e6b940b5159d19efdbcdcc2cced9829186a40a3b",
+  "protocol": "ESTR-native-MSR-greedy-fp32-v1",
+  "predictions_file": "reproduction/results/estr/base-curriculum-20261113/KD-S1-Base-seed44-predictions.jsonl",
+  "rows": [
+    {
+      "dataset": "ESTR/test_real",
+      "condition": "native_low_light",
+      "samples": 60,
+      "dataset_samples": 60,
+      "partial": false,
+      "correct": 59,
+      "edits": 1,
+      "characters": 380,
+      "strict_correct": 54,
+      "lowercase_correct": 56,
+      "accuracy": 0.9833333333333333,
+      "cer": 0.002631578947368421,
+      "strict_accuracy": 0.9,
+      "lowercase_accuracy": 0.9333333333333333
+    }
+  ]
+}

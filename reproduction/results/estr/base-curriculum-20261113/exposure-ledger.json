@@ -1,0 +1,14 @@
+{
+  "dataset": "ESTR/test_real",
+  "revision": "619e3c1d3bb27135da785b77d3c414a946e37000",
+  "score_exposed": true,
+  "fresh_blind_test_eligible": false,
+  "algorithm_selection_allowed": false,
+  "evaluations": 12,
+  "reused_evaluations": 9,
+  "unique_images": 60,
+  "authorized_by": "User selected: evaluate all 12 fixed Last models on exposed ESTR; compare paired seeds with reverse course; report only, no tuning.",
+  "protocol": "reproduction/results/estr/base-curriculum-20261113/protocol.json",
+  "completed": "reproduction/results/estr/base-curriculum-20261113/completed.json",
+  "created_at": 1794551549.8839116
+}

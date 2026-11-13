@@ -17,15 +17,19 @@ with sync_playwright() as p:
     assert child.evaluate("charts.words.getOption().series[0].type")=='bar'
     assert frame.locator('#summary tbody tr').count()>=5
     frame.locator('#dataset').select_option('estr')
-    child.wait_for_function("document.querySelector('#summary tbody').textContent.includes('官方 Base')")
-    assert frame.locator('#summary tbody tr').count()==9
+    child.wait_for_function("document.querySelector('#summary tbody').textContent.includes('反向 + Base KD') && document.querySelector('#kindLabel').hidden")
+    assert frame.locator('#summary tbody tr').count()==7
+    assert frame.locator('#paired tbody tr').count()==3
+    assert frame.locator('#pair option').count()==7
+    assert frame.locator('#pairedLink').get_attribute('href').endswith('estr-paired')
+    frame.locator('#pair').select_option('KD-S1-Base/Order-Reverse')
     assert '60张' in frame.locator('#scope').inner_text()
     frame.locator('#errors img').first.wait_for()
     child.wait_for_function("document.querySelector('#errors img').complete && document.querySelector('#errors img').naturalWidth>0")
     assert child.evaluate("charts.cer.getOption().series[0].type")=='bar'
     page.screenshot(path=str(DEST/'swanlab-estr.png'),full_page=True)
     frame.locator('#dataset').select_option('dev')
-    child.wait_for_function("!document.querySelector('#summary tbody').textContent.includes('官方 Base')")
+    child.wait_for_function("!document.querySelector('#kindLabel').hidden && document.querySelectorAll('#summary tbody tr').length===9")
     child.wait_for_function("(()=>{const i=document.querySelector('#errors img');return i && i.src.includes('staged-repeat/image') && i.complete && i.naturalWidth>0})()")
     if child.evaluate("data.progress.status === 'complete'"):
         assert frame.locator('#paired tbody tr').count()==3

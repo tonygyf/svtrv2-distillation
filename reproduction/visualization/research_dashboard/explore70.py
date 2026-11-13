@@ -47,6 +47,8 @@ def make_router(error_loader):
         for key,p in [('independent_validation',OUT/'independent-validation-register.json'),('diagnosis',DIAGNOSIS/'diagnosis.json')]:
             result[key]=json.loads(p.read_text()) if p.exists() else None
         exposure=ROOT/'reproduction/results/estr/fixed-20261113/exposure-ledger.json'
+        extension=ROOT/'reproduction/results/estr/base-curriculum-20261113/exposure-ledger.json'
+        if extension.exists():exposure=extension
         if result['independent_validation'] is not None and exposure.exists():
             result['independent_validation']['latest_evaluation']=json.loads(exposure.read_text())
         if current==REPEAT and (OUT/'comparison.json').exists():

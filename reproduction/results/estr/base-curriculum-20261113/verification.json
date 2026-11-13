@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "new_models": 12,
+  "reused_reference_models": 9,
+  "unique_images": 60,
+  "all_fixed_last": true,
+  "original_estr_files_unchanged": true,
+  "protected_original_files": 59,
+  "new_checkpoints_unchanged": 12,
+  "evaluation_source_unchanged": true,
+  "official_msr_reused": true,
+  "all_predictions_rescored": true,
+  "paired_bootstrap_resamples": 10000,
+  "algorithm_selection_allowed": false,
+  "unit_tests": 2,
+  "dashboard_api_tests": 3,
+  "browser_check": "passed",
+  "gpu_released": true,
+  "verified_at": 1794551788.4267159
+}

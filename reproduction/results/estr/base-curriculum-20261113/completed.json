@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "evaluations": 12,
+  "reused_evaluations": 9,
+  "unique_images": 60,
+  "no_training": true,
+  "model_selection_allowed": false,
+  "inputs_unchanged": true,
+  "historical_register_unchanged": true,
+  "original_estr_files_unchanged": true,
+  "completed_at": 1794551549.8836367
+}
