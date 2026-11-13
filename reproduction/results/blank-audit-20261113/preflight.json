@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "samples": 837,
+  "historical_predictions_exact": true,
+  "model": "DPDefault-E1",
+  "seed": 42,
+  "unit_tests": 3,
+  "no_training": true
+}
