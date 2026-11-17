@@ -120,3 +120,7 @@ test_output/
 
 /reproduction/runs/textzoom-order/
 /reproduction/runs/textzoom-endpoint/
+
+# Generated experiment artifacts stay local; explicitly version compact reports only.
+/reproduction/results/
+/reproduction/reports/

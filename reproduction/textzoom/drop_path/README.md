@@ -14,6 +14,8 @@ python -m reproduction.textzoom.drop_path.run
 
 三步预检：相同seed/数据、原始BF16、AdamW，关闭DropPath后单LR和双LR
 的可训练参数与梯度最大差为0；双LR的BN运行统计仍不同。
+这两层BN位于DropPath之前，默认momentum为0.1；同一组输入连续更新两次，
+对该组批次统计的有效权重为 `1-(1-0.1)^2=0.19`，单次是0.1。
 五种子主指标使用列内同种子差值，不把不同DropPath列的绝对分数直接作因果对比。
 由于BN也随前向次数变化，该2×2即使符合预设模式，仍不能单独证明全部收益来自DropPath。
 

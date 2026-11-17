@@ -20,6 +20,7 @@ LABELS.update({'KD-Reverse-Base':'反向课程+Base教师置信度KD','KD-Revers
 LABELS['Norm-Reverse-Base']='归一化干预·原始序列NLL×训练集固定尺度'
 LABELS['Moment-Reverse-Base']='原序列KD+CTC期望输出长度迁移'
 LABELS['Select-Reverse-Base']='条件式迁移·逐转写编辑改善筛选'
+LABELS['KDLTR-CTC-Adapt-Reverse-Base']='反向课程·KD-LTR的CTC适配·Base教师'
 LABELS.update({'DPDefault-E1':'DropPath对照·单LR·默认','DPDefault-DualLR':'DropPath对照·双LR·默认',
     'DPZero-E1':'DropPath对照·单LR·关闭','DPZero-DualLR':'DropPath对照·双LR·关闭',
     'Consistency-DualLR':'双LR·同图一致性自蒸馏'})
@@ -47,7 +48,7 @@ def discover():
             files=[folder/n for n in ['config.json','events.jsonl','completed.json']]
             if not all(p.is_file() for p in files):continue
             cfg=json.loads(files[0].read_text());code=identify(folder,cfg)
-            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-','Norm-','Moment-','Select-','DPDefault-','DPZero-','Consistency-')):continue
+            if CURRENT_ONLY and not code.startswith(('Aligned-','Domain-','StageAux-','Order-','End-','AQ-','KD-','KDLTR-','Norm-','Moment-','Select-','DPDefault-','DPZero-','Consistency-')):continue
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
             relative=str(folder.relative_to(ROOT));signature=hashlib.sha256((relative+json.dumps(hashes,sort_keys=True)).encode()).hexdigest()
             items.append({'folder':folder,'code':code,'seed':cfg['seed'],'config':cfg,'completion':done,'source_sha256':hashes,'signature':signature,'run_id':signature[:8],'name':f'{code} s{cfg["seed"]} | {LABELS[code]} · TextZoom'})

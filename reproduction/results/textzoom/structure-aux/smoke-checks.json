@@ -1,0 +1,83 @@
+{
+  "off_parameter_buffer_max_difference": 0.0,
+  "off_original_optimizer_states_exact": true,
+  "head_parameter_count": 17025,
+  "auxiliary_gradient": {
+    "event": "gradient_diagnostic",
+    "epoch": 1,
+    "step": 1,
+    "supervised_norm": 5.2114942949119305,
+    "auxiliary_norm": 0.5211713633167612,
+    "cosine": -0.020878459592934683
+  },
+  "strict_official_checkpoint_load": true,
+  "inference_logits_unchanged": true,
+  "shapes": [
+    {
+      "input": [
+        64,
+        64
+      ],
+      "feature": [
+        2,
+        256,
+        8,
+        16
+      ],
+      "T": 16
+    },
+    {
+      "input": [
+        48,
+        96
+      ],
+      "feature": [
+        2,
+        256,
+        6,
+        24
+      ],
+      "T": 24
+    },
+    {
+      "input": [
+        40,
+        112
+      ],
+      "feature": [
+        2,
+        256,
+        5,
+        28
+      ],
+      "T": 28
+    },
+    {
+      "input": [
+        32,
+        128
+      ],
+      "feature": [
+        2,
+        256,
+        4,
+        32
+      ],
+      "T": 32
+    },
+    {
+      "input": [
+        32,
+        384
+      ],
+      "feature": [
+        2,
+        256,
+        4,
+        96
+      ],
+      "T": 96
+    }
+  ],
+  "all_smokes_student_updated": true
+}

@@ -101,7 +101,7 @@ def main():
     for c in comparisons:
         s=c['statistics'];lines.append(f"| {c['drop_path']} | {s['word_improvement_pp']:+.3f} | {s['cer_improvement_pp']:+.3f} | {s['cer_improved_seeds']}/5 | {s['crossed_seed_image_ci95']['cer']} |")
     lines+=['',f"预设判定：**{result['decision']['label']}**。",'',
-        '关闭列的逐种子最终参数和BN统计差异见dp-zero-state-comparison.json。两次前向会改变BN累计统计；即使结果符合预设模式，也不能单凭本矩阵断定收益完全来自DropPath随机采样。',
+        '关闭列的逐种子最终参数和BN统计差异见dp-zero-state-comparison.json。两层BN位于DropPath之前，momentum为0.1；对同一组输入连续更新两次，对批次统计的有效权重为1-(1-0.1)^2=0.19。即使结果符合预设模式，也不能单凭本矩阵断定收益完全来自DropPath随机采样。',
         '五种子仍共享已反复使用的Dev837；单看图像bootstrap不等于独立训练或独立数据集确认。代码、日志和Last/Best检查点保留，没有根据测试集选择。']
     (OUT/'中文五种子报告.md').write_text('\n'.join(lines)+'\n');guard();print(json.dumps(result['decision'],ensure_ascii=False),flush=True)
 
