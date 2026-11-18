@@ -1,0 +1,22 @@
+{
+  "method": "DualCount-count",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "supervised_views": 768,
+  "last": {
+    "accuracy": 0.5854241338112306,
+    "cer": 0.27213571926562863,
+    "samples": 837,
+    "character_errors": 1171,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5759067,
+  "inference_parameters": 5128255,
+  "neck_parameters": 0,
+  "replacement_parameters": 48316,
+  "elapsed_seconds": 2.301887401845306
+}

@@ -1,0 +1,82 @@
+<div id="ocr-flow-explainer">
+  <style>
+  #ocr-flow-explainer{--flow-active:var(--viz-series-1,var(--primary,Highlight));--flow-new:var(--viz-series-2,var(--primary,Highlight));color:var(--foreground,CanvasText);display:grid;gap:calc(var(--font-size-base,14px)*1)}
+  #ocr-flow-explainer [hidden]{display:none!important}
+  #ocr-flow-explainer .flow-controls{display:flex;flex-wrap:wrap;align-items:center;gap:calc(var(--font-size-base,14px)*.5)}
+  #ocr-flow-explainer .flow-lane{display:grid;gap:calc(var(--font-size-base,14px)*.5)}
+  #ocr-flow-explainer .flow-nodes{display:flex;align-items:stretch;flex-wrap:wrap;gap:calc(var(--font-size-base,14px)*.4)}
+  #ocr-flow-explainer .flow-node{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:calc(var(--font-size-base,14px)*.65);background:var(--muted,Canvas);border-bottom:2px solid var(--border,GrayText);transition:background .25s,transform .25s;overflow-wrap:anywhere}
+  #ocr-flow-explainer .flow-node small{color:var(--muted-foreground,GrayText)}
+  #ocr-flow-explainer .flow-node[data-new]{background:color-mix(in srgb,var(--flow-new) 10%,var(--background,Canvas))}
+  #ocr-flow-explainer .flow-node.active{background:color-mix(in srgb,var(--flow-active) 18%,var(--background,Canvas));border-bottom-color:var(--flow-active);transform:translateY(-3px)}
+  #ocr-flow-explainer .flow-arrow{align-self:center;color:var(--muted-foreground,GrayText)}
+  #ocr-flow-explainer .flow-detail{display:grid;gap:calc(var(--font-size-base,14px)*.5);padding-block:calc(var(--font-size-base,14px)*.5);border-block:1px solid var(--border,GrayText)}
+  #ocr-flow-explainer .flow-operator{display:flex;flex-wrap:wrap;align-items:center;gap:calc(var(--font-size-base,14px)*.5)}
+  #ocr-flow-explainer .flow-mark{padding:calc(var(--font-size-base,14px)*.4);background:color-mix(in srgb,var(--flow-active) 10%,var(--background,Canvas));white-space:normal;overflow-wrap:anywhere}
+  #ocr-flow-explainer .flow-status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:calc(var(--font-size-base,14px)*.5)}
+  #ocr-flow-explainer .flow-explanation{min-height:3em}
+  @media(max-width:480px){#ocr-flow-explainer .flow-node{flex:1 1 28%}#ocr-flow-explainer .flow-arrow{display:none}}
+  @media(prefers-reduced-motion:reduce){#ocr-flow-explainer .flow-node{transition:none;transform:none}}
+  </style>
+  <div class="flow-controls">
+    <label class="form-label">播放内容 <select class="form-select" data-mode><option value="inference">推理：识别一张图</option><option value="training">训练：更新一次参数</option></select></label>
+    <label class="form-label" data-phase-label hidden>训练阶段 <select class="form-select" data-phase><option value="0">1–10轮：辅助LR</option><option value="1">11–20轮：辅助MR</option><option value="2">21–30轮：辅助HR</option></select></label>
+  </div>
+  <div class="flow-lane"><h3>改前 · SAFM＋Reverse</h3><div class="flow-nodes" data-before></div></div>
+  <div class="flow-lane"><h3>改后 · SAFM＋LSK＋Reverse</h3><div class="flow-nodes" data-after></div></div>
+  <div class="flow-detail"><div class="flow-status"><span data-operation>输入低清图片</span><span class="tabular-nums" data-count></span></div><div class="flow-operator" data-detail></div></div>
+  <div class="flow-explanation" data-explanation aria-live="polite"></div>
+  <div class="progress" role="progressbar" aria-label="执行步骤" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar"></div></div>
+  <div class="flow-controls"><button class="btn" type="button" data-prev>上一步</button><button class="btn btn-primary" type="button" data-play>暂停</button><button class="btn" type="button" data-next>下一步</button><button class="btn" type="button" data-reset>重置</button></div>
+  <div class="text-small">执行顺序示意；CAT 路径是教学示例，不代表检查点实测输出。</div>
+  <script>
+  (()=>{
+    const root=document.getElementById('ocr-flow-explainer'),q=s=>root.querySelector(s);
+    let mode='inference',phase=0,step=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const infer=[
+      ['input','读取LR并按MSR缩放','LR图片 → 按原图宽高比分组','只输入低清图像；MSR 是已有官方预处理，不是本轮新增模块。'],
+      ['encoder','编码器提取视觉特征','例：输入32×128 → 特征[B,256,4,32]','两种结构使用相同的官方 Tiny 编码器；这里展示一种合法输入尺寸。'],
+      ['safm','SAFM：多尺度调制','64通道 → 四组尺度 → 融合 → 残差相加','已有 SAFM 保留不变；不同尺度的特征用于调制局部视觉信息。'],
+      ['lsk','LSK：局部生成选择权重','深度卷积5×5 → 深度卷积7×7、膨胀3 → 两路特征','改前直接进入识别头；改后增加 LSK，尝试选择不同感受野的信息。'],
+      ['lsk','LSK：空间选择并残差相加','两路特征 → 通道均值/最大值 → 7×7卷积 → 两个sigmoid门','每个空间位置分别选择两路信息。两门独立，不要求相加为1；输出尺寸不变。'],
+      ['head','原识别头输出CTC概率','高度聚合 → [B,T,95]；32×128输入时T=32','原识别头保留。推理时不执行训练用的 SGM 辅助分支。'],
+      ['decode','每个时间步取最大概率字符','示例路径：C C _ A A _ T _','下划线表示 blank。此处使用固定教学路径，不编造真实模型概率。'],
+      ['decode','CTC：先合并连续重复','C C _ A A _ T _ → C _ A _ T _','必须先合并相邻重复字符；被 blank 分开的同字符不能在这一步合并。'],
+      ['output','CTC：再去掉blank','C _ A _ T _ → CAT','得到最终文字；部署端只需 LR、学生网络和 CTC 解码。']
+    ];
+    const train=()=>[
+      ['input','读取主分支LR','真实LR → 官方MSR → 当前尺寸微批','真实 LR 在30轮中始终参与训练；主辅分支共用一套参数。'],
+      ['encoder','主分支编码','LR → 官方Tiny编码器','这里开始一次训练模式前向，随机层按照实际训练配置执行。'],
+      ['safm','主分支经过SAFM','编码特征 → 已有SAFM','SAFM 输出张量尺寸与输入相同。'],
+      ['lsk','主分支经过新增LSK','SAFM特征 → LSK空间选择 → 残差输出','改后多执行一个模块；改前绕过此步骤。'],
+      ['head','计算主分支监督','CTC监督＋训练期SGM监督','真实标签只参与训练。单视图监督按当前配置组合为0.1×CTC＋SGM。'],
+      ['loss','主分支反向传播','0.5×主分支监督 → 累积学生梯度','这一步只累积梯度，还没有执行优化器更新。没有教师，也没有KD损失。'],
+      ['input','选择本阶段辅助图像', ['辅助LR','辅助MR','辅助HR'][phase]+' → 同一个学生网络','Reverse只改变辅助图像：1–10轮LR，11–20轮MR，21–30轮HR。'],
+      ['encoder','辅助分支编码','辅助图像 → 同一个Tiny编码器','共享编码器、SAFM、LSK和识别头，并非两套独立参数。'],
+      ['safm','辅助分支经过SAFM','辅助特征 → 同一个SAFM','使用相同模块执行第二次训练模式前向。'],
+      ['lsk','辅助分支经过LSK','辅助特征 → 同一个LSK','新增模块同时服务于主分支和辅助分支。'],
+      ['head','计算辅助监督','辅助预测＋同一真实标签 → CTC＋SGM','辅助分支同样使用真实标签，不是教师输出。'],
+      ['loss','辅助分支反向传播','0.5×辅助监督 → 累积到同一组梯度','两路监督各占0.5；按现有规则汇总不同尺寸微批的样本和token权重。'],
+      ['loss','完成整个逻辑batch','重复其余MSR尺寸微批 → 梯度裁剪上限5','只有整批所有尺寸微批处理完，才进入一次参数更新。'],
+      ['update','执行一次参数更新','AdamW更新学生参数 → OneCycleLR前进一步','编码器及可训练Neck、识别头一起更新。一次逻辑batch只更新一次。']
+    ];
+    const names={input:'图片输入',encoder:'Tiny编码器',safm:'保留SAFM',lsk:'新增LSK',head:'原识别头',decode:'CTC解码',output:'文字结果',loss:'监督与反传',update:'更新参数'};
+    const steps=()=>mode==='training'?train():infer;
+    function save(){if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{mode,phase,step},privateContent:{playing}}).catch(()=>{});}
+    function apply(s){if(!s)return;const m=s.modelContent||{};mode=m.mode==='training'?'training':'inference';phase=Math.max(0,Math.min(2,Number(m.phase)||0));step=Math.max(0,Math.min(steps().length-1,Number(m.step)||0));if(typeof s.privateContent?.playing==='boolean')playing=s.privateContent.playing;render();}
+    function render(){const list=steps(),current=list[step];q('[data-mode]').value=mode;q('[data-phase]').value=phase;q('[data-phase-label]').hidden=mode!=='training';
+      for(const [selector,newer] of [['[data-before]',false],['[data-after]',true]]){
+        const keys=mode==='training'?['input','encoder','safm',...(newer?['lsk']:[]),'head','loss','update']:['input','encoder','safm',...(newer?['lsk']:[]),'head','decode','output'];
+        q(selector).innerHTML=keys.map((key,i)=>(i?'<span class="flow-arrow" aria-hidden="true">→</span>':'')+'<div class="flow-node '+(key===current[0]?'active':'')+'" data-key="'+key+'" '+(key==='lsk'?'data-new':'')+'><span>'+names[key]+'</span>'+(key==='head'?'<small>'+(mode==='training'?'CTC＋SGM':'仅CTC')+'</small>':'')+'</div>').join('');
+      }
+      q('[data-operation]').textContent=current[1];q('[data-detail]').innerHTML='';
+      current[2].split(' → ').forEach((s,i)=>{if(i){const a=document.createElement('span');a.textContent='→';a.setAttribute('aria-hidden','true');q('[data-detail]').append(a);}const n=document.createElement('span');n.className='flow-mark';n.textContent=s;q('[data-detail]').append(n);});
+      q('[data-explanation]').textContent=current[3];q('[data-count]').textContent=(step+1)+' / '+list.length+' 步';const pct=Math.round((step+1)/list.length*100);q('.progress').setAttribute('aria-valuenow',pct);q('.progress-bar').style.width=pct+'%';q('[data-play]').textContent=playing?'暂停':'继续';root.dataset.step=step;root.dataset.mode=mode;
+    }
+    q('[data-play]').onclick=()=>{playing=!playing;render();save();};q('[data-prev]').onclick=()=>{playing=false;step=(step+steps().length-1)%steps().length;render();save();};q('[data-next]').onclick=()=>{playing=false;step=(step+1)%steps().length;render();save();};q('[data-reset]').onclick=()=>{step=0;playing=false;render();save();};
+    q('[data-mode]').onchange=e=>{mode=e.target.value;step=0;render();save();};q('[data-phase]').onchange=e=>{phase=Number(e.target.value);render();save();};
+    render();apply(window.openai?.widgetState);window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)apply(e.detail.globals.widgetState);});
+    setInterval(()=>{if(playing&&!document.hidden){step=(step+1)%steps().length;render();}},2200);
+  })();
+  </script>
+</div>

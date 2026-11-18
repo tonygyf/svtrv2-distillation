@@ -1,0 +1,21 @@
+{
+  "method": "WarmMix-convglu",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.2270011947431302,
+    "cer": 0.6311875435742506,
+    "samples": 837,
+    "character_errors": 2716,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5745495,
+  "inference_parameters": 5162999,
+  "neck_parameters": 0,
+  "replacement_parameters": 67832,
+  "elapsed_seconds": 2.1942427959293127
+}

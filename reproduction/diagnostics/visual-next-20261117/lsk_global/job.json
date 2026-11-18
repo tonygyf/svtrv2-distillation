@@ -1,0 +1,27 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "--user",
+    "1001:1001",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=0",
+    "-e",
+    "OMP_NUM_THREADS=2",
+    "svtrv2-structure-gpu3-20261117",
+    "python",
+    "-u",
+    "-m",
+    "reproduction.textzoom.visual_next.train",
+    "--method",
+    "lsk_global",
+    "--seed",
+    "42",
+    "--output",
+    "reproduction/diagnostics/visual-next-20261117/lsk_global",
+    "--smoke-steps",
+    "3"
+  ],
+  "gpu": 3,
+  "started": 1794902084.7799892
+}

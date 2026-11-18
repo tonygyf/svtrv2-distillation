@@ -1,0 +1,20 @@
+{
+  "method": "Neck128-plain",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.5854241338112306,
+    "cer": 0.27260051127120616,
+    "samples": 837,
+    "character_errors": 1173,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 6123039,
+  "inference_parameters": 5540543,
+  "neck_parameters": 412288,
+  "elapsed_seconds": 7.32276830310002
+}

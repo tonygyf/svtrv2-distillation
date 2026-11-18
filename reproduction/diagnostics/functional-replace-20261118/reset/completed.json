@@ -1,0 +1,21 @@
+{
+  "method": "Replace-reset",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.23655913978494625,
+    "cer": 0.6181733674180804,
+    "samples": 837,
+    "character_errors": 2660,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5710751,
+  "inference_parameters": 5128255,
+  "neck_parameters": 0,
+  "replacement_parameters": 33088,
+  "elapsed_seconds": 2.1939619639888406
+}

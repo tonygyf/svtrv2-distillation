@@ -1,0 +1,21 @@
+{
+  "method": "WarmReplace-convglu",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.5973715651135006,
+    "cer": 0.27050894724610736,
+    "samples": 837,
+    "character_errors": 1164,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5712407,
+  "inference_parameters": 5129911,
+  "neck_parameters": 0,
+  "replacement_parameters": 34744,
+  "elapsed_seconds": 2.167775590904057
+}

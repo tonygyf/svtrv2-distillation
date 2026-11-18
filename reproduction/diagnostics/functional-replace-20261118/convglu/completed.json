@@ -1,0 +1,21 @@
+{
+  "method": "Replace-convglu",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.23536439665471923,
+    "cer": 0.620497327445968,
+    "samples": 837,
+    "character_errors": 2670,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5712407,
+  "inference_parameters": 5129911,
+  "neck_parameters": 0,
+  "replacement_parameters": 34744,
+  "elapsed_seconds": 2.187431111931801
+}

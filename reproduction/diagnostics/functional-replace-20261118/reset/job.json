@@ -1,0 +1,28 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "--user",
+    "1001:1001",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=0",
+    "-e",
+    "OMP_NUM_THREADS=2",
+    "svtrv2-structure-20261116",
+    "python",
+    "-u",
+    "-m",
+    "reproduction.textzoom.functional_replace.train",
+    "--method",
+    "reset",
+    "--seed",
+    "42",
+    "--output",
+    "reproduction/diagnostics/functional-replace-20261118/reset",
+    "--smoke-steps",
+    "3"
+  ],
+  "physical_gpu": 1,
+  "started": 1794932442.0105383,
+  "log": "/home/gyf/svtrv2-distillation/logs/functional-replace-reset-s42-smoke.log"
+}

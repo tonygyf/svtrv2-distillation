@@ -1,0 +1,24 @@
+{
+  "method": "Early-safm",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "supervised_views": 768,
+  "primary_real_lr_samples": 384,
+  "primary_weighted_steps": 1.5,
+  "auxiliary_weighted_steps": 1.5,
+  "smoke": true,
+  "teacher_unchanged": null,
+  "student_updated": true,
+  "last": {
+    "accuracy": 0.5866188769414575,
+    "cer": 0.27260051127120616,
+    "samples": 837,
+    "character_errors": 1173,
+    "characters": 4303
+  },
+  "neck_parameters": 350790,
+  "training_parameters": 6061541,
+  "inference_parameters": 5479045
+}

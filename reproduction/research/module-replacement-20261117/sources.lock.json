@@ -1,0 +1,87 @@
+[
+  {
+    "repo": "jiachenzhu/DyT",
+    "commit": "aab5dde0bc1bdd4410f687dad404c87b31808f90",
+    "paths": [
+      "dynamic_tanh.py",
+      "other_tasks/DINO/dynamic_tanh.py",
+      "other_tasks/DNA/dynamic_tanh.py",
+      "other_tasks/DiT/dynamic_tanh.py",
+      "other_tasks/Efficiency/dynamic_tanh.py",
+      "other_tasks/MAE/dynamic_tanh.py"
+    ],
+    "downloaded": [
+      {
+        "path": "dynamic_tanh.py",
+        "sha256": "609a1f4412d1d570c74d4deb725436fda3322a3bbb05c1d2c6a0de6b7b6c5039"
+      },
+      {
+        "path": "README.md",
+        "sha256": "f88bfd733b3cb8bff0239690167d9d81ef903deb416364fe5d136fe40659c320"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "34d9a272b432fb249335af2439b3b533a8e335bd88e6b6e2e0bec82181c95b8a"
+      }
+    ]
+  },
+  {
+    "repo": "sail-sg/inceptionnext",
+    "commit": "3f9769c6b3fcf903d1dc2f436eddc6963cacb535",
+    "paths": [
+      "models/inceptionnext.py"
+    ],
+    "downloaded": [
+      {
+        "path": "models/inceptionnext.py",
+        "sha256": "c734f4efb2d3ae7041045bd5104548a7ccc555584b832ee4b3c1a72437ba0d3c"
+      },
+      {
+        "path": "README.md",
+        "sha256": "ddd1df5fe8a9d733bc4a16b03ee660832aa3a0152e31e9757472b90f621f29eb"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      }
+    ]
+  },
+  {
+    "repo": "LeapLabTHU/FLatten-Transformer",
+    "commit": "abdb115f5406c0e1b6864aad7fe998a3f424ae76",
+    "paths": [
+      "models/flatten_cswin.py",
+      "models/flatten_pvt.py",
+      "models/flatten_pvt_v2.py",
+      "models/flatten_swin.py"
+    ],
+    "downloaded": [
+      {
+        "path": "models/flatten_cswin.py",
+        "sha256": "d4d8ca8f201ca73859c3aabbf52bd79ac1233966a470769f84a138bb1003b1a8"
+      },
+      {
+        "path": "README.md",
+        "sha256": "a62dd6d4f5ea8b224419f8dd5c601fbec7a9bbe5e284f70771bdda86fd37a77e"
+      }
+    ]
+  },
+  {
+    "repo": "DaiShiResearch/TransNeXt",
+    "commit": "c8a99743b60ac94ac8d2bf66ffe164a440dcfe21",
+    "paths": [
+      "classification/configs/finetune/transnext_base_384_ft.py",
+      "classification/configs/finetune/transnext_small_384_ft.py",
+      "classification/configs/transnext_base.py",
+      "classification/configs/transnext_micro.py",
+      "classification/configs/transnext_micro_AAAA_256.py",
+      "classification/configs/transnext_small.py",
+      "classification/configs/transnext_tiny.py",
+      "classification/transnext.py"
+    ],
+    "selected_code": {
+      "path": "classification/transnext.py",
+      "sha256": "23e6dddd7936ffec1912ca043c51338bda1ea1d0a7faa75675e60afdbf27cd5b"
+    }
+  }
+]

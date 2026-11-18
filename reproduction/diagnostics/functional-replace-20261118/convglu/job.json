@@ -1,0 +1,28 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "--user",
+    "1001:1001",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=1",
+    "-e",
+    "OMP_NUM_THREADS=2",
+    "svtrv2-structure-20261116",
+    "python",
+    "-u",
+    "-m",
+    "reproduction.textzoom.functional_replace.train",
+    "--method",
+    "convglu",
+    "--seed",
+    "42",
+    "--output",
+    "reproduction/diagnostics/functional-replace-20261118/convglu",
+    "--smoke-steps",
+    "3"
+  ],
+  "physical_gpu": 2,
+  "started": 1794932441.9928193,
+  "log": "/home/gyf/svtrv2-distillation/logs/functional-replace-convglu-s42-smoke.log"
+}

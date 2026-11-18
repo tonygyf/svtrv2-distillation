@@ -1,0 +1,20 @@
+{
+  "method": "NeckWidth-safm",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.5854241338112306,
+    "cer": 0.27260051127120616,
+    "samples": 837,
+    "character_errors": 1173,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5831007,
+  "inference_parameters": 5248511,
+  "neck_parameters": 120256,
+  "elapsed_seconds": 21.518258162308484
+}

@@ -1,0 +1,13 @@
+{
+  "epoch": 1,
+  "step": 3,
+  "metrics": {
+    "accuracy": 0.23536439665471923,
+    "cer": 0.620497327445968,
+    "samples": 837,
+    "character_errors": 2670,
+    "characters": 4303
+  },
+  "elapsed_seconds": 2.153905088081956,
+  "remaining_seconds": 62.463271078653634
+}

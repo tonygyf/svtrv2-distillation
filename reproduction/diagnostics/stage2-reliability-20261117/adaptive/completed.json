@@ -1,0 +1,20 @@
+{
+  "method": "Stage2-adaptive",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "smoke": true,
+  "last": {
+    "accuracy": 0.5854241338112306,
+    "cer": 0.27260051127120616,
+    "samples": 837,
+    "character_errors": 1173,
+    "characters": 4303
+  },
+  "training_parameters": 5727776,
+  "inference_parameters": 5128255,
+  "student_updated": true,
+  "teacher": "no teacher",
+  "elapsed_seconds": 2.5180520708672702
+}

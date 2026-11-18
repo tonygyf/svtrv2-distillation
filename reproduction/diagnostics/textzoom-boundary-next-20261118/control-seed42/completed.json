@@ -1,0 +1,24 @@
+{
+  "method": "Boundary-control",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "supervised_views": 1152,
+  "primary_real_lr_samples": 384,
+  "primary_weighted_steps": 1.5,
+  "auxiliary_weighted_steps": 1.5,
+  "smoke": true,
+  "teacher_unchanged": null,
+  "student_updated": true,
+  "last": {
+    "accuracy": 0.5794504181600956,
+    "cer": 0.2774808273297699,
+    "samples": 837,
+    "character_errors": 1194,
+    "characters": 4303
+  },
+  "neck_parameters": 247046,
+  "training_parameters": 5958566,
+  "inference_parameters": 5375301
+}

@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DropPath · 双前向机制对照</title><script src="/static/echarts.min.js"></script><style>
 body{margin:0;background:#f3f6f8;color:#203340;font:15px/1.7 system-ui}main{max-width:1280px;margin:auto;padding:20px}.panel{background:#fff;border:1px solid #dce5e9;border-radius:9px;padding:20px;margin-bottom:16px}h1{margin:0;font-size:25px}h2{font-size:20px}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #e2e9ec;text-align:left}.scroll{overflow:auto}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chart{height:330px}.muted{color:#637a85}a{color:#20757b;margin-right:14px}select{font:inherit}@media(max-width:780px){.grid{display:block}}
-</style></head><body><main id="researchRoot">
+</style><link rel="stylesheet" href="/research/static/swan-light.css"></head><body><main id="researchRoot">
 <section class="panel"><h1>DropPath · 双前向机制对照</h1><p id="progress">读取进度…</p><p id="active"></p><p><strong>固定五种子2×2：</strong>单LR与双LR，各比较默认DropPath和关闭DropPath。已有默认seed42/43/44复用，新增14次；每次30轮3900步、固定Last。</p><p id="diagnostic"></p><p class="muted">双LR使用同一增强图、共享参数、两次前向，每次损失权重0.5。BN运行统计每步更新两次，因此2×2不能单独排除BN及其与随机采样的交互。</p><p><a href="/api/drop-path-factorial/export.protocol">固定协议</a><a href="/api/drop-path-factorial/export.diagnostic">三步预检</a><a href="?view=conditional-kd">上一轮条件迁移</a><a href="?view=moment-kd">长度偏置归档</a><a href="?view=archive">历史Proof</a></p></section>
 <section class="panel"><h2>本轮：Test统一复核与blank校准 · 仅推理</h2>
 <p id="audit-progress">读取本轮进度…</p><p class="muted">23个固定Last复核已暴露Test4373；15个模型只用固定train1024拟合b∈[0,10]，再评估Dev/ESTR。不新增训练、不按测试分数挑选。</p>
@@ -31,4 +31,4 @@ async function loadAudit(){
 }
 loadAudit().catch(console.error);setInterval(()=>loadAudit().catch(console.error),15000);
 
-</script></body></html>
+</script><script src="/research/static/experiment-explain.js"></script></body></html>

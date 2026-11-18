@@ -1,0 +1,29 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "--user",
+    "1001:1001",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=0",
+    "-e",
+    "OMP_NUM_THREADS=2",
+    "svtrv2-structure-20261116",
+    "python",
+    "-u",
+    "-m",
+    "reproduction.textzoom.cross_scale.train",
+    "--method",
+    "freq",
+    "--seed",
+    "42",
+    "--output",
+    "reproduction/diagnostics/cross-scale-20261117/freq",
+    "--smoke-steps",
+    "3"
+  ],
+  "physical_gpu_uuid": "GPU-b7840eb5-b19b-62cc-0ddd-b09bd56c4309",
+  "started": 1794927649.916465,
+  "log": "/home/gyf/svtrv2-distillation/logs/cross-scale-freq-s42-smoke.log",
+  "protocol": "/home/gyf/svtrv2-distillation/reproduction/results/textzoom/cross-scale/protocol.json"
+}

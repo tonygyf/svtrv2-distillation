@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "1a412066e927da640bc7e2a53ea60f9ffc134241",
+  "upstream_sha256": "e1e17078ade763568e3fc54ed54d3c4ec3e5294f400f983931a4dc5bc911d6fc",
+  "core_output_max_abs_error": 0.0,
+  "core_input_gradients_match": true,
+  "channel_norm_close": true,
+  "thin_height_requires_clamp": true,
+  "scope": "SAFM core only; not complete SAFMN training reproduction"
+}

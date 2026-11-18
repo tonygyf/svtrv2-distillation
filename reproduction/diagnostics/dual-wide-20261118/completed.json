@@ -1,0 +1,22 @@
+{
+  "method": "DualWide-wide",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "supervised_views": 768,
+  "last": {
+    "accuracy": 0.5890083632019116,
+    "cer": 0.28886823146641877,
+    "samples": 837,
+    "character_errors": 1243,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5710751,
+  "inference_parameters": 5128255,
+  "neck_parameters": 0,
+  "replacement_parameters": 24415,
+  "elapsed_seconds": 2.405329684726894
+}

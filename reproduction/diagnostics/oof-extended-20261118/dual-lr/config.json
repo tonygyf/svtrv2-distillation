@@ -1,0 +1,64 @@
+{
+  "course": "reverse",
+  "teacher": "none",
+  "stage_epoch": null,
+  "seed": 42,
+  "output": "reproduction/diagnostics/oof-extended-20261118/dual-lr",
+  "smoke_steps": 3,
+  "fold": 0,
+  "arm": "dual-lr",
+  "method": "dual-lr",
+  "epochs": 30,
+  "batch_size": 128,
+  "train_samples": 13887,
+  "holdout_samples": 3472,
+  "student_initial_sha256": "bf0508706a120ad4e542cf553a7c2f5d0df4de21eabc1f427838f2c9d3dd9b11",
+  "pretrained_base_sha256": "bf0508706a120ad4e542cf553a7c2f5d0df4de21eabc1f427838f2c9d3dd9b11",
+  "official_loss": {
+    "name": "GTCLoss",
+    "ctc_weight": 0.1,
+    "gtc_loss": {
+      "name": "SMTRLoss"
+    }
+  },
+  "official_optimizer": {
+    "name": "AdamW",
+    "lr": 0.00065,
+    "weight_decay": 0.05,
+    "filter_bias_and_bn": true
+  },
+  "official_scheduler": {
+    "name": "OneCycleLR",
+    "warmup_epoch": 1.5,
+    "cycle_momentum": false
+  },
+  "effective_peak_lr": 8.125e-05,
+  "geometry": "official MSR from native LR ratio; no minimum-width override",
+  "inference": "LR only; modified by arm except fixed dual-view supervision arms",
+  "augmentation": "unchanged official PARSeq on real LR primary input; no synthetic replacement",
+  "auxiliary_course": "same LR twice",
+  "assignment_sha256": null,
+  "training_sample_ids_sha256": "2b369b58bce4870c848ddc7523a82c7fb7ecde709cc94d63726acecfcf619454",
+  "exposure_contract": "Every arm sees each train LR image once as primary per epoch; extra views depend on arm",
+  "mr_fraction": null,
+  "mr_calibration_sha256": null,
+  "primary_supervised_weight": 0.5,
+  "auxiliary_supervised_weight": 0.5,
+  "branch": "real LR primary; when present auxiliary uses same student with 0.5 weight",
+  "budget": "30 epochs, fold-matched optimizer steps; auxiliary doubles supervised views, LR duplicate controls extra forwards/labels; no claim equal FLOPs to single-view",
+  "KD": "disabled",
+  "selection": "fixed epoch30 Last; fold held out until final prediction; no official Test or old Dev monitoring",
+  "folds_sha256": "3069f6cf9f454321ecda251458214b5df1b03381329dbed3e18b1d95f937ee2a",
+  "source_sha256": {
+    "reproduction/textzoom/fused_necks/model.py": "b3598941f7d8adfd37888710d9b685032f4bafeb0266a083fdd8af81326fc11a",
+    "reproduction/textzoom/late_dyt/model.py": "1b3cd11fea02b557169e21f4184da930df296c0e401dd264ab49261d77d9c564",
+    "reproduction/textzoom/oof_extended/plan.py": "54cc373269e3059cc549c8e46b6c6011d7c7d99756cb1baee14d41ee5dc1bdcd",
+    "reproduction/textzoom/oof_extended/queue.py": "7d7ee140cd69debaab3f9e2451ec6972b8537b131b6ae7a80fc369227dc2e0e8",
+    "reproduction/textzoom/oof_extended/report.py": "e83b9540155ab9d6241df2d3f384150dbdd0c013bba290cc23df7b0572f13f4b",
+    "reproduction/textzoom/oof_extended/train.py": "26114c1363fb4c234b9cf61649cdc58b5b4e319b94c6f36f873f36968e0c24f9",
+    "reproduction/textzoom/visual_neck/model.py": "5399b52d648547961f6be49d99228429b0f363cb89266d39fb52f9ecc447fa6e",
+    "reproduction/textzoom/visual_next/model.py": "4c45798d13228d338945d758e562428e3246c0acf5a56db69779ea7ed35e71d0",
+    "reproduction/textzoom/warm_norm/model.py": "22bf8ce65546cfe83b3ec259b8248da017ff726804d3fd84fd0fee2a8e098bd2"
+  },
+  "data_audit_sha256": "97efe2659279bbe19525c63a0ada4f3d823eb6707ee465b5765308574dff6952"
+}

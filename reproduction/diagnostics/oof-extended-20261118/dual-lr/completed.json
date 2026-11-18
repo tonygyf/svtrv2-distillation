@@ -1,0 +1,18 @@
+{
+  "method": "dual-lr",
+  "seed": 42,
+  "teacher": "none",
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "supervised_views": 768,
+  "primary_real_lr_samples": 384,
+  "primary_weighted_steps": 1.5,
+  "auxiliary_weighted_steps": 1.5,
+  "smoke": true,
+  "student_updated": true,
+  "fold": 0,
+  "holdout": 3472,
+  "training_parameters": 5710751,
+  "inference_parameters": 5128255
+}

@@ -1,0 +1,21 @@
+{
+  "method": "WarmNorm-dyt",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.43130227001194743,
+    "cer": 0.4234255170811062,
+    "samples": 837,
+    "character_errors": 1822,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5710752,
+  "inference_parameters": 5128256,
+  "neck_parameters": 0,
+  "replacement_parameters": 129,
+  "elapsed_seconds": 2.1801920291036367
+}

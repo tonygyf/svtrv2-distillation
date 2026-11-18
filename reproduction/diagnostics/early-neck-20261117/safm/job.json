@@ -1,0 +1,32 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "--user",
+    "1001:1001",
+    "-e",
+    "USER=gyf",
+    "-e",
+    "LOGNAME=gyf",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=0",
+    "-e",
+    "OMP_NUM_THREADS=2",
+    "svtrv2-early-gpu0-20261117",
+    "python",
+    "-u",
+    "-m",
+    "reproduction.textzoom.early_neck.train",
+    "--method",
+    "safm",
+    "--seed",
+    "42",
+    "--output",
+    "reproduction/diagnostics/early-neck-20261117/safm",
+    "--smoke-steps",
+    "3"
+  ],
+  "physical_gpu": 0,
+  "started": 1794928570.3457196,
+  "log": "/home/gyf/svtrv2-distillation/logs/early-neck-safm-s42-smoke.log"
+}

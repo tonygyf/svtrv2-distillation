@@ -1,0 +1,21 @@
+{
+  "method": "WarmMix-inception",
+  "seed": 42,
+  "epochs": 1,
+  "global_step": 3,
+  "exposures": 384,
+  "last": {
+    "accuracy": 0.41816009557945044,
+    "cer": 0.4317917731815013,
+    "samples": 837,
+    "character_errors": 1858,
+    "characters": 4303
+  },
+  "smoke": true,
+  "student_updated": true,
+  "train_parameters": 5711023,
+  "inference_parameters": 5128527,
+  "neck_parameters": 0,
+  "replacement_parameters": 18768,
+  "elapsed_seconds": 2.1934998864308
+}
