@@ -1,0 +1,182 @@
+{
+  "motivated_by": "layer_quartile_analysis_20261204",
+  "purpose": "Signed Q4−Q1 is positive for all six layers at k4 and k20. Full strict order is 5/6 at k4 and 4/6 at k20. Freeze all six for this joint intervention.",
+  "c": [
+    0.03,
+    0.1,
+    0.3
+  ],
+  "epsilon": "For each layer, (c * its own archived p50 clean input-token population sigma)**2.",
+  "layers": {
+    "stages.0.blocks.0.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 0.5057998299598694,
+      "k4": {
+        "quartile_cosines": [
+          0.7307714819908142,
+          0.8185287117958069,
+          0.8759456872940063,
+          0.9332965016365051
+        ],
+        "q4_minus_q1": 0.20252501964569092,
+        "strictly_increasing": true
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.528060257434845,
+          0.6217017769813538,
+          0.7110957503318787,
+          0.7066289782524109
+        ],
+        "q4_minus_q1": 0.17856872081756592,
+        "strictly_increasing": false
+      }
+    },
+    "stages.0.blocks.1.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 1.1236045956611633,
+      "k4": {
+        "quartile_cosines": [
+          0.7857204079627991,
+          0.8702406287193298,
+          0.8911539912223816,
+          0.8604050874710083
+        ],
+        "q4_minus_q1": 0.07468467950820923,
+        "strictly_increasing": false
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.5758538246154785,
+          0.6834473609924316,
+          0.7472981810569763,
+          0.7183266878128052
+        ],
+        "q4_minus_q1": 0.14247286319732666,
+        "strictly_increasing": false
+      }
+    },
+    "stages.0.blocks.2.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 1.0717621445655823,
+      "k4": {
+        "quartile_cosines": [
+          0.8016444444656372,
+          0.8653325438499451,
+          0.8916139602661133,
+          0.9047358632087708
+        ],
+        "q4_minus_q1": 0.10309141874313354,
+        "strictly_increasing": true
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.6434590816497803,
+          0.7063913345336914,
+          0.7484524250030518,
+          0.776716411113739
+        ],
+        "q4_minus_q1": 0.13325732946395874,
+        "strictly_increasing": true
+      }
+    },
+    "stages.0.blocks.3.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 1.0876145958900452,
+      "k4": {
+        "quartile_cosines": [
+          0.8227273225784302,
+          0.8705080151557922,
+          0.8971037864685059,
+          0.9282243847846985
+        ],
+        "q4_minus_q1": 0.10549706220626831,
+        "strictly_increasing": true
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.6626821160316467,
+          0.7266411781311035,
+          0.7716695070266724,
+          0.838599681854248
+        ],
+        "q4_minus_q1": 0.17591756582260132,
+        "strictly_increasing": true
+      }
+    },
+    "stages.0.blocks.4.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 1.0574314594268799,
+      "k4": {
+        "quartile_cosines": [
+          0.8596983551979065,
+          0.88132643699646,
+          0.9039214849472046,
+          0.9283937215805054
+        ],
+        "q4_minus_q1": 0.06869536638259888,
+        "strictly_increasing": true
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.7153847217559814,
+          0.7559291124343872,
+          0.7916180491447449,
+          0.8427776098251343
+        ],
+        "q4_minus_q1": 0.12739288806915283,
+        "strictly_increasing": true
+      }
+    },
+    "stages.0.blocks.5.norm1": {
+      "default_epsilon": 1e-06,
+      "sigma_clean_p50": 1.0458317995071411,
+      "k4": {
+        "quartile_cosines": [
+          0.8900971412658691,
+          0.9053451418876648,
+          0.9224330186843872,
+          0.9320433735847473
+        ],
+        "q4_minus_q1": 0.041946232318878174,
+        "strictly_increasing": true
+      },
+      "k20": {
+        "quartile_cosines": [
+          0.7603145241737366,
+          0.7880572080612183,
+          0.8233609199523926,
+          0.8640896677970886
+        ],
+        "q4_minus_q1": 0.10377514362335205,
+        "strictly_increasing": true
+      }
+    }
+  },
+  "split": "Fixed 5000-image Union14M training-side Dev only; clean k1 and seeded shot/read dark estimator at k20.",
+  "gate": {
+    "max_abs_clean_delta_pp": 0.3,
+    "min_k20_delta_pp": 1.0,
+    "joint": "same c",
+    "counts": "absolute clean delta <=15 images and k20 net gain >=50 images"
+  },
+  "diagnostics": {
+    "n_images": 500,
+    "rule": "500 manifest IDs with lowest SHA256 of UTF-8 ID, chosen without looking at correctness; 16 uniformly spaced spatial tokens per stage-0 norm1 output, same coordinates clean/dark.",
+    "ids_sha256": "4df5d6845a62c7385ea3a3cec67b4720179fcee081c6e507c94a1c38c8f17369",
+    "pairs": "Default and each c, cosine with clean view from the same configuration. Replay default predictions for both conditions on all 500 and require exact match with original archive.",
+    "columns": [
+      "out channel pop_std dark",
+      "same configuration clean-dark cosine",
+      "out channel pop_std clean"
+    ]
+  },
+  "manifest_sha256": "f0ae06ae757761beb25befb14402d84d19f19321b3cd8f17e253c3ed3744b275",
+  "archived_result_sha256": "ccff818339e62a9478a983dadb3300da6de5d032ae78ee858014848528bb756f",
+  "archived_predictions_sha256": "23ccf078e9a718819803bd63df97b8cceba8af689370f973085ab90898c22405",
+  "checkpoint_sha256": "b65dd4675ef061a116390ba1590f538b69ab18795a55fd30a14bd98af1338f49",
+  "config_sha256": "9b3918ec96a1b7f3a6686906826207fbe37d4380d130f608779e2aa29245a873",
+  "script_sha256": "62be2756a1d4b49ebbdd346428be3d4b9611da66711fd08437e85ba14e390cb8",
+  "degradation_code_sha256": "0c2800a3d2e710bf50360a10de7e9fdd668c4dfa29d54801c7a9082ecc8325b4",
+  "preprocessing_code_sha256": "d34a8cfc339ebcfdef3bf7cb8bebaf3837020b56f324f0536284d89debb8b0ac"
+}

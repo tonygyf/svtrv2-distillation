@@ -1,0 +1,12 @@
+{
+  "key": "C",
+  "title": "SVTRv2 · 低照度归一化",
+  "archive": "/home/gyf/research-audits/iccv2027-idea-20261202/experiments/results",
+  "runs": [
+    "dark-probe",
+    "epsilon-first",
+    "epsilon-last",
+    "epsilon-all",
+    "crnn-light"
+  ]
+}

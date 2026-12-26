@@ -1,0 +1,9 @@
+{
+  "key": "B-svtr",
+  "title": "SVTRv2 · 饱和列诊断",
+  "archive": "/home/gyf/research-audits/iccv2027-idea-20261202/experiments/results",
+  "runs": [
+    "rectified/glare-svtr",
+    "rectified/zero-mask"
+  ]
+}

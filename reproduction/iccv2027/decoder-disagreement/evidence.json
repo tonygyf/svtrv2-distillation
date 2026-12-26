@@ -1,0 +1,10 @@
+{
+  "key": "D",
+  "title": "OpenOCR / MDiff4STR · 解码分歧",
+  "archive": "/home/gyf/research-audits/iccv2027-idea-20261202/experiments/results",
+  "runs": [
+    "disagreement-textzoom",
+    "rectified/disagreement-glare",
+    "disagreement-dark"
+  ]
+}

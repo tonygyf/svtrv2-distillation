@@ -1,0 +1,123 @@
+{
+  "config": "reproduction/norm_ablation/configs/parseq_u14m_pathfix.yml",
+  "repo": "/workspace",
+  "cwd": "/workspace",
+  "workspace_exists": true,
+  "workspace_is_repo": true,
+  "device": "cuda:0",
+  "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+  "cuda_available": true,
+  "cuda_device_count": 1,
+  "cuda_device_name": "NVIDIA RTX 6000D",
+  "data_path": {
+    "config_relative_train": "/workspace/../Union14M-L-LMDB-Filtered",
+    "config_relative_train_resolved": "/Union14M-L-LMDB-Filtered",
+    "config_relative_train_exists": true,
+    "config_relative_eval_resolved": "/workspace/data/evaluation",
+    "config_relative_eval_exists": true,
+    "repo_data_root": "/workspace/data/Union14M-L-LMDB-Filtered",
+    "repo_data_root_exists": true,
+    "dirs_in_repo_data_root": [
+      "filter_train_challenging",
+      "filter_train_easy",
+      "filter_train_hard",
+      "filter_train_medium",
+      "filter_train_normal"
+    ]
+  },
+  "data_path_status": "FIXED_WITH_SYMLINK",
+  "dataloader_build_seconds": 1.431,
+  "dataloader_len_batches": 1101,
+  "dataloader_first_batch_seconds": 0.01,
+  "dataloader_sample": {
+    "batch_shape": [
+      2,
+      3,
+      32,
+      128
+    ],
+    "image_shape": [
+      3,
+      32,
+      128
+    ],
+    "label_tensor_shape": [
+      2,
+      27
+    ],
+    "max_text_length": 7,
+    "batch_size": 2,
+    "dtype": "torch.float32"
+  },
+  "dataloader_status": "OK",
+  "model": {
+    "algorithm": "PARSeq",
+    "encoder": "SVTRv2LNConvTwo33",
+    "decoder": "PARSeqDecoder",
+    "out_channels": 97,
+    "params": 20101535,
+    "device": "cuda:0"
+  },
+  "forward_seconds": 0.449,
+  "forward_output_shape": "(2, 26, 95)",
+  "forward_output_requires_grad": true,
+  "forward_output_finite": true,
+  "forward_status": "OK",
+  "train_step": {
+    "status": "OK",
+    "seconds": 0.324,
+    "loss": 4.549167633056641,
+    "loss_finite": true,
+    "params_with_nonzero_grad": 256,
+    "total_params": 20101535,
+    "grad_norm": 10.145028114318848
+  },
+  "checkpoint_save_status": "OK",
+  "checkpoint_load_status": "STRICT_OK",
+  "checkpoint_detail": {
+    "path": "/tmp/test_ckpt.pth",
+    "size_mb": 76.76,
+    "num_tensors": 262,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "all_keys_match": true,
+    "all_shapes_match": true,
+    "max_abs_diff_after_load": 0.0
+  },
+  "frozen_inference_status": "OK",
+  "frozen_inference_metrics": {
+    "seconds": 0.027,
+    "output_shape": "(2, 26, 95)",
+    "requires_grad": false,
+    "params_with_grad": 0,
+    "backprop_blocked": true,
+    "backprop_error": "element 0 of tensors does not require grad and does not have a grad_fn",
+    "metrics": {
+      "acc": 0.0,
+      "norm_edit_dis": 0.026320657870394948,
+      "num_samples": 2
+    },
+    "decoded_text_sample": [
+      [
+        "ZZZ|ZZZ||ZZmZZZZZ|||QQmZQ|",
+        0.023968229070305824
+      ],
+      [
+        "ssssssssssssssssssssssssss",
+        0.025811217725276947
+      ]
+    ],
+    "decoded_label_sample": [
+      [
+        "Amen.",
+        1.0
+      ],
+      [
+        "EZY5020",
+        1.0
+      ]
+    ]
+  },
+  "conclusion": "READY_FOR_PILOT",
+  "blockers": []
+}

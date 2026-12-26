@@ -1,0 +1,344 @@
+[
+ {
+  "name": "encoder.stages.0.blocks.0.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.0.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.1.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.1.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.2.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.2.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.3.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.3.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.4.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.4.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.5.norm1",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.blocks.5.norm2",
+  "cls": "LayerNorm",
+  "shape": "(128,)",
+  "params": 256
+ },
+ {
+  "name": "encoder.stages.0.downsample.norm",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.0.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.0.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.1.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.1.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.3.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.3.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.4.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.4.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.5.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.5.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.6.norm1",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.blocks.6.norm2",
+  "cls": "LayerNorm",
+  "shape": "(256,)",
+  "params": 512
+ },
+ {
+  "name": "encoder.stages.1.downsample.norm",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.0.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.0.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.1.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.1.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.2.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.2.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.3.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.3.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.4.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.4.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.5.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "encoder.stages.2.blocks.5.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.positional_branch.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.0.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.0.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.1.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.1.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.2.norm1",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers_pos.2.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.0.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.0.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.1.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.1.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.2.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers2.2.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.0.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.0.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.1.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.1.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.2.norm2",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ },
+ {
+  "name": "decoder.mdcdp.layers3.2.norm3",
+  "cls": "LayerNorm",
+  "shape": "(384,)",
+  "params": 768
+ }
+]

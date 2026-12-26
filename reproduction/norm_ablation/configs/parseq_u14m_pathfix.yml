@@ -1,0 +1,26 @@
+# parseq on repo-local Union14M data (cwd = repo root).
+# Fixes the upstream configs' '../Union14M-L-LMDB-Filtered' / '../evaluation'
+# paths, which resolve outside the repo, and the parseq double 'filter_filter_'
+# prefix. Does not touch model architecture.
+_BASE_: ['../../../configs/rec/parseq/svrtv2_parseq.yml']
+
+Train:
+  dataset:
+    data_dir_list: [
+      './data/Union14M-L-LMDB-Filtered/filter_train_challenging',
+      './data/Union14M-L-LMDB-Filtered/filter_train_hard',
+      './data/Union14M-L-LMDB-Filtered/filter_train_medium',
+      './data/Union14M-L-LMDB-Filtered/filter_train_normal',
+      './data/Union14M-L-LMDB-Filtered/filter_train_easy',
+    ]
+
+Eval:
+  dataset:
+    data_dir_list: [
+      './data/evaluation/CUTE80',
+      './data/evaluation/IC13_857',
+      './data/evaluation/IC15_1811',
+      './data/evaluation/IIIT5k',
+      './data/evaluation/SVT',
+      './data/evaluation/SVTP',
+    ]

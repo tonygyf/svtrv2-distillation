@@ -1,0 +1,17 @@
+{
+  "layer": "stages.0.blocks.0.norm1",
+  "architecture": "SVTRv2LNConvTwo33.ConvBlock first Post-LN after convolution and residual, before MLP",
+  "c": [
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "sigma_clean": 0.5057998299598694,
+  "formula": "epsilon=(c * per-layer median clean token population std)**2",
+  "manifest": "f0ae06ae757761beb25befb14402d84d19f19321b3cd8f17e253c3ed3744b275",
+  "baseline_predictions": "23ccf078e9a718819803bd63df97b8cceba8af689370f973085ab90898c22405",
+  "smoke": "First 100 frozen manifest IDs with nonempty baseline in both conditions: only to detect newly collapsed predictions. Full 5000 include baseline blanks.",
+  "gate": "Same c: normalized word accuracy k20 gain >=1pp and clean delta >=-0.2pp; strict accuracy secondary; no further grid.",
+  "script_sha256": "80656dea763125f6118c3178db09d3145e4c7395ed4d7fa4ec5a69c82cd980b4"
+}

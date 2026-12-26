@@ -1,0 +1,20 @@
+{
+  "scanned": {
+    "Total-Text": 2215,
+    "ICDAR2015": 1811,
+    "TextZoom hard": 1343
+  },
+  "candidates": {
+    "Total-Text": 27,
+    "ICDAR2015": 62
+  },
+  "review": {
+    "Total-Text": 11,
+    "ICDAR2015": 39
+  },
+  "low_saturation_controls": {
+    "Total-Text": 2106,
+    "ICDAR2015": 1603,
+    "TextZoom hard": 1343
+  }
+}
