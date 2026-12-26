@@ -124,3 +124,20 @@ test_output/
 # Generated experiment artifacts stay local; explicitly version compact reports only.
 /reproduction/results/
 /reproduction/reports/
+
+# --- Unified repository hygiene (2026-12-26) ---
+AGENTS.md
+*.bak
+*.bak-*
+*.bak.*
+*.onnx
+*.safetensors
+*.tar.*
+*.zip
+paper_assets/
+ppt_export/
+wandb/
+swanlog/
+reproduction/iccv2027/**/*.pdf
+reproduction/iccv2027/**/*.jpg
+reproduction/iccv2027/**/runs/
