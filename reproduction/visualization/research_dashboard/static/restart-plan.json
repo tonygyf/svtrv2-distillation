@@ -1,0 +1,29 @@
+{
+  "status": "待启动",
+  "title": "TextZoom 重启验证",
+  "seed": 42,
+  "order": [
+    ["单 LR 基线", "共同参照。先建立新 Dev 的学习曲线和峰值 F1。"],
+    ["反向课程", "对比单 LR，优先复核最重要的课程结论。"],
+    ["反向课程＋Tiny 蒸馏", "对比无 KD 的反向课程，直接复核旧 Dev/Test 翻转。"],
+    ["单 LR＋Tiny 蒸馏", "与单 LR 配对，判断课程是否改变 KD 收益。"],
+    ["反向课程＋SAFM＋LSK", "与同一反向课程配对，单独识别拼接模块的增量。"]
+  ],
+  "stop": {
+    "earliest_monitor_epoch": 21,
+    "plateau_window_epochs": 5,
+    "plateau_range_pp": 0.35,
+    "decline_from_plateau_pp": 0.60,
+    "consecutive_decline_windows": 4,
+    "epoch_cap": null,
+    "selection": "Dev 字符微平均 F1 最高轮，同分取最早轮",
+    "schedule": "约 1.5 轮 warmup，之后缓降，保留非零学习率下限"
+  },
+  "next": [
+    "前两组先跑，完成一对后再排下一项。第一轮仅 seed42，保留逐样本预测与最高 F1 权重。",
+    "复核出清晰正向信号后，才补 seed43／44 和必要消融。先控制同一底座和训练槽，失败项留证。",
+    "后续按优先级复核等计算双 LR／固定 HR 与随机或正向课程，再按信号核验 SAFM／LSK 单件、识别头和部件替换。",
+    "锁定待报告的各组及其 Dev 最佳权重后，统一评分官方 Test 的 Easy／Medium／Hard 与全体 F1。"
+  ],
+  "execution": "旧 12 次定长队列已撤下且未派发。新入口已接入无上限早停，首批仅排单 LR 与反向课程的 seed42。当前待启动。"
+}
