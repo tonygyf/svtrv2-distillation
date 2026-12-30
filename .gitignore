@@ -141,3 +141,8 @@ swanlog/
 reproduction/iccv2027/**/*.pdf
 reproduction/iccv2027/**/*.jpg
 reproduction/iccv2027/**/runs/
+
+# Local credentials, environments and generated files
+.hf_token
+.netrc
+.venv/
